@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-11-29T14:12:42Z",
+ "generatedAt": "2026-11-29T14:41:06Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -67,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 21,
+   "items": 25,
    "kept": 5
   },
   "aljazeera": {
@@ -82,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 7,
+   "kept": 7
   },
   "gn_fed": {
    "http": 200,
@@ -92,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 34,
    "kept": 12
   },
   "gn_sanctions": {
@@ -107,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 3,
+   "kept": 3
   },
   "gn_oil": {
    "http": 200,
@@ -117,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +125,44 @@
   }
  },
  "items": [
+  {
+   "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+   "source": "CNBC",
+   "time": "2026-11-29T14:28:45Z",
+   "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Price Today, November 29, 2026: 24K Gold at ₹1.26 Lakh, 22K at ₹1.15 Lakh; Check Latest Rates in India",
+   "source": "theopenpress.in",
+   "time": "2026-11-29T14:21:42Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTYwZ0FMLVpvX2VFNmZ0QmlwRC1ZYlVmbFg4OUFBdktLN1VGUUxWTjRNY3hBV0JNbS1rUVFHbFYzcHgwcllpSWlKRDcyUlNVMG1iNTRhMW12dXRYRXRkbDBpWU5vQVJ3eURPa2dEQXNBTHBFZE9sQ3ZoZklVbUNCbmptZklDT1ROeHlCRmxMSXIyc29RZ1FKNFpwVUhWdzF2eGxjM2FCMDhrRFljdkdQTG1vZXYwQmZzdlduRzF2T0Q1WWk4eHFodXUzeURlTjdWckd4UA?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "What's in a name? How a trade war became a war of words",
+   "source": "CBS News",
+   "time": "2026-11-29T14:16:04Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZm96Sm9OU01jU2xKbmwwWTBLeTN1T19DWHhURm5DVndzcmwzNnVWUlJXVm5YX1RGR2VYMENhUjdZNEZPMEQ3emVmSndleUN5X1VYZWxheXpaamR3R2RDeF93TnByMVNVbGozRnk1YWtsS0pGTUdtUUJ0U19DN01WSTV3Y3dBWFBfeU44?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "source": "The Guardian",
+   "time": "2026-11-29T14:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
    "source": "MarketWatch",
@@ -164,12 +201,13 @@
    ]
   },
   {
-   "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-   "source": "CNBC",
-   "time": "2026-11-29T13:36:33Z",
-   "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+   "source": "Reuters",
+   "time": "2026-11-29T13:47:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "GEOPOLITICS",
+    "OIL"
    ]
   },
   {
@@ -221,6 +259,15 @@
    ]
   },
   {
+   "title": "Flames rise from burning ship near Strait of Hormuz",
+   "source": "Al Jazeera",
+   "time": "2026-11-29T13:12:27Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1pSRFZpN2dIZ25EWkNqUjUxUUhhcE1FTXUxbDNUVUJjNW1ueVJhOUdXc0JNbWw3Tk5hV0U3Skw1N3BhakI2T2dtVjlMRlFQcktrSllfVmQwb3JOUEpVSmZZcms1ZFd2TVhPV3hYSHhNRXVpU2JURDZsdF9GR1dVVmNXTkFvOHpXYVZhUlpKNHdYR1pqUWxJQzdVSHBIdmoyYmd5ay1n0gGrAUFVX3lxTFBxNm9zX1h5amtabURCOE1abS0xZTVTM0E3THpzVTFmeHpQa3llZWpjVTRDMlo1MmJpZ2JuYllTODFTRmFIWlgzbjFVbjlmam1Qd2NQeWFaXzVqQWp0Z1pVbGV1RXNWUjUzU1NmVHVLRjctV2NyaXVmVmxCNDVOTmU3bkZsMm1rcWxhZ0QtYTMwU1RhTmpuVHFfdklIWXFvdkkxTW9mRjBVeE9CNA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Israel Says Iran Is Developing Chemical Weapons. How Real Is the Threat?",
    "source": "Haaretz",
    "time": "2026-11-29T13:09:00Z",
@@ -239,28 +286,10 @@
    ]
   },
   {
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "source": "The Guardian",
-   "time": "2026-11-29T13:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
    "source": "The New York Times",
    "time": "2026-11-29T13:00:55Z",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SktMZldSdDM4SzlDMEJFTDdja1VvYUZxM2tEX0J4TzVoWUt1SWx4dHNDVDBTdzRZM3RHbHN1VlIzbUpRUEZPcWFxN09hd1pyTzhVRXVDVkJPN2ZSWl9RNUlLTG9BSlJjUGIyNmtqQi04RjRyYVZzSnQzb0d0ZVU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Flames rise from burning ship near Strait of Hormuz",
-   "source": "Al Jazeera",
-   "time": "2026-11-29T13:00:13Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1pSRFZpN2dIZ25EWkNqUjUxUUhhcE1FTXUxbDNUVUJjNW1ueVJhOUdXc0JNbWw3Tk5hV0U3Skw1N3BhakI2T2dtVjlMRlFQcktrSllfVmQwb3JOUEpVSmZZcms1ZFd2TVhPV3hYSHhNRXVpU2JURDZsdF9GR1dVVmNXTkFvOHpXYVZhUlpKNHdYR1pqUWxJQzdVSHBIdmoyYmd5ay1n0gGrAUFVX3lxTFBxNm9zX1h5amtabURCOE1abS0xZTVTM0E3THpzVTFmeHpQa3llZWpjVTRDMlo1MmJpZ2JuYllTODFTRmFIWlgzbjFVbjlmam1Qd2NQeWFaXzVqQWp0Z1pVbGV1RXNWUjUzU1NmVHVLRjctV2NyaXVmVmxCNDVOTmU3bkZsMm1rcWxhZ0QtYTMwU1RhTmpuVHFfdklIWXFvdkkxTW9mRjBVeE9CNA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -311,15 +340,6 @@
    ]
   },
   {
-   "title": "Gold Price Today, November 29, 2026: 24K Gold at ₹1.26 Lakh, 22K at ₹1.15 Lakh; Check Latest Rates in India",
-   "source": "theopenpress.in",
-   "time": "2026-11-29T12:24:29Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTYwZ0FMLVpvX2VFNmZ0QmlwRC1ZYlVmbFg4OUFBdktLN1VGUUxWTjRNY3hBV0JNbS1rUVFHbFYzcHgwcllpSWlKRDcyUlNVMG1iNTRhMW12dXRYRXRkbDBpWU5vQVJ3eURPa2dEQXNBTHBFZE9sQ3ZoZklVbUNCbmptZklDT1ROeHlCRmxMSXIyc29RZ1FKNFpwVUhWdzF2eGxjM2FCMDhrRFljdkdQTG1vZXYwQmZzdlduRzF2T0Q1WWk4eHFodXUzeURlTjdWckd4UA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "Gold Silver Rate Today, November 29: 24K Gold at ₹1.26 Lakh, Silver at ₹1.54 Lakh; Check Latest Rates in India",
    "source": "theopenpress.in",
    "time": "2026-11-29T12:16:27Z",
@@ -344,16 +364,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "source": "CNBC",
-   "time": "2026-11-29T12:06:03Z",
-   "link": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
    ]
   },
   {
@@ -591,6 +601,15 @@
    ]
   },
   {
+   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
+   "source": "NBC News",
+   "time": "2026-11-29T09:35:07Z",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Meituan Posts Earnings Beat as Price War Cools",
    "source": "WSJ",
    "time": "2026-11-29T09:14:33Z",
@@ -656,28 +675,10 @@
    ]
   },
   {
-   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
-   "source": "NBC News",
-   "time": "2026-11-29T08:35:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again'",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-11-29T08:29:36Z",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUF1ZW4zbmtvMzFJYkIyWnBjM3dZbWJ0Yk5uUURJQ3E5UEg2NUUwT3B6dy1vSXBrLTFKbE5BOWt3RldIb0dwNzVqb3hfNEtnOXBiYzc1X2FTTkk0eU5rOXZPWVRxdEROUjRfbVY5WlFVM2FuenJ1QWxJc2lRLXdFc2hQSUxjdjltUDc3X01HS3FTcGhMMnZnWDgtX0J2d21JOVFfRTBR0gGrAUFVX3lxTFB6NGhGWlhYeTlUWGFUd19PR1UxUEpDSGd6VmNFWnk4dUtHWmVEeVF2VGYtYjRhbzdwVVN6MXBwVGIyekhWc1RLVkFjQ2tJTmZMLWZQY3hvalRIYmNVbUFyT3hzR2ZvQWZJalE3eTBVV3phVTY5VEo4RldqVzRhRF9SRnV2UFVBUG9fZVFKMzlpd0RhaGlqa3NBcWlycnRJQUZkU1E3NTU0VVRFOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-   "source": "The Washington Post",
-   "time": "2026-11-29T08:19:29Z",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcy1Tb0dLcGUtLWJYWkZOX01HYzhGX2pFYThTTnViTktESmJSZEU4OF9MNHN1bUp0RWpqSGdzdXQ5VU1SaHFfWnZRRllmNGg2a0ZXd3p2MjBiZjJad2xSYjQwSVJ4Q2hKRWZuRVNadEFyNDVZRHJES0lKWERGZ2ZyX2tUNlhBMTljekFWaTZMa3BpT2RLcFhaZ05tQTBnbHJBOXUzRVhaeDg2WF9mWEk1eDBJWktETlprZUFQeUJ1OGJ1QlBSdkhmeUM3ZXZaVE5hQUladnpNUkVPVXRzWnBsdmdn?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
