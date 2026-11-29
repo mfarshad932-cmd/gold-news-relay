@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-11-29T13:44:22Z",
+ "generatedAt": "2026-11-29T14:12:42Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 0
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -21,7 +22,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 2
+   "kept": 1
   },
   "bea": {
    "http": 200,
@@ -52,12 +53,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +73,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,13 +82,13 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_tariff": {
    "http": 200,
@@ -96,7 +97,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +107,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,43 @@
   }
  },
  "items": [
+  {
+   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+   "source": "MarketWatch",
+   "time": "2026-11-29T14:00:00Z",
+   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+   "source": "Al Jazeera",
+   "time": "2026-11-29T13:52:14Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0VKSzJGQThhMHI4b0VpYUJtNk0tTzIyd2JEV1U5NlBoNGhhWC1XY285ZzF0M0JmT3lQSXNEc01WN296ODAtbEZmbTVaWlNYazlFckhsVGlseWN3cXRrbjBOQzBuQXpTOWEyVk5TZHhOak1IOGpTTWs3eHF6bTRIVmdWZGpaanlOQU92N1hiTlNNeG1zRDdLSjZ5QjJvSjBoYWQ5WWFyRXFJazFyZUV6ZkJR0gG3AUFVX3lxTE9OQ2hCQWdyU2RTRUsycHgySFBMRi1BMHBSaUNfOTNaWVhCM2dFbjAtV2pZakpreTVYckNkWlRNRnBfV3JuOEczd1V5dHJrOHFPcXdzd24wRWh6QWJOTm9YcHZDXzlSVHBycXBiRDhFUUlPaHpNM1hpdXRaWGtfSUxxSDQ4Y3dBWjJNYTYtWW44R3pScDdiaXAtTDRZQVJORFM0eVNuU0ZaRnZPWE9CRVJXNDNOUm5yZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+   "source": "Al Jazeera",
+   "time": "2026-11-29T13:52:14Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5",
+   "tags": [
+    "USD",
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Silver Rate Today: Gold ₹68,000 Cheaper, Silver Down ₹2.67 Lakh",
+   "source": "theopenpress.in",
+   "time": "2026-11-29T13:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbzNIb1RvQjZBcWtHdGNqbl9hMnJ1NlNRRnF3UkppQU9NZmdwdGlMMW1wNUxBV01ONXU5LU9YbnFWdVE5bFpiUDI1dkFoWF9jMElRWHpuRVFJMURzbFI1LTNxZTdPT3BVeUhYb1YweVhPU3BwYURfeVBZRlhJWS1DRkw5NDNDUHM3Zy1lNzRTZUk?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
    "source": "CNBC",
@@ -144,7 +182,7 @@
    ]
   },
   {
-   "title": "Israeli Developers Pull Back From Gov't Plan to Rebuild Sites Struck by Iranian Missiles",
+   "title": "Israeli Developers Threaten to Abandon Iran War Reconstruction Projects",
    "source": "Haaretz",
    "time": "2026-11-29T13:20:00Z",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSVRuVWx3NGxmd1ZndVc3TE5aQXRvZ1cwdzNVeGdpSGk5dURlWFczSzNLc1ZRQmw0QnVMWFY5M01UVXZRbl9lUnI3dWh1Rl9YQjlmQ0E1U1ZpT1dPdDhSQmdJb1QzSnJSY2V6bzBTYk5Qa3dxOW9KWGIyUGpMM1dlbktQckhuYzA0UjZ3OWpPZEkybmN3NDB6a1FhY0lZc1NqVXZkbU9LQmx1OTl1X1dPejJBcHVIRkRTZkRrV1dTY0tHQXJMUWFFT2JiY25sVDRxLUMwenVzeW16a1BYWHpKNlNVTXBvallDcGFBRDh1OFZUanpqdDFJcnZqNGVqZmVwT3p6VXBWek9nekRkWXk4NEFuUkhwaGFaOGZaSQ?oc=5",
@@ -300,6 +338,15 @@
    ]
   },
   {
+   "title": "Swiss voters likely to accept looser rules on arms exports",
+   "source": "Reuters",
+   "time": "2026-11-29T12:06:09Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
    "source": "CNBC",
    "time": "2026-11-29T12:06:03Z",
@@ -323,15 +370,6 @@
    "source": "The Guardian",
    "time": "2026-11-29T12:02:00Z",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVSZ0ZIYkw3MDQwaWoxdWZ0NTZyZTRnRlMxU2JhdEZwVVJHVUd4bTVOU1RzQnRJT3B1U1RFSjZpWXZ0SGtRNkVraWd6OEN2ZXF2eUtpQjBZaTFfby1PZEJCYmx6WC1zblhKU3dTQWd6czhEMXBxWDdjZERMSENaVjIxR0lvMjlqYktuVENfLTRCZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Swiss voters likely to accept looser rules on arms exports",
-   "source": "Reuters",
-   "time": "2026-11-29T11:59:53Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -461,7 +499,7 @@
    ]
   },
   {
-   "title": "High Gold Prices Are Fueling Deadly Disease Outbreaks",
+   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
    "source": "The New York Times",
    "time": "2026-11-29T10:00:49Z",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
@@ -627,15 +665,6 @@
    ]
   },
   {
-   "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-   "source": "Al Jazeera",
-   "time": "2026-11-29T08:32:45Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeV9ydmQxUHNCcm9lRDlhTDg3ZzlDeUpoOHJDZWh2SlBvQ2NvcFg3Wlh2SUU2UnAtd1BYb2cyYTNMdXhmYl9YVUJzTUVVOHJZY0poMktXdWp0SGxpWXdNMENjZlpYOXdSODBIYlpNQ1lMZVBFdDZ1UndsdGl6VEdYX1pnRWtkQTdmZnNDRGJKa183SkZMeWkzNFotVUJUQ3hhZWJzS3prcHB2Q0JtMzBpdURLaW9OLXPSAbwBQVVfeXFMTUdXNkM3NE9YemdLQ2RobWFoVFd2TF9rMWM2cFItaTItaVhQTklHVzJCQm03MVpSWHBjOXpsbTBSMjM4aC15OWNBeVl1NDFNbGhlazFmQnFnNF9pYnlURjg4TDdVWk9nd0pSaFpqWXcxM1JuNmh6VDhLRnVtNTlYcTBMUFBGMFBCZ09LYTMxckFpRU1QV3drNTBfbER2N01TcF9SNnF3QVFVMy03ZVU1TFh4MFNRWWFwRmVYamg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again'",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-11-29T08:29:36Z",
@@ -649,31 +678,6 @@
    "source": "The Washington Post",
    "time": "2026-11-29T08:19:29Z",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcy1Tb0dLcGUtLWJYWkZOX01HYzhGX2pFYThTTnViTktESmJSZEU4OF9MNHN1bUp0RWpqSGdzdXQ5VU1SaHFfWnZRRllmNGg2a0ZXd3p2MjBiZjJad2xSYjQwSVJ4Q2hKRWZuRVNadEFyNDVZRHJES0lKWERGZ2ZyX2tUNlhBMTljekFWaTZMa3BpT2RLcFhaZ05tQTBnbHJBOXUzRVhaeDg2WF9mWEk1eDBJWktETlprZUFQeUJ1OGJ1QlBSdkhmeUM3ZXZaVE5hQUladnpNUkVPVXRzWnBsdmdn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’",
-   "source": "TradingView",
-   "time": "2026-11-29T08:18:54Z",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNd2kwV3hONVFTalg0d1FQUEtmd2JVT25YbXc3NnIzTXJPemM0eDhSWmlhdVMxcllYRFJYVE1Kd1FCVzlZWElEeVRYWTR0ZUQwSW90aVU3eW9lWkhZSm9LMHJsU3JNTUM2MnBnUnk4VzR0Y3VhOWd0Rm1Qc2tTTHRPbWRVemh0MkpjNEpobjlpdmhPU0lidVNFNjcwOFJpdU14LVV5Rlk3U2RMcVVka3NveTJ4S3ptcGZBU3JhUmdTTk9PR3VsUk9Ebnlvc1dITkliNV9tdDVublVmRWExSjE2ejRVTmJQeHJXQkV6Z2FLQ3RmNjh5aFA5Qks0ZVZDVnBFLXJrMzRtNXZwTXlmaEJuX0tKTWsyQQ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "IFC delegation discusses investment, tariff reforms with Power Minister",
-   "source": "| Associated Press Of Pakistan",
-   "time": "2026-11-29T08:14:39Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVpXdms4SmptR0dxS2xMTXM0dnYtWGdjVVdodzdYOTViSmxYbU5CSzdvcWQzX1ZpcGhNYmNnUmVsZm5pMEJuNjc1a2plYW5QbWswUE5PcXQ4TkZBaV9ILV93VThENVFrdEZLcUlJb1FKNmtKdHFtTEVZUkZBQVFXVWxsbnp2NHprX1M1R3IzWE4tcFZWbGdqR1g3NktVcUU3bF9BVlBn?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-   "source": "NBC News",
-   "time": "2026-11-29T08:07:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlp1VXM2NE9BZDJIZ0lxMUI4QnB1U2c3elJ1R2thNGZSYnhPazJ5YTA5anR4aHBPYU1zWkxFUG04MnI2OW9XZFR5U1g4LTUwVUl3bEhzOHpGQjRFdWZwWVdZS3JFNnN1dGIyQnBMVkJwTHk5SDJ4THpZT3NTMk5UTXdvaTZUbU03OVY5eHdfUmlqV3NvRFNIX2YwVFFaM2VqelFRWnJ0b3ZMZkc4TTlaYzRZOVFxVnBTSGZ6akhPV0k?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
