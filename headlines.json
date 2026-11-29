@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:07:37Z",
+ "generatedAt": "2026-11-29T07:35:56Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "investing_commodities": {
    "http": 200,
@@ -91,23 +91,24 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
-   "http": 200,
-   "items": 30,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 6,
+   "kept": 6
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -135,6 +136,15 @@
     "CENTRAL_BANK_GOLD",
     "CHINA",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+   "source": "WSJ",
+   "time": "2026-11-29T06:50:49Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+   "tags": [
+    "YIELDS"
    ]
   },
   {
@@ -287,6 +297,15 @@
    ]
   },
   {
+   "title": "WHO chief urges US to lift sanctions on Cuba",
+   "source": "The Manila Times",
+   "time": "2026-11-29T02:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMlhlX09UNjBrU2t3aVFPdkhVZzBmbjRtb1FxRGRJNE1Gc09vVFctbDVmdTllNFVjN0I5UGNfc05CdWl4WWZPU3B5bzdCTmtvczlOVXhERXgyVVE3Wmcza2Z5VUh1R21tYUpfRXFTc0tibGY3OEotZ3ZXZ1JiU21MVWlWRGdQMndVaGNTSlhzblFlV1JSUUtQMy1iVjdJYkxiMW5TRldibkFacE9nZlo5d9IBtgFBVV95cUxPajhkQlNCNDR0SVlOZDNxMmRkU0VUQ25KZG0zUDlSQmJkUEd0ZmdUZTRjRmRqMUVYSzkwZkhJREU5VXlqck1VdnQ2bEhVNnQwbHRkd0p5VW53d2t3WFlEeV96WkFqVEI0WDRGY3ZoLXd0RFlRTWNnbU9VNEtNQ1p1Vnp6a3ZIb0YzZHU1c3lUWjlXLUEtbU5Gc2lsN0FjSFgtRmstY0Z2bXBRMTJpWUw4UHJZLTZhUQ?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
    "source": "NBC News",
    "time": "2026-11-29T02:36:09Z",
@@ -381,7 +400,16 @@
    "tags": []
   },
   {
-   "title": "LIVE: Iran says US drone struck boat as fighting rages in Yemen",
+   "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+   "source": "AP News",
+   "time": "2026-11-29T00:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
    "source": "Al Jazeera",
    "time": "2026-11-29T00:00:47Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
@@ -517,7 +545,7 @@
   },
   {
    "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-11-28T21:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
    "tags": [
@@ -647,33 +675,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFhVTVJ1eUJrUFZXay1jcHlZN0tqcmJWV1FjX0d2N003NklnRzdHRXhxTElCS3g3amtQNmVlWnZrZEVld3pGQ1JzaHFpNVB2WWRMNmFqelZYTjBQSG8zTkItZmVOMFBWZGh3ZlNCZUkyS3lacjRGT0t2MEI5ckZTLUZLN1V3LXFtZUVaYUZDWTd1X1k?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "source": "BBC",
-   "time": "2026-11-28T18:01:05Z",
-   "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-11-28T18:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0JWQXFYWWxKRlByMTlDWTN1VmVuYnlzY25zTGVfOS1XYVFFNnpRNnNuclVnRXJ1c2p0dG9kdDRyU0dsUWVTYWtkOC1SX3doODNwTWU3Z2tzRkcyczhLanRtMERfWnlLYUZpbTY1MUhCUWs5Q1BzT2dpc1JrREt2Ymt1TUJzNVJJTUV5c1FJODNtZTdiNXMzdkFNU2d1TDNtc2QybnFEMWFQMW90ZkFrSnZEOVRGVVQxemkxa9IBwgFBVV95cUxOVFB1WnlfLVExS29iam5QVVdYa2FnaVRkUTV4cFU0SUlqLU1VYk5UOGtGNnRQR2w5cF9aVVRORnVLTXNSVXhpbnBrTzE3NTdoUFFLR1VNVmVkUzRzN1NVN0dtd09iUmxidC1aVENId0JvWVNFbEVpV1N1YXN6dWhTLWhuYWJsb0RFSlVoVlNPU3gwVkI3UGRBcmlDS2ZQM1VYZVFxd0JOUV9MNjVkR0JVbzlYSGJpZ0tMQktNX2Zmc3FtQQ?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Carney’s Rival Heads to Washington in Bid to End Trump Tariffs",
-   "source": "Newsweek",
-   "time": "2026-11-28T17:34:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWFMMElxTWhqQktzTXFXY2c4N210LUZZRDhERTMzc29zR205ZVZ4Wm1tZVVpRW16a3FERndJcHdDM1RZeEhTWjJQN2JHQS1maEo0b3ZYNExUQ1p6Z2FueDgydDZOUzFuQnZBZzZESjV5MmhINHVqWGVaVGw0Z19KTW1RTXZHaC05a1hybUFB?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
