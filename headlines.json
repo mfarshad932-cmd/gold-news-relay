@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T16:06:06Z",
+ "generatedAt": "2026-11-29T16:34:25Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   "investing_news": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 5,
+   "kept": 5
   },
   "gn_fed": {
    "http": 200,
@@ -91,23 +91,23 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 42,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
@@ -126,9 +126,56 @@
  },
  "items": [
   {
+   "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
+   "source": "WSJ",
+   "time": "2026-11-29T16:27:35Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
+   "tags": [
+    "TARIFF",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Nikki Haley says U.S. must ‘quit trying to negotiate a deal’ with Iran and ‘end this war’",
+   "source": "NBC News",
+   "time": "2026-11-29T16:20:53Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVlo4bmw2dGZhZ2JkSzdISnE4MFlHYUJZMXlyWEN1eXNiY2F3ZWNnck81ZVZsXzhRTl8ybjlSLXdZUWtjSl8zWFFSbmhUOFhzX05tMlduRFFOSzc1cEJOMjFyVDFqdXRZSkJmLTktR1UzTnh5SlRwQmppQkRmYkhZUk5IU0tIYXRCaWdMNV9VT0w0NURTMF9hUkI1WS1VZ01sMUppU2xpdk44TklzbFJRejhQd0F5RGlEUEJmemo0MUFaSmpBUFVKdmFuTXVuUUlZNXZNTGZKQXZaZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "OPEC+ to set oil production targets for 2027 amid internal divisions",
+   "source": "The Washington Post",
+   "time": "2026-11-29T16:14:57Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "INSS report warns US BDS movement could lead to serious economic sanctions on Israel",
+   "source": "The Jerusalem Post",
+   "time": "2026-11-29T16:14:22Z",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zcVB5RmxWYktaU1NMQjFOaW50a3RxQ2NiVDVFYV85cGtMcW9MWDlpeTA1MzZlUDVmYmdEa2UteFU4WTBWbS1ual9laGRIZFVVdkd4SlpBTTY?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Attacks kill at least 6 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
+   "source": "AP News",
+   "time": "2026-11-29T16:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "OPEC, Allies Say War Weakens Ability to Stabilize Markets",
    "source": "WSJ",
-   "time": "2026-11-29T15:31:00Z",
+   "time": "2026-11-29T15:31:42Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5",
    "tags": [
     "GEOPOLITICS",
@@ -170,24 +217,6 @@
    ]
   },
   {
-   "title": "OPEC+ to set oil production targets for 2027 amid internal divisions",
-   "source": "The Washington Post",
-   "time": "2026-11-29T15:04:12Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Attacks kill at least 4 in Ukraine and Russia as Moscow says it downed over 1,000 drones",
-   "source": "AP News",
-   "time": "2026-11-29T15:04:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekpUeGoxUGtKcmFmV08yTzdoeW92aW50Rkt4eXFPWFR6S0JZd0JTQzgxU01rT3FIV3ktanBsbXFRQzFGRU5wRm8tcWhMN3BodERua1gtRjdER3NJRlJrdTBaOF84TzRGNGFYazBBLUNiQnJSZEpoX0RyakFKaGJST25Ibi1vaWxXU1JTTy01M0IyYklCbEI0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
    "source": "Reuters",
    "time": "2026-11-29T14:58:11Z",
@@ -202,15 +231,6 @@
    "source": "The Times of Israel",
    "time": "2026-11-29T14:54:44Z",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWpWNHZmRm5TLV9IQ2Zva0V4UDJ3SHdYUXB2cHdPOEdXMUFhRGpqMWZiMjlvZVFJM1dSZFZ6SE1HZjI3VEhSajYtWHZ4MjcwVExOU0dSWFhEMTVvd3A2dnNEdVByekhNbDFlMVZzSE5UZU1aYVAyZVlaVUJvS2ZDNE5qclU4eGgyajBBbUE4LUNaVVh0WEM3ak5sWmd4YUNoZUJLcl81ejRWNDBoTUtCeno1NnhxRXRq0gG-AUFVX3lxTE1GWlZDaHV6bUxlem1Qakc5ZzUzZnFBWlpTUWlacEtPSmlOQ2oxYWdhTUVWVFBsdnRvd180MDF2YmRRdm9lb014dlhaTGo2a0RvMmtVQnhaX3c1SFhBQ1FvaUxEdFlXMlE2R2pmbURRdk5JVmdBQl9MNTNaaW1ySUhsdHFxR1hhRlVBUTJHcVA2V2d5SHlBRzlTaUVrQ2M1R2kxTFFjUHk1NWU4SEFXbnFSRUdySV9uODBXd3lsS0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nikki Haley says U.S. must ‘quit trying to negotiate a deal’ with Iran and ‘end this war’",
-   "source": "NBC News",
-   "time": "2026-11-29T14:53:18Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVlo4bmw2dGZhZ2JkSzdISnE4MFlHYUJZMXlyWEN1eXNiY2F3ZWNnck81ZVZsXzhRTl8ybjlSLXdZUWtjSl8zWFFSbmhUOFhzX05tMlduRFFOSzc1cEJOMjFyVDFqdXRZSkJmLTktR1UzTnh5SlRwQmppQkRmYkhZUk5IU0tIYXRCaWdMNV9VT0w0NURTMF9hUkI1WS1VZ01sMUppU2xpdk44TklzbFJRejhQd0F5RGlEUEJmemo0MUFaSmpBUFVKdmFuTXVuUUlZNXZNTGZKQXZaZw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -449,6 +469,15 @@
    ]
   },
   {
+   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
+   "source": "NBC News",
+   "time": "2026-11-29T12:34:53Z",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan",
    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
    "time": "2026-11-29T12:32:47Z",
@@ -491,25 +520,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDVSZ0ZIYkw3MDQwaWoxdWZ0NTZyZTRnRlMxU2JhdEZwVVJHVUd4bTVOU1RzQnRJT3B1U1RFSjZpWXZ0SGtRNkVraWd6OEN2ZXF2eUtpQjBZaTFfby1PZEJCYmx6WC1zblhKU3dTQWd6czhEMXBxWDdjZERMSENaVjIxR0lvMjlqYktuVENfLTRCZw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-   "source": "WSJ",
-   "time": "2026-11-29T11:57:35Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
-   "source": "NBC News",
-   "time": "2026-11-29T11:34:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -671,15 +681,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDZTVjFHZXBWcUoteUpOakQ0T016RDVlQWxGR19KYnhEeEdfQzV3UmVLNkdEbWVCckxFbHZsNjhpcW9HQktmWGd5RmtobE1fWTJ4TnpqQlRZZDJRTUs2QzU4eW9zNl9ZeEpfRFk0OVRRTzRBVUJYS1F0dTFWRlNqNUFNV0taQU81MnBWbHd1MG5rendjb1g1X290RdIBoAFBVV95cUxPX09ka2RKeVgzdHdOWERZWHFGNWhmeWk0bHE5b0V3T3B0X19JQzZfcVQ0SHFkNXRBLWp3Sk1QMWduVU5sdy1DektIa19VeWtwTGNuNy1lbnU0OW0wazRjN1ZQdWJZdlp1N2kwSjc3RVhBaG40eFZTN0xTbE5xTHMyenZZazdlOXdqSHhrbkZrcTlzOGZiX3BnTy1tSThqTm1G?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Rate Today 29 November 2026: 24K Gold at ₹13,056.92 Per Gram in India; Check 22K and 18K Prices",
-   "source": "theopenpress.in",
-   "time": "2026-11-29T09:49:19Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNGFENjJCd2ttTlk4QlBMR3RsMC1wZmlRMXFEZkh6Vm9HOTBCa3FQZ2V5VWt0Mzk2SVYtS2hHaDZOWU4yOWpUbVFXdGE3b2xEanoyeEpoMFZOcHFMbUliVVJXOHB0SEJaeUR1M3gzZURiX0FPWk9ZdEdGNDhqUGpiVk5WTENXUHVPLXc?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
