@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T02:29:01Z",
+ "generatedAt": "2026-11-30T02:57:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 28,
-   "kept": 6
+   "items": 31,
+   "kept": 7
   },
   "aljazeera": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 9,
+   "kept": 9
   },
   "gn_fed": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 8,
+   "kept": 8
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,13 +106,13 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,13 +126,56 @@
  },
  "items": [
   {
+   "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+   "source": "CNBC",
+   "time": "2026-11-30T02:49:12Z",
+   "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "China's factory activity contracts for a second month in November as economy falters",
+   "source": "CNBC",
+   "time": "2026-11-30T02:47:28Z",
+   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Kim Jong Un to visit China, says state media",
+   "source": "BBC",
+   "time": "2026-11-30T02:41:45Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
    "source": "CNBC",
-   "time": "2026-11-30T02:24:51Z",
+   "time": "2026-11-30T02:34:00Z",
    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
    "tags": [
     "GEOPOLITICS"
    ]
+  },
+  {
+   "title": "Incoming Democratic veterans urge end to Iran war",
+   "source": "The Hill",
+   "time": "2026-11-30T02:29:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYlJnekg1Sml6aDhQUjgzOHlSVW5JbjRqNE5Xei1qdjAyRlJqM3F0LWFJczVYRXlieXpsMkQwajRzNS00Rk5lQXJyd180Rk5WLXJ1OGp4M0U0Qmozck8tVmwwQWhtYmJzWHJwNG56UHVNV3RzSW9TdjVSU3FTcEhfdTdoZllFNWNpUko2TFVta9IBlAFBVV95cUxNZHNOVzZlcUtDQ19BZzlQamtoTTlVYWhnMWowTlowVEJKUk1ZTV91WExNTHo3cnNtVHJHdXNodFFOMnRvQmhsbFZxRXNfZGlENFU4SmlCaWJDbG5ZWUQzUFRYUzlFYnYxYl9ONHNYQ1pXTk0zcFlkb19BcGplRFFPamhkS1lPRkhVdVVqc25BLTlOZE04?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Great’ For Risk Assets",
+   "source": "TradingView",
+   "time": "2026-11-30T02:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMHg4X2k5ZlQweXdQVGV2eTNReWFSV29vQk9YeG14ZFkwbUtyRllXY1FuUnZsUWZFdnlBTkV0M1JRMGNUUTVrM2RYX0JWUUcyNXdzTkpQYUVPeHd2ZmpfX2R6dllzUm5xbWF5RzJqS2taRUhCWGxmUEZjcXJJZkVzejdqbndERzVXYTBwX2pJeC1tRzRUUWoxbHZJYno3SmVrclZjTHRPXzVEeVN3VWN1OWRTZjJ5UGtYb0xtUzhhZWZLTVhBVG9IRzA1azl3UXN0NmpmWTZJYTktRVo1UXpsdG1nYVM2UUJZc3pucEFTc2RldUhoelgxQm0wZUotSkE1VTFRWk00Mk8zM0lGem8zWTk2OHk?oc=5",
+   "tags": []
   },
   {
    "title": "Gold Rate Today, November 29, 2026: 24K, 22K and 18K Prices LIVE UPDATES",
@@ -140,6 +183,7 @@
    "time": "2026-11-30T02:21:05Z",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnRqd1hrcnJYdDBkcHFwSm5femFlVjhFUVdzc21Mdng0TXpwT3RWX2NGand3bGF6QWs3R1ZDcnl2TDZ0QTF0N2dadlRDbWN0WThMUnYyT3FJTkdvMTFIYktjNTUtV1BHM1lxNDF4UjFSdUFmWTFDWHFXaHZkcHh5RWNiSTVNQzAwWDA2Y1djOUR3bV9tMmgwdEFXU0t2amlBM20td19WWGNMd2Q1blZlMDFQZGVTa2RMMUc1QjFhQi1FSmhtcFBFOXBNaGVOcG04OFpSVGFyWjhWWDQ?oc=5",
    "tags": [
+    "CENTRAL_BANK_GOLD",
     "GOLD"
    ]
   },
@@ -160,6 +204,13 @@
    "tags": [
     "GOLD"
    ]
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-11-30 — cnbctv:965e9bbf9094b:0",
+   "source": "TradingView",
+   "time": "2026-11-30T02:14:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM1RGSkU5aHZfUjNSTTBTVXoxM1NocUJsWDM4RjJkbHFUeEo3d1JjdzFYX0ZVWmNBT2JTeHJLZTV0bFNSNFFpc2tEbXhsRkRscG4zN0pjdTFiTVlnLW56MHZablpaRVk?oc=5",
+   "tags": []
   },
   {
    "title": "JGB Yields Rise as Japan Chip Stocks Gain Sharply",
@@ -232,15 +283,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05SGI5a1JGWEpZQ0tlT3RWZlJIR05NOW00OG84WVN1eS0xZUdNZmQxdktCYmpvOW9nSjZSQzY4SkxmTWxKNGpWVFFFT0hlTEJ5WnJzNGgxalRVWlZHZlkzZFdvQ2prZEJfYk1rSmJURTI?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China's factory activity expectedly contracts for a second month in November",
-   "source": "CNBC",
-   "time": "2026-11-30T01:40:44Z",
-   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -622,51 +664,6 @@
    "source": "Al Jazeera",
    "time": "2026-11-29T19:37:26Z",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblBTOUdraHhYN2h6a1QzaGRJTGo3TnhCWkVXYjI4MTR1ck9MeE5rU2l3MlQ1bDZQUG9RUVZyNkJ5NE5nbmF2SUlmODNTLWstM0RLVGtCTF83ZTJIUWJZS2N4bmdEcHBDci1OcV90MkJONmt2R2VOUjBzU0ZtdnhDYXgtZ2FZaTYxSkpNOFNxUDNsalY2dWVxWmw5Y0ltYi10UktrODRIdUZXdUdzN0hpb2NKZ21INzTSAbwBQVVfeXFMTkFaRlVpdVd1cW5pWk9XbW5IbTN1MFJ3dHRoanB5eTFiZDVrd0xzSDVUTHdJMVJUZmZobVhBTkowb2UwZUNxVWdZQ1pfTnd2MHc1clVPLUFYSTVOLWlpZ1BIU1VxZlY4MWxKbG51eTJsaWJKaktUOEF4QUhLLVBvM2NxLWhIcWhTN1E0enRIZy1oWG1jVzhvdzd4a1RmN1lpbE1TYXZLSlZkSERGTU5Ed25OeHlHMnU4cHVWVXg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-   "source": "Al Jazeera",
-   "time": "2026-11-29T19:30:42Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmZfQ2hPN3Azc1hScDFRZDVqSkV0bGlJdk5rS25wcU81T2EwYXZBN2QwdnYtNmczdDJTN3lXRXQtTXQ4b0hkYzRmS0Rsa2E3amNZdEJXRFJhZmRqSFRPSVk2RWtpTG5OZXFWd0RLc3dIZzZLRERqYUVrcDRxaTVHU0MtZzRmS1VwaUhFTE9KZUx6MHd2MnFpYmRLbkZPNm9pNHhicG9IY1h1bHlFWDRr0gGvAUFVX3lxTE9uZl9DaE83cDNzWFJwMVFkNWpKRXRsaUl2TmtLbnBxTzVPYTBhdkE3ZDB2di02ZzN0MlM3eVdFdC1NdDhvSGRjNGZLRGxrYTdqY1l0QldEUmFmZGpIVE9JWTZFa2lMbk5lcVZ3REtzd0hnNktERGphRWtwNHFpNUdTQy1nNGZLVXBpSEVMT0plTHowd3YycWliZEtuRk82b2k0eGJwb0hjWHVseUVYNGs?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "source": "The Guardian",
-   "time": "2026-11-29T19:23:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Getting sworn in will be the simple part of Eisenkot's leadership",
-   "source": "The Jerusalem Post",
-   "time": "2026-11-29T19:15:58Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XbHVPNG5lYnZrNko1cEZYbFdIVUtfeHI3cU56emhzZXBSZkk4aW9YZXJjcTdBdzdQMmdiTDFaSXFETjk2VWtuWHRDY05OSGJmSmtBV3F4dUtSUmo1cDVjc2NwNEhyeEZjc0dOT2ZmNG5mY3hZSG1zRVZJaw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Saudi official says Yemen war could end if Houthis agree to peace plan",
-   "source": "Reuters",
-   "time": "2026-11-29T19:10:41Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sdU9YUFpYemtSMUtFNEl2Z3p1Tm1zRm5vNzVIVDZ0U05rbDlLSmZVTDNWOUxtNW1vb2FCSkNYQmlHcHlKSi1DSkRxSjFxU2hOcDUwMkpvQUFVRnpINjFHUGhjc2QtX2s?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-   "source": "Reuters",
-   "time": "2026-11-29T19:00:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
