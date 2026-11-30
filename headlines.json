@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T21:51:28Z",
+ "generatedAt": "2026-11-30T22:19:50Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "investing_commodities": {
    "http": 200,
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 29,
-   "kept": 3
+   "items": 31,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
@@ -86,8 +86,8 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 21,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_tariff": {
    "http": 200,
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
@@ -126,21 +126,85 @@
  },
  "items": [
   {
+   "title": "US issues advisory saying China is riskier for business",
+   "source": "Investing.com",
+   "time": "2026-11-30T22:12:22Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Kim Jong Un to visit China, says state media",
+   "source": "BBC",
+   "time": "2026-11-30T22:11:04Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "source": "BBC",
+   "time": "2026-11-30T22:03:24Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "source": "CNBC",
+   "time": "2026-11-30T22:02:52Z",
+   "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+   "source": "CNBC",
+   "time": "2026-11-30T22:00:35Z",
+   "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+   "source": "The New York Times",
+   "time": "2026-11-30T21:54:43Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
+   "source": "The Washington Post",
+   "time": "2026-11-30T21:52:31Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
+   "source": "ForexLive",
+   "time": "2026-11-30T21:41:29Z",
+   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
+   "tags": [
+    "USD",
+    "YIELDS"
+   ]
+  },
+  {
    "title": "Gold’s Rejection at $3,700 Exposes the Fragility of Its Relief Rally",
    "source": "Investing.com",
    "time": "2026-11-30T21:29:00Z",
    "link": "https://www.investing.com/analysis/golds-rejection-at-3700-exposes-the-fragility-of-its-relief-rally-200692575",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "US issues advisory saying China is riskier for business",
-   "source": "Investing.com",
-   "time": "2026-11-30T21:12:38Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -168,15 +232,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lYmc1WVhpODFQUklRcEtQYXZFWUNWM0J0UUhoRVNFZ2NuYXAwQ3ZRQXY4bVVIVFQ2bEVUMEdvOXltNVVSaWpISDgydnRCazQ4WEdORG9Mell6QQ?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
-   "source": "The Washington Post",
-   "time": "2026-11-30T20:57:24Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -210,7 +265,7 @@
    "title": "Bond traders are betting on more Fed rate hikes beyond December",
    "source": "MarketWatch",
    "time": "2026-11-30T20:03:00Z",
-   "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
    "tags": [
     "FED",
     "RATES"
@@ -245,21 +300,21 @@
    ]
   },
   {
-   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "source": "CNBC",
-   "time": "2026-11-30T19:51:29Z",
-   "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Argentina greenlights $24 billion gas export project as Iran war shakes markets",
    "source": "The Washington Post",
    "time": "2026-11-30T19:49:00Z",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU1VpV2I5cmlDMmFPUlRZelZBWkcxR0w0Q0tvYTEzV3l0VWk5MEczTDdMNEpEZUVxWmpOVl9qeWNLbnZjVmRhMmNLbm5qS1h1NVRzQy1oWDRrYlF3Vk80cWlWUmFjVC0zVHc2QVNBTE8tanN3X1hWOVBhVUJCdG1yRm5JWTdYZzlmcmV5SGpyREZtSGlYZ05KZjVabUFXZl9uY09Ld3MyWlZrVzRNdFEyRjcwNi04QUN6Mmg2MVJjNXZ4cFhVMjY2bmlyaXUwaFJSS1RDUS1FN2QtNlNuM1NjRWc2RGhXdDBMdFFaUk1HTUdqZHZndjV1YWRnOFAyU1k?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Leopold Aschenbrenner predicts gold price to hit zero",
+   "source": "Mining.com.au",
+   "time": "2026-11-30T19:48:17Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTUwWWZTWHhSQWtWLTB0S25SaVVlamVJUVpaYncwVkV0bkw2ekFITGVOZEdZOG1VdmIzNHZWUExXZFdFVlo2eFdBV1ZfWXJBOEJkNmhiaUlKUEtGajQyYlVoemxSOGZtWW9nemlRSHpwUnRZYUF0QTIwUjdYZEVMR0N3?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -285,6 +340,15 @@
    "source": "Bloomberg.com",
    "time": "2026-11-30T19:36:51Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1lxdWhWSmNRM0xCbm9pelpZZlV0ZUNIWHA2Z1ZVQUZGT0NsMEV5QUxRUXI0MGdLSm5oQWZ5eUh6eHg0bEt1ekVLbnU1c1hoMjZBNThlWnFYemlRNF9SMUxTZTNLaVl6Q2E3MEt4YmpLZEJ6ZUp4VF9UZGUxUUNLT3ZpdWVqTDhndVR6cnhxU1NxeFFZdEcxN1oyRVBfa1lYUlp4UWdDNy1QTzN4YUhZY3NB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news",
+   "source": "AP News",
+   "time": "2026-11-30T19:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW1rVlVLVFJ1VVMzazRoYTJxdWVzbVdHT21veUtSZ2NqZHlVODdGeVpyRTdWeTE1eV9tMXFUNGFYYTRrWUJHQUk2M2EzdTQ5Y0NDaXhRamM4MkxBSk8tNnlGR0tTSDFJeHRXRlMzNGQwYmhGNEROZFlPYW5pYmY3SGJYM00tTS02TkhJODhoSGJIdFNldVAzSHktckF0MnlRcXZwRkVCb0Z4NWs4RGxXaWJpWXhLdWk5Zk45M0Q5dXgtRG8?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -317,15 +381,6 @@
    ]
   },
   {
-   "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-   "source": "The New York Times",
-   "time": "2026-11-30T19:14:22Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv",
    "source": "AP News",
    "time": "2026-11-30T18:59:00Z",
@@ -354,7 +409,7 @@
    ]
   },
   {
-   "title": "If Russia attacks, Poland would send military aid to the Baltics even without NATO",
+   "title": "Poland would declare war on Russia if it attacks the Baltics, say officials",
    "source": "POLITICO.eu",
    "time": "2026-11-30T18:33:00Z",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzY3U3pLQ2psTTVEUXlseUJzejlsQnpXNU9aSWVBX204T0UwZElwWUFyTXlHTU5RUlh3ZzNwUkRPVmxEMzhzbC1iRTZxVkE1a0d0bmtzbXdkMy1TMV84QTVmTmh0TkgtdEMySTllVXhPbDU5NlZWWnJyUGlBdFU3alRUd2ExdlRLaWVBZ3NrbHZLbUE?oc=5",
@@ -516,6 +571,15 @@
    ]
   },
   {
+   "title": "Copper price heads for largest monthly loss in 15 years, inventories weigh",
+   "source": "Mining.com",
+   "time": "2026-11-30T17:53:19Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEEta2hTTmdlNnBpbFNLZTlCRURJNDY0Rk9pdXNpZG5PNTVuejFRamZ3T293VV9OQkhMV2dBNmMtN2hCT19fcmRremdIdlpJWVZScmNrYnY5Vzg3dHNhcEhIVXl4SzRTdXN0NWF1eTRDT3NQWlpkY1dqWlBxeW9PQ0xfdmZBU2NCdVJzUHp6OG9QdDNtMW1aYXp5a1VDeHZKREpr?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
    "source": "South China Morning Post",
    "time": "2026-11-30T17:45:15Z",
@@ -540,15 +604,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news",
-   "source": "AP News",
-   "time": "2026-11-30T17:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW1rVlVLVFJ1VVMzazRoYTJxdWVzbVdHT21veUtSZ2NqZHlVODdGeVpyRTdWeTE1eV9tMXFUNGFYYTRrWUJHQUk2M2EzdTQ5Y0NDaXhRamM4MkxBSk8tNnlGR0tTSDFJeHRXRlMzNGQwYmhGNEROZFlPYW5pYmY3SGJYM00tTS02TkhJODhoSGJIdFNldVAzSHktckF0MnlRcXZwRkVCb0Z4NWs4RGxXaWJpWXhLdWk5Zk45M0Q5dXgtRG8?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -617,61 +672,6 @@
    "source": "Al Jazeera",
    "time": "2026-11-30T16:49:46Z",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnlId2dIZzQ5Qm9zY1RYXzg0ZVlhVkNXaC0zejRRVDM5c0Q4TW40Z1NnSUZIVUQ4NVVUb3hUNjFqRXAyMVh4R1R5eXRKTjN5RXRXd2t2MWZaWDdOeWhXV1YxR2VEa09JSkE2N0pzdUx1TFY2NlQwVzZnMWVkV3ZpWi1mdXgzdE5HNm93Y2xHVnlZVHdFRlpfTVFURHd5VFNtT0VtdlVJb3ktaW4yTFQ0SmgtZVR5WWRSLTNrNjcwTTJ0TmPSAcgBQVVfeXFMT19pVW82cUMxeTQ5RU5hYWo3TGtMV1dwakl1MDdIR0w3SG02SGo4T0F5OGxVSnA5Tm5wZy1YRTI5Mjk4RTc3OW9IakNDd2h1aDEtQ0FGanlOQVU5T211QldESnNESkJSUWtTLWVQQjdJNFBCZzhCTjgyWlNoTml3ck1PV19yLWJTbGhIM2ZIWUxJQ04wWF81dGQ0U1JJVGxobTVWOUhUeGF6TlNvTnM3aEJZX1lkWFVZV0ZPMk5ONG96Y2JqMFRXUnA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
-   "source": "Bloomberg.com",
-   "time": "2026-11-30T16:48:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHJXcGdZdF9aVFlIbzN4SkFpc1Nsb09FTmluNlFOWWFLeWlya05UdzVjZ19YWGhOOXB6ZkRKNjNqYnVqR0VQX3RwcXJIQVJoZ0NXalQ1U3FMTV9tSXdoSVV6YjVTVW9pREFVQ1QzVW5jLW9DaDlXVFJ1ZjhkODZFZ1NlWGtpdGl2TXR2anFQTm1CSmk4M1JUTjA0bHNIRFJFRkhDX0ZmcGlaall2ZGJXSHhCVQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-   "source": "Al Jazeera",
-   "time": "2026-11-30T16:37:54Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ending endless wars ain’t easy",
-   "source": "The Hill",
-   "time": "2026-11-30T16:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUENremhzQ2NSbzVlQjREczh3YnNOVWp0cHhrRVN3dzZneFprZTdRMlJMN0NVVVdhWlp6Ym44TlpzUGlIcEtYcGtvRXFkeGZvSFZiYm9xN0hmN0Z3ZnkzSV9IUW55OFAzR2lDUlZQMXVzTUpTa1hDTFE4dXJvS09BNm1TR1dNZTJEM2tv0gGLAUFVX3lxTE1QQ2t6aHNDY1JvNWVCNERzOHdic05VanRweGtFU3d3Nmd4WmtlN1EyUkw3Q1VVV2FaWnpibjhOWnNQaUhwS1hwa29FcWR4Zm9IVmJib3E3SGY3RndmeTNJX0hRbnk4UDNHaUNSVlAxdXNNSlNrWENMUTh1cm9LT0E2bVNHV01lMkQza28?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gaza peace plan: Can international forces disarm Hamas?",
-   "source": "The Jerusalem Post",
-   "time": "2026-11-30T16:27:39Z",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DOThWdThTaGI2SThvZkNKMG11Wk45a1lYZFRZUnctUjlLVlhza05PV0stbXRLZWdPVGhfeWFMeXFhNk55RkE4M2hGaUtpaTdmdnRvWXdwZW9IaEJ2?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Oil’s $100 War Premium Is Fading. What are Investors Doing With USO and XLE?",
-   "source": "Benzinga",
-   "time": "2026-11-30T16:27:33Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGEyOWt5aGdZRHhoakJjZzFKT1pfdFZHT243X3ZIMFdpdWZGYjcxaW5BT1E5NzJ4cllWY2kwTEk4Mmx2WWNIS1F6b2c0ek9SemQwZTdXSTRUSnEyY082R0t4TnkxQTExU2ZsU2dEcHdWZTN0OU45ZGU0b1d2T3BSeGYwX1h0Y0FTOVBmd3pFdEFHM3lFT0VMYnpuV3RPT0VvUkhxZXNKcTFKejBsb0pFWk12dk04dWlSWU5ObDZCendGSURvTzBEYw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Trump says \"it's possible\" that Iran used Starlink during the war",
-   "source": "CBS News",
-   "time": "2026-11-30T16:17:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFRvNkRCUmRTUVI1ZmpJSWRBSF94UldHVjNxZTJqS18wM3Bwa1VSeDNYcEpBVFFGS19lM3M3b3hTUEYweE5qcDZYZWJ0YmZGdVFENjF5X0FfdGU4ZHpib3V5aEx5Z0gxLWFIeGsxX2NFOXkzaDFCd205WHM5RUhZYWhobHNtcTBWNE5lR20zUVVHZUlfRlFJaA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
