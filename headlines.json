@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:32:21Z",
+ "generatedAt": "2026-11-30T02:00:42Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -81,33 +81,33 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 6,
+   "kept": 6
   },
   "gn_fed": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 12,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 45,
+   "items": 41,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 4,
+   "kept": 4
   },
   "gn_yields": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 11,
+   "kept": 11
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "source": "CNBC",
+   "time": "2026-11-30T01:56:07Z",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "tags": [
+    "INFLATION",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Philippines’ Duterte Goes Before ICC as Landmark Drug War Trial Gets Underway",
+   "source": "Bloomberg.com",
+   "time": "2026-11-30T01:48:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUEFvZVJvNlFOc3E5U2hhamNXdW9sdy1fUzdrLXNJYWRHNEZKWTJHUTBlMHdCaTBhTWRvXzVvYTloTVEtSDNfM3BYX0JmUE1JallCenZCN2NjMXVUOVU0bjlOLUZMUExCNGtJcEhMSG9BRlBxaHRtTmI5anZpak1KNHR6OVRwcVN2VjB0eWNwcDZ4OGRwX2VGeHJ6NmNTVm5rbV9ka2Y4MThYOC15MU9wUFB2ei1RNXJMeG9VS3N6ajdGWmEzSGhBOXMwRDVyOGU2NUhOV3FiRUM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Kim inspects missile administration's weapons system school",
+   "source": "Yonhap News Agency",
+   "time": "2026-11-30T01:46:04Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05SGI5a1JGWEpZQ0tlT3RWZlJIR05NOW00OG84WVN1eS0xZUdNZmQxdktCYmpvOW9nSjZSQzY4SkxmTWxKNGpWVFFFT0hlTEJ5WnJzNGgxalRVWlZHZlkzZFdvQ2prZEJfYk1rSmJURTI?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China's factory activity expectedly contracts for a second month in November",
+   "source": "CNBC",
+   "time": "2026-11-30T01:40:44Z",
+   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
+   "source": "The Washington Post",
+   "time": "2026-11-30T01:34:24Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
   {
    "title": "Gold rises to near $3,700 on renewed buying interest",
    "source": "FXStreet",
@@ -158,16 +204,17 @@
    "time": "2026-11-30T01:07:41Z",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnRqd1hrcnJYdDBkcHFwSm5femFlVjhFUVdzc21Mdng0TXpwT3RWX2NGand3bGF6QWs3R1ZDcnl2TDZ0QTF0N2dadlRDbWN0WThMUnYyT3FJTkdvMTFIYktjNTUtV1BHM1lxNDF4UjFSdUFmWTFDWHFXaHZkcHh5RWNiSTVNQzAwWDA2Y1djOUR3bV9tMmgwdEFXU0t2amlBM20td19WWGNMd2Q1blZlMDFQZGVTa2RMMUc1QjFhQi1FSmhtcFBFOXBNaGVOcG04OFpSVGFyWjhWWDQ?oc=5",
    "tags": [
+    "CENTRAL_BANK_GOLD",
     "GOLD"
    ]
   },
   {
-   "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
-   "source": "The Washington Post",
-   "time": "2026-11-30T01:01:45Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPakZVS3VUZXlheU5NMHpkclFBenI3MkJDN0poNDdSX29SS0laaUc1ZHpoYUQ0UjlQOWJCRElXNDlSNERBYlZqZFBIcl96NVJna25YYW9vc1VJZE5OOE9LRTFObTdFNmE5LS1mTXpadUVqZ1BtSDk1UzI0U3Z6RmlOaDM5NjdZck1kbjJZem5qNkh6QWpiR2FreTl4b1Z3QTY4OFA3VHJXeWh3X3c?oc=5",
+   "title": "Ukrainian children: As many as 38,000 children taken from Ukraine to Russia during war, report finds",
+   "source": "CNN",
+   "time": "2026-11-30T01:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2RKZVFDd1EzRjNRS3lSMnBYWVp0eFBsbjNnNExucmlYdkxCWnB6R0RpTVlaUl9qb3dhU1JkRU14ejRzRjRXczlHdHR3NVlwdDBuWFZUUEh1YVB2RzcwNFR5eENvTWxKLXpUSXc2S3BOQV96aVBtclFsNHBlT2VUUw?oc=5",
    "tags": [
-    "OIL"
+    "GEOPOLITICS"
    ]
   },
   {
@@ -187,6 +234,17 @@
    "tags": [
     "USD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
+   "source": "FXEmpire",
+   "time": "2026-11-30T00:18:51Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJacWUyTkFRbkh5d2djVGRPMEd1VHRfT2pNM3FvclVKZGhVbWxXY0ZlNGExOUdQaEVWV1U4UzNWM2o2UUdkWEFrSXR4aE5tRFVTYWlQT29Lcnp1blFFT3Q3ekhMdkhleTlhZjJ6M3dBV05NemxCUDFpSkZEZlc2R2h0M2NVc2psY29uQjVmM0t1WGJyMXR0bDF3UTh2a05LUkVHNGdJLVBYZE1jbi1STHQ5a2w1cF9KV2FncA?oc=5",
+   "tags": [
+    "RATES",
+    "INFLATION",
+    "CENTRAL_BANK"
    ]
   },
   {
@@ -259,6 +317,15 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGxBVWlvU1ZiUnNRanc0Tmt6WWpYdVRZRWY3RWdvMDJxT2hiNHppaS00UWpZamExVTg4UGdMR3VPNktodTFnbHQtMmROTTgyVkFfb1M0MjZGamF6djJvTUxXMjlwVVc4dzRVbXlkUkJxcUFaTU5sb0YyTjBRUHA1YmpydTRaQzhlb2lMU2o0VUVNMWlnS1JTZkpfbU1vVllsdDFmV2F4TVdkc21mZ2Ffbm5YWFM?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+   "source": "Bloomberg.com",
+   "time": "2026-11-29T23:58:25Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -604,70 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTYwZ0FMLVpvX2VFNmZ0QmlwRC1ZYlVmbFg4OUFBdktLN1VGUUxWTjRNY3hBV0JNbS1rUVFHbFYzcHgwcllpSWlKRDcyUlNVMG1iNTRhMW12dXRYRXRkbDBpWU5vQVJ3eURPa2dEQXNBTHBFZE9sQ3ZoZklVbUNCbmptZklDT1ROeHlCRmxMSXIyc29RZ1FKNFpwVUhWdzF2eGxjM2FCMDhrRFljdkdQTG1vZXYwQmZzdlduRzF2T0Q1WWk4eHFodXUzeURlTjdWckd4UA?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "How have U.S. tariffs on autos impacted Japan’s relationship to Canada?",
-   "source": "BNN Bloomberg",
-   "time": "2026-11-29T17:10:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVZNd0lwSnZvOHR1S01SbVFkUXFEYXg2WXlaX3dIVHlLZjZHcmRibWt5SzZBWC1ZN0IxdDByWkxvNU9HeVBuYjl4NGJwLWdmU0JKYjdrOHJ0TXA5TUt1cDlSYkJYZDdoMjZwclVoSkdNQUtZTEJOSzBFUXI3aGJ6ZVVVcld1SkE2R0ZSbEpWY0l3N2VnOHBaUjlpdENOaDhCSU81ckRmZ2gtdVpRYmYxWExNUkpKelUtOVE?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
-   "source": "The New York Times",
-   "time": "2026-11-29T17:09:20Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkRyVV9rWENYU04wMWVsaWFKSFFGSU5ZUzZTOFFTSTdURDl4S0ZrYlkwYS04ZTdmQVI1QUpTWTBOQmVUSmc0QmFGQ29ibWtsblFnYkptODBwTnpNSU5jTjBMZDEtZ19yOEVOOHF0cU8wR3hLNC0yZVRnVnN6SEd1eXd0LTd1Z3BYd0hPVmhMOThkU19kODFfSzNnQm9Udw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts",
-   "source": "Benzinga",
-   "time": "2026-11-29T17:00:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "'Revolution': Fed Chair Kevin Warsh says US likely 'big winner' in AI race",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-11-29T16:55:50Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORjdpWmFQS21LeVR2NDdrZThjSmltaHR1UDFUTW1oTnRXemtsZk9LR1RGbEZ0bWNnaWVxak1LQkk0eW1GLTBwRVctM1NHeGlpY1p2eTdFb2ZpenZ5NUNLTG1HRVRCRVFaVEJIYW1xdTdMWnZ6Y19aNC1Say0zY3hENDAtdVVHUkRneWE4M19BeEJfZVZ6MmFUcE530gGfAUFVX3lxTFBNTjRHTkxhLUxEdDdkUG9oZDJCaTVxbHdVUzZncTI2Y19WQ3hLZFNNZGJ6cE5kUHNYM2tWZ0ozWnR1M1VsTVBxOUxyUkRDLWdYY2ozUndIaE15R3huSWZ0MDItdVE5MndqclRKbG9lQ2VHc2xZQkpiXzc4M1c3QXRCbWFoWnFDSW1GWlJ0YXRrNHBtYnhpckt5WHJNRWJKcw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-   "source": "Bloomberg.com",
-   "time": "2026-11-29T16:54:14Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Trump set to impose sweeping tariffs on 60 trade partners",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-11-29T16:36:35Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "OPEC+ puts off contentious production capacity decision",
-   "source": "Yahoo Finance Singapore",
-   "time": "2026-11-29T16:28:51Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzJ6VXdNNUQ4YmV3WEtxS2d6LS1HYUw2ZFVERjdTSGpBbElBTGJHN0V3SWZKdHlrc05xY2lESWEtaGVmZ0VYMF9VQUdfY2FZXzBmQlVCa0RpQThzZU1CMGtBc2w1OGRSTEFYRWRkTWl2QkhnMUFQR0dhX3o1NE1fUnpLcVVQYXZQR2kzdjhB?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
