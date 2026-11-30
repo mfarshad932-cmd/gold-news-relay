@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T19:29:38Z",
+ "generatedAt": "2026-11-30T19:58:04Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 27,
+   "items": 28,
    "kept": 3
   },
   "aljazeera": {
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 20,
+   "items": 21,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 14,
+   "items": 19,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,18 +96,18 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 34,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +126,69 @@
  },
  "items": [
   {
+   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "source": "CNBC",
+   "time": "2026-11-30T19:55:38Z",
+   "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+   "source": "CNBC",
+   "time": "2026-11-30T19:51:29Z",
+   "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+   "source": "Al Jazeera",
+   "time": "2026-11-30T19:50:48Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3VuME5lVEhZRFBYZmdHdHFEcUlOQkFQQ0VnUFRJZTk1QlE1ZmRjcGFsTml1SlBJazFpTXlrc3RaLTV5RkhwakFiWW41cng1Q1MyVzBpZmc4eHM0enJJRldMeUFNUEtoV0FRZWtDdUVKczhSTDBCamVVSUJuUnpYZG42VzFCUTloSTQtbTY5OE0xMTU0N3dkQXJNNlcyYWJ4ZjlOOHhfT2o3M3RqamY5MmNrcm_SAboBQVVfeXFMTXRSdVBLYzlwbDRhNlJkTi1aRE12cnBMUDVrLXJZR1Q2Um9uVC1yVThKQjRBUVc5WVhNZ09OSmtCWXFSa09idkZFeXM3RXJYM2pEanAwNklpV2x0cEZSWVpkcmkyVXJaOUp2QmY0a1FTU0VTaTRBOXNGRUp0MVJjTk9BMVBKOUl3bzI1Vm9idThKLUlybzJEU3R6dkE5b2Y2ZThIVkU3eGFUMTJOV3UxYnUwQmY5WjJ0UE1B?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Argentina greenlights $24 billion gas export project as Iran war shakes markets",
+   "source": "The Washington Post",
+   "time": "2026-11-30T19:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU1VpV2I5cmlDMmFPUlRZelZBWkcxR0w0Q0tvYTEzV3l0VWk5MEczTDdMNEpEZUVxWmpOVl9qeWNLbnZjVmRhMmNLbm5qS1h1NVRzQy1oWDRrYlF3Vk80cWlWUmFjVC0zVHc2QVNBTE8tanN3X1hWOVBhVUJCdG1yRm5JWTdYZzlmcmV5SGpyREZtSGlYZ05KZjVabUFXZl9uY09Ld3MyWlZrVzRNdFEyRjcwNi04QUN6Mmg2MVJjNXZ4cFhVMjY2bmlyaXUwaFJSS1RDUS1FN2QtNlNuM1NjRWc2RGhXdDBMdFFaUk1HTUdqZHZndjV1YWRnOFAyU1k?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "SpaceX, Other Firms Cut From Golden Dome Space Missile Defense",
+   "source": "Bloomberg.com",
+   "time": "2026-11-30T19:36:51Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS1lxdWhWSmNRM0xCbm9pelpZZlV0ZUNIWHA2Z1ZVQUZGT0NsMEV5QUxRUXI0MGdLSm5oQWZ5eUh6eHg0bEt1ekVLbnU1c1hoMjZBNThlWnFYemlRNF9SMUxTZTNLaVl6Q2E3MEt4YmpLZEJ6ZUp4VF9UZGUxUUNLT3ZpdWVqTDhndVR6cnhxU1NxeFFZdEcxN1oyRVBfa1lYUlp4UWdDNy1QTzN4YUhZY3NB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets",
+   "source": "Investing.com",
+   "time": "2026-11-30T19:30:39Z",
+   "link": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
+   "source": "Reuters",
+   "time": "2026-11-30T19:30:10Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
    "source": "The Washington Post",
    "time": "2026-11-30T19:27:24Z",
@@ -141,6 +204,15 @@
    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "Freedom Broker maintains Dakota Gold at Buy, lowers price target to $11 from $14.80",
+   "source": "TradingView",
+   "time": "2026-11-30T19:24:15Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUVkwVFFqZ21mRjdiLXVlZk0yYUROS1pGUXlDTm92ODB1TndpNzFqd0s4VDY2eVhnNDJJVzhoTXc1SGM1WWRJOWQyYjA3c3J5WXJ0aDMySll1SVZ2WXVYWGZTSEF3V1FubWRHMFF6dy1UNFYwcVduTFZHaFlpT1UyM003akd2a0s0UXJaN0VNWGVBOTlycU5fbkVEaFhnVndHZTVsdHpZaDY4dUZPZlhfbWYtc3NMZGdvaUJPaUdsOTZaM29PcGw0dWx0UHZ3dTQ2eE9TQUZpbVhhUQ?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -199,21 +271,23 @@
    ]
   },
   {
-   "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets",
-   "source": "Investing.com",
-   "time": "2026-11-30T18:36:23Z",
-   "link": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "Trump and Netanyahu have been talking about Iran",
    "source": "ForexLive",
    "time": "2026-11-30T18:35:56Z",
    "link": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
+   "source": "Yahoo Finance Singapore",
+   "time": "2026-11-30T18:31:35Z",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHBaU1ZGMktNREp0THZGQmZ3ZWV2YjI2U2dFdUZlMDFTX21idUxqUzNwVUFGWGl4MHo4UndPRVltWTljYXhET2xiU2FFTy1uOTl6SjlPdTdpVlk0UkMzeVZnUXZ0a2hfLXJ1WGtZb3Z1Sl9RXzQ5U0NfakVvM1hjNlpidVVJd0U?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
    ]
   },
   {
@@ -285,7 +359,7 @@
    ]
   },
   {
-   "title": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+   "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
    "source": "Al Jazeera",
    "time": "2026-11-30T18:13:33Z",
    "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
@@ -359,6 +433,15 @@
    ]
   },
   {
+   "title": "Estonia prepares to shut Russia border amid Ukraine war tensions",
+   "source": "South China Morning Post",
+   "time": "2026-11-30T17:45:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2kwSlhZMHU1T0hfUlZQOEVCOVFHeFlHbk16VWJYNlk2alBndDZMMlpZTXY0dlB5RW9JSDNoeFJ2dW5ZVDIyM2h0SjZnZC05b25oZ1NzdWJHanhKVDhtS2JBZTVmY2FyR1ByTFVyNDN1a3IzV2s1aHdmRDY2Q1NvdGF0eXBIMnNRUzQtcWlLclFHRjlHU2l6X2RxQ3JSUHZzTDc1eF8ycE83UE1IdXVkRDNEbFJ3T0FiVjBDT0t5UUFfeG50dlpJU9IByAFBVV95cUxPX2kwSlhZMHU1T0hfUlZQOEVCOVFHeFlHbk16VWJYNlk2alBndDZMMlpZTXY0dlB5RW9JSDNoeFJ2dW5ZVDIyM2h0SjZnZC05b25oZ1NzdWJHanhKVDhtS2JBZTVmY2FyR1ByTFVyNDN1a3IzV2s1aHdmRDY2Q1NvdGF0eXBIMnNRUzQtcWlLclFHRjlHU2l6X2RxQ3JSUHZzTDc1eF8ycE83UE1IdXVkRDNEbFJ3T0FiVjBDT0t5UUFfeG50dlpJUw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
    "source": "South China Morning Post",
    "time": "2026-11-30T17:45:15Z",
@@ -369,7 +452,7 @@
   },
   {
    "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-11-30T17:45:08Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
    "tags": [
@@ -420,15 +503,6 @@
    "tags": []
   },
   {
-   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-   "source": "CNBC",
-   "time": "2026-11-30T16:50:21Z",
-   "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
    "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
    "source": "Al Jazeera",
    "time": "2026-11-30T16:49:46Z",
@@ -439,7 +513,7 @@
   },
   {
    "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-11-30T16:48:08Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHJXcGdZdF9aVFlIbzN4SkFpc1Nsb09FTmluNlFOWWFLeWlya05UdzVjZ19YWGhOOXB6ZkRKNjNqYnVqR0VQX3RwcXJIQVJoZ0NXalQ1U3FMTV9tSXdoSVV6YjVTVW9pREFVQ1QzVW5jLW9DaDlXVFJ1ZjhkODZFZ1NlWGtpdGl2TXR2anFQTm1CSmk4M1JUTjA0bHNIRFJFRkhDX0ZmcGlaall2ZGJXSHhCVQ?oc=5",
    "tags": [
@@ -499,15 +573,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjg5TnBEc1FrcXFTNG1ZX05Yc19RN3Z4OW04c2QtTENGNVFYWWh3Q1lGYVhpRFcxcllyVW1OUTBQdlJmeXQ1ZUEwdVRYRUpEODNnMXhoNzJCNS1jLWY3dDhDU0FwaUZfV0pETlVPNkZLalF1TDZQb0t0elA2YUJrWGdzU1YxeW5RWlpPbktYaTZ3Yl9tajkzTlYwUTA0WE5w?oc=5",
    "tags": [
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
-   "source": "Al Jazeera",
-   "time": "2026-11-30T16:11:21Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -610,70 +675,6 @@
    "tags": [
     "FED",
     "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "IAF establishes 2 new air defense wings as array expands after war lessons",
-   "source": "The Times of Israel",
-   "time": "2026-11-30T15:11:12Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYjJxTjczMzlvLV9vSFl3WWFyTm5rY3R2d3FweXdoWWJ1QkRHQ3RnTWEtRllyS2t4clVqNktMYjBTWFBaSnpNQ3FXMkV1V2x3dU1JU2xra0o3R2thaExGTlNMalpCWldjQ2hCZl9oUDJJSGxpOEhpcWRnUGVxWk1pcE1WdGpmOGJPVUtOamlZaUp6cDhTNks3OV9OeHA3VXBDbmVTcV8ydFVvczZKckhHMUhmcEVwTWNKZms4RQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-   "source": "CNBC",
-   "time": "2026-11-30T15:09:23Z",
-   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
-   "source": "Bloomberg",
-   "time": "2026-11-30T15:05:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Merz warns Ukraine not to widen war with strikes on Russian ships",
-   "source": "POLITICO.eu",
-   "time": "2026-11-30T15:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjNPOU5sT09sb3dXdlFkT2ZZN0NDT2VMNV9ROEJocHo4VTh3SDZhVDNiVHdrZXZPY20wVVpBOHVaUUhxeFloSzdUSm5WTW9PWjlITW14WFdzbE80RTNQS2JlRWJ2b3hLS0dOQlJockktLVBUa3FnbnFhdjhaOVZSSmk3S0RiQVpVTVZsSk82TlhJT1dSLW4tam9NeXRRWThGaV9KOFYzOFYyVkY1?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Latest tariffs reflect Trump’s legal scars",
-   "source": "Politico",
-   "time": "2026-11-30T15:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2p5ME8xZG1vTTJMc2VHN0EwWkxlYlY5bG1JMW9qTXlzWW0tSzNMOFN4TlNZbTN4MW5BVWg2ZXlrX2lUWUJrVENrTW1RRXlaZHRkOUhveFYzOGdUOU94R2l3LTk2VWVGUXJQVEhDa25ZMGptSXJIYnhTVTl5UDhHRURTd1BOLWF3Y0ZzbDZTVUZrLWluZjJjVjdYRG1fWlhuTzBLWWh1cXhkTXRNWV9Fdg?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Ukraine Signals Readiness for Ceasefire as Pressure Mounts on Putin",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-11-30T15:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXhhU2ZMeXNCa0o1X0E4RVRaM0xlYzZ2WGU2SXJvb0tRNlYyMExkeGV0bVRVRzVGNWFEV1hxckUxQUpsRHBta01PYVVBaHBoZUFhLURVamFvMGY1dUNEQW5qRkFWVF9fb05ZY2R0M2JzU3lISkNodjNnbDFpQi0xcnVsNmw1VWNqRFkwN0h0TGVfREtRV0pjNkplRlc1enJFMkI3d2lrMDE5aTdpa2JiUnRB0gG3AUFVX3lxTE1VVGlRd3lxSmNCS2JFbG1hV0dsUjVfelkyMUpRR0ZJX29NVkExMGhRVjREZXpPMGliZ252YXVSUEdWbHgxdlBpYS0yckZzSWtTRW9LQlRmZUhlRk9hMUFMaXV4bV9xYVJqTzFpMzdQTnNYa24tWDFmcXY4eWJqbWIyQ1gxSFd3MWJMeTE2ZEtlbFZ1OVd0Z0xONXFKb1VERHNfc01IRXRUZllYcTNaQkQzRzlPeDRFNA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise",
-   "source": "FXEmpire",
-   "time": "2026-11-30T14:44:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-   "tags": [
-    "FED",
     "GOLD"
    ]
   }
