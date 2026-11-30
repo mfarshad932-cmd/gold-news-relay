@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T07:40:58Z",
+ "generatedAt": "2026-11-30T08:09:19Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   "bea": {
    "http": 200,
@@ -37,17 +37,17 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 1
+   "kept": 2
   },
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 4
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -61,7 +61,7 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 48,
+   "items": 49,
    "kept": 0
   },
   "bbc_world": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 21,
+   "items": 20,
    "kept": 12
   },
   "gn_fed": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 44,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,18 +106,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,42 @@
   }
  },
  "items": [
+  {
+   "title": "Gold Square of 9 Outlook: $3,753.90 and $3,815.41 Align With Resistance",
+   "source": "Investing.com",
+   "time": "2026-11-30T07:47:00Z",
+   "link": "https://www.investing.com/analysis/gold-square-of-9-outlook-375390-and-381541-align-with-resistance-200692506",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Vontobel: \"US tariffs strike a sensitive chord\"",
+   "source": "marketscreener.com",
+   "time": "2026-11-30T07:39:46Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm1xeGMzMURqS3B4VXg2bURfdmJJYUNMaDRqMG5PY1RFbjNfZ2JBWGM5bjR1ekxScmhLbXdQYU9jVGYyUnY4MEZMNnRxeTBMckRDTk04NVBZVFF5UmdLS2NPQk9wcEt4TU5DZGpRdXV2UWxIQWxVbnNMTlNqRDJTTllWR3kyd2FGcUtXZUFOYWc0aTRDeGZTRDh0b25LZw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Hungary industrial producer prices rise 7.8% year-on-year in October",
+   "source": "Investing.com",
+   "time": "2026-11-30T07:38:29Z",
+   "link": "https://www.investing.com/news/economic-indicators/hungary-industrial-producer-prices-rise-78-yearonyear-in-october-93CH-5055075",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater",
+   "source": "WSJ",
+   "time": "2026-11-30T07:30:56Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Iranian national security chief calls US economic blockade ‘a war’",
    "source": "CNN",
@@ -144,12 +180,23 @@
    ]
   },
   {
-   "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink Early In The War—After SpaceX’s Denial",
+   "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial",
    "source": "Forbes",
    "time": "2026-11-30T07:26:28Z",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjJFd2VjMHAyS1R5MUVZMUt3R2xldFd5TzJ2YVFEV1FSR2s2MFpkaFRab2o5ZDhrbEZwODZvT3BGV05mdjBQLXJrRUdOWnVfRmZPUGVFWC1HUzZuMzJaZ0dKUVBSX1VNRUhPc3BkSkF1ZEVqMldoT2hGakktWjhNNE1WbjV2VFl5c3A4SEVlLWIxWU5GakxHWXc4YWtZaVpHdjA0a2M3UWdIblFaRlNFR3JMR0R2QjFjNlRWcklXaGtJVThNOU5kUlZLVEV1NkE?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold hangs near daily low, above $3,650 as Fed hike bets, strong USD cap gains",
+   "source": "FXStreet",
+   "time": "2026-11-30T07:24:33Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDF5Y3RINVhRSmY0em51dmJzb2YySnp1MHZIem5nR25WTGN6NW5VNXhXbG5zRTAzU1J1aDdIdGtnS3VvdjhYMWtPcks2ZXpadGUwT1JZcDVaMXlQdlRhVWVKYVRKdUw2MkNyc3JpOFdrU1Vqc0UtWmVrN2NKUnBkRWYxSFBBNHB6WGhrZnpXTnZSU2xEVlZVenpMVGU2QU9DOXFxejJNLUFsbnhXcmp6VlBqNFpqRkU?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
    ]
   },
   {
@@ -159,6 +206,15 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
    "tags": [
     "YIELDS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "OPEC+ Delays Production Quota Decision",
+   "source": "Investing.com",
+   "time": "2026-11-30T07:16:00Z",
+   "link": "https://www.investing.com/analysis/opec-delays-production-quota-decision-200692512",
+   "tags": [
     "OIL"
    ]
   },
@@ -210,12 +266,30 @@
    ]
   },
   {
+   "title": "Germany's inflation woes deepen as import prices jump 12.2% in October",
+   "source": "ForexLive",
+   "time": "2026-11-30T07:00:26Z",
+   "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
    "title": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can’t ignore",
    "source": "Reuters",
    "time": "2026-11-30T07:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold’s Trade Jagged, but Not Shattered",
+   "source": "Investing.com",
+   "time": "2026-11-30T06:54:00Z",
+   "link": "https://www.investing.com/analysis/golds-trade-jagged-but-not-shattered-200692510",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -274,17 +348,6 @@
    "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Gold retreats further from one-week high; eyes $3,650 amid Fed hike bets and firmer USD",
-   "source": "FXStreet",
-   "time": "2026-11-30T06:05:46Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaDF5Y3RINVhRSmY0em51dmJzb2YySnp1MHZIem5nR25WTGN6NW5VNXhXbG5zRTAzU1J1aDdIdGtnS3VvdjhYMWtPcks2ZXpadGUwT1JZcDVaMXlQdlRhVWVKYVRKdUw2MkNyc3JpOFdrU1Vqc0UtWmVrN2NKUnBkRWYxSFBBNHB6WGhrZnpXTnZSU2xEVlZVenpMVGU2QU9DOXFxejJNLUFsbnhXcmp6VlBqNFpqRkU?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -620,69 +683,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDJ3YmpZT2hsV25vV2JVWnp3bmZudkRQWWtidWppeEE3dURmRm5hZ1VVTjBRZS03OVdONjlFb0dIWThoNzNXcy1WbUw2X0lsTTJsZDFvd2RZNXMxSHhHUlNMS0k4YXYzcEFiVnZWOUNoQk9FNldHdHA1blIxWWhYNFA4WlBIUTdaS3FTYjdPYXEwZkNJZVcyaDUxYzdURXc?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
-   "source": "Bloomberg",
-   "time": "2026-11-30T02:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEhRNWlGaTRXeFpsZUlMb0hadmNWZ1RBU2NTTkdZZGp6OTFEVEdDRGpDeEx2SWpkaUhRelUwd3JiUGVYVS0xelVfcldzNHR5YnVCdVRkdXc2OUViS3lwc2MwQ2x4Tk9yUlNwWnV0c2gwdDh1N25JaXc3TXVBaUdqYWdpRGt6cVBXTkJCQ1F0QW1vc1EtUWFib01LZGxRWHEzSllrTHh3M2lpbVNCS3RsNUZ3?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today: Gold and Silver Prices Witness Sharp Corre…",
-   "source": "theopenpress.in",
-   "time": "2026-11-30T02:50:18Z",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82UmpSV1FONDU2bFg3Z05oQWQxNHJpdUlRaGtpdDZNZ2NyYmJ6VFVBXzJ4RWhHbzNPTl9yZVdMemhTeS1UVU5NNTV6RlBMUklmMmYwTy1fSjlHWkk3dk9xaFh4bDEwS0Z1MVZqSG5Va2thVFVT?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "China's factory activity contracts for a second month in November as economy falters",
-   "source": "CNBC",
-   "time": "2026-11-30T02:47:28Z",
-   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-   "source": "CNBC",
-   "time": "2026-11-30T02:34:00Z",
-   "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "8 takeaways on Ukraine's stolen children as war with Russia nears its 5th year",
-   "source": "CBS News",
-   "time": "2026-11-30T02:32:45Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObkRPYXBuMnVZWVlIa3JjZ1U0VDdaWlk1MzFzWl9wSzZrb3hmdThQbUlxWFg5Nmk3YlhCMmR5cFE4cUU1TFRpZUhrZlZFODF6SnBRNFBvakpuZjhqbFJSVWtqWFlnYzBDTHozVDFMYU43bHhxWDZMV29NTnJxNktpT2ZTWDZ5TzZUVlpQNFdwYw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "source": "The Guardian",
-   "time": "2026-11-30T02:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Incoming Democratic veterans urge end to Iran war",
-   "source": "The Hill",
-   "time": "2026-11-30T02:29:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYlJnekg1Sml6aDhQUjgzOHlSVW5JbjRqNE5Xei1qdjAyRlJqM3F0LWFJczVYRXlieXpsMkQwajRzNS00Rk5lQXJyd180Rk5WLXJ1OGp4M0U0Qmozck8tVmwwQWhtYmJzWHJwNG56UHVNV3RzSW9TdjVSU3FTcEhfdTdoZllFNWNpUko2TFVta9IBlAFBVV95cUxNZHNOVzZlcUtDQ19BZzlQamtoTTlVYWhnMWowTlowVEJKUk1ZTV91WExNTHo3cnNtVHJHdXNodFFOMnRvQmhsbFZxRXNfZGlENFU4SmlCaWJDbG5ZWUQzUFRYUzlFYnYxYl9ONHNYQ1pXTk0zcFlkb19BcGplRFFPamhkS1lPRkhVdVVqc25BLTlOZE04?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
