@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:03:07Z",
+ "generatedAt": "2026-12-01T03:31:33Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 21,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 27,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,18 +106,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,15 @@
   }
  },
  "items": [
+  {
+   "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+   "source": "CNBC",
+   "time": "2026-12-01T03:28:22Z",
+   "link": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
    "source": "The Washington Post",
@@ -187,6 +196,16 @@
    "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Commodity Corner: Oil prices edge higher; gold holds losses ahead of US jobs data",
+   "source": "TradingView",
+   "time": "2026-12-01T01:54:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVzZJbl9NZVJRMHo5Yk5ZRTFlb1ZsSjVRcXJ2YkRoc3ZoVmVpRHhKb2xzZzdHTE5wR0dLbVNFMm9mRXN2eUxMWGlJZVZTeHFYQnIwY2lHOGNVTlZ6cUh4T0hLUERjSVd0Yk05SG1IZkFJNWNuQjhTUzUyYzB4YVQ0enRuY2FVUVJjU0FxS0I2YjRiLWM2dGJKZUxNYU9FUjk4MGVQd0kteUJVOHN1cldqVzFFR2RYeHc2dXVvVFJheXdVang5MW95UHhvRXNCQXRZd01Bc0Z6RlZuZw?oc=5",
+   "tags": [
+    "OIL",
+    "GOLD"
    ]
   },
   {
@@ -655,24 +674,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSDJ5bkNUdUt2bXQ1WUVMWGlpS0c4RllQTE9Rb0JCX1lWLUZvbHZjcVdNSnJaNl9KQ0d4ZU9TNzRZaWVtOVJCUWFRbXB3aGdhMjJhYmY4aVo0Y1NoVkRkZ0dvWEQ0YVAxZ0ZDNTlTdmhoN1dZRWdscmZiSWlORlFJZFJ0TTNvX3J5dllPUXdCRWZmUlhnSVh3?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "EU Inks Trade Deal With Indonesia to Cut Tariffs, Catalyze Investment",
-   "source": "WSJ",
-   "time": "2026-11-30T19:44:23Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmw2LTRaWkhrekF4b0RUY0J3djVhQzk3V2REZkVTRHFEaWZVUk9scjBpb3lMU0JtNlE5d1NnNk1kbTd3TlUwNWJ1YUs0ZXI3WmZWblNpOWIxWmlFNzhmaTUxclVFYllJcDJjall3YlctdkNpWDBZZXNHNWpMZnlrOHBHcjViN0JpTGhyV1pJLU5peEpuZWttM3UwTDdhdE1BdzhfbnhGZTN1RVlidUpaeQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news",
-   "source": "AP News",
-   "time": "2026-11-30T19:31:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW1rVlVLVFJ1VVMzazRoYTJxdWVzbVdHT21veUtSZ2NqZHlVODdGeVpyRTdWeTE1eV9tMXFUNGFYYTRrWUJHQUk2M2EzdTQ5Y0NDaXhRamM4MkxBSk8tNnlGR0tTSDFJeHRXRlMzNGQwYmhGNEROZFlPYW5pYmY3SGJYM00tTS02TkhJODhoSGJIdFNldVAzSHktckF0MnlRcXZwRkVCb0Z4NWs4RGxXaWJpWXhLdWk5Zk45M0Q5dXgtRG8?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
