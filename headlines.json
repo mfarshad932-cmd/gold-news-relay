@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T18:10:35Z",
+ "generatedAt": "2026-12-01T18:38:57Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 27,
+   "items": 30,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 15,
+   "items": 21,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
-   "items": 34,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,18 +106,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 1,
-   "kept": 1
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,61 @@
   }
  },
  "items": [
+  {
+   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "source": "CNBC",
+   "time": "2026-12-01T18:35:32Z",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Galiano Gold takes stake in Abitibi explorer Lac Gold",
+   "source": "Mining.com",
+   "time": "2026-12-01T18:29:27Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWUd1bWhLdUg4emhFejdJanVYRjZPU2IycWlyT0g2RnNKWS1uZkQ5X0FPR1FCcGRmcHctbmRnNkVCVTItNjJLc01KUjdNQkFNRmdIWktGZWl2Zk5icEhjMUJ3U05mcDRqWkFOYkV2SDZuS091UlpKT2dXeGI5eVlZWkdUaw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+   "source": "CNBC",
+   "time": "2026-12-01T18:16:10Z",
+   "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "US Dollar Edges Lower Against Canada's Loonie as Treasury Yields Climb",
+   "source": "marketscreener.com",
+   "time": "2026-12-01T18:11:30Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjAyMnNHMFlVZDdIbDJtTEc0U0hHYTNjcUVwcllpLXViYzl2TEJxQlpYaFlWdy1XMmpBbTg1RkdfbnFhQ2pBQk4xazlxUDhRa2hOZEdBV1duUlRvMDEzUndXQ0k1Um01SlNMQzlfaS1FZXJpdjVkQnBoTGs4cjU5eE5uenA1LWZsMWhPcEduVjRaUmdnWVJMSVNNajgzYy1aOGV5VUpPNVVaV1c5RVA2TmtfbDAzSlIycExuanRQVVQ?oc=5",
+   "tags": [
+    "USD",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+   "source": "Al Jazeera",
+   "time": "2026-12-01T18:07:44Z",
+   "link": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "West Red Lake Gold leans on Rowan for 100,000-ounce years as Madsen works through low-grade ore - Shane Williams",
+   "source": "Kitco",
+   "time": "2026-12-01T18:04:18Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0djNEE2M21CcDJkLV82SVM4bEZZbC1qdC1xcVFHNUJMdnkxLXRUU2pJMG5PUUxIN1RVMmF2SUlPSG40a2hPUUoxaWVuZ0VrMDdfbnVFdDdyZDVfUFk1YlZuRG1JSEllRi1mY1ZzcmpPMG02cXp3RWNmaUlYekZtLU9OTTdlOGVvZ19jOTN4aFYzVmktamxXU1NZQjVfclBjVDRrS2tnZjdLUTAtNWc0NHZhbUYwTmM3Z0NVbjVR?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "After 36 years together, Kyiv couple's final journey ends in Russian strike",
    "source": "Reuters",
@@ -145,19 +200,19 @@
    ]
   },
   {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "source": "CNBC",
-   "time": "2026-12-01T17:59:39Z",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
    "source": "WSJ",
    "time": "2026-12-01T17:58:00Z",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran prepares for regional economic summit as it defies US siege",
+   "source": "Al Jazeera",
+   "time": "2026-12-01T17:54:55Z",
+   "link": "https://www.aljazeera.com/news/2026/12/1/iran-prepares-for-regional-economic-summit-as-it-defies-us-siege?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -308,21 +363,21 @@
    ]
   },
   {
+   "title": "Russia Targets Ukraine's Energy Grid as Ceasefire Diplomacy Continues",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-01T17:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUJpYnVxQUJMb3o3M1pHcjAzQW43LTY5bGpXZU40QXB0Q0dvTUkwcElkc1ROeHN4MVNFU0NSMWRibXViYnMxS0dCVXkzT1ZsajFsakhvMExnSHlVSEI4MGo0UjNIa2E0YmZod3JHdUZTaWxVaTlJRmt4R1JYcUUyM29KWS1EZEM4Y2F6czRJUFZFVlYtb0xEb2FVcmhSLTlhQVFOaGdhTXZxM3dtQ3ViV1c4TF9vYnpO0gG4AUFVX3lxTE0xQmlidXFBQkxvejczWkdyMDNBbjctNjlsaldlTjRBcHRDR29NSTBwSWRzVE54c3gxU0VTQ1IxZGJtdWJiczFLR0JVeTNPVmxqMWxqSG8wTGdIeVVIQjgwajRSM0hrYTRiZmh3ckd1RlNpbFVpOUlGa3hHUlhxRTIzb0pZLURkQzhjYXpzNElQVkVWVi1vTERvYVVyaFItOWFBUU5oZ2FNdnEzd21DdWJXVzhMX29iek4?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
    "source": "The New York Times",
    "time": "2026-12-01T16:59:22Z",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM25BeWFBeXJPeTBzZDEwWHFvYVRMQVU1X0xjVl9oQTdlRko0MF9VUE0wazhiSlREdEtwSGJPc250Si0yMFh6cXVfM1VVZzFIdlpmSjJOY3Bibk11alhVS04yb1d2WU1iaUNFTXFhV0xzVDdMaWs0M0pta3FVR1YyeXp6T0kxSVk?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-   "source": "CNBC",
-   "time": "2026-12-01T16:57:54Z",
-   "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "tags": [
-    "INFLATION"
    ]
   },
   {
@@ -472,6 +527,16 @@
    ]
   },
   {
+   "title": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
+   "source": "Bloomberg",
+   "time": "2026-12-01T16:13:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
+   "tags": [
+    "YIELDS",
+    "OIL"
+   ]
+  },
+  {
    "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
    "source": "AP News",
    "time": "2026-12-01T16:13:00Z",
@@ -527,19 +592,19 @@
    ]
   },
   {
-   "title": "TRX Gold Q4 2026 slides: record EBITDA, expansion on track, EPS miss",
-   "source": "Investing.com India",
-   "time": "2026-12-01T15:54:22Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnkwcWFKMzhQMUJhNWRlMklQV2x0bUlqOHpCcXVPLVhyOW53cTFqbDQtN2ZDYmpJLTV2dmcwWE1tMlZ0aVFMdmhHN2NRM2dqSlNRUkthQzJQNHNTN1ZOLTRIa0xPVHpyMFZWRnBneWNGZnhRYXYyeTZLNkJVVG04QVA2Y1JvaEIyc0FjRmd0OWFRNXdfb2gwSEhPbXZIdmVWLXhoMzZ4dTg3UGxrWFFsay01MkE3QnNrQVBzYVJwN2d0VGpS?oc=5",
+   "title": "Gold: First Bullish Signals",
+   "source": "Investing.com",
+   "time": "2026-12-01T15:57:37Z",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MU1dENENoUHQzcHBvMTB6aXJKRVJBLWZid1NOTFVKaUVrVXRhNG5rdnhaOUhhSGVIRS1XNWl5M1VtQ094Zlo3WDlVOE5GQlV4VzhBTUxrV3lYSUZfUU5zdGU1RVJ6clo1Z3R0N2tpU25MTWRFeWgzSFJvQQ?oc=5",
    "tags": [
     "GOLD"
    ]
   },
   {
-   "title": "Gold: First Bullish Signals",
-   "source": "Investing.com",
-   "time": "2026-12-01T15:49:00Z",
-   "link": "https://www.investing.com/analysis/gold-first-bullish-signals-200692634",
+   "title": "TRX Gold Q4 2026 slides: record EBITDA, expansion on track, EPS miss",
+   "source": "Investing.com India",
+   "time": "2026-12-01T15:54:22Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnkwcWFKMzhQMUJhNWRlMklQV2x0bUlqOHpCcXVPLVhyOW53cTFqbDQtN2ZDYmpJLTV2dmcwWE1tMlZ0aVFMdmhHN2NRM2dqSlNRUkthQzJQNHNTN1ZOLTRIa0xPVHpyMFZWRnBneWNGZnhRYXYyeTZLNkJVVG04QVA2Y1JvaEIyc0FjRmd0OWFRNXdfb2gwSEhPbXZIdmVWLXhoMzZ4dTg3UGxrWFFsay01MkE3QnNrQVBzYVJwN2d0VGpS?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -582,7 +647,7 @@
   },
   {
    "title": "Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-01T15:31:10Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5",
    "tags": [
@@ -607,71 +672,6 @@
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVGxjc0tVOGNzRnFnaTNNTUhSaHhud0haazQxV2wyT1BkUDN1b1hndmNPMXFJaXN3dWJmWHUzSmFlYno3LUt3U2dCaW1RanVZV0JMSVYzQ3A1dEQxWFk4cVZlN2Q3MDNoMlQ0OWhDNHpDaHZmTzVabkVvMUM1dFJ5SlJTMTh4alNGNHNvWklTN0ctRHFsMUxXY3ZHekQ5eHRpQi0tX2dlajY2TzJrMXlEWDJHUDBMOWxXMUszdUlVNW9hbXgwU1kzTDVrR210RHJYZ1lkWGVyN2JQVGtUbXVVTl82cUdCMkJBczRMM1k3VUtDSFpiMjVjRnhjOTA3UFk?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Qatar says it’s trying to revive US-Iran talks",
-   "source": "Al Jazeera",
-   "time": "2026-12-01T15:27:17Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "First Solar stock price target cut to $168 by Jefferies on tariff concerns",
-   "source": "Investing.com",
-   "time": "2026-12-01T15:26:46Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY3NrRDhvN1pzYllOSlBYaW5TV0k5dmpPdVhydFItTlI5QW8tMGk3V1pmRkIzUmFIdEJodTU4eFhrYWpFcVhEeEppMTJqV0F3MHA1dVFWSXFnLTZWcW5palp4TmV3eVdfdVd0QUlFOXdxelVhQnpkWHR6YW42LW00bk1mUmdRcFlOcUJudkVKcldUOUFlRnhVczZKUC15SDBzTlpvdndtY3EwY19PeGVNTXRGMjZjQVhITTBtS1ZobHh3YXFoVkhyUUtvQTFrZw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Torture claims rock Ukraine as officer who staged ‘crucifixion’ returns",
-   "source": "Al Jazeera",
-   "time": "2026-12-01T15:16:02Z",
-   "link": "https://www.aljazeera.com/news/2026/12/1/torture-claims-rock-ukraine-as-officer-who-staged-crucifixion-returns?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold price hit with more selling pressure as rise in job openings support rate hikes",
-   "source": "Kitco",
-   "time": "2026-12-01T15:07:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTVqMmsyeXFkRGVJSldtSGNPR0FiM3FPOXR6UHNEdFlCc21TYlI4R0lqR19XYjJxY3cybm4wV1hHZktYY3F4X3JJUnM4Z1cyRTFrM0luRGVhN21nUGtYYWNBTFRxekVEUl8yMVNKNTZQMXlfTGxPSVhfQ2lmUThmODU1VFptcXl4VFFmYnZtQmRQUjdnNDVlZzBhbUdsZDJfMUhoS1k4cW0zcjR3Z3ZUeDVCb0dIbktHTUxj?oc=5",
-   "tags": [
-    "RATES",
-    "JOBS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Job openings rise unexpectedly, signaling robust labor demand",
-   "source": "Investing.com",
-   "time": "2026-12-01T15:02:09Z",
-   "link": "https://www.investing.com/news/economic-indicators/job-openings-rise-unexpectedly-signaling-robust-labor-demand-93CH-5059039",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate",
-   "source": "Kitco",
-   "time": "2026-12-01T15:02:08Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaG9fQVRBSEoxZElUdVNYTnFsWjB2X2dwMEJ5MEYtall6TDI0YnJPNXRCWHVfcG9GWmsyb0JKbko4RjZYcEd3QXZDVTZNTVNRZFVKS0l4dUtCYnl6UVAwZjlCcWhHS2JNckpNXzZIRVNNdmhOU3ROTmdEaDRPaEZRUU53cGd6WktXNmdwemZGOFI0ZGtMTHl5VXl0NUdqRE5ERTExaTVYYnRuLXcwMWNudWEzakJXdw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "JOLTS job openings 7.739M vs 7.450M estimate. Higher than expectations.",
-   "source": "ForexLive",
-   "time": "2026-12-01T15:00:39Z",
-   "link": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/",
-   "tags": [
-    "JOBS"
    ]
   }
  ],
