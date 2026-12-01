@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:26:48Z",
+ "generatedAt": "2026-12-01T13:55:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
@@ -61,7 +61,7 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 52,
+   "items": 53,
    "kept": 3
   },
   "bbc_world": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 18,
+   "items": 19,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 34,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,18 +106,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 1,
+   "kept": 1
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,36 @@
   }
  },
  "items": [
+  {
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "source": "BBC",
+   "time": "2026-12-01T13:35:22Z",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold",
+   "source": "FXEmpire",
+   "time": "2026-12-01T13:33:33Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "The World’s Top Oil Route Became A War Zone. Here’s The Way Around",
+   "source": "CNBC",
+   "time": "2026-12-01T13:29:53Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGpmcjNWd2FKeW1uOU00UUNJWlhjTU5HX0NfcGtIc1EwVUQwcmxrNHYwTDVnRU14RmZUdlp3VnpYQ0FYaktoeHQ4alZqdS1NUWxOem9vNkhNcXdBeWNMRVFtaExTTFB5ODUxOU1ZLUJkOS1uVFNTbkI4R3Riek55cjZrRW42YWpUQVBTNEl2aXphM01vZ3BpRVhvbC11OWE4eGlwUHNmMlZBUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
   {
    "title": "A tent in Gaza offers children with autism a space to learn and connect",
    "source": "Al Jazeera",
@@ -135,12 +165,22 @@
    ]
   },
   {
-   "title": "Federal Reserve to finalize Basel III, GSIB surcharge framework soon, vice chair says (JPM:NYSE)",
-   "source": "Seeking Alpha",
+   "title": "Federal Reserve to finalize Basel III, GSIB surcharge framework soon, vice chair says",
+   "source": "TradingView",
    "time": "2026-12-01T13:04:46Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNm14RkhSbTAyME5zdEJma1NYc3F1akdlX0VRUFA5eFBYWjRZWXNXcVp6ZVV3Mkl5R2p2cHJaazFEbEcwdGFTMVVJY0ZUZzhoMVdoa0cyQlh4UkJjcFNTZ1MyR2RUd19va0VrdE1IU2N4U28tM1ptTS1LcWg2LUZNbTF4Um0tbF83REx1TTNTZThmNnVTTUp4X2RDQnNsOXlsdmVOTTZxMThOOG5kWW12NEgzTEZKM3ZJblZfWGYwWFVLbUszYlRWcmpiZThrbFUyQzVYN0tDUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM0NoU2JLVjVtemhNZzBYNFZUVDI1WGdwVkxMZGoycENZNElWT0M4WC1UazROcDlZWU9VcjN0UmZIcEhHRlliMXNnN0lVOS1hckh0MV9qTTk5cC1yWmFNY2dGZy1hQ3lybEY1bmNTUHpxMEZHZ3VZNE16Y21SMTRVdFNOSXJ6bGV1Rk1WUWVzRUZiS3lHVVBLbTN2MXItYlpRS2ZYUkN4NFREeU13SXNqamZfeTBWOE56RC1JNVBqLVFmcklxd2M3R2Q4TC1ZVWw4NUdpZThDaXAxWjVwWXdN?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "WTI Oil returns above $83.00 amid increasing attacks on the Strait of Hormuz",
+   "source": "FXStreet",
+   "time": "2026-12-01T13:03:32Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTJFRE5Yc1QzSXNWb2oydFdhSmZXT3VfYk9mZHhZbmFfNDZmc0FjLVVObm9fcDhMZHJaX3NMZkRic0Fibldtbk9hcl8weHA0WGNEMDRwOGRRSnhYM0RFbHY1MkFXbkVNcjhsT0s3cG5yYThpUlZvVFdocmVtZTdib1RNdlJ0U1hYQllPbXhtVUN4Nmc2SExoeXZLWDBUUWtuUjZJai1mWUlmYnFyQnhLbXlqbw?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
    ]
   },
   {
@@ -257,6 +297,15 @@
    ]
   },
   {
+   "title": "Netanyahu backed off from striking Iran after failing to get US support, officials say",
+   "source": "AP News",
+   "time": "2026-12-01T12:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
    "source": "The Jerusalem Post",
    "time": "2026-12-01T12:21:41Z",
@@ -272,15 +321,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXhKSFc3TkJtcUNKbEFEMFhjdmJwR3Y0U3ZJWElqb3JlcURVWWtYekZWdmo5TkQ4eExDaUVuNlBocGVEZVJtQzFrVUM0M2R5WFVJeWFCR2NBc3oyOTZabGMzR0c1ckZiZkV5RUJtWUNvTS1yVVctcU90Y0dOQU5sX1pCUmctbHlLVWlIOU5pcVZpNFBwejdpdndURS1yWlJ5?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-   "source": "BBC",
-   "time": "2026-12-01T12:13:15Z",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -516,7 +556,7 @@
    "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
    "source": "MarketWatch",
    "time": "2026-12-01T10:50:00Z",
-   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUNzc0RtNkg3N2JHbl9heTZDUmQ3NkxWbWtVRzFzQVV4VEJhSmR5UlNsWHJfMlVobDBpVUVGM3JIcjZGa2dJMlM3M3lwcWVuVnd6dk4wNFM2a0RfdGcxLWZsUmFuaVhuZGZmelF6UWw1RkNOX0R2azY4VW9jdGk0TDFsckw4YlZGZmdpSTl5ZFBfZEN1QWs1dnZGME9vM1FaSkFzXzM3a2ZRMmxiMk01ay1WRjBhNFV5NEYxYg?oc=5",
    "tags": [
     "FED"
    ]
@@ -644,42 +684,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDM0Z2pUR2ltZWpwajM0cDVPX1dBY3hiOC1rcWtrNXM1bF9RYk4xTWtBX0haeS1rQ0l0bHAySWRsTktkOTd3OG5FbUo1OUFsRVdheDJWRlpUSERnemFEeVpWa2VYaGpUWmRQXy13Qm10d2NQZEpNOTZZVHVoaU1JaVZqM1dPTW1SZHhKUEp2b3pJTGotblBwTW8tX2vSAaIBQVVfeXFMTldscFBxYlFtU21pbEZ1MllzcENrYXNOQ01BekRqY1p4SUN0RlBuMkZPTDFSQWMyZHZqT2VYUE5qZVBMakJKX0JmbmcxbUEySFpfVWw5Q2lCa3k5OTBDVHhkR0hDSU5TR3J1LVEyZ2RnMUFaUFd5am1HYlZEWFpwMi1fcEdNSzFzaWJwMzAyRHpHY3dJUC1GY0d0MHppTEJocFR3?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Opinion | This Is What Republicans Should Stand For",
-   "source": "The New York Times",
-   "time": "2026-12-01T10:04:14Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNak45R3JXbWNvTERCanZEbkl0WEE2YzhQRld1dklXR0ZPVjFLS3VfOXlaeUQ3LVRsQy1val9xU3c3Z1hESG4wZGJub21hVW40dWlCUmNTa21oVF8yb2VLNTgtbGRKLVczM2pudUR6ekQ3VDdMcEdPbHhndGE0XzROeFJQN2g4dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Sabesp: Authorized To Apply Tariff Adjustment Starting January 1",
-   "source": "TradingView",
-   "time": "2026-12-01T10:02:18Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQkswRVItOG8yeGlOOUVJNUdpdlM0UF9wc09WZDhFRV94dXpjXzJ4aWJEUXFBTDJqb1hKUHpzRHZFSEdMeVdoSjdBWW5QdG1qM2lXeTNZSXhiUGRDbjdmYm1Gdm12dnhud2lmbWhvTm5MU1hlU0RUSWplM0pGRTJKbzdpVjhfZ1ZTSE5PLUZ1akJ0Yjc5emZhbGd0OE1nVmNPY3NQMFIxMUw4bk1vN2RydFBodV84QTJadnVKbXRESzV0WjUwTWtpZEFnUHE5QQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Settler Attack on West Bank Churches Draws Rare Fire From Netanyahu and Allies",
-   "source": "Haaretz",
-   "time": "2026-12-01T10:01:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeWJOUFRQYXBxd19ZSlNneEswTzc3dXNJcExTSTJra20zTmpkTlg1RFd0b0d5ZmlfWHJ1Z2ktZEdwQ18zcXVXTkk3dW1vckVwdFNvZ0ozMnN5aU5fN2EtanBOQU1DSW80dTJnZDhIQXlHdE5zZXBkZG5VeGNBanJSUTVGSVVHRXk1SGJwTHIzVmJpYklRZU1vSmJfbHlpWGRaZFp3NU94amxuSHltX0tqUkFZV1BGQm9GWlprNVJGaU5ady1ld1FSdUF2MnJtVmJoM3ZFX25teWZoYVFxblIzdjFTNXl2OFNHVEpiSU9RMm5YbjhJYjNmSURqMzhSb3I4bTM0ZkV4OVN0S1Vh?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
-   "source": "ForexLive",
-   "time": "2026-12-01T10:00:14Z",
-   "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
-   "tags": [
-    "INFLATION"
    ]
   }
  ],
