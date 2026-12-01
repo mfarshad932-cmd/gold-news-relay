@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:07:18Z",
+ "generatedAt": "2026-12-01T19:35:38Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 23,
+   "items": 24,
    "kept": 5
   },
   "aljazeera": {
@@ -81,32 +81,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 31,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 16,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
    "http": 200,
-   "items": 19,
+   "items": 17,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,33 @@
   }
  },
  "items": [
+  {
+   "title": "US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade",
+   "source": "marketscreener.com",
+   "time": "2026-12-01T19:28:26Z",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUE5KSklmR3R2WlQ1YXZhTjRJc3V2YVpkc1lRcEhEeVBMOVl4bWpIUmRlRDVHVHRqMHgwTzY4TG1JN0ZkVDlkV3hFT3hoUUNBWmttNGI1Z3JUMTlicVdEbzhvbVYzbmNQVE9ab0pQMjdwTzl1WDNRYTlBSW9UZkJjRXpsTDJ3YThrNzF0ZUhjRXJ5OW1uWFF1Q0ZRQTdUTHdqdmZyLXVjU3JxVXNyXzdyOGVuam5zVGpWZVo2bmQ3dkRNNlRrQUJyN2k5SUZPM3EtXzhkVlBwMVNQSW1FMmZZZWEwSmlsR00?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "source": "CNBC",
+   "time": "2026-12-01T19:11:13Z",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
+   "source": "CNBC",
+   "time": "2026-12-01T19:05:09Z",
+   "link": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
    "source": "BBC",
@@ -135,6 +162,24 @@
    ]
   },
   {
+   "title": "Fed set to finalize 'Basel' bank capital rules by end of year",
+   "source": "Reuters",
+   "time": "2026-12-01T19:03:51Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUl5ZXZIOXBBRWZWbkt2clNNeFQ3bUtfamVzUFh4QjhRUEl3clctSjB2U0VtekhkOTV1dVRFcGZUZW5pUFFDUGtZT05YMTljWmRCUmFPRnI2UnRKRHB2NWxSTXBpMldKaUw2VHhPcjZKM3I4RlE4ZXpRaENYWU8zcXh0SDJtMUZvb0lycHlZNk9DZXV1ZXE0eXlFdnZwd3Z0aGxiSQ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Russia and Pakistan seek to expand economic cooperation",
+   "source": "Al Jazeera",
+   "time": "2026-12-01T19:01:13Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs",
    "source": "FXEmpire",
    "time": "2026-12-01T19:00:01Z",
@@ -142,6 +187,15 @@
    "tags": [
     "USD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
+   "source": "Reuters",
+   "time": "2026-12-01T18:57:22Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -174,15 +228,6 @@
    ]
   },
   {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "source": "CNBC",
-   "time": "2026-12-01T18:35:32Z",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Fed Could Be Making Big Mistake with Another Rate Hike, Apollo’s Chief Economist Says",
    "source": "Benzinga",
    "time": "2026-12-01T18:32:51Z",
@@ -193,12 +238,50 @@
    ]
   },
   {
+   "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+   "source": "AP News",
+   "time": "2026-12-01T18:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Galiano Gold takes stake in Abitibi explorer Lac Gold",
    "source": "Mining.com",
    "time": "2026-12-01T18:29:27Z",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWUd1bWhLdUg4emhFejdJanVYRjZPU2IycWlyT0g2RnNKWS1uZkQ5X0FPR1FCcGRmcHctbmRnNkVCVTItNjJLc01KUjdNQkFNRmdIWktGZWl2Zk5icEhjMUJ3U05mcDRqWkFOYkV2SDZuS091UlpKT2dXeGI5eVlZWkdUaw?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+   "source": "Bloomberg",
+   "time": "2026-12-01T18:22:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Gold price slips on strong US jobs data",
+   "source": "Mining.com.au",
+   "time": "2026-12-01T18:19:31Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XZ3o5OUVyM3ZvQlBlaTg0QnRSUTRUajRMLW12TVl3REJndEQtd3c5c2dqZ0l1S2dXX05tVmt3bTN1Tkc5aWRDOHJaZkkyYjhONlJnS0ZXUTFoSjE3Tzl4N3BXQVUzSjBab3ByZkdEZw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "After 36 years together, Kyiv couple's final journey ends in Russian strike",
+   "source": "Reuters",
+   "time": "2026-12-01T18:17:34Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSl9NRjZNMTNCWFZKcVJUVGthMVFUWEYtWjVxbmVnVVRqUFBRM2lNZXdEamhfeWF1a1NDa3Z3c3d3RmFYOGk4OHpRc1pvYXRzdVBoc0cwLWFNcVRuWkMxT2Nhd09uUHEtY1B1RkczOFVKZUZ1aVM4T3kwRGxYcUJsZWx4VnZ2X2ppbDdLYVVlT2xMaG9UQkZ5M0tYandEM1NDYk1wYjh0RXJ4Mzl6cU9jNURnZkhoZU1FbmFYUXk3VHhZMGxUTmxZMU50NVBmdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -221,6 +304,15 @@
    ]
   },
   {
+   "title": "Gold price fall puts pledged jewellery at risk of auctions; Zerodha flags gold loan stress",
+   "source": "CNBC TV18",
+   "time": "2026-12-01T18:11:27Z",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzNIdWxwWExZai1hY0F0R3BGLXFhNTdjQ01NTHU1TF9QQ0pFU0NSTkFoT3hxVEtONGJZT0NFTmRmaTYwRVFfUU5BQ2Z5d0Yzd004MjhHWE9LUm0tSl9wZEg5TzRNN3hTN29iSTBkb1ZhYnVwWTRDVzlnRlFNa1k4RUdoOUlXV3RMMjdqSzdXODRtZC1ac2FyYmhNY0d4RWQ1Ym5OeUlIQ2o5LW02R2hFR2puSzNNemh3SS1tSlMyZHBfOW5FUnY4SU8xcGdXUWJQV1Fwc3IxemdtcDha0gHiAUFVX3lxTFByZ2hoQy15UnlJbXp3ZVNZVndUNjV1N0FINnhNbkJiS29hNTBvd2o2dmZlT01KSlkyc3VjZDBtdUQ2eDF0TG84dHdRTUt1M2dGSE1TellFUnItTThvaE5XMlBiblRJS21FZkVRNllaWkJVSHlqaElOdkFlemJNdkUwYWUyQTFsc3U1UGd0ZHFTeW1EUXhhUE1nV1JDbTlrT1N1eXl6MFN3ZUY4UU41Z2w3OFlSa3hHVHY4aUt3Zmp5NXRCcVZUNUdlN1NUbU84YXlyS0VMRjA5RGZ0dFdSN1hmU1E?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
    "source": "Al Jazeera",
    "time": "2026-12-01T18:07:44Z",
@@ -236,15 +328,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0djNEE2M21CcDJkLV82SVM4bEZZbC1qdC1xcVFHNUJMdnkxLXRUU2pJMG5PUUxIN1RVMmF2SUlPSG40a2hPUUoxaWVuZ0VrMDdfbnVFdDdyZDVfUFk1YlZuRG1JSEllRi1mY1ZzcmpPMG02cXp3RWNmaUlYekZtLU9OTTdlOGVvZ19jOTN4aFYzVmktamxXU1NZQjVfclBjVDRrS2tnZjdLUTAtNWc0NHZhbUYwTmM3Z0NVbjVR?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "After 36 years together, Kyiv couple's final journey ends in Russian strike",
-   "source": "Reuters",
-   "time": "2026-12-01T18:00:06Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSl9NRjZNMTNCWFZKcVJUVGthMVFUWEYtWjVxbmVnVVRqUFBRM2lNZXdEamhfeWF1a1NDa3Z3c3d3RmFYOGk4OHpRc1pvYXRzdVBoc0cwLWFNcVRuWkMxT2Nhd09uUHEtY1B1RkczOFVKZUZ1aVM4T3kwRGxYcUJsZWx4VnZ2X2ppbDdLYVVlT2xMaG9UQkZ5M0tYandEM1NDYk1wYjh0RXJ4Mzl6cU9jNURnZkhoZU1FbmFYUXk3VHhZMGxUTmxZMU50NVBmdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -348,6 +431,15 @@
    ]
   },
   {
+   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
+   "source": "NBC News",
+   "time": "2026-12-01T17:17:30Z",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Trump says Turkey has agreed to get rid of Russian missile defense systems, paving way for F-35",
    "source": "The Times of Israel",
    "time": "2026-12-01T17:16:23Z",
@@ -393,21 +485,22 @@
    ]
   },
   {
-   "title": "Bowman: Fed set to finalize 'Basel' bank capital rules by end of year",
-   "source": "Reuters",
-   "time": "2026-12-01T17:02:45Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUl5ZXZIOXBBRWZWbkt2clNNeFQ3bUtfamVzUFh4QjhRUEl3clctSjB2U0VtekhkOTV1dVRFcGZUZW5pUFFDUGtZT05YMTljWmRCUmFPRnI2UnRKRHB2NWxSTXBpMldKaUw2VHhPcjZKM3I4RlE4ZXpRaENYWU8zcXh0SDJtMUZvb0lycHlZNk9DZXV1ZXE0eXlFdnZwd3Z0aGxiSQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Job openings rose in October to highest level in more than two years",
    "source": "CNBC",
    "time": "2026-12-01T17:01:17Z",
    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
    "tags": [
     "JOBS"
+   ]
+  },
+  {
+   "title": "What the USD Index’s Invalidated Breakout Means for Gold",
+   "source": "FXEmpire",
+   "time": "2026-12-01T17:01:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajYxSTJHVkVCTHIyOU1ZcmpPY1NWMkt1MG5rMVdReGFJVVhTUXU0WlFaWWZuT3hGNGlaYjlleFJQcHJ4RVZuS2RSVk53eFg1STBPSkp4YjBmOWFJcFJhVWhoRE9oMDZFLVk0MUttMmVfYklvUXU3ZmVLcXpVZUpTb1Iwai1XYmpCTnpsdUZDYk1aNUxCbmh2ZXVxaTdEdWtrTDd4S2ktNmpaQQ?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
    ]
   },
   {
@@ -480,16 +573,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "INFLATION"
-   ]
-  },
-  {
-   "title": "What the USD Index’s Invalidated Breakout Means for Gold",
-   "source": "FXEmpire",
-   "time": "2026-12-01T16:44:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajYxSTJHVkVCTHIyOU1ZcmpPY1NWMkt1MG5rMVdReGFJVVhTUXU0WlFaWWZuT3hGNGlaYjlleFJQcHJ4RVZuS2RSVk53eFg1STBPSkp4YjBmOWFJcFJhVWhoRE9oMDZFLVk0MUttMmVfYklvUXU3ZmVLcXpVZUpTb1Iwai1XYmpCTnpsdUZDYk1aNUxCbmh2ZXVxaTdEdWtrTDd4S2ktNmpaQQ?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -585,95 +668,12 @@
    ]
   },
   {
-   "title": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
-   "source": "Bloomberg",
-   "time": "2026-12-01T16:13:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-   "source": "AP News",
-   "time": "2026-12-01T16:13:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNmR6ekpaWEFNNndFRjRzdFdGSVJZM1lyT3E5TFVNekJubmcybU14Rm9vbTJKNHhTYy12MmJXb2k3a1A4U1NUZl9UYVpGcm5VMjNwSHBNUlRKZTh4bXRkcmlmd1Z5eUF3SVhldnpkcFhjSy1IN0tURTRpM3QzTDduWnBWeHk5VHBCTUlqdUllMTFlTEU1LVRtWFNUUm9xVFhxaGZ4M0JWNFh1dUNJdlV4UQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
    "source": "Al Jazeera",
    "time": "2026-12-01T16:08:25Z",
    "link": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
-   "source": "Investing.com",
-   "time": "2026-12-01T16:02:54Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWZpMTYtd2N0WURobEU0YTl2MGQ3Tm1KY0ZNTlNqZWZFLWZ6bUF0U2R0d1VfamRVaXNmT2FkQS1KT2hpNGhfNjlmalJNc3dfT3VCTnpndWV2VWhHV290dkp5S3c2Mjh6UXpqU0gtUWh6OXhhZmRrOWlhMUtFaUYxLThJVVpzbWJPWldxWFJJQzNNVVo2cnh5RkZxVXZZZk45R3dGaDBvV0drQ2lUZDJNZE5MOENVSTQ?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery",
-   "source": "Bloomberg",
-   "time": "2026-12-01T15:58:14Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTVaWlF5b2JQLUpGbXlpRnJ2dWF1aXlSQXBhRUdIaHplaEI2ancxRnBoUEdyZWZ5YkE3NnBaYy1GNzlwWXcwZm1MX1BNNF9JWFBmZ0lnTmJPUEFOdFM5SmNwQXk3VVMzSnpfMFlXcHVySXZfSXcwX1VTSGhIbjJHSU0yMU9mZUpwYUlXbTJHLVRBWGVSemtoVk5OTDd0bnhGaUtOQzAzVUpTVllEX1NHUFpkb0Y?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-   "source": "BBC",
-   "time": "2026-12-01T15:58:01Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Tracking ship traffic through the Strait of Hormuz. Updated regularly.",
-   "source": "NBC News",
-   "time": "2026-12-01T15:57:48Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkdJWTU0VkQwQ1ZGMTlhS2ZoY0ExeXo4X25UX1k2NnFwdXgybTFtNEtoNlVMSHRlUFExVVZIX1FFelBMMk9jZkEzWmprZEktcTByZUJVcWsxVVE1WG92QjZ3dkhjX25DNFlqS3ZTRXFLSUVjRWpGNHhtdmtlMVdJWEFFZXJoM1RYU2JLS2F5emRFX0w2cVlmRWFZOGlzUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold: First Bullish Signals",
-   "source": "Investing.com",
-   "time": "2026-12-01T15:57:37Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MU1dENENoUHQzcHBvMTB6aXJKRVJBLWZid1NOTFVKaUVrVXRhNG5rdnhaOUhhSGVIRS1XNWl5M1VtQ094Zlo3WDlVOE5GQlV4VzhBTUxrV3lYSUZfUU5zdGU1RVJ6clo1Z3R0N2tpU25MTWRFeWgzSFJvQQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "TRX Gold Q4 2026 slides: record EBITDA, expansion on track, EPS miss",
-   "source": "Investing.com India",
-   "time": "2026-12-01T15:54:22Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnkwcWFKMzhQMUJhNWRlMklQV2x0bUlqOHpCcXVPLVhyOW53cTFqbDQtN2ZDYmpJLTV2dmcwWE1tMlZ0aVFMdmhHN2NRM2dqSlNRUkthQzJQNHNTN1ZOLTRIa0xPVHpyMFZWRnBneWNGZnhRYXYyeTZLNkJVVG04QVA2Y1JvaEIyc0FjRmd0OWFRNXdfb2gwSEhPbXZIdmVWLXhoMzZ4dTg3UGxrWFFsay01MkE3QnNrQVBzYVJwN2d0VGpS?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Canada Expects Trump to Lift Sweeping Tariffs Under Trade Deal",
-   "source": "Newsweek",
-   "time": "2026-12-01T15:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVFlpaGtLc3RXNkEzcFAyVmlNWHR2UGk4akdpakYwRURTRFR5Q0VmZjJKRlJQbU5yOGtfbkU3QTBaemczZUQ1czZpVTdaR2RwQlBBdWhjeHc4cXdKS29UOFNsM1VxaV9mMEFTcmUxNnlYZEtWbC1PcDE0dDZkSU1EWUx5VQ?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
