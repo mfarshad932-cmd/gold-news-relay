@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T00:41:29Z",
+ "generatedAt": "2026-12-01T01:09:47Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 25,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 16,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 27,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
@@ -125,6 +125,24 @@
   }
  },
  "items": [
+  {
+   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
+   "source": "The Washington Post",
+   "time": "2026-12-01T00:54:44Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "source": "CNBC",
+   "time": "2026-12-01T00:49:16Z",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets",
    "source": "Investing.com",
@@ -158,15 +176,6 @@
    "source": "Al Jazeera",
    "time": "2026-12-01T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
-   "source": "The Washington Post",
-   "time": "2026-11-30T23:57:24Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFvb2FrRjNkTzFKTGZ2aGFGdG53NE1Vc3lXNUxFYjNVU3oyNzhxT1VTb1ZuMWdxSnVlSUZVSjAydFUwLWh0MzRadzQ2UFNvdHhZU0lkSW5QTmpFWUFkS3c0X3NuMVRiaWFsUFJIeWxYUkxLVGcxbG5ZWDktalBDbkFzd3BlOENObmdFa3g4WHdpeTlZMndySWNqQmdmMWM?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -666,16 +675,6 @@
    "source": "marketscreener.com",
    "time": "2026-11-30T18:25:27Z",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZHp3N3JOd2swZk1uZXRtdlRidnEwaHRZODBJTHdRaVpyS0VrcF9MQmE0dmxpby13aFV4akZVNERTQjNDVEJMSW5OcUllYkdHd01LSEQ5ZEg3MklrNW44M2FCd29TUDVzYWpBM3VhUWFITDBYLWY2emdpNURJcmtZRlhpTWdVeU10NldjOUZLek1BNmxKOUhLbXZNNjloNzNKTHBHLWNTSHhKazlWVjh1a0ZzZXk2R25kS3J4MGJkbWNjYjlwRTA3d2NQWkVCRHdoaFRGYnUxaG5DX3BKZElRblRLNnFBaFE?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "US Dollar Nudges Higher Against The Loonie as Treasury Yields Rise",
-   "source": "marketscreener.com",
-   "time": "2026-11-30T18:23:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM1p0QVpzOXF3OVNROEFSQmZrNVRqVDl1MzZyZHc3VFgtVjBoVEE2aFptZWs2Q203SV9KS2pJT25fV3ZtdS1HSmt6VlZPNEFzNEY1YzJDQmNJQnZBU2ZDRFAxNENvVjA2T2JmMmNIV0NwR0tNNUFtMi1xb2dXNjV1V3BfUE1fY3dlb3N0LU5pMEgyS3RJZ29Fb3FPZkIxeXIxRlNaclZfemxWTlhJOWRRMHJIejh5WWphX3dr?oc=5",
    "tags": [
     "USD",
     "YIELDS"
