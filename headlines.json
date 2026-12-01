@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T14:23:33Z",
+ "generatedAt": "2026-12-01T14:51:54Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,12 +47,12 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 1
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -61,18 +61,18 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 54,
+   "items": 55,
    "kept": 3
   },
   "bbc_world": {
    "http": 200,
-   "items": 24,
+   "items": 26,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_fed": {
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
    "http": 200,
-   "items": 32,
+   "items": 31,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,57 @@
  },
  "items": [
   {
-   "title": "Jensen Huang denies giving sensitive information to alleged China spy",
+   "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+   "source": "MarketWatch",
+   "time": "2026-12-01T14:49:00Z",
+   "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
    "source": "BBC",
-   "time": "2026-12-01T14:22:47Z",
+   "time": "2026-12-01T14:47:42Z",
    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Pan American Silver targets $300 million from non-core sales",
+   "source": "Mining.com",
+   "time": "2026-12-01T14:33:52Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1lvQnlRNVNTU1pVRWxzcG80LWlOMjFsZ1pINXVQRmgzeHJ4d3ZwYmpwZFBCXzZtZm9fUjluTWZRcTJuWEFXRVJWcWdHWnVTZkZfRFRvd05zOGEzZTNBcjRuSmRMQU5DR0o5QXVLelhDc05lUFFMZERfV09Db2JjRHVOT1VJMkpRUVZr?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+   "source": "The New York Times",
+   "time": "2026-12-01T14:33:04Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkU4bzJkR3pJLUFwX1pmWlVfbjhiRGhaZlpYcXdMYTloOTh2N1R1dTdJLTk1RVJDRXdMLXV3M3NybWRNLWxoN1dNcU1mZVFZazM2dFpGS2hxeG5WdzJnZmxzUEpoemZnUmg2Wm1FLXFXbnZ1R2RDcTZtWnNzYWhHQTBzaDJfREJWNnlsdHZ3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "source": "CNBC",
+   "time": "2026-12-01T14:27:00Z",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "UBS cuts end-2026, average 2027 gold price forecasts",
+   "source": "TradingView",
+   "time": "2026-12-01T14:25:50Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmJYOWFZYXBtUlRzUGpCSEl5bXN6UzdzNlB5cG04c1huLTZTNTgzVV9oV3BBVXBYcjJhOExyX2hZcGlqV0hVYmxPMmJnUDJvTXJtVnZGVmw1eUdPMEFHc3AwaklpaXhKTkgtVmZnRlFrQ2Z2VVUwZ1J3amRvTV9McnNCNjM2c2FYM0xQX1lTeUxmQXFDc3A1WFozODlYQS1kZ0NnV3BVYkFVX2FtMlRDUzNjN09qYmUyV0pPNnJ3?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -141,15 +186,6 @@
    "link": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "source": "CNBC",
-   "time": "2026-12-01T14:17:18Z",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -204,6 +240,15 @@
    "source": "Al Jazeera",
    "time": "2026-12-01T13:42:27Z",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Must our enemies push us into another war in order for us to govern together?",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-01T13:41:30Z",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSTUhNMHB5aThwNlVTYW5xSC1VejNLbmhCbDVmbUdHY1NrRWVaT0Vjd0xoLUZhNEJyY1M1eTlmYzNValhBOTVEY1dyMXNiZFlOaEZHMHA4dw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -310,6 +355,15 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Falling Gold Prices Put Lenders on RBI’s Radar, Test Growth Plans",
+   "source": "Bloomberg.com",
+   "time": "2026-12-01T12:57:39Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzFFVzhPT2lYbDdYTzdNbTVWSFkzekIwYVFJY2h0Z1JaemUwT3dxeW9kVW5VV0F1bmVmS2tkQlZBVVFfSG45dEEtZmhROUlqVGc5aWltb2hZb0FOVTAwQzR3TFItbjRBTVFYRXB4eGhiMVJYYVpJdUsyS0V5U214OFFBNDV1NTdBTzBzVnNhWW9DUVFZdVRRVnRpOWhjYnZFeXJSNXk3TQ?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -449,6 +503,15 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3EwcllLcVdmcG9lcVVkVXVHQ0ZaZm1KR1VoMERjV0FELW5IVW5EMUZvZGZ5ZTV5V2pyMmVhakJTRGlJVFUzeFZhTkRmZmZ5UEJYRHRsWVVUODNudEhNZ0dzZGduZUlxNzF3dXhTRUZHaVJSWXFRR01QLWFYTUN1bkl6bXJMcG93UXJhU3dJVUFZcXU5ZFhBNnFBVUtwSVJ2Rl9fSVpHY0dZMGZyVEh0Wmdud3lSdUdUcjNjag?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-01T12:04:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2puZXNmeFp6TkYwRVdNSmxEY193b1pvd1hnbE16a3pQZjlPQWQzeloweFIwelliYmstOGdlcGlqa0h2S21mclhmNUhjanNMVXAyMHlXYlBBVWticUx1Q1pRYnduMmwyYzZRNXlRa0w5cmZObFNYVTZEQTdubDdkLTZUQmVMbDZ1YmtYamNFRWsxNXR0YkVIc0NxelQ3Qkl4UDlKUW5ZRHppSlR3V0RwTnJzRdIBuAFBVV95cUxNc3d4OXNucS1CNGNfSUFBdlg0YUxNWUZ6OUM3NG9JcDVpQVVKQl85T0RPM2szbFd5dmticUFtdEhueldiOEYzaUdZaU9jWGVYU0ItZ2JkWF8xUFlNWmpNcDVOOXZFTDJWT0lZSzdvcTdwR3VVUDRHal9oVXVjbEl2WGpIMXVSY0k2SUlzazhPcGVBRlR1WDUzMS1zcW1FQUNDSVRtN2p3d09iSUtXeHNsTkdkUkEzSXNk?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -612,71 +675,6 @@
    "source": "Forbes",
    "time": "2026-12-01T11:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1Nka1pVcFVHOWllNWE5d21mU2NOOTFGa2Q3RFdZd2JXYVU3WnYtWUxhMFByUDE4VGZLU0FzUURBUjB6Uk1qVkQwTV9BTl9rdm9PSU5pd0FzSC1TaERkTnpGMnc3anBIbzBEN0QzU0Z0dDR4M1d1RkV6cGppdktsVlVPQ3pOSU1EeVdhTXoyTTA5VGFhbENTUWo0bmRfbm9PaGwzUmUwZ18xSUZZVmpCYlZZaWRiWlNod2NRdHJyOUk?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Commerce group head downplays threat of trade war from latest Trump tariffs",
-   "source": "Reuters",
-   "time": "2026-12-01T10:59:23Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXVQRWhZLTU3NHJOOWM2Ti04VEJGRjZzT0VKaWdjZDhYWEdfM3NDQmp2SHhldXVsUGY1TGwtUWJLZVh3V2xzeFBBRDRiempCV2Z2Rkl2dC04YUNUaWFmVWRzYVVQMUEwNldqT25JbndoQUhGS3JIclh6aTVQTFNFRjRqemJ0cGRtdjZYS3hQWnJRWXhkbkpKTGg5aUlHbS1WOVI4VUdvN2tKM0h3YzR3NktB?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Joint Stock Company \"National Company \"KazMunayGas\": Higher 9M profit and cash flow face FX, domestic-market and sanctions risks",
-   "source": "TradingView",
-   "time": "2026-12-01T10:57:43Z",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOZXJGVWtYSzRkYk8taDdnNUgtNmxMZ2lLUlJLNUVwMTRQZUhtODRoTGNac3pmTHpzWG4tNldtanNHTHZsTXN6VjVNSHdLX2NTQnRWZ0FtMjZ4TXdrSC1lUGwyWHhiak1yX2k4aHN5dTAwUlRUbm5PSkx5UUtFenI5WktTV3RuNlhCcUlCNDB2WXMycld1ODRYWjA1elhYckdNQW96UzE2YTQ1WGMzUDFIQnJBU0VISWs1RGhfQ0dVVVFsdGpPV184WDZxMUpZVTk0YnFhdlkzOXNuZ3lEUGVVUUpsTEU2WEFWXzZXYkVMRHhUbTY1OVRGTFZrSXV1LV9uQkNlclBqSTlMOTN0MVRHUnZVSmVSdnBqSVVFN3Z3aWhrM21USEFaUlpicXduWDA?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
-   "source": "AP News",
-   "time": "2026-12-01T10:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDRsV01fOTJGWTlfQ0xSNjRJRWpVMlJNYk02WW1JUEkyYkh0VDFQeHNlUUpwVXc0cjJvb0NwM2Faakg1S2NmUWs1ZlJoYzNMMTQyOWEtNFlGYzVqb3RfeVA4OHdOWEhRRzNKOW84Tmp0bmY5aHBla1ctbFJwdkNOUl9GVHd3OEFpS2tTYUxEYkd0LUlOaW5kc3cycElQRVpHUUhz?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-   "source": "MarketWatch",
-   "time": "2026-12-01T10:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUNzc0RtNkg3N2JHbl9heTZDUmQ3NkxWbWtVRzFzQVV4VEJhSmR5UlNsWHJfMlVobDBpVUVGM3JIcjZGa2dJMlM3M3lwcWVuVnd6dk4wNFM2a0RfdGcxLWZsUmFuaVhuZGZmelF6UWw1RkNOX0R2azY4VW9jdGk0TDFsckw4YlZGZmdpSTl5ZFBfZEN1QWs1dnZGME9vM1FaSkFzXzM3a2ZRMmxiMk01ay1WRjBhNFV5NEYxYg?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
-   "source": "NBC News",
-   "time": "2026-12-01T10:48:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Italy FM says Israel could face further sanctions over settler violence",
-   "source": "The Times of Israel",
-   "time": "2026-12-01T10:35:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSlZNeFJjZkZvTWR1TG1PODZBQW01UldLemNkSFNlVmtSbXNGTUFGaXd6T21FY3Zzb00zbmtveWJuUm1qZHUzMUNKQnZJWU5sRGhScWEzeW9mUjFLV04zaGVFczFkUXE2amtsUFlNR0RiRTZWYVo1aTdjbFVmU1lQTy1oS25TRnY4OXd4YzJTTVd2Z0JacVduS1JhMGhsSGE3RVF5RDVzeFRhMFBVUTNBR29FYjAySkRj?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Israel rejects report on possible war crimes in Lebanon as ‘UN slop’ that encourages terror",
-   "source": "The Times of Israel",
-   "time": "2026-12-01T10:35:59Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0ZOb0FDOVZNRGRaU19pSms4Y255elk5LTQtUUlLYTdUT3ZwY21UM0ZhNnlSUUZJVGRNNzlhUExoYmR5R2V5aHZ1a1BDU2pZLXVTaFRQVXJDbEFmOV9WUkRqd2VFQUdtN1l1dkgybEZ0aFJjdGNVODFXNmpWM2Myd0pJaHdNTVhpS2trT3BrMGJpUTFVRWdLakpuUzNJdXljbVNxWm5hTkwtWENmandZZmF3bml5ODI5N2xGcFFyaTd2WWNfWEtBenhELS11b19R?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
