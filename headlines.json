@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:04:53Z",
+ "generatedAt": "2026-12-02T13:33:15Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -25,8 +25,8 @@
   },
   "bea": {
    "http": 200,
-   "items": 50,
-   "kept": 0
+   "items": 51,
+   "kept": 1
   },
   "fxstreet": {
    "http": 403,
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 8
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 31,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 17,
+   "items": 27,
    "kept": 12
   },
   "gn_tariff": {
@@ -101,23 +101,23 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 14,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 25,
+   "items": 26,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 0,
-   "kept": 0
+   "items": 1,
+   "kept": 1
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,177 @@
  },
  "items": [
   {
+   "title": "GDP by County and Personal Income by County, 2025",
+   "source": "BEA",
+   "time": "2026-12-02T13:30:00Z",
+   "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Roth cuts Target to Sell, says tariff refunds overstate earnings",
+   "source": "Investing.com",
+   "time": "2026-12-02T13:29:40Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFZtdE5zNGtuR1lrZ204ZnA0Sy1oS015Ui1OYmg4S2FiUk8tTzdSbjRzOElwM1djWXZpZnBBcjM4aWVfLW90NUI5Y2gwNldMRWVFSllmcjN6OVNvQk9WUVcwM1lTMkpYam1wUi1XbUpnbkdITDk0QUNqWXFnTE1WWVJtOXBnRWJXbVJaV2RqdC1KSndiM3B5WllpSkt6MnlPOWVnM3dyR1VCTHQzSTVyUFA5Yk5ob2hYT25vNg?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Putin launches new Arctic platinum group metals project after sanctions delays",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-02T13:29:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUHhac1FSay14Y3c3M1lzZHR6eVZBbnBOVVdLcV9Cb05PNFZxakotWU5hX1MtaHVjX0xfc3lHOTctNjR4R0ZIS1JYNmJvQldIN0lXRXZ0U0hrMFludWdXbFo4NUowbm45ZmEzOHY1UWZDUFhKYXpfUk03RmtER2ZFbkFYLTFHcXR3UnR1dHNVQ0dvOHE1MHZmNWk4dE5RcmRZSVc0UFhodTl1S2VuMW9QdU4zWnVfWHVOZ3Z5MWpMejJicDJNalJGcUhiaw?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.",
+   "source": "MarketWatch",
+   "time": "2026-12-02T13:27:00Z",
+   "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Endeavour hits gold jackpot at Senegal’s biggest mine",
+   "source": "Mining.com",
+   "time": "2026-12-02T13:24:11Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1ZsejR4cHQ0d21SUmthTGZLSUZaVnFUU2RDZDE3czhnVF9XLUF2a2hnMzlmUGdUR3AxbjhDenVYZlVJcG10bktBUlNjMWhoSlpVQlRvQS01bmIta2RxTHZJRmdweFdNbExOcHoxMS1CTUZKQWUyLTNJNEd2c0toU2NR?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+   "source": "The Guardian",
+   "time": "2026-12-02T13:23:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+   "source": "CNBC",
+   "time": "2026-12-02T13:21:30Z",
+   "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Is India’s air defence push enough to deter a ‘two-front’ threat?",
+   "source": "South China Morning Post",
+   "time": "2026-12-02T13:21:14Z",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObjJHTnU1azlrZzM4Ym4tbnVVQ1ZybVJLWW51c3JSaU5GS2RiMVQ2THFVTE9HOWVSUUhoTDJtNGZ3Zk1GRVFYQzBJdnBlMWJQeDBwYVdHTk9kdmlldDN6N09zOUVnbHhlX19QQUxfRHFxUi1mTHR3WkhGYldDRlF1QmNoSG9GNF9aR0ZuclVpbzgwNml2N2lPMDRvOGthVG83QnZCZmdicEdKbUN1c0s4eTlTUnFyOFB3MV9GSDhwVEZReWdNek5mVWFmUFVzNUd0YUViN3F1WVlmejQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why Treasury yields and the copper/gold ratio are diverging",
+   "source": "Investing.com",
+   "time": "2026-12-02T13:19:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmFkWG1hcW0xcUF1el9sVnlFLWhUQzd2c1dSUWpmTjBDbm9Mc1BUcXRIcDYyQkFTUGpqV1doeGxHZlZnUVdtNlIyVmJ4RXVSeldHM0JVWEtyM3VpTTYwTG11SWlaYUY1OHB2bUM2MDVrcVozcVRFR1ppZXNRYjJuWUFCNVRzMVJjWl9Cajg3QV96d1hFRGwwaUVsUUdJdzV0bkFFMHgwenhsQVlVdHVvQzJoTy1rUldKOW1z?oc=5",
+   "tags": [
+    "YIELDS",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Rubio warns of a growing risk of war in Ukraine spreading to other countries",
+   "source": "The Washington Post",
+   "time": "2026-12-02T13:18:43Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "source": "Al Jazeera",
+   "time": "2026-12-02T13:16:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN01NdlFnalZFaVZsZzhkbFNnZV81WE1RekJGOTkzM21zVTlsVUFmaWszQkhpS1pkUG13RXN5aDlNQXN1Sk9ZS0ZNYlZ0R1ZVTFRUdUZzSnF6ZW5rMGJMbDZRdjhnSzRGVnRrRzhUMi1POUI2aE5HNU5OeWVCeUxwMVh6SlVEMGlCRlJn?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "ADP Nonfarm Employment Change Misses Forecast, Exceeds Previous Figure",
+   "source": "Investing.com",
+   "time": "2026-12-02T13:16:10Z",
+   "link": "https://www.investing.com/news/economic-indicators/adp-nonfarm-employment-change-misses-forecast-exceeds-previous-figure-93CH-5061570",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Russian strike kills six at Kharkiv bus station, Zelenskiy demands sanctions",
+   "source": "Reuters",
+   "time": "2026-12-02T13:07:25Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "MLB players and owners are officially at war: baseball’s battle of the century explained",
+   "source": "The Guardian",
+   "time": "2026-12-02T13:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlpHUExmX01zS1BuRnRreGF5SFo3UmJEWEpEeHJJckRnc21Qa0tVbzJQNEFCd05kMDRkdlpVbk12MndFRjdmcTZpUnA4djU4V1NZM0cwS1FMVVNhYXNrMHRUeUh0T25rTVdOQmZZdEF1ZHh2alUxOXVUdXZvdF8yNVlPU1h5ZTRpSlRQNGt3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Floods in Gaza leave families facing harsh tent conditions",
+   "source": "Al Jazeera",
+   "time": "2026-12-02T13:00:23Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
    "source": "MarketWatch",
    "time": "2026-12-02T12:58:00Z",
    "link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gulf oil exports edge down in November as ship attacks stay near record high",
+   "source": "Investing.com",
+   "time": "2026-12-02T12:54:19Z",
+   "link": "https://www.investing.com/news/economic-indicators/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high-5061424",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Italy and U.K. Issue Sanctions Warnings Against Israel",
+   "source": "WSJ",
+   "time": "2026-12-02T12:51:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZklDd1ZGUHhWc1Jnc0I3Y09oN0l0N3lzSTR4RWNfNUFlOUpfTWFSMVpQYUgtY2d3NDZjRWd0RGNLdjk3UGpjdm15QThlQ3FwOGNPMDB6OTBvbGRVS1VpcEJYVHlURm9YNE5wQ1E3UjZtSEU3R2owTUpqeEF0MjhGY2laNHl4T0VSRFI0RllPRzNyaVdF?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Tesla’s November China-made EV sales fall 1.1% year on year",
+   "source": "Investing.com",
+   "time": "2026-12-02T12:48:51Z",
+   "link": "https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349",
+   "tags": [
+    "CHINA"
    ]
   },
   {
@@ -144,6 +309,15 @@
    ]
   },
   {
+   "title": "Silver price today, Wednesday, December 2, 2026: Silver prices up 8.2% week-over-week",
+   "source": "Yahoo Finance",
+   "time": "2026-12-02T12:46:07Z",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVDl3ZW94TW5IeWV6U3psRmdvTzZwQWI2RjBEdVcyWkxJa3g5N2NPNzE4SjlTY01kbUE2MUc3aHhIN1YzQVY4Qk1XTXlEeDUwVGYxbFVnU0p6RnF1cDlhZHBVSTZqZzdvWXNkYXUxTGo3bmxjUlk2TGNDRm5KTnlsZEVhVDNLc09uYTNOWnRqUUhPdEE0eEdRbFBoS1d4ZTJWaDM0WXRmcHdoc3YxdkVoS2w0MkRqQnhyV0E5Q3hyejZyakt6MkFsU21zLW90OVBxTm0xYldEU2VvcGRmYU1jRmNXemdaTHlDWjdJ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
    "source": "CNBC",
    "time": "2026-12-02T12:37:44Z",
@@ -153,12 +327,12 @@
    ]
   },
   {
-   "title": "Tesla’s November China-made EV sales fall 1.1% year on year",
-   "source": "Investing.com",
-   "time": "2026-12-02T12:36:40Z",
-   "link": "https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349",
+   "title": "Rubio on Iran war and Russia-Ukraine conflict",
+   "source": "AP News",
+   "time": "2026-12-02T12:37:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzJrMkR1OHlrTDdlMGFIV2NYWW1jSXozRGpKODcxZ28wSlpBS3ZWZXpBd2FLZlRRSXVaWDl1Z0tfSDIwLVIyX2hocGVHd2lfQVJHQURTaHdJUlBBNjlKa1B6Mk9IbFRoOW9lOFNnZEtOMXFqclB4aS1jcWdCYUpvWDhJakFZYlc5NGhOUDMyeHVVQXd2ZmdWT25xeW5BVklPWHdrR1R3?oc=5",
    "tags": [
-    "CHINA"
+    "GEOPOLITICS"
    ]
   },
   {
@@ -279,6 +453,25 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold holds up as the Dollar's breakout waits for confirmation",
+   "source": "FXStreet",
+   "time": "2026-12-02T11:47:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTY0SUFncmNYRWRITWppTk5iMnhrZnY4aGVTbmxja1JxRFIyV2k4RTNaTUxYQ1pxbDFIN05FeVJKZWhlbDdsTWJrcVQtamI0OUNVZFVTdEZyZnR5ejRQYmoxcjR4cHpiV1VvUHdGRGdaQVd6SnRrRFNqYkpNT2hqYUxXM1VZNjdwb2pIQWNEUDNualhxbXduRHIzVGh1UjRjbUFHSjN2VmFqS1U?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk",
+   "source": "FXEmpire",
+   "time": "2026-12-02T11:47:26Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWNKejgwM0hLQ0ZfN2VyaHJYeS1uUENDbkZzdDVQM1E1Tm8yWjliM0M4MFZTckp6akF3WEs1SzUtVmNvaFJFSEl0MVVYZXktelRqV3E3b05JTWhQeVFlREl4WVRGSk9yX2RTX0hJcTdsaWExWHFfRmx5MUJ2WWtQRjl1RjFTaFVBUXA1bVlQYkkwRkl5RFZvNnQ5Z2FtWk1hNkpzd3dlWU1ocDk0ZnVr?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -483,200 +676,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVFXeVlGdklyYzY2ZncwUHg1MldBejdWSUFUVjhhS3NwWlpvSnNtVllEa0c3U2lMRHg2cnJVbjdNbmZOSGNxdEZPZ3hhUW9JbU1mWV84ekdMU1lrYkxuclFSYzE4NFlmMGVWOEYxeDljNXRad1RhOGxFc19Pejd0dTA4Y1I3TklkdkdtVEdPb01nWWxfellWOWo3NTQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases",
-   "source": "Yahoo Finance UK",
-   "time": "2026-12-02T10:18:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnR2NHBLU1Ezdk5Oc1NtUExURWh0RUlWUU1idnRCejdlREhfRU9HT0VGZkxqaEE2Sk0zckFpUG1NVDIyZmNTbVZXSXlIeUdJZThQV0pZQ3dpMnAwZzBPWGZWR1ZRUkhaUjBaVndSYjZ0WWw5Z0pfMWR4dXUwTGFlQWF2ZTBhNktmRWpB?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "UAE leaves US-Saudi-Egypt Quad group working to end Sudan war",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-02T10:18:05Z",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GcEVFQ3VBdDl6cFRmd0t0M1luUV9fZTRuZzBmV2ljZEtLZ0l5c0YteXpsU0pHTjZLbGVNRENScEt5aXJnSVhGM1VIeTMtdXlkZWV2bDZBWHNuTm9Z?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling",
-   "source": "ForexLive",
-   "time": "2026-12-02T10:14:33Z",
-   "link": "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T10:10:35Z",
-   "link": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects -- Update",
-   "source": "www.marketscreener.com",
-   "time": "2026-12-02T10:06:42Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0VTM0JETWtDMW9IYTAzOUFPREJ5NkVjYzhTenhJN2EyMW45TnZ2T19NRjVpOW9SNVhMVWc4ZlVYMHBuM19fQlNPMFFoQnVaZEZ0YmtiM25KQ2xxdGgzSnYyTGZENGZqcDc2aFk5ekd0OXZCT0staG5PUVkzVjVGS2twb3ZvdlFoVXg4ZFY5NTlNTm5jSVMtbEtVMXR0TTNOaWtDVEpWNm5fWHpKZEQwYUhIaHJ4TjR4eTRkcXJndFdzNi0yNERJMzFfMXlya0NmdjI2VU1B?oc=5",
-   "tags": [
-    "RATES",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Cambodia investigates viral plea from man forced to fight in Ukraine war",
-   "source": "South China Morning Post",
-   "time": "2026-12-02T10:03:39Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHNPaEZrLXJJWkpZaVVfLU5uYXJPazEtbWhVOWtSUmRub2FSMEpRRVFEdXl4QWJYMlUzbkUtNXd1a0xKN0Jzc0htUXlyR25aSWNVdnVJdVVZLXlLdnNoaGRLOW5lVE5nX3NzWFliUDFQdldiS3BXY3Ita251aFVqOGR3WW1ZNU9wU0lYeWJ0MFY3N1RqdUptTjJkVXZFVFBxWXd1d0tCdnVxRXY2ZGZnMGJtd21BSEhtOFVJQURDRU7SAcABQVVfeXFMTnV1MHNOVnNianhKOF9hb2FIaXYwMG1UeWZJMmFxZHZfM1dyQVRVZl9oR1JGZDZzQm9BZHQ4S1RaU3dvQlZ3cWt6NWpUcHl3eTAtY0VkNHNjLUJaS013dmpPOWJtR00xTzRic080VVJwVld6UXFpdFZFRTRnZEh5LVFmOVhLSHBwdllhX3JaZWxadGJjaXE4VUJsVS1XcE44ajd5dW1mR1BoZlEwaHMzMGFzWXo3RWlFbTVVcFVFcVhY?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-   "source": "The New York Times",
-   "time": "2026-12-02T10:03:05Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnE3UGRkdGhTOTc4dnNDbTNfS2k5TFBmNjdxWXBySmF1OVB3UVNJcFRPSUcxNktDb2hBa0JhMllWcVBjeHFJdjVtcG1XVUdtQTRucTdNQUNKc2ZxSHJzNHg2MFZKVzJETTByYXlSdDN1NnA3NktxT3JUODBYd3pfMEQ0eVpKSWZpb095eUJqTkt4V2M?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
-   "source": "The New York Times",
-   "time": "2026-12-02T10:02:23Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHdadUJ1TmJkc25EYlBydDZ1RFJQb0tZaHdBeFZnLXEwbEZjNGwyZmE0VEdNNFJwY1Q3czFZTk00RG9VYl90eDJiWWI0ZHBiYzg4R29fMnB1Y3ZnX3VlWmVZREVONDEycXRnaG85M0NhdmpPdDV4VkJfWENRbDhjcFFRUlk2cWcyQUwzbWNsUWgwZkJicU1LXw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-   "source": "The New York Times",
-   "time": "2026-12-02T10:02:07Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUVNQR3JVbXdEdTZZODZIMmw0SnhJUHBxd1dMRE93RXloZTVRandFbDB1cWFTYWRiR1dmQ1NscThEMUI3QmJDMEU4NW9QMGUzMHI2MHFCZlFRUFRWcENIdS1MclljYnltQ2dZQUpCb09UcFNubnlwWjNQN0I5RTJOd3k5cmd6cTB0VVJaMG82dFhUTjd6aHFtX0dwNHE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Italy October jobless rate highest since May 2025",
-   "source": "Investing.com",
-   "time": "2026-12-02T09:54:47Z",
-   "link": "https://www.investing.com/news/economic-indicators/italy-october-jobless-rises-for-third-month-to-65-but-14000-jobs-created-5060720",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "A triumphant Chuck Schumer dives into Iran funding brawl",
-   "source": "Politico",
-   "time": "2026-12-02T09:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFJ6OHB5XzhMbUpvY2dJVWdZN0paSTdwQnhlRlM0RFBaQ1JUM3owLWJPTnNUSTl2THZubkszQXU2d2NueDEwM2d6dVdjU0c5YXlfRmJ4cExTYlNzZGpVOExDTTkzbDBoM3lSNlk4SF9NMXNqMTRQcUx1Q1dtQ3JXMDJpQnhEYXM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel likely committed war crimes in Lebanon, UN investigators say",
-   "source": "NPR",
-   "time": "2026-12-02T09:43:29Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPem93OVNTbFR0ZkcyX3gzd2gwQ2ZoWDRFdk1MOV9CeWd2dUNHZVFudnpHUlBZYmFHWVFpNW1kZ0F2anBvanN1RFlvRVRvaXd6RURTYnllYjQzM1Rfb2laOGxQeVduYmU0dVBYd2VsMnkzdVc0Nk1NMGlwc2FyRlRBX282YjdBQnBQQ1ZkUVp6ZnpRZGtrZFJZbzIxeTYyNkJyclB2YmFpVkNKdnB4Q1F1YQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel advancing Arrow 4, Iron Beam laser, microwave anti-drone systems",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-02T09:43:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96UlZVWEZSdVA2aXhsV0V5b1RkTDUwVm96VTloMjhqcDBTSENKZXpnT1VhU3hkaFRzRG5CTFR6WjF0V3ZDcDFSYW5FU3BJVE0tOGw4cE91cWp4d0thOXlPSUJHOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Will the Fed raise interest rates this year? Divided economists weigh in",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-02T09:36:47Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3NMLXhhYU1lOVVLWU9sY0k0SDUyQnEwMG9SZ1RzNHZobTIyYk9KWGJlOGhic3FKdlQ2NXlIVDF6SW1oRlNWZlY2NHlNLWlnNGoybzAwLWlkV3V1Q1ZtM21KS2FLTy02NEF6VjY4UmFNc2hYa21mRURlSkJYZWxtc1R3VmRYZFlKNUU3NzZiMkZGNGJZcG1xZUNCN0RQNkRndEVPb9IBqgFBVV95cUxOU1FSZ3pWOURaQUxBS296TzBtRFFGclJXTnpLYWwzZXU1Q01kcVZUczBxUDAwR3FaYmFZdzlXUWM2T0Q3TDVldm9nSVY4OERYRUtkdm5sdndPSU1ETU1yc3BuMEpXLTd2VFFZRTVQcWdMZFdEZ0EzYjhTS200RFBkZy1jbE01WVhVbEgyX1Z2dXc4MWxmbXd6cl9pSlp2TDRldkdkS2hwOVE0Zw?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "UAE withdraws from Quad grouping set up to end war in Sudan",
-   "source": "CNBC Africa",
-   "time": "2026-12-02T09:36:28Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNC1TTUZWR1hNMjRpZXdoX2xXWEVwT2QzR2tHSnJWZWlkVGJvWkhURWZrSnJTdFZGMDV6MjUwRldITWZ0cWlCNE43MXluTUhZbjRHQ2hZTmpxeTByWnNnOVpoVDZnc19QOFhBanYxUDY1Q0dLU3d3cjFyX2tQUG5Wa3hoZ0JERUtYblBheXVSVjRrRThJN2c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-   "source": "CNBC",
-   "time": "2026-12-02T09:31:56Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56a1JiSl91aktoS2c5c1ZhQzhPZnJOLVR2b1hzeVdzMUs3Z3B3bUlLbk4tTnFCMzhzZ1BmV09IcWJqTkZVWHByZTBLRjdOMHlYOXlwNl9PWmMwQVB2UmxnWWU4b295X0d3TDlyb2FqVdIBdEFVX3lxTE93OFl4SG9HX1VWWEdVejg0Tk9FaWZ1azU5WFpsX2dfR211ZjdaLWo0V2ZySzlmWnJCNkxLTzlHTGpqbEdrSmJkZ08wT2NSYmR4QTl5b2l5b1I4UWV0cmNDUTlaZDEtd0dQZ1dCM2dOZ1NZUVJQ?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "MLB players and owners are officially at war: baseball’s battle of the century explained",
-   "source": "The Guardian",
-   "time": "2026-12-02T09:31:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlpHUExmX01zS1BuRnRreGF5SFo3UmJEWEpEeHJJckRnc21Qa0tVbzJQNEFCd05kMDRkdlpVbk12MndFRjdmcTZpUnA4djU4V1NZM0cwS1FMVVNhYXNrMHRUeUh0T25rTVdOQmZZdEF1ZHh2alUxOXVUdXZvdF8yNVlPU1h5ZTRpSlRQNGt3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "source": "CNBC",
-   "time": "2026-12-02T09:18:21Z",
-   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Trump and Cassidy clash over war powers vote in meeting with Republican senators",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-02T09:17:03Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQak1Ja0NjSjZQVDdGZVFtUl8tT0s0WGJNMUQtYUN1TjZIblk4QjhtZGtyUHcxUkVVRWZfNVlaeEF5ZkF1bkNucTdZTG1uUmdLSnE5cER0blpaTVVmc2V6cWI3dVkwVVBhQmFzWm5WdWlpblU1Wm9oSlpkX2o4dU1iUWNPQ01QZnhYejZ6SnRQLU4tMHZsNlVxV05vUHp5RXZWcjZqU9IBqgFBVV95cUxOMkRBaVUzeTByQklPMmJZV2lyTVJvR2FodDFHbXRpVW84ZHNWdVgwUGFlVHRwelJBeXphb1hnRzlQM3R1Rk9VcGw3aUpMVlc1WExKWl83T2Vxd1Zjd0p5UzFtZEJ1dkk3ZDVYOW1NYVlYX1NBTHFydHV2NW12eWJtSmptaWJUWFNodmdGbk1OUXJmdzdxeWlMWHZHWmQ4MEtibUZadzVFT0xPdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T09:11:15Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Is Warning Of ‘The Mother Of All Financial Crises,’ Analyst Luke Gromen Says — Bitcoin Could Fall Further",
-   "source": "TradingView",
-   "time": "2026-12-02T09:08:59Z",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQVIyNUZLdVVZdFRIYVQzN2pxY1N1cktXcW5aaUVadzM2VmYxSU5zVFVaNGpYVDExYld6eTNpN2sxZmVDaVFndFpFV2llM2VXYURKckhxeXZpZ2dzTzkwVHgxeXJfbWM0VHV0SGUtOUdxbnpjeTIyOEQyQTgzQjZ5RmhkNXJ6UTFKaGVwMnlUVnE5YUpJTWpxOUZtdk82c3FrVnN5TzBwdFNPbUQ0cHdURjhmU0p2ODZOOFhBT0lfZ1NPbFN0Q3FhOTFLRnYwdEljSVRFczE1aDFiS0RDeHMyVVY0aVdGX0puMTI0MEtJSG4ydmMwZlJYTHRR?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
