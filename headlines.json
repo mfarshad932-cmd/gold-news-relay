@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-02T23:29:24Z",
+ "generatedAt": "2026-12-02T23:57:43Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 1
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -37,7 +38,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 12
+   "kept": 11
   },
   "investing_commodities": {
    "http": 200,
@@ -81,7 +82,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 41,
+   "items": 36,
    "kept": 12
   },
   "gn_fed": {
@@ -91,18 +92,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 40,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,24 @@
   }
  },
  "items": [
+  {
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "source": "BBC",
+   "time": "2026-12-02T23:41:16Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
+   "source": "Politico",
+   "time": "2026-12-02T23:38:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnRDR0ZOc0phNmkyU2FkaF9GQXhsaktJTHRxZ0pRbmVaY3hlNUg2OU5BRnU2Uy15cE9aeFVpMXR5ZTQ1ZXFqeHFHa05SUm5sQzVlRVZKODVBdFdjcWxpNS0wSzJaNDBNdXRVNnRmZllMUDFJWGRwS0p2YlRPcjJFSHJMU1VMMnVWZXlMZnRoOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Gold rebounds above $3,650 as weak US ADP payrolls data tempers rate hike bets",
    "source": "FXStreet",
@@ -140,7 +159,7 @@
    "title": "Editorial | Hong Kong’s electricity price gap must be addressed for fairness’ sake",
    "source": "South China Morning Post",
    "time": "2026-12-02T23:15:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeml4MUdIZ1Z2OWZ4ZXBUNi15eTlFaVFjS2tsVUhfWEthU2M1YUZmeXVCTVFCTGN0T1Fnb2N6SzVNb2M0X0kxblk2QmtSelFXMEFUTWlNeTZ0dW1NVF9fdTROYl9SeGwxczdXSTcyUXJEdW9peDI3cU5wNjVwNnoxaUo0T1lxbmVWcHduYzBjaGRhTUs0d3RyTUd5OV9rVVVQZHFHSFdaZmtocUdRU2FyNDJBcDNRT3Ji?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeml4MUdIZ1Z2OWZ4ZXBUNi15eTlFaVFjS2tsVUhfWEthU2M1YUZmeXVCTVFCTGN0T1Fnb2N6SzVNb2M0X0kxblk2QmtSelFXMEFUTWlNeTZ0dW1NVF9fdTROYl9SeGwxczdXSTcyUXJEdW9peDI3cU5wNjVwNnoxaUo0T1lxbmVWcHduYzBjaGRhTUs0d3RyTUd5OV9rVVVQZHFHSFdaZmtocUdRU2FyNDJBcDNRT3Ji0gG4AUFVX3lxTE1iOHlfbzFIRG5ZdDZIaGFqVjNtdDhVR0JSY0lESEQxTHJFTTdyZmp3WGhlU3l6SXVEVUpMZ2Q5TjdPVE8zN3lmdnpwTFRTWEJudWxlcGZIRWx0ejlDckJfZXhOTEtaZHg2WXJFNERGS3JPYm5wQUFFM3RDZUVEcDVsZXZnYUpmOHpfdHdmM2trdmtOcHY3QkZyck5zQnhTRVBQTzlJUXRScEVYZTFxU0lJdDFFSXZSYkk?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -161,6 +180,15 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTVQc3FwaXZnSW5jZnZZdFJYLXRPdGZFQXJ5ZjZxTUpkRjdsRjlyWXNLVUx4MlY4UzVFU2FTTXZidzdaZGVOczF5LTg3UVhnSE0xdU5vMzVzUTltMEttQ3hyNFA3Q2NLQlJrc1hsQWI4US1FdUlhRnR5NTZocUo2aFhXckxTUTBybHBsT05nb1RDVzlscU5TSjZFZUx3M1k?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Old-Fashioned Turf War May Decide New York Senate Leadership Battle",
+   "source": "The New York Times",
+   "time": "2026-12-02T22:47:10Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMC1Lamg2TWFyVVRITDk4LVZ2MHVvOUJDNmZsTnBRRmw0akRZdVlTejRsUkNMdGFzQVQ2TWNnbHN4NXBWcmJEY0ZsbVFUTTZBUGJRRHpRZkJlUFV1cy1POFdyNzNrQ0ZLRWFkclV5VjZhYzk5SjlPeG1NSEp0ZTg1N2xBZDVEckUzblJmbmtvWQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -215,6 +243,16 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTzZrVkt1elpUa19iaml2b3dEQVRZckxNaE5ZZjhSYmdYaTI0czU1akJIcmFyOUhVeHl6UmttcEREWGg3WVEzV044aTYtc3RXQXl0MkROOXZHdlU?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
+   "source": "CBS News",
+   "time": "2026-12-02T22:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUpESkJmNEVrOFRtaWFVTkVsZkNnZmRtbmUtRzdqVEhPNTR5d1hVQ19PTFNkQmdOWDIydzlhZGZidzk3QmxaTVM2VndKZTRiMnpDb2Q0MURiWl81RHJ3UWhyYVVMSnQtcFhaamhsSmt5ZFg5cnE4X0dBYnVsYzZrN2gwTGlLeWhTTmthUjJwQWZ4YW1UcEJGeg?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "GOLD"
    ]
   },
   {
@@ -309,21 +347,21 @@
    ]
   },
   {
-   "title": "Old-Fashioned Turf War May Decide New York Senate Leadership Battle",
-   "source": "The New York Times",
-   "time": "2026-12-02T21:54:56Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMC1Lamg2TWFyVVRITDk4LVZ2MHVvOUJDNmZsTnBRRmw0akRZdVlTejRsUkNMdGFzQVQ2TWNnbHN4NXBWcmJEY0ZsbVFUTTZBUGJRRHpRZkJlUFV1cy1POFdyNzNrQ0ZLRWFkclV5VjZhYzk5SjlPeG1NSEp0ZTg1N2xBZDVEckUzblJmbmtvWQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "‘We haven't found the bottom': Banyan's Tara Christie says this year's drilling isn't in AurMac's C$3.3 billion study yet",
    "source": "Kitco",
    "time": "2026-12-02T21:52:44Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2N2ZHVEbXhySE1kUWlZdUlWeVBJUlVCWU5ORDV3Z0czcnBRMXROamE0UGdOdkNKUk5KRHEyaUg4bnYwSlBjZmpZMm5qYW1KWFZkRGM2ZFpsN1A4dGNKdUp2blJ5bVVHd2JYd2M0QVpJMnFFbGktaGhDcUZ0TTRmZ1puY1VaZmpxSmJRc3Q4djVBNEhlVl9aaEhDN1UzckR6Uk4xN0Zrcy13eExMMVRsRDBPQ0RqQQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "source": "The New York Times",
+   "time": "2026-12-02T21:42:18Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -353,6 +391,13 @@
    "tags": [
     "TARIFF"
    ]
+  },
+  {
+   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+   "source": "Yahoo Finance",
+   "time": "2026-12-02T21:18:30Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
+   "tags": []
   },
   {
    "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
@@ -463,15 +508,6 @@
    "source": "Al Jazeera",
    "time": "2026-12-02T20:47:43Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjRKalNfVzljVnhKNWFOZUd2NHJ1d1R5OGpBYUJuYnZrR2VVeVlWTmlaeWxUOVpnczVaLUdTNS1nSWZRdmhGcUpYSmxteWFlbWVudlFfbGRSbF9Day1HUmpaQUUwLVVRWnp1OXZ2U2I1THJtNS14ZHBQYjliN1ZCaXlQcHR6RlJscy1JS1RqZWdsVXV3U0JIZ3R5V2FLcEFJSEl5M182MTjSAa4BQVVfeXFMTW1iV3pacUNGYzVXUGJNcE9BMEg5aC1VUVZFYXlCSXRoTGQ0UldTcVJQbG4yVXhQY1JrWWktaVQyR1NocnVtbXBkelFCMmJWajFSdUJ4a3llSGViYXBLd2h1YXVpSEhxdTU4UmZNTWtBXy1mTG5LNmx5UmlOdUxfRlZRcTRCWGhoaDBQVFJuU2Z5bWtlZ3dGMGkwcGlXZFVobEpyMHgyQmVrbWRBWGZ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates",
-   "source": "The New York Times",
-   "time": "2026-12-02T20:42:32Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -643,44 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US Copper Imports Plunge as Trade Flows Shift Toward China",
-   "source": "Bloomberg.com",
-   "time": "2026-12-02T18:39:05Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Nomi Prins sees January Fed meeting as catalyst for gold rally",
-   "source": "Mining.com",
-   "time": "2026-12-02T18:38:15Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzA1Ymo1cEtkSUhGVURnd1lTMEw3Z1l3WHk0NU1VVHFuRWtybjBWUWw0MkJTQ25QWHJTdzEwbTlyN1VSTjYtenJKa2NnZ005Y2dSOUVWLVc5eE0zZ1pNM0o5UWJEb21Va2kxbGJVbXRkSmFZVUZScnR5UmtVNUk3aGpqU1JIUDRfbUE2TEh3WHhoUWNORGlN?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia-Ukraine war spills deeper into North Africa as drone strikes on Russian vessels trigger diplomatic fallout for Libya and Albania",
-   "source": "Business Insider Africa",
-   "time": "2026-12-02T18:30:09Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUG84NDc4SmN6RjRPMElzdnd6cENTd0JJYnYtV3RwV3NISkNjZlFVNGQyaEd1VjgyRDBxcXlsQkxPWnFNc2ZIeXpGSV9xT3c5cm5WY1dHbVBrQTE4d3pRQ25rUU40Um5MSy1raTlSTFEwZmN2MklkRGRpY0FRLXdzbnZzM0ZtaWhWbHM4RW5Bb1RFdUlTYW9rMkNNRERfM2Q5TEx5THZrTG9JZjd0OUNjalJ0dU0zRklWRTJkMmpUU2M3ZHBVaWVCbGtzcFZyemVK?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-02T18:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODJBUUMtMldxX3NabjRoV2FMRzVDSy1kTFdNY191eVJYVVE5MTkyQmF3UEdCRFdINzhIcHZJN0p4bVdKOEpSUmF1NWw2bUV4S0lnbWpHSkZWY2xnbkFFZ2FvUHBTODBvNGZ1SU9UZkdReWFMVVFyRDc4ZEZHNzdpZl80eVV3eDVad3V2cWdfZ2tpWDdQeHByanV3eHJvaFpMcHlnYXpxV0N1ZGx4VkhzX2JtYUEyNWc2Sm94OXltcXFIeE1qSkFGadIBzgFBVV95cUxPZzR1MVpyZmYtZzQwVGxiLVdEODVGRlNKX2FIX2F2ZVVjWUdzWUlDMWlQMWVWWVRMQmhaNE5DLXBBa2o0bVdhZXoxTnRSLUdsZ3pHblp5R1BReVpFczhERFpjYUN4MjRtbElnNE5LcW1JeDB5Ykd6dm1vaUtvbUxTM1kzYU55MjhPQUJfQzZOUElSaW1mNHk3QVA0WGhFeWdVc1MybHViLWZ6cWFscGxVa1E2aFJZNTFpLWVtT1NCWVlnYXlOVkdRZ3BJbmFmQQ?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
