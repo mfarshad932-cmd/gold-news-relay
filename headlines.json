@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:18:12Z",
+ "generatedAt": "2026-12-02T09:46:33Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 7
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 28,
+   "items": 32,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 19,
+   "items": 27,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 0,
-   "kept": 0
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,51 @@
   }
  },
  "items": [
+  {
+   "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+   "source": "CNBC",
+   "time": "2026-12-02T09:31:56Z",
+   "link": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "MLB players and owners are officially at war: baseball’s battle of the century explained",
+   "source": "The Guardian",
+   "time": "2026-12-02T09:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlpHUExmX01zS1BuRnRreGF5SFo3UmJEWEpEeHJJckRnc21Qa0tVbzJQNEFCd05kMDRkdlpVbk12MndFRjdmcTZpUnA4djU4V1NZM0cwS1FMVVNhYXNrMHRUeUh0T25rTVdOQmZZdEF1ZHh2alUxOXVUdXZvdF8yNVlPU1h5ZTRpSlRQNGt3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Italy October jobless rises for third month to 6.5%, but 14,000 jobs created",
+   "source": "Investing.com",
+   "time": "2026-12-02T09:24:32Z",
+   "link": "https://www.investing.com/news/economic-indicators/italy-october-jobless-rises-for-third-month-to-65-but-14000-jobs-created-5060720",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+   "source": "CNBC",
+   "time": "2026-12-02T09:18:21Z",
+   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Israel advancing Arrow 4, Iron Beam laser, microwave anti-drone systems",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-02T09:12:19Z",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96UlZVWEZSdVA2aXhsV0V5b1RkTDUwVm96VTloMjhqcDBTSENKZXpnT1VhU3hkaFRzRG5CTFR6WjF0V3ZDcDFSYW5FU3BJVE0tOGw4cE91cWp4d0thOXlPSUJHOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
    "source": "Al Jazeera",
@@ -633,56 +678,6 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0NHaDJBeGlUN3huU3E5YlpQeGR5eHJlcU53dUFmRnNjMmMxMmJGNm1fa3p2R0xsSkx6VHYwQ0R3WVZBeFBCMHBjUzAwaTBRd0UxTUFGZVVMckVtTlYzbVJMb2lycDRpdzRtUUowelk4TzJpMUczSFBMSkJrUkE3aERrYjNaV0FtQ0HSAY8BQVVfeXFMTkVsU2cyc0JwV2w2aHNNYlNHVWZUdmZIWFVxdHRxaWI1S1l6SVRBSjBpSjByT1dxcG9ueGItSHpjY09HQnB2Vk1CRDlhVjRmZmFiMnFWN2dDd0h1dWpsdW5pUHNtYy1kOTYxYjdkTnVqMzRoMzNfUWc4dVI0NzJTTjFrcVBHMDF3T2JSYTVROGc?oc=5",
    "tags": [
     "USD"
-   ]
-  },
-  {
-   "title": "Gold seems vulnerable below $3,600 amid hawkish Fed bets and bullish USD",
-   "source": "FXStreet",
-   "time": "2026-12-02T04:33:36Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXlCbXpMdWdtVGpVaE9nSGdxMWl4aGhzZ1VnTjFBdnoyTVZjRlJ0Y2o1U3hrN05iMVUxR3JmUkh6dTdYQjRSa2UxQTk3WWNuaUN5WGZvbW14ekptSEpsS1ptaUdKY0Y2bTlsNXNNQVZtOGcxSkNKT243alRZSFZEQ2NYYzB6aHpYUXN5akhhc1NkeG9fdjlvSDFfdGVLb2toWmdtYUFfUlFCTHgxTlItS2NSNEY?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Silver Falls As Stronger US Dollar And Rising Treasury Yields Follow Upbeat Data By Kedia Advisory",
-   "source": "Investing.com India",
-   "time": "2026-12-02T04:31:44Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVlsMFBpU1QycUI2c3BoYS1wQlJ4VGRWUzVMek9HdE02VHgtTEVlNmstSEtpTl9Wd0ZlTGJYN25OWnRJaGIwZ0IyamUxZUQ2dmVPalZyT1hCUDdtdmU4Q0dDdGZHem84eUVrNEpwYmJyalZXY3RZTHc5b2JfWGJpZUxNSjlMQzFCX0pLX1JkUTVrZktqM3M2U05pUWZCaVhfelEyS19hSEU4blZIUXV2QkVZWU1rUlprZm9mR3pRUnlxTy1Jckk4azRkSXBvVnJE?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb",
-   "source": "FXEmpire",
-   "time": "2026-12-02T04:20:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "China tested a new space-based weapon, Pentagon says",
-   "source": "BBC",
-   "time": "2026-12-02T04:17:13Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "source": "CNBC",
-   "time": "2026-12-02T04:12:42Z",
-   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "tags": [
-    "CHINA"
    ]
   }
  ],
