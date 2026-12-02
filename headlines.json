@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:36:30Z",
+ "generatedAt": "2026-12-02T13:04:53Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -81,43 +81,43 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 31,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 17,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
-   "items": 26,
+   "items": 25,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 0,
+   "kept": 0
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,58 @@
  },
  "items": [
   {
+   "title": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
+   "source": "MarketWatch",
+   "time": "2026-12-02T12:58:00Z",
+   "link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-02T12:47:28Z",
+   "link": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
    "source": "CNBC",
-   "time": "2026-12-02T12:35:51Z",
+   "time": "2026-12-02T12:37:44Z",
    "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Tesla’s November China-made EV sales fall 1.1% year on year",
+   "source": "Investing.com",
+   "time": "2026-12-02T12:36:40Z",
+   "link": "https://www.investing.com/news/economic-indicators/teslas-november-chinamade-ev-sales-fall-11-year-on-year-5061349",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "investingLive European news wrap: Swiss CPI matches expectations, Eurozone unemployment rises",
+   "source": "ForexLive",
+   "time": "2026-12-02T12:34:59Z",
+   "link": "https://investinglive.com/news/investinglive-european-news-wrap-swiss-cpi-matches-expectations-eurozone-unemployment-rises/",
+   "tags": [
+    "INFLATION",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Gold price today, Wednesday, December 2, 2026: Gold prices hold onto weekly gains for third straight day",
+   "source": "Yahoo Finance",
+   "time": "2026-12-02T12:34:44Z",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQblk2ZEtucjVhMXVubnVaUEZDWXNQU2pUbVhoMGR1Z2ppcEFfRi03bEwxT0NnSk11ZEFLTUowSEJxNER4bTE1MEpqZ0NjcnJpWkczamJhcVIySW1JWWl4aEFtQnBkVVZNLWhKSEZGeUZfRDlIYmtOZGVoQnhST3dyMW5QRmJORENvdXBETkRxY3BMQVFuRElBUnBhOWVDR043S1NNWG1yTXhpSTNXS0ZXWnFacjRhUlBBMzRkZmNuUngta2x2QmFpOVVnZlMxRzVqaF9ENEdUcGM2RlgyU1J6eFRUZW5WdUlVbXFXY1BtSTZFSmdZWXQta19DUWdDY25qR2hWRE0zMA?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -145,21 +191,21 @@
    ]
   },
   {
+   "title": "Why Britain’s stepping up war readiness, and what that means",
+   "source": "Al Jazeera",
+   "time": "2026-12-02T12:30:33Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
    "source": "CNBC",
    "time": "2026-12-02T12:30:11Z",
    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Why Britain’s stepping up war readiness, and what that means",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T12:26:54Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -188,15 +234,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "To win the pizza wars, Domino’s might need more chicken, analyst says",
-   "source": "MarketWatch",
-   "time": "2026-12-02T12:00:00Z",
-   "link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -236,6 +273,15 @@
    ]
   },
   {
+   "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+   "source": "Reuters",
+   "time": "2026-12-02T11:49:14Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
    "source": "WSJ",
    "time": "2026-12-02T11:43:39Z",
@@ -260,15 +306,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPblgtS1o2U1ZndGFhMjkwSE1QVnBoUmNUMVFNYnhoMmZ2SF9qY25HSkFIbmtvMUZfbUFqNlJncWxGSm05dG9Vd0VzNkZXX25ZQVR1NnhVRXdjcG12LTVNQjhiMlpBMzJqNlVSVWl6TGpSVnhJSHdPNjJSdjk0V3AwT3dWTmswSW5HNmRSNWVDeTVyMUx3b3V1ZmwxUURtYTA2N2phb3llTVp2QnJyNmNad3JXeE9ZM1pUaW9nMm92Nzg2ci1ydndoRHV6dGxibUFZQVZRU2ttcU9wYW03NUZrSHhnejl4bDJyS3N1eVMwS0VwdkloWjlLX0VDaGJBbmMtcnhuVVgxU3FxTXJkNEl1RVpMT2hKLVE?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
-   "source": "Reuters",
-   "time": "2026-12-02T11:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -353,6 +390,15 @@
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Inditex Profits Rise Despite Middle East War Impact",
+   "source": "Barron's",
+   "time": "2026-12-02T10:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM0ZsbTN4VzFyRXhWUm1OUU14cWNtS2xmT2NRQU5QanRoMk5nUi0wRURjdk9Tdm9nQmdKNlpCSnZmMWRnbVN0eGFjMU4yM1g4UWwzc0dlTDAtOWRTMzJTVU10eXB5YlBVc05mVi14VEp3LXJURko5bl9XR0k1cFNTUEl0bTRPUlRzS2ZIZFU0dk1OdDA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -630,52 +676,6 @@
    "time": "2026-12-02T09:08:59Z",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQVIyNUZLdVVZdFRIYVQzN2pxY1N1cktXcW5aaUVadzM2VmYxSU5zVFVaNGpYVDExYld6eTNpN2sxZmVDaVFndFpFV2llM2VXYURKckhxeXZpZ2dzTzkwVHgxeXJfbWM0VHV0SGUtOUdxbnpjeTIyOEQyQTgzQjZ5RmhkNXJ6UTFKaGVwMnlUVnE5YUpJTWpxOUZtdk82c3FrVnN5TzBwdFNPbUQ0cHdURjhmU0p2ODZOOFhBT0lfZ1NPbFN0Q3FhOTFLRnYwdEljSVRFczE1aDFiS0RDeHMyVVY0aVdGX0puMTI0MEtJSG4ydmMwZlJYTHRR?oc=5",
    "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T09:08:20Z",
-   "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk",
-   "source": "FXEmpire",
-   "time": "2026-12-02T09:03:20Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWNKejgwM0hLQ0ZfN2VyaHJYeS1uUENDbkZzdDVQM1E1Tm8yWjliM0M4MFZTckp6akF3WEs1SzUtVmNvaFJFSEl0MVVYZXktelRqV3E3b05JTWhQeVFlREl4WVRGSk9yX2RTX0hJcTdsaWExWHFfRmx5MUJ2WWtQRjl1RjFTaFVBUXA1bVlQYkkwRkl5RFZvNnQ5Z2FtWk1hNkpzd3dlWU1ocDk0ZnVr?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "ECB publishes new digital euro progress report",
-   "source": "ECB",
-   "time": "2026-12-02T09:00:00Z",
-   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "title": "Gold price outlook: A potential major reversal puts $4,000 back on my radar",
-   "source": "investingLive",
-   "time": "2026-12-02T08:58:06Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWE96dkEwZ19OUm5KcjQtMzZHSjlXdG55VjRPb3JVSFFhRnFpbTJPMGo5cmFLQzFtLUVSNTRVdWx2Yjl5dEhFYk5KZW82cXVXaVctT0hPcEE4VDZCeVhSY3A2OFpfTkV3VG8zWHZELVJncmZyX2hGVE8tRE5VeThreEo1M3NzVndGYVZGdWRjMndlcDQyMkhpaGRDM1YzNUpHVnl5SXRROGNXZE96Rk9qTXhn?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold extends fragile recovery beyond $3,600 on softer USD; not out of the woods yet",
-   "source": "FXStreet",
-   "time": "2026-12-02T08:53:59Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXlCbXpMdWdtVGpVaE9nSGdxMWl4aGhzZ1VnTjFBdnoyTVZjRlJ0Y2o1U3hrN05iMVUxR3JmUkh6dTdYQjRSa2UxQTk3WWNuaUN5WGZvbW14ekptSEpsS1ptaUdKY0Y2bTlsNXNNQVZtOGcxSkNKT243alRZSFZEQ2NYYzB6aHpYUXN5akhhc1NkeG9fdjlvSDFfdGVLb2toWmdtYUFfUlFCTHgxTlItS2NSNEY?oc=5",
-   "tags": [
-    "USD",
     "GOLD"
    ]
   }
