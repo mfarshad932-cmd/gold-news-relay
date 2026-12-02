@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:52:02Z",
+ "generatedAt": "2026-12-02T17:20:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 3
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 10
   },
   "aljazeera": {
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 29,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 18,
+   "items": 24,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
@@ -101,23 +101,23 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 28,
+   "items": 27,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 9,
+   "kept": 9
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 1,
+   "kept": 1
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,19 @@
  },
  "items": [
   {
-   "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
-   "source": "CBS News",
-   "time": "2026-12-02T16:45:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "source": "BBC",
+   "time": "2026-12-02T17:18:34Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art",
+   "source": "Al Jazeera",
+   "time": "2026-12-02T17:13:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSFBYSnBTV1locmIwS1dfdGFLdEMyTFkzUVVPaVRXMTVLUUkySVdiZFRoQ3RNelctMUg4bDlqbXNEUkM3cFRRbFpiLU9hYUZXa2RlcGdZSkVtaWRyUUZ1MVV2UTlnVjcxUUJ0WkJpWnR2WmdMc1JtOTVGSHM2OHF4cnFVdms2SHoteGc2c0FWMF93Z3JkN3RYZTJrSjJ1TXJnS2g5TVFJRWRTRkg4WWl5WEQzLTZfbUhhYTczTXRTdEhXQmN3aEVYWDJLNNIB0AFBVV95cUxOdGNCTjVlRTFXeWZhOFQ5QjJEZXVVMTBTNWhndjJFLUkzWlFtODhONGlXTFRSb21WTk9CVVQyOFhZNFR1Y3h5VG1oaVVaVlR0dk1oQzJZNUZOS1EtcVpPeWJRUkZxa1R4TGkzRVF4bjZsekhuSWdXUG8tR0ZWNGJmWTdMNDhmWm5aOWRJZGRBc3hJVlpYeE5tbkVpb1dEQ0VzTnM5MWQ0TXp2TGpYMHFSOWhGV01IanZwS3RLaUhkSGRVZVNqYjBReU1QVzUwVXIz?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -137,10 +146,47 @@
   {
    "title": "Decision on Rosebank oil field likely to be pushed into next year",
    "source": "BBC",
-   "time": "2026-12-02T16:36:45Z",
+   "time": "2026-12-02T17:11:36Z",
    "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-02T17:03:04Z",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "source": "CNBC",
+   "time": "2026-12-02T17:02:44Z",
+   "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "German embassy damaged in wave of Russian attacks on Kyiv",
+   "source": "The Guardian",
+   "time": "2026-12-02T16:56:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanhBNnBlWVpnbDd0UkxmY2d4LUZuTlFWQ3NNMWNoU0JjbEdMR0p2YWJYbEQtbDluZFJTVkNDdzRMSnpUSEFaQzZMNTY5WE9ETGMxVWZLZXgyS3dVMlZEQ1FSV1YxYWtEQjJSM2JGemg5QUVXQjNfUkgwSUhEc090Q056anFOQk42YnozRTI1TVpqYVBRdk9hd2lNMVRab1AxTWo0UkJKNXl1MmhyYWFBX053?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
+   "source": "CBS News",
+   "time": "2026-12-02T16:45:04Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -157,6 +203,15 @@
    "source": "The Washington Post",
    "time": "2026-12-02T16:28:33Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+   "source": "Bloomberg.com",
+   "time": "2026-12-02T16:19:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3hDLVVpaE9UMnMxd3pjUVZXNndrZTJNQlNDNzA1clliRWVlWjdPdjRfUTd5UDJVWDBKTHU0U1VJUE5LRGJWVWFuMG1oN2RaZUpMZWdYRm92Mjk1NndCallWdWpQT2VNUkowczFKUnNLQXVIYm1WeEgtaktlblFIX1RabjZiby1hT2ZpNE81MFpoMVphVkpXR0h3UlBNeGNMNVIzWlhkLUdrM0U?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -248,15 +303,6 @@
    ]
   },
   {
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "source": "BBC",
-   "time": "2026-12-02T15:39:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Oil Prices Climb Despite Crude Inventory Build",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-02T15:39:00Z",
@@ -309,6 +355,15 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTm5qNTJRamlTaG5rRTl4VHppNUwxZUtMRG1tMXh5aGdRVTZPVWtWN2l0R3VURkRCNDdqdmpSMTA5MTY5ODBmaVpqSUw2bVJRQUU0ZTNsazVVSmp0RGpVY2JHa2lKV3hjeTEtTGRqNVJ5Y1FmU296WlJVa0Y2amFXd3Z6dW4wTE5leEthWUFuUllyYUJHcHI0YURpYjJoRUFtUUw0a0YxNWVvdzlIbzNJ?oc=5",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+   "source": "NBC News",
+   "time": "2026-12-02T15:21:28Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkxfeUFYck5IdEtiZS1HZzZWa05zd3p2NVR4bHJGc1EtTGkxeWlyOWllT3JtcUplT1lXUy1FQmJzRlF4Qjk4bU92QVV6UDJ1VjZIY0xkejQtSERER2lHeENNN2FPVzVHMUVmMHRnLXM4OUh5N3pjckhQM01xdVRLS0dvZVdGbzBVMWppYlFlU2szdUxCX0tmOExvQUd3Zw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -400,6 +455,16 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tbGp4VjZkZTBnb09QWnZacGFOWUxvMnJxbmllVWp4ZHV5X01GU1hHZENWZG1Pbk9ZdndNdzhTWGZmRVlGUGVoY0FGekdUNWliYUlmLWp2V2NTTU9aVXluMWdTNW1pWUxxeUdyM2Y5eXHSAXZBVV95cUxPb3JLRDVtSVVlbndKZ0V3SUROQ2dyV2Fwc29GWXk1bk9ESG4yV3E0Vnp6bHVjT21QWDViamVXeTBtU0llMjVaaDFIMDNCaXVacEJnVUtRTVg3ZHBQbzRKNF93aW44aUlyRjN0LWNJUHA1SkxGNjB3?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
+   "source": "WSJ",
+   "time": "2026-12-02T14:57:52Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
+   "tags": [
+    "TARIFF",
+    "CHINA"
    ]
   },
   {
@@ -605,75 +670,12 @@
    ]
   },
   {
-   "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
-   "source": "Reuters",
-   "time": "2026-12-02T13:45:43Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Democrats Face Tariffs Dilemma As Trump Launches Passionate Defense",
    "source": "Newsweek",
    "time": "2026-12-02T13:41:00Z",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnhPZXZQSUhydVRXbWs4WXEySFBTMHJIRHBLa3JrRFM0dTdUZVJNVjVlQ3ZqNlhWQlIwUTc0YzFBenRUalBRTVVlTHRaMlNkcThVa0FWa2psX3UxX25EYTlMaFFMSmZjTDJsVmVDc0FkU1VVOXBQU2FWY1QwRlNUNEFXWGtoWWEwVjkwTGdRYlBNLUFHMmxVTExfV0lmZ3cxdmRv?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Silver Price Forecast: Elevated Real Yields Limit Recovery Potential",
-   "source": "FXEmpire",
-   "time": "2026-12-02T13:40:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGtkTlQxNUZXaC1sbVZMam1HWk5kQmRsbjd4b25HWDdVbThfZEQ1cHUtbFdtVUZ6YV9Pb0FKdHNoWGVPemtQSW1mc1J4VXhyQ3ZIa3RDQVVSN21fa05sZFlFV2xZbHQyaThjUXhYbG43TE9RMVpEeEFLeWVIOWpnTkJCZUlXVEwxZWx0OFVNSmZlU3lPWE8zbFNsYjlxMUJ5bGkxLWs4bG9hT1pNbDNQX0tDNnEzaWJEQnc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Citigroup adds January Fed hike after run of hawkish data",
-   "source": "Reuters",
-   "time": "2026-12-02T13:39:43Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG5tX0JrWnJSR1ZON1Vha1RnQUhnTlE0N184WUprUmp6VlJ0VG82NnlVc1hWY0xCN21Xb2diSWs5ZkNTV19NYnQta0hJbzhUeDRfRVU1R0RrOVRZQkFlZDdvbDByUGVlaGpJdGxNQVJpeGJoUlhUZFlhRHlCb3BFRmFuM2hjdzRLZFdEZU9sczVIVWZhYVR6cDVvd21BQXd1?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Markel rolls out AI agent to speed up marine war breach underwriting",
-   "source": "Yahoo Finance",
-   "time": "2026-12-02T13:37:30Z",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54VEtBdlYzeVFRVXkzQ2tyS0N3SUFiSnQ0OXRUaEZhemVKRmhuUHVlS1JoYVJqN1Zwa0JZRFptZXRuQzNRMk5wRXdoSEkyUGpnOWd2VUNaZVVuc2h1X25BdG9QYWhSR0UtTGhaYkdqSi1QUTVHTTVneFhZcDk2Zw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "U.S. private payrolls rise to 76,000 in November - ADP",
-   "source": "Investing.com",
-   "time": "2026-12-02T13:36:47Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-private-payrolls-rise-to-76000-in-november--adp-5061672",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Putin launches new Arctic platinum group metals project after sanctions delays",
-   "source": "Reuters",
-   "time": "2026-12-02T13:36:23Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVW1yczFBT1AwUzRQaEkzTkVQOUREeW8tZnJlamhEaG14RkVDVkVvSTIwSGRab2lfdThiaFFBS0hhbzl6cnpoMXBJMXM4c21KNXZyVzhKMTFZYzA0bTlCdVJOdTRfYmRhM056cWstZDB2dUFpdmNnNzhSWWFWaFdTTFlDWHllVkFKMW90alNRS1JKaHVYa19NZzJNdEZhRGxjTWtNRDJjQ1Z6UTJkZnNkNm1RV1gzM292MWc5ZmhMVmRxTlUzaS03VnRlaE4tUjA?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Germany Agrees Fuel Price Cap To Ease Iran War Energy Shock",
-   "source": "Barron's",
-   "time": "2026-12-02T13:35:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQXzU3Umg1a1ZhbENpam5jSGYwYmY3c0lNTmx3RGV6UEhuTWVjT1U3UXBrbWNSbnZYQ1g1WG1xczNueEpqaGpxWlRIOVl4U2lIMDhKQjM4U0xTZm9aenRzLXJYSjNCc080RmNYbkRlNncwMnZkLVRiUlctN2NIcVFMa0dzUXVrSFJodC13cFV2WklFbWo4U0x0WnZFaXlNUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
