@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T07:24:46Z",
+ "generatedAt": "2026-12-02T07:53:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 31,
+   "items": 30,
    "kept": 12
   },
   "gn_fed": {
@@ -96,28 +96,28 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 15,
+   "items": 19,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 28,
+   "items": 26,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 0,
-   "kept": 0
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,73 @@
   }
  },
  "items": [
+  {
+   "title": "Swiss CPI drops 0.3% in November, annual inflation at 1.4%",
+   "source": "Investing.com",
+   "time": "2026-12-02T07:40:17Z",
+   "link": "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060521",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "After UK sanctions hit Israel, charity backing Israeli settlements shuts down as Egypt denounces expansion and delivers 2,596 tonnes of food to Gaza",
+   "source": "Business Insider Africa",
+   "time": "2026-12-02T07:39:37Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1JEWGN5UjJDNnVZS2J6VWhDck9yLWxxM21VVklmanRkTlR0V3lBM1hIYjlFYmk3OVFtUW05UDRzRjNvLUFoMkN5SlVvUjhlVjZpM0FaMGpoaUZfVWo1Y05nalJWM0hYMUQtVF9UdERpMzZfUkprWWRaMS1wVzJzOXE2QWpEa0FzZmZmbEFBdjVCeXJNQUZrTWpFaGREMHlYQ3d3YzV3Tld3bml5Nldoc05OUzE3djBmVGxRWlRyVHA3Y0J0SlZVaXNaQWRpTGpNUGVFZjVwZ1ZJUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Oil Market Midweek Wrap: Brent Rises Above $95, OPEC Delays 2027 Production Numbers, ExxonMobil To Boost Upstream Production",
+   "source": "TradingView",
+   "time": "2026-12-02T07:33:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeHhVLXFEZGExTjFINkNGR2dicm1KWEZyTC1BVUM1Y2NNRGtrMF9IUi1YZDVtQjc1Z1IxcmxWZkpaZDNvNjdNU1RiSTFTZjFzejNvdk1mLXJ6LU0zZnEyRUNZNThydUVaMVk3Ym1GSzlFLTFrbjhHbHkwYmUtQzd2dFkxRTlCUHNsZjQtcS1ZR2hfbzBwRVEyWjJTbHdfTl92bEx6ZjdHQzVLQVZKS05BaFlKRW9KWjhIWE9JelJDQS1tNWFWV2ZvNlBQUkc2SEdmWGVTWVZMT0JjODhJMkVOang4QmhDa015NEZsWTIzeUc3NTEwNWppcGZzTFgyTVFuSjJLYVZibmRpSG9raGc?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
+   "source": "WSJ",
+   "time": "2026-12-02T07:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns",
+   "source": "WSJ",
+   "time": "2026-12-02T07:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckJjSE5rQ2p3VFQ4RURQLW1ISVRjdHZmaXhBM0JVUUQwZm5zY2twQlppSDByWEZfVkttTEt1WFdfb1VIU0hNWG1GTEp3SnhtMlNDdEIzLVpxWXBoa2VsOEljVzBYcUlUM3lmcVU1WXpmX2JrclF4QVE3TDZfOFBXa2pPSEFiSXFYdkFiaVV3cVB1aENXblhOaThoMkxMUTdxNTktOXZTXzhyRXZSLVE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "UK sanctions 17 Russian tech, finance, intelligence networks, says foreign ministry",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-02T07:19:48Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTNBbEdpeDdnSWtjalYzRFdFNV9NaUlrcGNZbXRpTXJiSXZ5al9Lc2JCQWFuRFExYVlNdWx6bHV4Sy16dmhIRGN4M2J2NzY1emw0SFItUFh2OXgxMkh6ZUEwMWlqeHdRM2xPQU42TEVGX0ZaekNBZDFNanBjbDlZcHBwTVRmNXBCYVE?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
+   "source": "Yahoo Finance",
+   "time": "2026-12-02T07:12:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOel82ZzgyWDZyUHh4N0lIQ01DOVBOQ2FQYjNtdVpLUHRkb1FxOFRjaHZaTl8yWmlOWldJM1poczYtWHNTemxpcE9wbnpXQW9lRUt0ZkotaVJwNUhTVzUwc2JnbXVKb3Z6MTF2STN0aEpTd20zQTdWakRwOUlhZFp2SEhBTElLRnYwNURuOUsxakg3elBBWExvNFp5MTVwSHVLTnc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "UK announces 17 Russia sanctions targeting tech and finance networks",
    "source": "www.marketscreener.com",
@@ -162,6 +229,27 @@
    ]
   },
   {
+   "title": "US Crude Oil Inventories Dip as Product Inventories Increase",
+   "source": "Investing.com",
+   "time": "2026-12-02T06:41:00Z",
+   "link": "https://www.investing.com/analysis/us-crude-oil-inventories-dip-as-product-inventories-increase-200692672",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold Bears May Target $3,550 as Strong Labor Market Lifts Fed Rate Expectations",
+   "source": "Investing.com",
+   "time": "2026-12-02T06:37:00Z",
+   "link": "https://www.investing.com/analysis/gold-tests-3550-support-as-strong-us-jobs-data-fuels-rate-hike-bets-200692671",
+   "tags": [
+    "FED",
+    "RATES",
+    "JOBS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
    "source": "Al Jazeera",
    "time": "2026-12-02T06:22:45Z",
@@ -183,8 +271,8 @@
   {
    "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
    "source": "Al Jazeera",
-   "time": "2026-12-02T06:02:06Z",
-   "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
+   "time": "2026-12-02T06:07:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOczlzalRvTWZKeVoxS213djltRkJsOHYxaEJoSE40cW5RWGcwUFFaZnpXa2g4c1NlTld1ajZoNzA1YVpFbnNTcFo1ZnRObzNJSi1rUnF2Q21RQ0FjcTItcTRoaFVlSjdMRVBRNHV3cE1neWdFN0VwX2Q3aHRvY2xKeFM3cm9OdzZlWVNvcnhDby16MzNkR2ljVXVndVBJUHI0ekZvWFJ4WTFodldTckhaaUNnY9IBuAFBVV95cUxPclVjTmpMczlYY0dncmYxUW5IbGlNbVhLNFpOMHRaVk5NM2FsblB0c3RJaHVQbjBvRFh5dGMxbzVWUFFnbzdBWERld1VQY092YzY0dzM2Z2wtcDFCTTlodTNEQlMzejB1U195Z1RYVGpfVDVWRVhmZlhPOEVlaUFLSF9VUXBBZUh1blN1WXhBZTMtSTAzNWx4WWNJWXZSM2VLQ000Z1h5OXdoa1p0ZXphUzBDdU5xUWhG?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -279,6 +367,15 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHp1Y1dsbDFIVW5WU2FfanFYWjlIcmNzUFVnNTRRbEtVUEY0djhmajY5b1VlUXI1WHNNZFI2MUxrYmJJQTRMVVE3OEY2ZmN4alBtcUZYTWU5clVSdHNHdDI1ME44a2JQR0lkVjlRTngtRkx3eEFvUDhGQnBKWU55dk5fQUNPOVVaMXRZR3M4d2pYUzNzbjYxckhRcnMzYm55NVZOUkNTc0pXLVZwX0RTY0RLdjVWeW5C?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Oil Market Rallies Amid Persian Gulf Attacks",
+   "source": "Investing.com",
+   "time": "2026-12-02T04:52:00Z",
+   "link": "https://www.investing.com/analysis/oil-market-rallies-amid-persian-gulf-attacks-200692661",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -589,101 +686,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdG5SV1VCOXBUZkNqcWRVR3hpS2dGMVh1Nm1mVG44bV9WLU1paTdIdUtkUkpjWngxNGpTOERBcUJWRzl6S09vV2RfN0tJNGtvNlBUdzNDbnNCN0MtaEpCSk13T2wxSFE1RDVuZF9oVEMyQUgyMTd3UmdZZ2RRLUljck1meUFReF9WU3BiaFZDUk5QeFVDVkZtQlRlZEh3dThPcVNrZUgxWkxneGhhd3hhLS15dTJqSXFJaHoxamswdUR1RVVIWXlkNnJqSzRJTnNfUjN0TDJjUGNKYW8tVzRZZjJNTmFNVkVJTHZJc3pzVXJmczFCVDNpWU5qaWttdlhtQmlZ?oc=5",
    "tags": [
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Tests New Highs",
-   "source": "FXEmpire",
-   "time": "2026-12-02T01:38:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEZZbGNXN2luYTZvZlI5emlGMW9XS2dKdGVmd1RGY3ZBR0dVZGtpd1JfTGo4dnpkbXRhVEZCVkx4NnlfYzdGV0s1dDJ2TU9RVEUxVUZZSXg5T2ZSNklCZXJqV3lLTjBMcWgxNFRoUE5oUUdiNjJaQlVFNF9JODlGTmRERDNkOU5pNWQwaG5hYWlNODZISDZEM1ZfOWc0dTdPM1JhSnQ5VXJSeTE0c2Q1N1RSZVJwalhCU2Z3cU81Njdock9vTUNKUFRn?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
-   "source": "ForexLive",
-   "time": "2026-12-02T01:24:43Z",
-   "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
-   "tags": [
-    "CHINA",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Trump says Turkey will give up Russian missile system",
-   "source": "The Hill",
-   "time": "2026-12-02T01:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG45bnM5OEpUYzFvT2VXTnhTRndIQmdHcHpMVUZ2c0NFZ3VQUndmU01rM2hweGVKQnotbENxM2ZxYTk1Q2tiNWEwbkJ3TTlQajYwQVZIbnl2RmRMN21ad2wwSkVxTXNIUjBpODU2ajcyVTFhVFdsT0NnWjZkOHBMZjdTLW9pWXlyb2REamU0LUQtVV9xYlNUY1hWVnJseFhlNkxnRXVLWVQ0Qng5cjZZbUZPWlNWVWlXQUxPM9IBwgFBVV95cUxPS3pJR2RhNXpDMXR6cnQ1UllFWnZ5ektrZzlpM2k5NTVFcjhKT3hveTNZOUR2SENySkE3Y1ZyQnFhUmV4ZGg2WjFEZG9IVG8tMGIxMTZGY0o4ZE9BaGJHS2p2aHZrS1NGalNHSHRfS0pjV0lwTkowdk9LSFhDazZIVnZCVHp2QmRibFRzbnhkM2FGcDlfYmNveV9zOUxrTTR3azJlVVR0bVB5SDkzek9pOGNZNkVueEpId3h2Tm42RVpKQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff",
-   "source": "Bloomberg.com",
-   "time": "2026-12-02T01:19:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZOMWFBa2pwOVJFeXNWN3Q1Y3JyYjZELWcxVi0tVWF5ZkVZYnRSN1p0RGtnTEZ2bVRKOXpXbWF0ZWh1MkZ0UlZiNnZ4MDhsR2g2ZjJDVWlLZzRyQ2FqajlCelF6cTZvYTVkSTd2bXVHTlRpdXhzVlJFZlE5dWtqbjhxTWotdGw4eEt2VzIyLW1uajgtenBtSGI0ZUpyaXUxem9tY1Q5d0hPZmp3czk5VVR6TGFhQQ?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
-   "source": "Bloomberg.com",
-   "time": "2026-12-02T01:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "What the USD Index’s Invalidated Breakout Means for Gold",
-   "source": "FXEmpire",
-   "time": "2026-12-02T00:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajYxSTJHVkVCTHIyOU1ZcmpPY1NWMkt1MG5rMVdReGFJVVhTUXU0WlFaWWZuT3hGNGlaYjlleFJQcHJ4RVZuS2RSVk53eFg1STBPSkp4YjBmOWFJcFJhVWhoRE9oMDZFLVk0MUttMmVfYklvUXU3ZmVLcXpVZUpTb1Iwai1XYmpCTnpsdUZDYk1aNUxCbmh2ZXVxaTdEdWtrTDd4S2ktNmpaQQ?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "source": "MarketWatch",
-   "time": "2026-12-02T00:30:00Z",
-   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "South Korea CPI hits 7-mth low in Nov, core CPI rises further above BOK target",
-   "source": "Investing.com",
-   "time": "2026-12-02T00:28:40Z",
-   "link": "https://www.investing.com/news/economic-indicators/south-korea-cpi-hits-7mth-low-in-nov-core-cpi-rises-further-above-bok-target-5060081",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "WTI steadies above $85.50 amid Middle East supply disrupted",
-   "source": "FXStreet",
-   "time": "2026-12-02T00:26:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3NYQjEycWJQWGEzaV9BMjYtcTdVTVFiZXFWYTN3WlM0Q01qNU1jYTNyUEJjUDFNcVQzSGw2VXk3dmtCQWR5empiaFlGcTRWVnNHU1FyVGI5LWFaVzJJWjl4MkVYSjBkYW5fVTN3Q29pNU9BaklXQmpjblZleE94YUFSNEVLUTdocWt2eGFyS2Fxd2F1NWpmOHZHN2doaWZVTFE?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-   "source": "BBC",
-   "time": "2026-12-02T00:23:36Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
