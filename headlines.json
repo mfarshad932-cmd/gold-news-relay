@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T01:22:40Z",
+ "generatedAt": "2026-12-03T01:51:00Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 33,
+   "items": 31,
    "kept": 12
   },
   "gn_fed": {
@@ -91,22 +91,22 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 25,
+   "items": 26,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 41,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 20,
+   "items": 19,
    "kept": 12
   },
   "gn_oil": {
@@ -115,9 +115,10 @@
    "kept": 7
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 8,
-   "kept": 8
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +127,40 @@
  },
  "items": [
   {
+   "title": "Four injured after Saudi forces intercept Houthi missile over Riyadh",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-03T01:39:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03bjk1X2Y5SzNvbHVfVlhXdGhnNDhySzg4V3pDYXZHRDk5eVo2V0xmeXlOSVJEVl9idWRlWFNZN21yM2lYRlpJcGxlTjhvM3hlelpZMlVYWnp2Q1Nf?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T01:30:20Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
    "source": "CNBC",
-   "time": "2026-12-03T01:21:18Z",
+   "time": "2026-12-03T01:23:50Z",
    "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "‘The Mother Of All Financial Crises’—$41 Trillion Fed ‘Error’ Predicted To Trigger Massive 2027 Gold And Bitcoin Price Crash",
+   "source": "Forbes",
+   "time": "2026-12-03T01:18:13Z",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd09TSlVieUxMZEV3ZFJ2VUY3R0txU2FZVHVmdVZNQ1owbEM0WkR6RjFibG45RVBlTHUzZjJWTnZCcGdORlhSWkRjTWZxMWdwVjZnTjBlR1g5U0RXTzk3R3daWXYtUzdkR1FjYmE5Z0M3dlRvSk1ENDhWZUIyXzRjWHU5UW1XOTIzck1SMkNXNTVMNVhMcFdNckR2NER5eTItV2FIb0tUR09sTHJRNnlNNkJIWElkTXBHOExfRF96LVlBOEZ2d3dTR05IcEJfWmtPWjIxdjcwTS1IYS1tTVptY21Nd3JMdHlnblpyMTNTN0t4NVhqbHhwSl82dmxxMU9CdUdvQi1R?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -208,7 +237,7 @@
    ]
   },
   {
-   "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+   "title": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
    "source": "Al Jazeera",
    "time": "2026-12-03T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
@@ -645,35 +674,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnEtWlVLb1RnMGdDQnNsNmhPOTJramF0VlcwaUtEaE95YUp0Q0czXzVJZkVsdno3ejNudXJ4Y284YUFlNWxLWmVidXl1a0E4OGF2bk5MTzFmS0xCNy1CRUpvMzZjdXBYYTBnRkZYc2tSMmpCejFMN1F6bjlKb21rYk5HQTVUNUNjWEtpTHlxOVh2bHJfSzhGRUhkSFg5RTJR?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Cambodia seized 3 vessels carrying N. Korean cargo in violation of U.N. sanctions: U.S. document",
-   "source": "Yonhap News Agency",
-   "time": "2026-12-02T20:37:27Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XR0tzTGZlNEJybkNRZjVWaHdSeW9uTmFKdHFWZVpwZUlSVmNRWlgzUE4xcWpVRnRXN3NSRDl1WkxxWElWZ1NLdGZaZzlZU1V5dDhPTE5ZS2trZw?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T20:21:50Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold price jumps as soft US payrolls data tempers rate hike bets",
-   "source": "Mining.com.au",
-   "time": "2026-12-02T20:16:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZ2h2c25sTFVJX3MtZ3J4dUFOYS1hbEJXRlBPOUpvOEpkQjRfRjNGZjhPenN2SWV6b0xzOHFVTVJTUlFYYWRRMk84clY2TkNadzNzaEJtZkE2Q1lSaHo1eDVxSjJKS3c?oc=5",
-   "tags": [
-    "RATES",
-    "JOBS",
-    "GOLD"
    ]
   }
  ],
