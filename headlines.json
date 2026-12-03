@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-03T03:16:01Z",
+ "generatedAt": "2026-12-03T03:44:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 1
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -80,16 +81,14 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 37,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 12,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
@@ -98,29 +97,28 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 43,
+   "items": 44,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 5,
+   "kept": 5
   },
   "gn_cbgold": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 2,
+   "kept": 2
   },
   "fed_calendar": {
    "http": 200,
@@ -129,12 +127,58 @@
  },
  "items": [
   {
+   "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T03:32:22Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnlhWENiemEwQ0x3RGN4Wk9ZS0daaElEakhkSXpTdmV3UWNIOXlKRkFZckpmd20tcnRLbmNMZ0luZHV3Vm5zQTlRQklrb0xGX0Z3MVdPZ3JSVGs4Rm5ocUhaSlNDV3RwaVprT2VobDJiQjFPQmhNTHF5UVMzdGFrR3ZEN1BGUk9QVGJPSjZ4UDZWdXdxbzN3dVJZeldQdGlTSTJDTTd4RnRqSE9v0gGyAUFVX3lxTE9XamV3T203YW91N182c1hkNUM1VFJUY1Y0Wk5XZklhQWlRblotR0hLNXBjZ2RoQWtvbWd0Umd5bmc3d004RXBGV1YydnBCcFRZQTF2czNPVVhYaERmWkdIcUFBU1NGU0pMNERIQkZKNmdZYllob3R3c0JlZkowSTZQTjRlOWxGS2NpSzBFV2J5cUpkRm9kRGVjOEhKcVcxR2xvWmpYUFFGelZBeVFTaVphTXc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Agnico Eagle Mines: A Buy, If Gold Finds A Bottom",
+   "source": "Seeking Alpha",
+   "time": "2026-12-03T03:13:18Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEJyOVVYSHppbVh0YzBKMGVST2szZV8ycjBEZnloX1NCcThkX0Z6QVBOemFELXhPeVotWUF2eHlvelA0VEhvWURWbUtaa2JabjE0TkRNSUFLN1hEbE1keUg4WnkwLV9JZmdPM0hjTkg3cU1wRzZ5cW4tVWE3dlJaZ1M2WEpDRGFESkRjYlp6YTdQZw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+   "source": "The Guardian",
+   "time": "2026-12-03T03:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Trump declares Syria eligible to receive US military aid",
    "source": "Al Jazeera",
    "time": "2026-12-03T03:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "‘The Mother Of All Financial Crises’—$41 Trillion Fed ‘Error’ Predicted To Trigger Massive 2027 Gold And Bitcoin Price Crash",
+   "source": "Forbes",
+   "time": "2026-12-03T02:55:19Z",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd09TSlVieUxMZEV3ZFJ2VUY3R0txU2FZVHVmdVZNQ1owbEM0WkR6RjFibG45RVBlTHUzZjJWTnZCcGdORlhSWkRjTWZxMWdwVjZnTjBlR1g5U0RXTzk3R3daWXYtUzdkR1FjYmE5Z0M3dlRvSk1ENDhWZUIyXzRjWHU5UW1XOTIzck1SMkNXNTVMNVhMcFdNckR2NER5eTItV2FIb0tUR09sTHJRNnlNNkJIWElkTXBHOExfRF96LVlBOEZ2d3dTR05IcEJfWmtPWjIxdjcwTS1IYS1tTVptY21Nd3JMdHlnblpyMTNTN0t4NVhqbHhwSl82dmxxMU9CdUdvQi1R?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
+   "source": "TradingView",
+   "time": "2026-12-03T02:47:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVWstYVZNZFRpdkRORmluR3I5ekg2aXJIbG10Zlo2MzJ4VUNWZTVQVVNUUEF3QXplWkpSVzFoWkxvc1FnQzNIajhiN2dBWWMyRzV4LUd5SFdxLV9wRVZNNDZNQjNBclRLMF9ZMzZFZzluTnBqVzFnaUtwWE9scXBidmw5Y0sxT1hJZnU2aHZ6U09BdFNDRXI5QTVISTdCVERMQ2lEckdwanNQWC1ZSVRWbUo4aFM4cEFDX3FBNDg3eEpaNTEydm5JMFpLV0JYbE40OTRxN0daQk1NN3lleEp3SGJPYWkzT0RiYnlTWXR3UVBGS01GYXlhT09zY05xMXNaRENDcWd0bThjeTZvNkZueXBkbjZBMGpHbTdHQnlLTW55cUNpd2c4STByZw?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -156,12 +200,13 @@
    ]
   },
   {
-   "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
-   "source": "The Guardian",
-   "time": "2026-12-03T02:41:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+   "title": "Gold holds steady, focus shifts to US payrolls report",
+   "source": "Reuters",
+   "time": "2026-12-03T02:33:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "JOBS",
+    "GOLD"
    ]
   },
   {
@@ -262,16 +307,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "‘The Mother Of All Financial Crises’—$41 Trillion Fed ‘Error’ Predicted To Trigger Massive 2027 Gold And Bitcoin Price Crash",
-   "source": "Forbes",
-   "time": "2026-12-03T01:18:13Z",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd09TSlVieUxMZEV3ZFJ2VUY3R0txU2FZVHVmdVZNQ1owbEM0WkR6RjFibG45RVBlTHUzZjJWTnZCcGdORlhSWkRjTWZxMWdwVjZnTjBlR1g5U0RXTzk3R3daWXYtUzdkR1FjYmE5Z0M3dlRvSk1ENDhWZUIyXzRjWHU5UW1XOTIzck1SMkNXNTVMNVhMcFdNckR2NER5eTItV2FIb0tUR09sTHJRNnlNNkJIWElkTXBHOExfRF96LVlBOEZ2d3dTR05IcEJfWmtPWjIxdjcwTS1IYS1tTVptY21Nd3JMdHlnblpyMTNTN0t4NVhqbHhwSl82dmxxMU9CdUdvQi1R?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -487,6 +522,16 @@
    ]
   },
   {
+   "title": "Gold could fall to low $3,000s as dollar continues to rally, Forex.com analyst says (GLD:NYSEARCA)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-02T22:37:16Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTN5MzFuYTB3djM2SWt6U3ZXT1ZqcHFPTGFkck9BODZBMnJiVEw1MmFlS0kxYTUyVFJKV3VESDhZSFM1dHdCdjUzemV6WjVCakkzUk9NRnZ1ekFxQVlPWVZlMkFWSjhudlh6dHczeXpudnZLZ3c3YVp5ckI4dzhESmljWE1RUlJXMUZqNGF4OWVvSnVpMjR2dDdfMDg2Nklxa0JtTlNneGVVV216WG5lblRsZ29nV0U5?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Decision on Rosebank oil field likely to be pushed into next year",
    "source": "BBC",
    "time": "2026-12-02T22:37:03Z",
@@ -629,51 +674,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T21:39:13Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVlHOEVRci1xekM3SkFsUnFFaHhMOUN4Z3MzdUxuRm43eTlwek5ZUXdsU2xSU2hiS3FDcmpGUEQydTFQVkd0OFBtLXoyMnN6d1VMaGM3Y2hwMjlnamh3MEtTS1hYNzJ2N1BiVmUtaEhjVzg3UDJpdkxYQkNscjlRSFNIWFZ4c3c1M2oxQ0ZORDJKR0lhdGg3VjY3WWpZWWtuVlFNNk1oaTN3Z1JReTFQWtIBtgFBVV95cUxNbC1fYXRTNUgwWkNscE8wS1FWMmZGM3kwajEzcEhCVlVYVFRGdl90a2FqVmZzWUNyTmNZaXpLQUVVbVJNYnJMazFDdzFvR3N0ZEZRSDd5S1FoNTNsQ3FpanhYTVp5eW9MbVBxQy1lc2NtWDk2VXBGa1l0RllGS2Z5WlVDblI4RGl5bkhCOU9XTUhUNmRpUmlLakhKeUdtZUVNdjI1R0hGMXZFdDJ5UDBycHYxME1BUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
-   "source": "Yahoo Finance",
-   "time": "2026-12-02T21:18:30Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "AOUT: Sales growth, wider margins, and a return to profit offset ongoing tariff and funding uncertainty",
-   "source": "TradingView",
-   "time": "2026-12-02T21:17:35Z",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRHVPbHdtZE55dUQwMEt0akJFRmg4YXBKd2tBWWJ4TWtyZVJfY0JMT1p1cHRJNzRNVXBuYnk5ZHhEb04ySmVENUNscXFvR1lNTjZfbnFjdnJfVS16eHItSURUbDdZNW02UHF1VnZQUTBMcE5FMWhBQ0dkZVlwMmZfTTB1OEkxbWh5S3M0V1V5SzBld0Nxc1doQ2ctcHFFemRraDZkUWROZUk0QlZBTWhvdVhMNEtNV2Z5RUV2eUJzaVptMWpIMFJZQU1tVmVrcGFDS0dYSnozd1dPYnJmdkRLb3o4TjBmZ0x3N0FqUWVkSjU1cEJ3b2pLQnJRLTkwQU5KNEJmanFGYk5Kalc0d2lBTw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
-   "source": "Yahoo Finance",
-   "time": "2026-12-02T21:16:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWd1VXJCSmk5b1paVVRMRkVDMzVMUnpwQXczMUZRQkJ0aHA0NnBSQW5FZ3d5S2NZeV9CYkk5TDRpdWJjeGF1bG1yTnVtTTFqRVYxbDFpVlZZQVRlUmwzeTJOdzM4bXJJNDYwQkpoUjUyOGJHVzFIN1J2M05Nb3h5MkpCZXNQbnhKT3htdXZyaFZzUU1pamdleFdJQW9sZjUxYTVr?oc=5",
-   "tags": [
-    "FED",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "US Equity Markets Mixed Amid Rising Government Bond Yields, Crude Oil Prices",
-   "source": "marketscreener.com",
-   "time": "2026-12-02T21:12:18Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWFVZWFEVlpTajNsSGkwc2NtQ0I5OGJLQy1tbTNlSHlma0RxSThYX2p6bUhFbTUwTjktVVk2cUE0STJ5OXg2ZG9TTWtLM0hrX0w5Uk9qSklNRkZiY2ZkWGJhQWt2OEtNT0trVmlqRHd2YjNPWjVsVGFham1SLVNuRFFDeFJRU1F6MUkxQjh4U0tPMkY0TERNMzV4SkdaemtucVl5ZlBsTnhLaTZ5aThCWWhub3p0NFJCVzNZZzYyVmVmXzdiWHdr?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
    ]
   }
  ],
