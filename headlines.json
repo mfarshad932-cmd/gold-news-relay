@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:05:10Z",
+ "generatedAt": "2026-12-03T15:33:33Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -61,18 +61,18 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 55,
+   "items": 56,
    "kept": 6
   },
   "bbc_world": {
    "http": 200,
-   "items": 33,
-   "kept": 5
+   "items": 35,
+   "kept": 6
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 11
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 27,
+   "items": 26,
    "kept": 12
   },
   "gn_fed": {
@@ -91,28 +91,28 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 19,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
+   "items": 15,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 14,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +126,51 @@
  },
  "items": [
   {
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "source": "BBC",
+   "time": "2026-12-03T15:10:27Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US oil reserve hits lowest level in more than four decades",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T15:10:21Z",
+   "link": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
+   "source": "Reuters",
+   "time": "2026-12-03T15:08:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3pxa1JYa1ctaDVJSThZemVpQzdvd194ZDliVk9ZQzlwZ3djZVRjTjJJNDRxNE9WZF9pTl9rTW1NTGFYS1MwSlFINXpJVEdNSmd3dGFMdzBUbjhHVWRiRnkxS1pWcEpvNU96WHZfSndIZG55TUoxNm04WEw5TU1oczI1ck1pZExCUnJxSjZoTXQ4bDB0MEYyWWNhMzlXRWVmd2R0azM1Z1ZvT1JSLWhfYlMyNGJaUG9CRUNoWkxLZHNzNVlDaU92SXpaOA?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Inside Iranian fish market near Strait of Hormuz as war unfolds",
+   "source": "CNN",
+   "time": "2026-12-03T15:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFhRUlRVExhWVk4dFlMcGVCR3F1Zk1KenlRNEs1THdGeFRPMk51S2IyWi15SlBDQ3dDMHVuRHRseEtqYzNqMEJQRDhjSDVlU2dUUnZiOEl5ZVNReUFrUWhnRTFNS1YtOVo5S2FzWWt2YUtMTGhBclZWUVVLYlMtQkdwWnVRdFhCTWFLZg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Four injured in Riyadh after Houthi missile intercepted",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T15:07:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmpIWjFvLVhBeUk0V21mRXhRY2d2UVBjdl9sa29USkhOSUpkYzZNczF3b2RNYU5fRDhiMjEzLVRiTnhFM01qUlRwZjJjX3E0dVJrelFNdmNEU2hkMzJuNVV5MmVTbGU1VERvdTRDNTVoc1loQS1IR1BJbUljQVpXVk9XODdwYm5JNmN6Ui1VdktJcVI5TzBvMERMeDVvUHZxd3JGZi1UQWpaZ9IBrwFBVV95cUxPSkZaV2FUMERBTnZvTDRKTjNLOUljTTdvcXo4eXdaUTNfRUhGdUJrSEJTRnFISlB6aGtUWURmOHpnNHJWalUzTlNwVE5GUUg4dmsxVUU1TTZweVJucFNCdGJWNGdSR2FRQWx6Z0NCTXhoYmpBaVFqNngzdFNpUThnQkFQeVJmNzhoSUNiQktYbVVXVWcxWW55UUxQSzh3WXdicWhYSWFTMkdyQ0dfaDdB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "IDF warns West Bank settler farms of sanctions over extremist violence",
    "source": "The Jerusalem Post",
    "time": "2026-12-03T15:00:53Z",
@@ -135,12 +180,69 @@
    ]
   },
   {
+   "title": "US weekly jobless claims drop to 57-1/2-year low",
+   "source": "Investing.com",
+   "time": "2026-12-03T15:00:45Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
    "title": "Lockheed’s New Missile Shows a Path Forward for Defense Primes",
    "source": "Barron's",
    "time": "2026-12-03T15:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWxnM1A2WU42ZEJOa2l4YXJZaXFQTzU4THE2NVBDSDNMbENhQzF0ZEpOaVlNSUIydW1JbTk4ZmUwMXpmYi1DMmIxU3ZBNm1fRmxnNEVLZ0JwMkgxa1I3a0dMSThHck9MOWs4ZTRJLURMM0MwQWwxVE1ZejF1bEdMalppZi1reDF4TEpj?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU Sanctions and Ukrainian Strikes Put Russia's LNG Trade at Risk",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-03T15:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUUJVd082QXlQYVM4YndEWFdHMVB0SFpxSTdocXVRYUtXdERLcHNJMG00TXlNNzhZSWhVaE8yeXMxdzR6bldUR0dSSFd1b0VZN3Q0aXlsYTVOYzhka0hDNGVEWnMtTWNIcW05N2V4T3NpZkNEU1Y0eHZUcF9rcV9jUWJWNmVJM2lxRzZ1Z2ZwbVhlX2JBcHZ6THFTdl9MM3dfajVBTF9lckdTNWdpZFFSZEd30gG3AUFVX3lxTE14Z3FKZ3FqMThCWFNLajM3cEZqdzdlUmhMMEFlMXh0R20tT0tMRHF4dm1TNjdqNVhFOE1KSGJIWFZoUTdlaXJ4Y0MwOXFMU1JfYnFyemYzRmhDRndpR1ZXSXBmbHYyU0sydUgzWkowd1RvR05sR2ttUzlLZFA3elQxUGNaeXREQ1RkS2c2VFpodGNMOU9GX0hyVXVQTzl4emdxc0llT2FWdTNhMjd5UkdOUnJhTlNodw?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Israel’s business leaders cannot afford to ignore the boycott threat",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-03T15:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQMjZHdFBvcGRGWTlvRkxROGotUnZSOTBDcHVQTTVqZEhCdlRobnpZVnZJYnlwTXdLZXNsdWdtc3VHUXg4a2pkSVdqMUNTQ1BGRUFMQVFWWQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T14:56:18Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "A.R.I. and Lights Out Enterprises Move to Hold Former NFL All-Pro Shawne Merriman in Contempt of Federal Court and Seek $10,000 in Daily Sanctions",
+   "source": "The Manila Times",
+   "time": "2026-12-03T14:51:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZkh2RkFIcXVHRzJFYzVSVUszMHA5aTZKUlFNeU5OdUtEU3NMUDFaZmJtQVc1S0o5N1NQVjZoVXByeHl1cFRneGZ4akFXbXJtLXdXb2FXVXNzaGsySDVta2lPMlZpS3hyYXJoNmNwUWFOLUlWcEF5MmYtblRaX2RYbC1KNGFnc1NXZnNHTTFRcEZqQWQ5eG0xVmpaMlpLeEtqRU84Zkx1NXhmUmkyaTl6VkFvc0Q5Ylc0blFVWUxmVXBDR2l2YXhwVkFPci1ENks3RTd5Rm9ibUpyTjdzbzVLV180NXh2YzNsbVJTQlZPRkJMU2d1NURodTd2NndraDIyVzNMN0ZCR3FRODJ5S0g3U21WdVJsUVhhMmY4VV8zQW9yOXg2TEVuWU5aU25RX3ZZQjV1bU9uWDBRZGPSAcACQVVfeXFMTXhWMzZnYkdJNTFzZVFOcmZwVmR1SGlBdmVqVmg3YVVyY3lqT3J3VWJJRDd2TXZiMGd3VER3ekg3NHhPcGx5MHN5Q01YQ0ZyeVRhZXZFV1dWSVlZQVM4LTlWZFBxb280c1Z6THJxQ3BKMGZCS1gyR0hFX0U4MDhxUHVsdm9VRmV2ZE5tYmRsVGEtem14MWxZTE85NjJIOURCSFV2WWJZT29UbzI3YURydk43OWMya19kWlV6M3BkVzlUa2JJNDlTZ2xVQUoyN2QyTmdWdHpITk93dEY0Y0FuaFV2aXJwREdYTHFLQnJSN29JdUhrQVVpT2ZWSHNCUU1EZTFJUUhtZWFYYU85N0VHSEJnbG9MQ2tmYVhXU3dWOTFEdmVrYmRvaHdka3lkbEZpWFZ2TlB4bnJnXzRnSVBsWms?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "source": "CNBC",
+   "time": "2026-12-03T14:43:28Z",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
    ]
   },
   {
@@ -180,6 +282,15 @@
    ]
   },
   {
+   "title": "H.R. McMaster reacts to Rubio's warning that Ukraine war could spread: \"It's already happening\"",
+   "source": "CBS News",
+   "time": "2026-12-03T14:34:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzlYbzRBUkdEWF9tZ0tQbk5kQlhxWnZtRmo3TVlTbFo2dzRmWlRKdHB3d3dZbTNHeThHSksxX1p3bHlfRVNpdmd1ZDItZDFHc3hVcDJTNld3XzFKMWh1OWJIUWtYU3hQLWxtX0wtZWhPYU9MNUhnOEN2T1NaQV82VEZ3TVZyZVN6am9QWGVYbFhGVTYtcEhwRTI2eGIzNFlVNVRSUWV4TUMyQllud1pjWklNYWs?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Italy ready to review tax hikes on banks following ECB criticism",
    "source": "Investing.com",
    "time": "2026-12-03T14:24:37Z",
@@ -189,12 +300,12 @@
    ]
   },
   {
-   "title": "US weekly jobless claims drop to more than 57-year low",
-   "source": "Investing.com",
-   "time": "2026-12-03T14:12:22Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+   "source": "BBC",
+   "time": "2026-12-03T14:20:47Z",
+   "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
    "tags": [
-    "JOBS"
+    "CHINA"
    ]
   },
   {
@@ -226,22 +337,21 @@
    ]
   },
   {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "source": "CNBC",
-   "time": "2026-12-03T14:05:40Z",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
    "source": "CNBC",
    "time": "2026-12-03T14:03:18Z",
    "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
+   "source": "Yahoo Finance Australia",
+   "time": "2026-12-03T13:59:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMktaUldDbWJTRlItVHhlaWRwbHpjejRiM0RBY1dSS3FrOHZYbjktaS1NUVBxYmJXalhqQnZOZUthLXFIWXJKa0hUOUw5eHplQUtnTVIxbjZxd20temZLRDZpMFF3dHZMaVQ1a2g3WW43c1Q2ZHRQN3ZFLXdYVXVlM1laYmZLUQ?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -360,7 +470,7 @@
    "title": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-03T13:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXhnQmNncm9PMkZIQjJPVDV3ZW1qVUZTMHJjdmF6Ui1hZHYyX2p1LXptNVlHVGQyLXJFYlVwVDQxTnhBV2NSOFo1bVhwZU95TnFWbXRBTzlxQjJkZktyVVlUWTZrQW1zRnFJYzA3ZUx6ODFzdDc3bGVvZ2xYMjJsVlZOaU9jY3RaZ0VQMkd4SjNpMnRVdUVKU3lDWF91RG9HYUN5QUhRdkZCQ0RWMlVocTFnYkFOSmZwMjhfVm1wcEx1UdIBxwFBVV95cUxNNkZVWlZ4NkVXcDg4X3ROZGQwY0did3JnLTBPZlZwU29VUU02allHNUJQejc5bUNwbmViNmJCck9uT3ZKTGsxMHl4NjItZnNVbi1xVVRELW55M2RhbWFMdWVCdU80aWExQU1veEtwM19RVV9DLVd5RW5OdGgwRU5DemNwa1YyMUhDVUs0NS1qVWtHXzRvSUtjc0JvLUF2VkJiU1dTNFRIcnp5TkozbVU3Vk5TbW9XM0s1T1NONi1oaWVhSVBaZmVV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkZVWlZ4NkVXcDg4X3ROZGQwY0did3JnLTBPZlZwU29VUU02allHNUJQejc5bUNwbmViNmJCck9uT3ZKTGsxMHl4NjItZnNVbi1xVVRELW55M2RhbWFMdWVCdU80aWExQU1veEtwM19RVV9DLVd5RW5OdGgwRU5DemNwa1YyMUhDVUs0NS1qVWtHXzRvSUtjc0JvLUF2VkJiU1dTNFRIcnp5TkozbVU3Vk5TbW9XM0s1T1NONi1oaWVhSVBaZmVV0gHHAUFVX3lxTE02RlVaVng2RVdwODhfdE5kZDBjR2J3cmctME9mVnBTb1VRTTZqWUc1QlB6NzltQ3BuZWI2YkJyT25PdkpMazEweXg2Mi1mc1VuLXFVVEQtbnkzZGFtYUx1ZUJ1TzRpYTFBTW94S3AzX1FVX0MtV3lFbk50aDBFTkN6Y3BrVjIxSENVSzQ1LWpVa0dfNG9JS2NzQm8tQXZWQmJTV1M0VEhyenlOSjNtVTdWTlNtb1czSzVPU042LWhpZWFJUFpmZVU?oc=5",
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
@@ -465,15 +575,6 @@
    "tags": []
   },
   {
-   "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T12:31:55Z",
-   "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Gold Tests Key Resistance as Traders Watch for Renewed Selling Pressure",
    "source": "Investing.com",
    "time": "2026-12-03T12:31:00Z",
@@ -508,39 +609,12 @@
    ]
   },
   {
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "source": "BBC",
-   "time": "2026-12-03T12:24:39Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Mother grieves drowned child amid flooding in Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T12:08:55Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs",
    "source": "Bloomberg.com",
    "time": "2026-12-03T12:05:17Z",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T12:00:00Z",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -597,80 +671,6 @@
    "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-   "source": "CNBC",
-   "time": "2026-12-03T11:36:48Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUVRbjI1RS13OWxQWWhlZU5RM19ZS2Y3VndVd2lDVTZMMHdQLTdrckhlMjUteWlwZlEwWmVxTTVrR2ZGQzdrcGVIN05YR2x3WWxqWjlNeHFWMXJXSks3TWRLeHdXM1NJX2dFbThLNlZuWUU5anlEaXE3RldUajNsX0NPb9IBiAFBVV95cUxQRy1xY080YUdfUFJZQ1ZUektoOFd0TnhRbnZZNDNTUDNfVzMyTHA1d3FhczU1OEI1djhvZE5VbGJHNkJUNjJtUWhiVXJXT0FNRDl1YnZ4V1ZQVkN4M2liZ0VLNlFlRFk0SEloQk9KTnczQzN3dHo0Vnl4dF84NnBJS1BSVGhRNm0t?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Donald Trump To Feature in New TV Series ‘The Art of Peace and War’",
-   "source": "Newsweek",
-   "time": "2026-12-03T11:32:00Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2wtODlsVnFFV2d2bkpVdG4ySGlsOHRrME1tVXlTZFp1d1dfWGx6bzRSSmlPWjVGbDk4dDZDRERQVVNTOGE3M1dVS1k2Tk4tYjZLemt3ODR2bnVVVUo3cllfNHJCUkdhRmxscDd4MllfUHpYQ3pyRHFBQlp3dGZEOE4tTFg4ZHlVaFBjYTBFbGVEQVRjdmpQdXF4aEZpSk9k?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
-   "source": "CNBC TV18",
-   "time": "2026-12-03T11:16:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV01fNkg5SHR5eXJNVGxMS1JaVFpXcFJlS3NRVlJ5Zy1yQzNPQkp3Uk5nUFFrQ25DZDhGZ2x5VmpiWmE2U3NUMkxsYWFxeTJlQk84WGZBenIxY0I4UGVjdUNyWjczQVQ2d2NWV0hDUWdkSkNqVEJBZC0xMlZoN25POGh4VnhYYlhmOHJhQ3hNaVE5NllzOXhscU5JU0F6UVF3TEdIUWRHUXVnYXRwLWI5akhSZEFIOHJHQmRyMW9CaThpbkHSAcMBQVVfeXFMUFdNXzZIOUh0eXlyTVRsTEtSWlRaV3BSZUtzUVZSeWctckMzT0JKd1JOZ1BRa0NuQ2Q4RmdseVZqYlphNlNzVDJMbGFhcXkyZUJPOFhmQXpyMWNCOFBlY3VDclo3M0FUNndjVldIQ1FnZEpDalRCQWQtMTJWaDduTzhoeFZ4WGJYZjhyYUN4TWlROTZZczl4bHFOSVNBelFRd0xHSFFkR1F1Z2F0cC1iOWpIUmRBSDhyR0JkcjFvQmk4aW5B?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Lockheed Martin Unveils Lower-Cost JASSM ACE Missile Variant With Focus on European Partnerships",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T11:08:24Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHdhb2ZWY2ZYeG5CMTlaLTNOUTdLQ0VNbzhGRlVGcTE1bWUxY3JGd2U0c1hsbEZkem5uekprdE96ZHVocWc4VF9lSlRiVzFoZ1dZV2hsVzZoalRnMUZ2RXpVOFJxSWUtYlM4MVkxVm9VZ1JCa1k0YUZqbDY5VE4zY2RvVGFnV1pYb0JNcFRmY004QlFCYnhaV2tQdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "DOO: Snowmobile-led growth faced tariff-driven margin pressure and lower earnings",
-   "source": "TradingView",
-   "time": "2026-12-03T11:06:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUi1TRm4yR2tsZFk2SExLQjBEei0wbEZoZ2xKdnJQVkhzRGQtdzhWdHdTNHl0N0t0Q2pBdnE1aC1jcDNkWDZPdndiR19EZGJDZGwtWkFQQ2VIMjlUcG1KSm82eUpuZnlXTDNJWE8tLXhyYUpmWXdnUWVaMWh3ZExUeFFLaFFWUG5JMlJwa2F6M3FxQWRWTHVnZl9oR193TnVGNzVTa2R3NjhUTC14emtCNWYyUjBrVktxWUkyYjdXeTk0RmdTY1VwTVJfMF9SeHlYcGJxN3l2X1VfajY3ODBsb1JsUTVlM21YUTNoOXVLTkJSUjZzYUE?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-03T11:01:50Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
-   "source": "Bloomberg.com",
-   "time": "2026-12-03T11:01:50Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmhQTFk3Mlp2WDd1TVdwOVphaHRTYldsQW1lcFZjazJudm40djZaa1Q5ZkREXzR2dXFNbmtwdW1mM1NHZFdOLWVOYk56LXppaU5mZ3d6WlVzWjhMUi1nczUxQkxZYVNNRTZBOWpLMTQzMV80emFCNUlKRzBoQ2Q4VWtkVnRRWUVlNDEtSEFKZDAtdVpkbElDZmVvZEFQcURIQlFYVHZwTlNWS3BoemxmYUNIMlA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Silver Price Forecast: Silver Hits $46 Despite Dollar and Yield Gains",
-   "source": "FXEmpire",
-   "time": "2026-12-03T10:45:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnRoYVNjTDkyWGNyZjJKbjlJdWdxc3RJTUJ2ajhBZ2NVWXFKeWNzZlVOY1RfX08xS19vUWRGekpWc25OODJ0N0dNLXp0Z09sRkRpVjBzWFhlM01vbVVVRURoN0FKNnZja19qVDlwcXRVQmg0S20zSHZ4MTZRRDBkRF9oM1lHWTNyQUF6aTJWaGJyaVMzdExIOThvdkFQVDBobU9QYi1nMEw5Q0k3cWhCb0g5OUxMRVBtUnc?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
    ]
   }
  ],
