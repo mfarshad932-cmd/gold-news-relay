@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T13:40:09Z",
+ "generatedAt": "2026-12-03T14:08:26Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 33,
+   "items": 34,
    "kept": 6
   },
   "aljazeera": {
@@ -86,12 +86,12 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 13,
+   "items": 17,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 17,
    "kept": 12
   },
   "gn_war": {
@@ -101,23 +101,23 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 15,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 3,
+   "kept": 3
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,76 @@
  },
  "items": [
   {
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "source": "CNBC",
+   "time": "2026-12-03T14:05:40Z",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
+   "source": "CNBC",
+   "time": "2026-12-03T14:03:18Z",
+   "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+   "source": "MarketWatch",
+   "time": "2026-12-03T13:53:00Z",
+   "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "US weekly jobless claims decline further",
+   "source": "Investing.com",
+   "time": "2026-12-03T13:48:25Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Gokaldas Exports Says NCLT Sanctions Amalgamation With BRFL Textiles",
+   "source": "TradingView",
+   "time": "2026-12-03T13:46:55Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUdTbzhBdnJ1VEc5UDBuVDlkVDBMZEd4a3dQM0Y4dnhCaXk4bjdSLWhJMHJxZVhPQmlsTk1aWHA5TEVNUm1CMTZrQUZZT0hlazAyQWV4c25naDdCcDJteF9GalAwVDlXS2c1bDZOYTZUSFVXVFhpcjlnZWRGQ1FxLU5ta1hITlpuNWxMajFpeHkwYXp2Qk93TGpOaFBjRHJucU5LOWhjdE1HRm1Nb3RXTUhkNXJkemF5ZG1hZVhnTGpBMmVwUWNuWFY0UjZubEkyX2tyZw?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Citi cuts its short-term gold price target by $800 to $3,700/oz",
+   "source": "TradingView",
+   "time": "2026-12-03T13:41:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2JtT003eGFWLWlFeEtKTVdJOUVjRl9oTGdWc08wU1RRR3EyRUJhMVF1dnoxdTM4bTFFeXlSUjF4VTc0bEYzTUl3dWJhd2ZBTjdRWlZrTk1ScG5tb0ItcFNxRGl3Y3dzWl83Nnp3WklNN3FoVnRaWW9EVkpCd2c0bUFNZVhKQmg5eEIyc3RuUWpRdG1lQ0NROU5ibW5pSjhKM2xIWUFlZzEtUXlncG4tQndpeTI2T1l4VEhwa3ZheU55TzBZczhhUmcwMA?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "U.S. Initial Jobless Claims Fall, Surpassing Expectations",
    "source": "Investing.com",
    "time": "2026-12-03T13:32:08Z",
    "link": "https://www.investing.com/news/economic-indicators/us-initial-jobless-claims-fall-surpassing-expectations-93CH-5064463",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "US weekly initial jobless claims 181K vs 195K expected",
+   "source": "ForexLive",
+   "time": "2026-12-03T13:31:25Z",
+   "link": "https://investinglive.com/news/us-weekly-initial-jobless-claims-k-vs-195k-expected/",
    "tags": [
     "JOBS"
    ]
@@ -160,6 +226,15 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdXg3c3RKUDVwV0RSZGRmNHQxZW1CcEdhNVcxRmdFcnJiRDFxQTl5amUyZGl5VThyZVg1VkFXMVo1ZjhTSlp3SDdmVmhQRjFPTkV0dTUzT21wck1QcmtEWnQxemJ5azRiWnJkeTVwZnVEbE9XRmJfM09xTFFLVldlWHFfVlRDSTdmdUlLSm1xS1I0bHo5VjNjcWR30gGfAUFVX3lxTE1aMVpCMjdzbldnWms2cS1KbkVyaGhYVEFoYUFUZWRiejU3YkxKX3JhZWFrQnFER0VxdWVKOF91UjdBZGlKS1JyQlMtSENIbEo1ZjdsV21hTkVRLUtPTUEyOEtPc0RBdzNMZ3RoQmNLMzJUeVNTNVpwNHFoUXZ2NjR6cml6ZW1TaldjVi1sZW9LTzlhQ29MOC1ZbUN6ajAtRQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold and Silver Rally Sharply, but Profit-Taking Risks Threaten Further Gains",
+   "source": "Investing.com",
+   "time": "2026-12-03T13:15:00Z",
+   "link": "https://www.investing.com/analysis/gold-and-silver-rally-sharply-but-profittaking-risks-threaten-further-gains-200692844",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -333,16 +408,6 @@
    ]
   },
   {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "source": "CNBC",
-   "time": "2026-12-03T11:47:35Z",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
    "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
    "source": "NPR",
    "time": "2026-12-03T11:44:42Z",
@@ -373,7 +438,7 @@
    "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
    "source": "CNBC",
    "time": "2026-12-03T11:36:48Z",
-   "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZUVRbjI1RS13OWxQWWhlZU5RM19ZS2Y3VndVd2lDVTZMMHdQLTdrckhlMjUteWlwZlEwWmVxTTVrR2ZGQzdrcGVIN05YR2x3WWxqWjlNeHFWMXJXSks3TWRLeHdXM1NJX2dFbThLNlZuWUU5anlEaXE3RldUajNsX0NPb9IBiAFBVV95cUxQRy1xY080YUdfUFJZQ1ZUektoOFd0TnhRbnZZNDNTUDNfVzMyTHA1d3FhczU1OEI1djhvZE5VbGJHNkJUNjJtUWhiVXJXT0FNRDl1YnZ4V1ZQVkN4M2liZ0VLNlFlRFk0SEloQk9KTnczQzN3dHo0Vnl4dF84NnBJS1BSVGhRNm0t?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -425,21 +490,21 @@
    ]
   },
   {
-   "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
-   "source": "Bloomberg.com",
-   "time": "2026-12-03T11:01:50Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmhQTFk3Mlp2WDd1TVdwOVphaHRTYldsQW1lcFZjazJudm40djZaa1Q5ZkREXzR2dXFNbmtwdW1mM1NHZFdOLWVOYk56LXppaU5mZ3d6WlVzWjhMUi1nczUxQkxZYVNNRTZBOWpLMTQzMV80emFCNUlKRzBoQ2Q4VWtkVnRRWUVlNDEtSEFKZDAtdVpkbElDZmVvZEFQcURIQlFYVHZwTlNWS3BoemxmYUNIMlA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-03T11:01:50Z",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+   "source": "Bloomberg.com",
+   "time": "2026-12-03T11:01:50Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbmhQTFk3Mlp2WDd1TVdwOVphaHRTYldsQW1lcFZjazJudm40djZaa1Q5ZkREXzR2dXFNbmtwdW1mM1NHZFdOLWVOYk56LXppaU5mZ3d6WlVzWjhMUi1nczUxQkxZYVNNRTZBOWpLMTQzMV80emFCNUlKRzBoQ2Q4VWtkVnRRWUVlNDEtSEFKZDAtdVpkbElDZmVvZEFQcURIQlFYVHZwTlNWS3BoemxmYUNIMlA?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -606,70 +671,6 @@
    "link": "https://www.investing.com/analysis/oil-futures-hold-firm-amid-contrasting-supply-and-demand-conditions-200692827",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Indian Rupee weakens as US Dollar Index hits fresh 21-month high",
-   "source": "FXStreet",
-   "time": "2026-12-03T09:27:42Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV3JpVVptaW9ELXFzVTRvMHA2LWVEUzI1cWlFVUxDeE1aRzBHOHdhZ1lSZ0VYRkxIbjRtWnM1and0Y29FVGx6VWZJbnB3QXVIZ2F1dmlkRzlNV05lUXZTckVGX1FIMk0yTmlGYm5kdmR3Wi1qWTFfTVZEZUhwc3BEY3VhVll0dDBSU3BCZTN6ZEk5ZEhuaGY5Q25VSQ?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-03T09:25:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-03T09:16:27Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia services sector shrinks in November as demand weakens",
-   "source": "Investing.com",
-   "time": "2026-12-03T09:04:27Z",
-   "link": "https://www.investing.com/news/economic-indicators/russia-services-sector-shrinks-in-november-as-demand-weakens-93CH-5063693",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-03T09:02:01Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-03 — cnbctv:28d411e85094b:0",
-   "source": "TradingView",
-   "time": "2026-12-03T09:01:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10Tm8zbVkxcU1ReTIwcEZqaEJ3QW80SUJKLVdqN0x4X2dWeU12a3Q2MllONFRSaEduZzF2WW5ZbVltNEJtaXp1LXRseEJVWFM0cFZBbVJ3Q19tTldZbGFiQVFLdFBqY3M?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
-   "source": "WSJ",
-   "time": "2026-12-03T08:59:55Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
