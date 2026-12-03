@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T01:51:00Z",
+ "generatedAt": "2026-12-03T02:19:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,12 +57,12 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 2
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
    "items": 57,
-   "kept": 5
+   "kept": 4
   },
   "bbc_world": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 31,
+   "items": 37,
    "kept": 12
   },
   "gn_fed": {
@@ -101,8 +101,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -115,10 +115,9 @@
    "kept": 7
   },
   "gn_cbgold": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "Russian drones kill 8 in Kyiv as Europe fears war may spread beyond Ukraine",
+   "source": "NBC News",
+   "time": "2026-12-03T02:12:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZVdiNlg3SE9RdVk0VXpDLTMxc3lLSXhNOU91Q1BsTWl0SkdwVVJpV0cwa2UxMTBfM3pjSzJrbGF2UVZ3NUp1NnFIRHkxQkVITmpHWWdCRmU2Z2czaUFkUzBwVzZ2RnY5aHpYLWEyLXY5dFAxX2NaMzhHU25ZbnJsVlJnVll0LXU1aVVXY2gwNkxtakpxX3VEbzI4U05USzJXcDFQbm52dGFOVVdvT0gyU1B2ZGpvcEhWbkE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "source": "CNBC",
+   "time": "2026-12-03T02:09:52Z",
+   "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "China RatingDog services PMI rises as official gauge slips into contraction",
+   "source": "Investing.com",
+   "time": "2026-12-03T02:08:36Z",
+   "link": "https://www.investing.com/news/economic-indicators/china-ratingdog-services-pmi-rises-as-official-gauge-slips-into-contraction-5063072",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Retracement as Bottoming Process Advances",
+   "source": "FXEmpire",
+   "time": "2026-12-03T02:03:13Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmxuS2Zoem9aQ2EzOFhPaWt0SXNSVS1aXzdWbk90bElrNEtPYmpxNkFFTmpmeDhWZ1pvZnFxRkM4NXoxNElkRnlkZGwzd0hoYUNMX2tWd3hOa3N4UTVqeXN3cW1scF9ZRXUtQk9kMy1FQy1hM0UtMzkyaGxZbENkNzNlOVpHWHZEX2hraDVlcVNOU1VOY293TVJCQlpjSzNVZUNSTUtycVVRNEwyaGx0Xzk2YzVrd21UNzRTUlNvMHRRVjFPdTA1OTFxRUZ4Rm8?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "WTI declines to near $86.50 on larger-than-expected US inventory build",
+   "source": "FXStreet",
+   "time": "2026-12-03T01:48:12Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlp0eml6T0hFWnV2bGlLY1BRSzRrOERQMmN1WWN1eUtTX3NJWi0yNGM4bGxkZFJfUlFKQThEZG91SUhNcnAyRmZOSFczbDZpdG1BR2J6aUd5VnVrRGktQ2tmZUR4cEg0bVh1elBXYU10OXBFbFU2S0pCRUdkdkNJYUlRTVQ0TUhGSmlLZVNTWTd0ZWZhVWlVYXZtODhMVmlTbVAtLXVpRENnNkRLb2pNTA?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
   {
    "title": "Four injured after Saudi forces intercept Houthi missile over Riyadh",
    "source": "The Jerusalem Post",
@@ -151,6 +196,15 @@
    "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+   "source": "The New York Times",
+   "time": "2026-12-03T01:20:42Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -219,15 +273,6 @@
    ]
   },
   {
-   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-   "source": "The New York Times",
-   "time": "2026-12-03T00:09:49Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
    "source": "The Washington Post",
    "time": "2026-12-03T00:04:01Z",
@@ -237,7 +282,7 @@
    ]
   },
   {
-   "title": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
+   "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
    "source": "Al Jazeera",
    "time": "2026-12-03T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
@@ -430,12 +475,12 @@
    ]
   },
   {
-   "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Retracement as Bottoming Process Advances",
-   "source": "FXEmpire",
-   "time": "2026-12-02T22:26:27Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmxuS2Zoem9aQ2EzOFhPaWt0SXNSVS1aXzdWbk90bElrNEtPYmpxNkFFTmpmeDhWZ1pvZnFxRkM4NXoxNElkRnlkZGwzd0hoYUNMX2tWd3hOa3N4UTVqeXN3cW1scF9ZRXUtQk9kMy1FQy1hM0UtMzkyaGxZbENkNzNlOVpHWHZEX2hraDVlcVNOU1VOY293TVJCQlpjSzNVZUNSTUtycVVRNEwyaGx0Xzk2YzVrd21UNzRTUlNvMHRRVjFPdTA1OTFxRUZ4Rm8?oc=5",
+   "title": "US copper imports plunge as trade flows shift toward China",
+   "source": "Mining.com",
+   "time": "2026-12-02T22:24:42Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNG9PbTg1WERJMWR6VjlIUnZGcGNiWHpjbm5oa0dVTmFLQm1ldlJlck9PVlQ0dDg3YjVwTlpjeWp3ZDhXTTU5T3VkbzlidVk4ajQyMFU4ZlcwU2JmRkFrUDlMcXl5X3dyVk9lMFRGcjBQNndwYy1aUkNpV2k4eldfS1J3aklqWHRHTGxvTjc2QQ?oc=5",
    "tags": [
-    "USD",
+    "CHINA",
     "GOLD"
    ]
   },
@@ -629,51 +674,6 @@
    "tags": [
     "CHINA",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-02T20:50:59Z",
-   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Rubio: Russia-Ukraine war could spread across the globe",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T20:47:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjRKalNfVzljVnhKNWFOZUd2NHJ1d1R5OGpBYUJuYnZrR2VVeVlWTmlaeWxUOVpnczVaLUdTNS1nSWZRdmhGcUpYSmxteWFlbWVudlFfbGRSbF9Day1HUmpaQUUwLVVRWnp1OXZ2U2I1THJtNS14ZHBQYjliN1ZCaXlQcHR6RlJscy1JS1RqZWdsVXV3U0JIZ3R5V2FLcEFJSEl5M182MTjSAa4BQVVfeXFMTW1iV3pacUNGYzVXUGJNcE9BMEg5aC1VUVZFYXlCSXRoTGQ0UldTcVJQbG4yVXhQY1JrWWktaVQyR1NocnVtbXBkelFCMmJWajFSdUJ4a3llSGViYXBLd2h1YXVpSEhxdTU4UmZNTWtBXy1mTG5LNmx5UmlOdUxfRlZRcTRCWGhoaDBQVFJuU2Z5bWtlZ3dGMGkwcGlXZFVobEpyMHgyQmVrbWRBWGZ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump administration clears Syria to receive military assistance",
-   "source": "Al Jazeera",
-   "time": "2026-12-02T20:38:23Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "First Mining Gold at precious metals conference: permits, plans and upside",
-   "source": "Investing.com",
-   "time": "2026-12-02T20:38:04Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdG1zVEVFajVDTGZ2WnBZQ3ZXNmg4ZEZsRW4yUGY4RkxoWUljWnRvcmJSZzdMdW5VckZqMkRpN2h3QmVOV3liZjVJWHItMHFnbzc1WndPcWlkSlprVjl2LTJKdFlXSTFKTHVkM0JVX0hRdzY4SVh6RU03NzFGZWZmc1Y0NS1EVkNoTEtLbk44NjNkY0hqSUdIVGRDZGtEbndQSzR0Q0dmajNTR2NaMFZWX0JtS2xHTUozWndwTmZwRUgxR1paTGZz?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "‘The Hour Strikes’ Review: World War II’s Turning Point",
-   "source": "WSJ",
-   "time": "2026-12-02T20:37:58Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnEtWlVLb1RnMGdDQnNsNmhPOTJramF0VlcwaUtEaE95YUp0Q0czXzVJZkVsdno3ejNudXJ4Y284YUFlNWxLWmVidXl1a0E4OGF2bk5MTzFmS0xCNy1CRUpvMzZjdXBYYTBnRkZYc2tSMmpCejFMN1F6bjlKb21rYk5HQTVUNUNjWEtpTHlxOVh2bHJfSzhGRUhkSFg5RTJR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
