@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T02:47:39Z",
+ "generatedAt": "2026-12-03T03:16:01Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,47 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 32,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 17,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_tariff": {
    "http": 200,
-   "items": 23,
+   "items": 22,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 43,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 18,
+   "items": 17,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
-  },
-  "gn_cbgold": {
-   "http": 200,
    "items": 7,
    "kept": 7
+  },
+  "gn_cbgold": {
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +128,42 @@
   }
  },
  "items": [
+  {
+   "title": "Trump declares Syria eligible to receive US military aid",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T03:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Just one more hurdle before markets face the US jobs report",
+   "source": "ForexLive",
+   "time": "2026-12-03T02:45:07Z",
+   "link": "https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report/",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "BBC launches independent review of its coverage of Israel and Palestine",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T02:41:59Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+   "source": "The Guardian",
+   "time": "2026-12-03T02:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
    "source": "CNBC",
@@ -634,44 +673,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWFVZWFEVlpTajNsSGkwc2NtQ0I5OGJLQy1tbTNlSHlma0RxSThYX2p6bUhFbTUwTjktVVk2cUE0STJ5OXg2ZG9TTWtLM0hrX0w5Uk9qSklNRkZiY2ZkWGJhQWt2OEtNT0trVmlqRHd2YjNPWjVsVGFham1SLVNuRFFDeFJRU1F6MUkxQjh4U0tPMkY0TERNMzV4SkdaemtucVl5ZlBsTnhLaTZ5aThCWWhub3p0NFJCVzNZZzYyVmVmXzdiWHdr?oc=5",
    "tags": [
     "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-   "source": "The New York Times",
-   "time": "2026-12-02T21:07:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2FkX1VwSUJ0c05wRXJ2U0k4U3UzdVFQNTltVXhzdmxPdUZSM240QmFYcHY2NGNOajc1OXpFMm1GV2RTOHhqbUZSTDB2OGd5aV9sQVJDc1prb01pVjBZM3NaTEV2UHFKRS0zZUVmUkJfRXU0SEZaWU56SGJSX0c2Mmt6X3lPR1dFOEE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "KBSX: Q3 returned to profit as tariff refunds boosted margins; OEM and Europe anchor growth plans",
-   "source": "TradingView",
-   "time": "2026-12-02T21:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM3hVTU9mRWFwVzg4YXZHTkQxSWpqY0t1WGtzbnFBNWRJcmFHMWMtbUh1cGdnSzFXMnY5WEtVZTIzZVNVRERLcmI3RU03RVJWN0ZPT0cxSHRsR05VeEVzTEFRbEFFWWl0SUZNRzc5WVdSd2xuM0tjRUd6U2x0aGdBUWQyTjJmT3dsbU5mRU1nZHhNUFZQUURQbGkxMm5CczJHakg1MlJiU3hWMU8tdm9sSVRPRlNhS3JFNnhFZGZ1bFp3Z0Zmak5GcTNmYXBXY2xNUTUwZ0lScDRaTmwxaXEwMzlRUU5UcUpkQ1BCdFlJc25uYUF6OEhleDZoclBNNTlHWmtpOXFWN0hqblg5UmxrdDYwVHdsblp3MHIxLU9OaHdPN0k?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold’s Hormuz Haven Rally Faces a Major Test From Rising Treasury Yields",
-   "source": "Investing.com",
-   "time": "2026-12-02T21:00:00Z",
-   "link": "https://www.investing.com/analysis/golds-hormuz-haven-rally-faces-a-major-test-from-rising-treasury-yields-200692793",
-   "tags": [
-    "YIELDS",
-    "GEOPOLITICS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-02T21:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjhjMWF4MDlYUVlWQUtBV0lXa3I3Ty1FcVZtU19yeXNOeEd3cW9YTGY0eUZJMUUzN01icDhXNjFBalYwbkJfREhUYkZVdWh5UjhZMWNFXzhQYkRLdjdibGhiN0Y3NmY2SXkyc1VDYmN0d1BNOHJ2QWh4c2xLdlBhT3pzMWNpUGdya19QSUVn0gGTAUFVX3lxTE9WTjVFOFhpNk1nTzl6anRkM2lMTTJsQmZRZE5LWGthS3JxSFZ6ajhqMjY1ZW5HR0p1ZV9nMkdkSnM4eXRiTHBmcTF5MlVCVXdWUmQyZ3FVejQ4Vkx1WW5PZ0E5aklwTDdIOTlDMmRUazlhQ0xvZFN5aHoxY1lQeUp0VXJtYWc5VS1ISjNUMEh0QXBEZw?oc=5",
-   "tags": [
     "OIL"
    ]
   }
