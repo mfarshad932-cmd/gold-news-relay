@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T17:27:06Z",
+ "generatedAt": "2026-12-03T17:55:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 30,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
@@ -96,17 +96,17 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 14,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,77 @@
  },
  "items": [
   {
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "source": "CNBC",
+   "time": "2026-12-03T17:55:13Z",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "IDF urged UN to address Hezbollah's role in war, deaths of civilians",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-03T17:46:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85QkhJbjNfQnI1ZlY2eTl3TDQ0Q3dUdmVVbmtvdjdzS2padm5tOXZ1SWpyTG9NRTFRMkpKS2NkV0NNT21ZRlRzWHRobkZFQTVzTTc3MjM4Y2FKVklp?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
    "source": "CNBC",
-   "time": "2026-12-03T17:22:14Z",
+   "time": "2026-12-03T17:43:45Z",
    "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "source": "CNBC",
+   "time": "2026-12-03T17:37:34Z",
+   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+   "source": "MarketWatch",
+   "time": "2026-12-03T17:36:00Z",
+   "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T17:25:16Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "source": "The New York Times",
+   "time": "2026-12-03T17:19:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+   "source": "Investing.com",
+   "time": "2026-12-03T17:18:22Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "tags": [
+    "JOBS"
    ]
   },
   {
@@ -141,6 +206,15 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzBDU3F1WnlZeWMwODBSdmFPckhQZVMzT0FNWi1OdEJhREtnZEduRWFxV21UYVZUMVdpTnlxRi0xNm94N2hpSVZFakJGQ1RaVHlOSS1KeV9PbFBPT2VfM0dLUmhrZVhTaDlVODdlNE5iVHNMakNtNnBWQzZKVnYta2o3SmJSTWQ1UnNFS2Q3RWxvVl9VQk82Wm92X1ZnTTlPVkE?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T17:11:02Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
+   "tags": [
+    "CHINA"
    ]
   },
   {
@@ -180,15 +254,6 @@
     "CENTRAL_BANK_GOLD",
     "CHINA",
     "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "source": "CNBC",
-   "time": "2026-12-03T16:51:57Z",
-   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "tags": [
     "GOLD"
    ]
   },
@@ -284,7 +349,7 @@
   },
   {
    "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-03T16:08:34Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblJzLVk4LS1yTEdkUmVpZ0NmZUllMnBLdnZYdmRmZUkzcnhrWXk1TWVoU3ZVS1FZUDNnWWVjazB5YmNydTczcktOVkQyZ1MzVFBkYmpWck5GOHlRdGdaLXdrOHBPZGhhcndWU2pRWk1vM3AyMVRDY0ItTEw4dlFkSGRMV2s5WGxqVGI2ZjJKUzF1aVRvZnhZN1JnalpUUnFQank2bU1RVnRCZnF6MFcxcWhGcw?oc=5",
    "tags": [
@@ -297,7 +362,6 @@
    "time": "2026-12-03T16:00:35Z",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc09McGZ2NFYtUG81ck80ZnlIN2Y3amVNb28zTm9kOS1ZcDJsQ0dqLU83RVA1VE5Pb3AwNXFPYjJaSjM5aUtWTmIxcS1HRkRXXzJhUFZmSkVSbEhDSWRoZkxRLWhibEJWVFhxSFFhS0t3b0IxaG1YZmR2bFJwZWZkZnU2ZHhlLVpNQlFIRWcxY2J3X2pKLWUwMlZ1eWV4WFlmNjA0VlAydThyQXNVbkJ3bDFhQ3Q1WjV5WnIwSQ?oc=5",
    "tags": [
-    "CENTRAL_BANK_GOLD",
     "GOLD"
    ]
   },
@@ -393,15 +457,6 @@
    ]
   },
   {
-   "title": "US oil reserve hits lowest level in more than four decades",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T15:10:21Z",
-   "link": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades?traffic_source=rss",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
    "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
    "source": "Reuters",
    "time": "2026-12-03T15:08:43Z",
@@ -420,30 +475,12 @@
    ]
   },
   {
-   "title": "Four injured in Riyadh after Houthi missile intercepted",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T15:07:06Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZaV2FUMERBTnZvTDRKTjNLOUljTTdvcXo4eXdaUTNfRUhGdUJrSEJTRnFISlB6aGtUWURmOHpnNHJWalUzTlNwVE5GUUg4dmsxVUU1TTZweVJucFNCdGJWNGdSR2FRQWx6Z0NCTXhoYmpBaVFqNngzdFNpUThnQkFQeVJmNzhoSUNiQktYbVVXVWcxWW55UUxQSzh3WXdicWhYSWFTMkdyQ0dfaDdB0gGvAUFVX3lxTE9KRlpXYVQwREFOdm9MNEpOM0s5SWNNN29xejh5d1pRM19FSEZ1QmtIQlNGcUhKUHpoa1RZRGY4emc0clZqVTNOU3BUTkZRSDh2azFVRTVNNnB5Um5wU0J0YlY0Z1JHYVFBbHpnQ0JNeGhiakFpUWo2eDN0U2lROGdCQVB5UmY3OGhJQ2JCS1htVVdVZzFZbnlRTFBLOHdZd2JxaFhJYVMyR3JDR19oN0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "IDF threatens sanctions against settler farms linked to extremist violence in West Bank - report",
    "source": "The Jerusalem Post",
    "time": "2026-12-03T15:00:53Z",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMlptWV9VZ3V1MWdvTWpocURsenZIWnM3TjVEUHE0RGNER2pObUZuREljaDVVa1RZdGFyOS1sYlRLTWdwVUtEcF9JRUZnZHQtWnJXQ3Y0NGo0Q1ZX?oc=5",
    "tags": [
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "US weekly jobless claims drop to 57-1/2-year low",
-   "source": "Investing.com",
-   "time": "2026-12-03T15:00:45Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-   "tags": [
-    "JOBS"
    ]
   },
   {
@@ -479,7 +516,7 @@
    "title": "A.R.I. and Lights Out Enterprises Move to Hold Former NFL All-Pro Shawne Merriman in Contempt of Federal Court and Seek $10,000 in Daily Sanctions",
    "source": "The Manila Times",
    "time": "2026-12-03T14:51:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZkh2RkFIcXVHRzJFYzVSVUszMHA5aTZKUlFNeU5OdUtEU3NMUDFaZmJtQVc1S0o5N1NQVjZoVXByeHl1cFRneGZ4akFXbXJtLXdXb2FXVXNzaGsySDVta2lPMlZpS3hyYXJoNmNwUWFOLUlWcEF5MmYtblRaX2RYbC1KNGFnc1NXZnNHTTFRcEZqQWQ5eG0xVmpaMlpLeEtqRU84Zkx1NXhmUmkyaTl6VkFvc0Q5Ylc0blFVWUxmVXBDR2l2YXhwVkFPci1ENks3RTd5Rm9ibUpyTjdzbzVLV180NXh2YzNsbVJTQlZPRkJMU2d1NURodTd2NndraDIyVzNMN0ZCR3FRODJ5S0g3U21WdVJsUVhhMmY4VV8zQW9yOXg2TEVuWU5aU25RX3ZZQjV1bU9uWDBRZGPSAcACQVVfeXFMTXhWMzZnYkdJNTFzZVFOcmZwVmR1SGlBdmVqVmg3YVVyY3lqT3J3VWJJRDd2TXZiMGd3VER3ekg3NHhPcGx5MHN5Q01YQ0ZyeVRhZXZFV1dWSVlZQVM4LTlWZFBxb280c1Z6THJxQ3BKMGZCS1gyR0hFX0U4MDhxUHVsdm9VRmV2ZE5tYmRsVGEtem14MWxZTE85NjJIOURCSFV2WWJZT29UbzI3YURydk43OWMya19kWlV6M3BkVzlUa2JJNDlTZ2xVQUoyN2QyTmdWdHpITk93dEY0Y0FuaFV2aXJwREdYTHFLQnJSN29JdUhrQVVpT2ZWSHNCUU1EZTFJUUhtZWFYYU85N0VHSEJnbG9MQ2tmYVhXU3dWOTFEdmVrYmRvaHdka3lkbEZpWFZ2TlB4bnJnXzRnSVBsWms?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNeFYzNmdiR0k1MXNlUU5yZnBWZHVIaUF2ZWpWaDdhVXJjeWpPcndVYklEN3ZNdmIwZ3dURHd6SDc0eE9wbHkwc3lDTVhDRnJ5VGFldkVXV1ZJWVlBUzgtOVZkUHFvbzRzVnpMcnFDcEowZkJLWDJHSEVfRTgwOHFQdWx2b1VGZXZkTm1iZGxUYS16bXgxbFlMTzk2Mkg5REJIVXZZYllPb1RvMjdhRHJ2Tjc5YzJrX2RaVXozcGRXOVRrYkk0OVNnbFVBSjI3ZDJOZ1Z0ekhOT3d0RjRjQW5oVXZpcnBER1hMcUtCclI3b0l1SGtBVWlPZlZIc0JRTURlMUlRSG1lYVhhTzk3RUdIQmdsb0xDa2ZhWFdTd1Y5MUR2ZWtiZG9od2RreWRsRmlYVnZOUHhucmdfNGdJUGxaa9IBwAJBVV95cUxNeFYzNmdiR0k1MXNlUU5yZnBWZHVIaUF2ZWpWaDdhVXJjeWpPcndVYklEN3ZNdmIwZ3dURHd6SDc0eE9wbHkwc3lDTVhDRnJ5VGFldkVXV1ZJWVlBUzgtOVZkUHFvbzRzVnpMcnFDcEowZkJLWDJHSEVfRTgwOHFQdWx2b1VGZXZkTm1iZGxUYS16bXgxbFlMTzk2Mkg5REJIVXZZYllPb1RvMjdhRHJ2Tjc5YzJrX2RaVXozcGRXOVRrYkk0OVNnbFVBSjI3ZDJOZ1Z0ekhOT3d0RjRjQW5oVXZpcnBER1hMcUtCclI3b0l1SGtBVWlPZlZIc0JRTURlMUlRSG1lYVhhTzk3RUdIQmdsb0xDa2ZhWFdTd1Y5MUR2ZWtiZG9od2RreWRsRmlYVnZOUHhucmdfNGdJUGxaaw?oc=5",
    "tags": [
     "SANCTIONS"
    ]
@@ -491,16 +528,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUV9pbExGcElFYWtCbElYZ3dza0NDRXBKY1pxU2dPWFNjNERnbk1DVE9PVVhCaHNWcUpKT19SNGx2ZzY5aXJoRzhoeWFCeEp3NnlFcVZXZm9TSm9KYTlqdE1yekczeVhnWXpGTmdRTTExNm9RNWQwNGdQTVI5SFllcjE2Nm0yWTZrdG0tTXROanU5b0dCV3JCWWxuSktxS0Z6X1pnWFZRZGFyZ9IBrwFBVV95cUxPUGw2REx6bWRYV0hVcXVpTjNUNEZoZmZ3ajhvVnZ4UFFXYVhVQnEtQmdfSXoyM005M28tNkU2c2hrc1I0NnVIeWt6dHdFcFRVUlF5ZGExQkpfZHdJTDFZbnlfczJyMWg2RHgyVHVvb1JGZEx3djltY2c5eVFmc0xnczIyeTBXa0Z6OTEwQUxLWG5FZUlWYXBFNzlQbWxIeUhqU2o1RVEwQ3BSa3ZSNDRR?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "source": "CNBC",
-   "time": "2026-12-03T14:43:28Z",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
    ]
   },
   {
@@ -595,9 +622,9 @@
   },
   {
    "title": "Lowe's Tariff Refund Lift Masks Pressure on Its Next-Quarter Profits",
-   "source": "Yahoo Finance Australia",
+   "source": "Yahoo Finance",
    "time": "2026-12-03T13:59:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMktaUldDbWJTRlItVHhlaWRwbHpjejRiM0RBY1dSS3FrOHZYbjktaS1NUVBxYmJXalhqQnZOZUthLXFIWXJKa0hUOUw5eHplQUtnTVIxbjZxd20temZLRDZpMFF3dHZMaVQ1a2g3WW43c1Q2ZHRQN3ZFLXdYVXVlM1laYmZLUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHdHSDBROTB4dDg0ZFo2VG5GT0dGamNzMEZZVW1JdTdzVjA3cVdEM1BvZVE2SUVFREYxYlM1VU80Tkt1bTR6WnZnWmN4ODllSkRvZGRwZ2V2QTN1MlVLQnlwd3o2NU5UR0szYlNVRmFJdUlNQ0hVVThUQXB5UnNwWk1xUFM4VnplNWYteFRYcF8zVXgxTE53SXJTcw?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -648,34 +675,6 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sYlJKbHpBcFhDVV9kcTFZamlxeFhjbzRhaGpQMTlIWF9vYUVaNVFSZHhZYi01VUVIQlNnYnpvLVdMZG0xcTVaQ1pQeHBTWW0tUks1N1lkM0xTSUROanUyUTBfdw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-   "source": "The New York Times",
-   "time": "2026-12-03T13:48:12Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldIU3UyV1lQcFNiTHFaOXRFd3F6RlZzWThLZUh1ZHhHb0xROU1lZ3BnaXUtVDNiaUQ4WVpYZVdCcVB6Vi1aUzFLZldnbUZaN2RGbFhmTFFKekRxRGJTcEJVYjhodm83Q3RxczZ6YzZ3bjlSZVNmQWNZRmpfdEZHejVoakJmTXNMbHFKak1MaWo5MUlO?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gokaldas Exports Says NCLT Sanctions Amalgamation With BRFL Textiles",
-   "source": "TradingView",
-   "time": "2026-12-03T13:46:55Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUdTbzhBdnJ1VEc5UDBuVDlkVDBMZEd4a3dQM0Y4dnhCaXk4bjdSLWhJMHJxZVhPQmlsTk1aWHA5TEVNUm1CMTZrQUZZT0hlazAyQWV4c25naDdCcDJteF9GalAwVDlXS2c1bDZOYTZUSFVXVFhpcjlnZWRGQ1FxLU5ta1hITlpuNWxMajFpeHkwYXp2Qk93TGpOaFBjRHJucU5LOWhjdE1HRm1Nb3RXTUhkNXJkemF5ZG1hZVhnTGpBMmVwUWNuWFY0UjZubEkyX2tyZw?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Gold prices holding gains above $3,700 even as U.S. jobless claims falls to fresh nearly 57-year low",
-   "source": "Kitco",
-   "time": "2026-12-03T13:45:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTg1T3g0a0d6d0xaWXg5OW1fcnhuNEdyMU5kclU2THBIZnlqdDBFYzBlYVZ3TERnWG1ydWZRdnA3NkhIbzdaTTFyeXBiLWpRTkNWUEI4OUlRWjYtMHl0dGZkT1B0blZHN0tva1FSc0VveG5RU0xYUm9xQlNSdnJYM3NZYTdUNTZlalhJR1lDbW1uQnpkaWRDZm1vaFhIRl81dzdzMW9KT3RETkZOcWJQUzdsNlNEaGE5?oc=5",
-   "tags": [
-    "JOBS",
-    "GOLD"
    ]
   }
  ],
