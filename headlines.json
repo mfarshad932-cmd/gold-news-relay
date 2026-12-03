@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T10:21:37Z",
+ "generatedAt": "2026-12-03T10:49:56Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
@@ -57,22 +57,22 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
    "items": 56,
-   "kept": 5
+   "kept": 6
   },
   "bbc_world": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 6
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 17,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 23,
+   "items": 21,
    "kept": 12
   },
   "gn_war": {
@@ -106,18 +106,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 8,
+   "kept": 8
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,44 @@
   }
  },
  "items": [
+  {
+   "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+   "source": "CNBC",
+   "time": "2026-12-03T10:37:35Z",
+   "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Botswana holds interest rate steady at 5.5%",
+   "source": "Investing.com",
+   "time": "2026-12-03T10:25:37Z",
+   "link": "https://www.investing.com/news/economic-indicators/botswana-holds-interest-rate-steady-at-55-93CH-5063802",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-03T10:19:48Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+   "source": "BBC",
+   "time": "2026-12-03T10:18:30Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "The world must wake up the risks of AI and war",
    "source": "The Economist",
@@ -191,6 +229,16 @@
    ]
   },
   {
+   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-03T09:25:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
    "source": "Al Jazeera",
    "time": "2026-12-03T09:21:16Z",
@@ -200,10 +248,28 @@
    ]
   },
   {
+   "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-03T09:16:27Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Russia services sector shrinks in November as demand weakens",
    "source": "Investing.com",
    "time": "2026-12-03T09:04:27Z",
    "link": "https://www.investing.com/news/economic-indicators/russia-services-sector-shrinks-in-november-as-demand-weakens-93CH-5063693",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-03T09:02:01Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -315,7 +381,7 @@
    "title": "Australia Greenlights Massive Coal Mine Extension Despite Climate Goals",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-03T07:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeHhQTHEwMUZ6XzRjUFpnOG1mUzVFR2FtQ1R3LW04MVl1UkZybkpGeG9LQ2lickdHVkZYTENGU0dMdC1RODdKUlRUdHVPR2wwZE5LbnBHQzB3SnlXY0Z6czdseW9vdk85MzluUEtyVnZvdGZwb19LWk1aRS10VGU0NHRqcUpWTXIxXzVvNVNBZDhCdW5yaUsyWjhHZ1JRSjVWZ0M0UU5xa0JDMFVLVzByWkJ1cXplZFU3OXF5TnZmZ2ZYTzY4X2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeHhQTHEwMUZ6XzRjUFpnOG1mUzVFR2FtQ1R3LW04MVl1UkZybkpGeG9LQ2lickdHVkZYTENGU0dMdC1RODdKUlRUdHVPR2wwZE5LbnBHQzB3SnlXY0Z6czdseW9vdk85MzluUEtyVnZvdGZwb19LWk1aRS10VGU0NHRqcUpWTXIxXzVvNVNBZDhCdW5yaUsyWjhHZ1JRSjVWZ0M0UU5xa0JDMFVLVzByWkJ1cXplZFU3OXF5TnZmZ2ZYTzY4X2fSAcsBQVVfeXFMTjdYVndsRGgxSTNRTXREcHhyOTQyNnFqbXBIejkweXBKSTRjSWJUOWRMeEd6MmN5UkQ5YzBTTWJsaHNTa0JDT0JYQXVPajNna1g3Tk9VVUFMWWdFRHF6N2xoNlZ3d0Z5RFBWNzNCNThNLUNKVzZ1M1d1c081aHF6ZEFtT29lN0VoNWxwWGZfRTZ4bGVEeGN4RUF4S0NvLWgyekdxN2NyeTVvc3pXZXlCRkJwdjZwVlNjOVlYeXhfRlh0ZHVVTXNGTElTOEE?oc=5",
    "tags": [
     "OIL"
    ]
@@ -611,71 +677,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnRSS1pfSlhvNjlncHh1MWpoZFByaDFTaE9icmtKOWI4S2t2QU9kc09jLWhXd3VYZ25lN3VHbUJ3c3dwcFlrOER4MEJSVWlDb2I4OFlFVG5tMjNBYm5YQkp1M0ZmWnRmQ0dEQ2o5UGIxZlMtQUNXM0lSX3c2M01feHlHRXp0Y0VhUWFwV0NlNDRHNm5WX2lHMGpjNDBjY0JTREVUUUUzU0JhTFnSAbABQVVfeXFMTUVHZW56ZC1jQ0p5YzQzaTcyTXI0cEtvU1k2aTZLYkh3ekZxbzBxQjdnaWYtbC1scFp2YnMzOW9EYUZveTAzQkljVG1pREJ1ZnNZNG9ZWVExaWprdmNrdDJtSlBWVUhteklzMnh6YnZVazdFdE92RTA1cmFMcGdWSk5pc2VmOFQ4RDdpejA2S2NKdmNoMkdKdlhFZ2hLLW13SW5iNHpmbXRLaHdsVjFlUk8?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia launches delayed Arctic PGM project",
-   "source": "Mining.com.au",
-   "time": "2026-12-03T03:53:12Z",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53WU1hdFR2dC1wMGpsb0F1LVJCZHVYWmlPYmlaUmgtVTRDYlcwX3JlS3BSTW9vUEhod01JUUJlVDNEYXUwRkJ5SXZrVHhieDFzRDZqazA0UVZoc2NHaDl6Q3MxTXpVeTlq?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-   "source": "CNBC",
-   "time": "2026-12-03T03:51:36Z",
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD bulls lack conviction ahead of more US economic data",
-   "source": "FXStreet",
-   "time": "2026-12-03T03:47:01Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGFhUXFmMTJRbFlnWHpjWTRNeUhGc1lncWN5aGVDU0lYQjBPaGlhNy1xQnZEUWkxUFpPQm5odEIyb1pMNGcxanktekJadkNvcVE3ZGtla09mMUdvT2ctN1l4blZqdkhaRnltOTc4MjdBd0dJcjZ1d1FVcEctRHoxdkZ3UV84R1VaWGJKUjl1LXlYOC05dFJyMWxrNGltUzV6cHRheWw2Z0N3cmhjZE42QVlFTHNlWno5bENHVGU4cTAtTDVWX0E?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Northern Star may reject sweetened Gold Fields bid",
-   "source": "Mining.com.au",
-   "time": "2026-12-03T03:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvQU43RlM4WXkyTDA1eXNHR0xKS25NY3F0MW9qZmFwN3lBOFFaWVk3SkFpazFEdUZQN1ZhNFlvVEc2c0dpSWJJdkhyV29vbWhTdkFXOW13VVFXYnFzcGRtRi1ncC13NnZWTjBxR3hJbWhOb09OODZWR0ctSDBzUQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T03:32:29Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2pld09tN2FvdTdfNnNYZDVDNVRSVGNWNFpOV2ZJYUFpUW5aLUdISzVwY2dkaEFrb21ndFJneW5nN3dNOEVwRldWMnZwQnBUWUExdnMzT1VYWGhEZlpHSHFBQVNTRlNKTDRESEJGSjZnWWJZaG90d3NCZWZKMEk2UE40ZTlsRktjaUswRVdieXFKZEZvZERlYzhISnFXMUdsb1pqWFBRRnpWQXlRU2laYU130gGyAUFVX3lxTE9XamV3T203YW91N182c1hkNUM1VFJUY1Y0Wk5XZklhQWlRblotR0hLNXBjZ2RoQWtvbWd0Umd5bmc3d004RXBGV1YydnBCcFRZQTF2czNPVVhYaERmWkdIcUFBU1NGU0pMNERIQkZKNmdZYllob3R3c0JlZkowSTZQTjRlOWxGS2NpSzBFV2J5cUpkRm9kRGVjOEhKcVcxR2xvWmpYUFFGelZBeVFTaVphTXc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Tracking ship traffic through the Strait of Hormuz. Updated regularly.",
-   "source": "NBC News",
-   "time": "2026-12-03T03:23:32Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkdJWTU0VkQwQ1ZGMTlhS2ZoY0ExeXo4X25UX1k2NnFwdXgybTFtNEtoNlVMSHRlUFExVVZIX1FFelBMMk9jZkEzWmprZEktcTByZUJVcWsxVVE1WG92QjZ3dkhjX25DNFlqS3ZTRXFLSUVjRWpGNHhtdmtlMVdJWEFFZXJoM1RYU2JLS2F5emRFX0w2cVlmRWFZOGlzUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Agnico Eagle Mines: A Buy, If Gold Finds A Bottom",
-   "source": "Seeking Alpha",
-   "time": "2026-12-03T03:13:18Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEJyOVVYSHppbVh0YzBKMGVST2szZV8ycjBEZnloX1NCcThkX0Z6QVBOemFELXhPeVotWUF2eHlvelA0VEhvWURWbUtaa2JabjE0TkRNSUFLN1hEbE1keUg4WnkwLV9JZmdPM0hjTkg3cU1wRzZ5cW4tVWE3dlJaZ1M2WEpDRGFESkRjYlp6YTdQZw?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
