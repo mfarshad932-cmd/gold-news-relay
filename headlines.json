@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-02T23:57:43Z",
+ "generatedAt": "2026-12-03T00:26:00Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -58,11 +57,11 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 2
+   "kept": 1
   },
   "bbc_business": {
    "http": 200,
-   "items": 56,
+   "items": 57,
    "kept": 5
   },
   "bbc_world": {
@@ -82,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 36,
+   "items": 35,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 20,
+   "items": 14,
    "kept": 12
   },
   "gn_tariff": {
@@ -97,17 +96,17 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 39,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
-   "items": 23,
+   "items": 21,
    "kept": 12
   },
   "gn_oil": {
@@ -117,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +125,33 @@
   }
  },
  "items": [
+  {
+   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "source": "BBC",
+   "time": "2026-12-03T00:15:42Z",
+   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Tel Aviv to clear Oct. 7 memorial despite bereaved families' objections",
+   "source": "Haaretz",
+   "time": "2026-12-02T23:52:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbHo2UWZJSjdBWU5fSmxlY0htME55ckpUVWJSc3JiYU5TNktTY01PNEJ3cnBsNTNLeWhZUE4ycmhBbWViMW5oZTBfMjN1ZFNJRUI5TV9waFA3STBQaExwMU5CM2NQaE5LeWpTcTNvdE9VNVZPVmtsNnZaVmxrNHdXTU00eDFxS0JHZVVTdGJDTjdRUkR4Q0JxWTBZU0dlaXJNQ3hzejJTazdRclVvMWd3TkF0X19qelJuMnY1N003ZTVFQnVOc09tSjQwQkZfVlctZVFOeVJ0MGdwZlBVYk4tSUR2UHpvOFMySlg0c2wtVDQtR3FzY3Rtelg5Uko5U1l0TXVV?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+   "source": "The Washington Post",
+   "time": "2026-12-02T23:48:43Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Rubio warns Ukraine war risks spreading into other countries",
    "source": "BBC",
@@ -142,6 +168,15 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnRDR0ZOc0phNmkyU2FkaF9GQXhsaktJTHRxZ0pRbmVaY3hlNUg2OU5BRnU2Uy15cE9aeFVpMXR5ZTQ1ZXFqeHFHa05SUm5sQzVlRVZKODVBdFdjcWxpNS0wSzJaNDBNdXRVNnRmZllMUDFJWGRwS0p2YlRPcjJFSHJMU1VMMnVWZXlMZnRoOA?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Credit Agricole eyes $4,500 gold in 2027 but recommends waiting for a cheaper entry",
+   "source": "investingLive",
+   "time": "2026-12-02T23:25:19Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEhqLXpUU0l2bFk1bjV0ZEUtUDA2VnJrRlRwZ3l6U1JYUmxNcTFwSmJlcUUxU1E5ODJsQWU5N2ZocnpjRERhNllJTmtsbW5XOXpMVzZKelZYclNsRHcyMWl2OTl6eXFIM00tM1BKVXNvc21jWXhIV2pCSkdEdktfTWlXUkY0eE1ILWhnVTVNcnNGbEZKM0RBZExsdnRXa19aTVJLQTYtN2tfcEx6MVg1NC0yU1JnNjZrdmFNTWNB?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -162,6 +197,15 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeml4MUdIZ1Z2OWZ4ZXBUNi15eTlFaVFjS2tsVUhfWEthU2M1YUZmeXVCTVFCTGN0T1Fnb2N6SzVNb2M0X0kxblk2QmtSelFXMEFUTWlNeTZ0dW1NVF9fdTROYl9SeGwxczdXSTcyUXJEdW9peDI3cU5wNjVwNnoxaUo0T1lxbmVWcHduYzBjaGRhTUs0d3RyTUd5OV9rVVVQZHFHSFdaZmtocUdRU2FyNDJBcDNRT3Ji0gG4AUFVX3lxTE1iOHlfbzFIRG5ZdDZIaGFqVjNtdDhVR0JSY0lESEQxTHJFTTdyZmp3WGhlU3l6SXVEVUpMZ2Q5TjdPVE8zN3lmdnpwTFRTWEJudWxlcGZIRWx0ejlDckJfZXhOTEtaZHg2WXJFNERGS3JPYm5wQUFFM3RDZUVEcDVsZXZnYUpmOHpfdHdmM2trdmtOcHY3QkZyck5zQnhTRVBQTzlJUXRScEVYZTFxU0lJdDFFSXZSYkk?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
+   "source": "Bloomberg.com",
+   "time": "2026-12-02T23:09:48Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -228,15 +272,6 @@
    ]
   },
   {
-   "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
-   "source": "The Washington Post",
-   "time": "2026-12-02T22:30:57Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "US proposes 14 new tariffs on trading partners",
    "source": "Fox Business",
    "time": "2026-12-02T22:29:28Z",
@@ -266,15 +301,6 @@
    ]
   },
   {
-   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-   "source": "BBC",
-   "time": "2026-12-02T22:23:32Z",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "GDX: Beware The Value Trap (NYSEARCA:GDX)",
    "source": "Seeking Alpha",
    "time": "2026-12-02T22:22:16Z",
@@ -299,6 +325,15 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclFQaEZnYlJxUWNQQzdqOVo1Z2V0SlNXdTJNbXBJemJQVVJfeWcyQ2haVElkRVFRa3MtdTJlSm1JWGpaZEQ1cS1VRy1vZHgtaWZWMUViWV96TkJlOE5qYjBFcTRaQU9SUW5FU09TYkdvTGJxZTlpSEQxWUhnM0l3Um0zZ2pzX0h6d3VV?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip",
+   "source": "WSJ",
+   "time": "2026-12-02T22:14:16Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+   "tags": [
+    "YIELDS"
    ]
   },
   {
@@ -435,15 +470,6 @@
    "tags": [
     "YIELDS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
-   "source": "Bloomberg.com",
-   "time": "2026-12-02T21:07:49Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0t5dUhyeWwxZHdmX2NsbzRIZ1pid25HNUFGdnl4emdOc0tlVmR4d3hHdHFqV2ZuQU1Na09MWjZtVzNXU2pxU2VwZlNpdzl4ZGVXNDdDREdtTzdoQ2NHaWp1YzJMbk4yMG5GYXRtLWxaOTF4YlJVRWNhcHF4cmRndXV4ZnYtOVRUT29MTkRUeDNxM1JhdVpiX3JlQjVhaFF5ODJTLVNWR01wWFNLeVVB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -651,34 +677,6 @@
     "YIELDS",
     "JOBS",
     "GOLD"
-   ]
-  },
-  {
-   "title": "US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil",
-   "source": "marketscreener.com",
-   "time": "2026-12-02T18:56:16Z",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmVSZ2hsMnM4VFRkcWx2UTdyWEphcG1XLVh0LUJ2amVxWTE4eng3ZktIV29KN1NEeXF4YUJCTXZSd242cm14QV9PYUwxUTZyTUlSeVB6UjJwS3YtYzVNeC1Xd3hoa3lvQk9Oc2tsRGpfZWxnYjd3WGF0M01wbnV0NjFQSWNDVlVrRC0xTXlodU1xSV9ESG9yS2VxelZEbE5veFEwRWNaR1QzUXY5WUx6ZnowLWNJSnduWEhPMkM0dWFZY3psajU1cV9mY3dCZE5KNFRrejdVbTJRc3BBWG52Wmh5RkJsV1Nz?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Why Geopolitical Risks Could Outweigh Oil Supply Glut Fears",
-   "source": "Seeking Alpha",
-   "time": "2026-12-02T18:55:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREl3VjBYekREMWUzN0dyX3hHeXVlajloNEVtaVpFU0hxRWJUbFNDODUzSGU3LTFJYllibUJkdkdTMVp6czVfMGcyYTRlV3UybU1YR2dzMXlVbkxmSjlsTmtpT3hrY2t0VXhsZUtnTFJMUlNrWmZ0SHdvS2dIdUthS1ExTlpfMXBsM0Q0eVRCTmxZamR4cVpmbkE1REt0ZnA5M1E?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "UAE pulls out of Sudan peace group as efforts to end war falter",
-   "source": "Reuters",
-   "time": "2026-12-02T18:50:50Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
