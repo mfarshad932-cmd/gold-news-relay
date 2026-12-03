@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T00:26:00Z",
+ "generatedAt": "2026-12-03T00:54:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 1
+   "kept": 2
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,32 +81,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 35,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 14,
+   "items": 20,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 22,
+   "items": 23,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
-   "items": 21,
+   "items": 19,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,55 @@
  },
  "items": [
   {
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "source": "CNBC",
+   "time": "2026-12-03T00:47:35Z",
+   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Tests The $3650 Level",
+   "source": "FXEmpire",
+   "time": "2026-12-03T00:29:24Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUNVaWdSTzRDM1dKNUlYUkN1dmc0WGVPalFGemhkQUdpX3RTU2JNRDBDaXg1SGlIX0VKZDJqdWNkMXJxSDdxVGlrYURjdUtMN1VtNDdTU2J0NFJvelhjT1k3MmRmQUNLZDFDVzBQcEprNzBVT2ZGWG04LW5iZkljeUx3aTlQa05GZVBIYW91R2NIWHVlcU1ObERHTGVwbE92MWQ5aGxRMHZrYlJuZ19Bc1RGWVg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
    "source": "BBC",
    "time": "2026-12-03T00:15:42Z",
    "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Bank of Canada Too Hawkish As Tariffs Hit, RBC’s Lascelles Says",
+   "source": "Bloomberg.com",
+   "time": "2026-12-03T00:10:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTzQxZU0wa3VYZTNxNDZoNGxxTVdzTmI3djlWODVKdzNLNjZwdU8zRThMQlQ2ZnFEVjdKM2lFWFZVLVQwUDEzS21xQUt3X3ZoLUtFS3ZwQzhNNDJyNTBpNDlENnE1ODh5SE1jcDM1VGIwRHBqaFZoY2JJbnowVmhGSnBoUjcyeUIxOGRKR203NGxyVVlna2djWUYxZ05McHVVQ3RRZWNoekRtamhibXdxZjZHZw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+   "source": "The New York Times",
+   "time": "2026-12-03T00:09:49Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T00:00:00Z",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -168,6 +213,15 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnRDR0ZOc0phNmkyU2FkaF9GQXhsaktJTHRxZ0pRbmVaY3hlNUg2OU5BRnU2Uy15cE9aeFVpMXR5ZTQ1ZXFqeHFHa05SUm5sQzVlRVZKODVBdFdjcWxpNS0wSzJaNDBNdXRVNnRmZllMUDFJWGRwS0p2YlRPcjJFSHJMU1VMMnVWZXlMZnRoOA?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "'Real' rates at zero show Fed has room to hike",
+   "source": "Reuters",
+   "time": "2026-12-02T23:30:29Z",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -220,7 +274,7 @@
   {
    "title": "Northern Star says no view yet on Gold Fields’ revised $25.5 billion offer",
    "source": "Mining.com",
-   "time": "2026-12-02T22:59:37Z",
+   "time": "2026-12-02T22:59:43Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTVQc3FwaXZnSW5jZnZZdFJYLXRPdGZFQXJ5ZjZxTUpkRjdsRjlyWXNLVUx4MlY4UzVFU2FTTXZidzdaZGVOczF5LTg3UVhnSE0xdU5vMzVzUTltMEttQ3hyNFA3Q2NLQlJrc1hsQWI4US1FdUlhRnR5NTZocUo2aFhXckxTUTBybHBsT05nb1RDVzlscU5TSjZFZUx3M1k?oc=5",
    "tags": [
     "GOLD"
@@ -276,6 +330,15 @@
    "source": "Fox Business",
    "time": "2026-12-02T22:29:28Z",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJTzZrVkt1elpUa19iaml2b3dEQVRZckxNaE5ZZjhSYmdYaTI0czU1akJIcmFyOUhVeHl6UmttcEREWGg3WVEzV044aTYtc3RXQXl0MkROOXZHdlU?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "XTC: Annual growth and record Casting and Extrusion results meet tariff and automotive uncertainty",
+   "source": "TradingView",
+   "time": "2026-12-02T22:28:44Z",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdTBjNzJ4a2x6Um1jbWZZbDVnYWRudmZubGV6blNZRGRLNmpiaU9VM1NQQTVrZ0lUVFE0eVFZRURQalotZDRlN1RyaDQwYklibzdlSy04ajlSb1YtR3l5ZjN1UDliWldrWktGNnpvZjhIaW5Mcnh3WW9CUmx5ZnZwcjB1YjVPaFMtYlRBRDZuYVlCVG9JVDk3RWRZeWcyMkdtSHdfSnhZcVc2ZVVRUWc5SWMwSEpJX3VPRjVFbnE3ek11X3I5Tlh5SVo4UTlqakNLcGwzMWNTX2dIZE9Qa3FXaTV1U3lwc2dSMmJySUVoM0lNdEtJY2laMDd1dE5pNE00REctMlFsZFBqZkJF?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -355,15 +418,6 @@
    ]
   },
   {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Tests The $3650 Level",
-   "source": "FXEmpire",
-   "time": "2026-12-02T21:58:17Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUNVaWdSTzRDM1dKNUlYUkN1dmc0WGVPalFGemhkQUdpX3RTU2JNRDBDaXg1SGlIX0VKZDJqdWNkMXJxSDdxVGlrYURjdUtMN1VtNDdTU2J0NFJvelhjT1k3MmRmQUNLZDFDVzBQcEprNzBVT2ZGWG04LW5iZkljeUx3aTlQa05GZVBIYW91R2NIWHVlcU1ObERHTGVwbE92MWQ5aGxRMHZrYlJuZ19Bc1RGWVg?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "Russia’s war against Ukraine could spread across the globe, US warns",
    "source": "The Guardian",
    "time": "2026-12-02T21:56:00Z",
@@ -433,15 +487,6 @@
    "time": "2026-12-02T21:18:30Z",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
    "tags": []
-  },
-  {
-   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
-   "source": "The New York Times",
-   "time": "2026-12-02T21:18:01Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDR1aU85YktoN21ISVlVQlNTcVRfa1J2M2M4ODc2WWFxbkk5akJ3SFNzdUljejVPMXh3WnhGaHBKTUtPTldud1RONjVlS0ZRb1EzUGU1MTE4T2ZvMGxjV3lZZDJ5N1ZmV3diZlVCM2hSbG9lQVhwbUs2U05xaTU0Q3dldE9JUTNHRi1saEpR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
   },
   {
    "title": "AOUT: Sales growth, wider margins, and a return to profit offset ongoing tariff and funding uncertainty",
@@ -630,53 +675,6 @@
    "tags": [
     "TARIFF",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Canada's U.S. Envoy Believes Solution Possible in Tariff Row",
-   "source": "marketscreener.com",
-   "time": "2026-12-02T19:26:17Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR29WODd0N3lPMTFBUjRiTTVJNnIteTdERnhYRTdxVTE4aWhlRlFndTRpVVJ1VEZkLWJtOThaekNqTU9kVl91NW91WlhwWGxqTEJfaFpqdzRtSXFoM2wxbW9ZMXBiNkM5TDRtaFF4Skg1ZVVUNmdOdFVEaElKZkxzVXZFN0k5d0wxNFFpZ3RCRE9XSUhWUlNma0U5YWRkU2dhV0FMaXJwa2JsM0xBVEhQb193?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Watch US Warns Russia’s War in Ukraine Is at Risk of Expanding",
-   "source": "Bloomberg.com",
-   "time": "2026-12-02T19:22:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlVkU19DVDB6WTlad2Zjd29wMW9Lazc4YURjbE1kMWdKTzhaVHVDVFpvU253Nk1rckVvYXlUTDdLTExjOEdISE1UTWdWelJneld3VjhjWUt4ejMtODVfNDIzY2tRd01HSXNQZ3BNSE1NckEyZkdDbDdUREZsZnM3enA0RjhXcFJsR2dsNWFoWGJhQi05Mm50M1VqX0loSmtub1l4WV9yQVo3RlU5Wm9QZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
-   "source": "WSJ",
-   "time": "2026-12-02T19:13:41Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
-   "source": "CBS News",
-   "time": "2026-12-02T19:12:48Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold defies 5% US Treasury yields as ADP miss lifts Bullion",
-   "source": "FXStreet",
-   "time": "2026-12-02T19:09:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeklUMDk0cUZBR1NRSnM2WDMwamluX1AxR0RLWFZSWjFncUNqMEFyN0ZKb1Q0VEtUSGdiT0txand6eHBMQkVKQnljci03RFNha3IyYzcwSi12Q2dLRGNBR3NKenE2Z1p5ZjIxalZPdmtpS2lxeWFmWVpRSVF5MnFlRlJBZlBRTDRhQk1ULWFPQ1pVa3hZeDZjSEJNVkwyU2p5d0lB?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS",
-    "GOLD"
    ]
   }
  ],
