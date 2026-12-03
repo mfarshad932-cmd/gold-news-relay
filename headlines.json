@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:14:11Z",
+ "generatedAt": "2026-12-03T21:42:32Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 1
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 28,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 12,
+   "items": 18,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,32 +106,105 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 12,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
-   "items": 3
+   "items": 5
   }
  },
  "items": [
   {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rallies As Bitcoin Dives 10%",
+   "source": "FXEmpire",
+   "time": "2026-12-03T21:38:08Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS21sRm9ObUllZXo5QTI0TUxOek9iYm5uckVuV3FxNnM1S0hvdG5uNW5mTDkweml2eHktcUV5OWxrTHlQNjI0WkttZld1X2Z4SFdQR1U4dG9TWE9KY2w4d0FldU1RWGppWmRrclYtUTBycW5qc29aUlhPV0VYRlJqeEZyMFhRd3FaWm1JX2dvVy1ZR0sySDllbjZDaE5aakEzT04zQ0dfV2gxcmw2UlpPQjNpWmw5b3ZtWi1GZVZn?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "source": "BBC",
-   "time": "2026-12-03T21:12:19Z",
+   "time": "2026-12-03T21:35:35Z",
    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Ukraine war spillover worries Washington",
+   "source": "Politico",
+   "time": "2026-12-03T21:29:02Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0VYMGtDbWU2QWd5dllKNUlkaTdlVFEwckxaYjd4Q0RKdUtOTnE0UlJYMHBjS2VMdmJRTDhzOU5Ma24wZEZ6a2JtZ1BPMUJjS3JhNmtJNG5tbjJpRFplUXAxakNoSmR1ZFlxamc2ZlVYUDNoU1dReFItZzhNQ0prdHdrdDdYWmpWWXc4QWFvc005NHBsWGJseHMzUUNUSzltckJiTDBLU293TDAxVi1mY0tSTUZVSGFVMEVnUnFR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "source": "CNBC",
+   "time": "2026-12-03T21:28:10Z",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Opinion | A sweetheart deal for Russian oil",
+   "source": "The Washington Post",
+   "time": "2026-12-03T21:17:15Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUk5kRkUzR21FU005TEhuV2tyWm5FS3drLUllMVRlT0FmSVNZTmhIM01CZGRzQV9EeEJSNTJSNWtaQXlPNWlmR3FralFoVzhEclZMTjV2cjlac2hiM2hMOHZUNzNSXzNaMmlfSWhMUmlDLTBhM0hTRkZuamhqQkJOSTZ5dzBoR1lBNU9MdkgtNGxvZzdVZHRNS3NybXZGQjJqYjlSNTBtQWRGN0Z4?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "source": "CNBC",
+   "time": "2026-12-03T21:13:49Z",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump says he spoke with Fed Chair Warsh about strong US economy",
+   "source": "Reuters",
+   "time": "2026-12-03T21:13:17Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+   "source": "The New York Times",
+   "time": "2026-12-03T21:13:16Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhKODJJdW5QcFMwYkVyWkpNN01YZERtLTNsT0NrTzJOTXJlOWNQU1FIQmlQUjJFbUFJRzFBX3JvRjlEX2kwc1JGeFZUXzBuU1BENk9JUDJvX0lZZXY1TEJ4UG42UWloa0FMbWhtT1B6dmF6d1lFTDd4WnpCMGJrcWNFcEc4a3lNUzZNdlVZYVNEZw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T21:12:27Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -151,6 +224,15 @@
    "tags": [
     "FED",
     "INFLATION"
+   ]
+  },
+  {
+   "title": "Trump Says Warsh Called Him to Praise Strong US Economy",
+   "source": "Bloomberg.com",
+   "time": "2026-12-03T20:35:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFgwZGk0V3U0WFhweDVuM0lUaXFWeXMxMGVUcFJaQ0tZU1JHOEVFQnQ1ZF9TSW5kcTltQlBWY1RkaC1NNE9WRUVIYmhWcVRaZDc3ZUM4VUUtTTc3ZXRXS1RhSWdGaVZzaExWeGswNEhzLXNyeVc4cGJwT1JYeVlDeVM3bnotRkJudFh3US1IOGxkWUhTZElESzlQblpGTjMwZEVlbTlvbzRSZw?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -178,16 +260,6 @@
    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
-   "source": "Reuters",
-   "time": "2026-12-03T20:07:11Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
    ]
   },
   {
@@ -224,16 +296,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
    "tags": [
     "YIELDS"
-   ]
-  },
-  {
-   "title": "Opinion | A sweetheart deal for Russian oil",
-   "source": "The Washington Post",
-   "time": "2026-12-03T19:50:04Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUk5kRkUzR21FU005TEhuV2tyWm5FS3drLUllMVRlT0FmSVNZTmhIM01CZGRzQV9EeEJSNTJSNWtaQXlPNWlmR3FralFoVzhEclZMTjV2cjlac2hiM2hMOHZUNzNSXzNaMmlfSWhMUmlDLTBhM0hTRkZuamhqQkJOSTZ5dzBoR1lBNU9MdkgtNGxvZzdVZHRNS3NybXZGQjJqYjlSNTBtQWRGN0Z4?oc=5",
-   "tags": [
-    "SANCTIONS",
-    "OIL"
    ]
   },
   {
@@ -317,6 +379,16 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGE1LXJsUUFmOTZ5amM2Z0RtM3VLTnZUdnN6ZUlxZTJkZXlnLV9CSVZzTU82VUFJQUZPeVRqcmsxU0g0cW9sTHhYYUxGRXN6REM4UC1SUTVhZ285c21oQloyVVBITkFLbml2RFphb2VZemxIQlAyMC1xbmZ3RWVfc3ZLX1dWZFpyRkJkTXZJZzV1Y3BaNWNkUWpCUlZjcXZoX1M0WFp0dW5kQVY3NjdVMjJB?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+   "source": "Reuters",
+   "time": "2026-12-03T19:05:09Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -447,15 +519,6 @@
    ]
   },
   {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rallies As Bitcoin Dives 10%",
-   "source": "FXEmpire",
-   "time": "2026-12-03T18:10:56Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS21sRm9ObUllZXo5QTI0TUxOek9iYm5uckVuV3FxNnM1S0hvdG5uNW5mTDkweml2eHktcUV5OWxrTHlQNjI0WkttZld1X2Z4SFdQR1U4dG9TWE9KY2w4d0FldU1RWGppWmRrclYtUTBycW5qc29aUlhPV0VYRlJqeEZyMFhRd3FaWm1JX2dvVy1ZR0sySDllbjZDaE5aakEzT04zQ0dfV2gxcmw2UlpPQjNpWmw5b3ZtWi1GZVZn?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "BTIG sees limited upside for stocks as yields climb (SP500:)",
    "source": "Seeking Alpha",
    "time": "2026-12-03T18:10:52Z",
@@ -480,6 +543,16 @@
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRzdMNTZlNF95THFJOFBaWWdJX3BYWW9pSVVWNzV0OHN5MWx4UldvRkdlQmZMbWtfZVhtNE1BQVBwc3dmNXp2b1BUVWtDNG5fTlVsMHlTbFVfSUV5czc0OXVaVUhoLTRCdlFDWWcxVUJnSzg0anBVVW5JZnpnMHhrU01ESVpFNFpVMFdvNjJBeWFrQXdWYkhJTi01X0FZMWlwYTl5cHhvWFVDREhTanFCcC1fcktJRTZpbGNic094aDhZU2p3ZlhhYTJyVXhrZzZWZUxEZGpFZlpQZDVHeUlJNGpPVXdOeGdvMDRUZ0dVZm9PVGtwZl9mRF9henN3LWRtak80VkFDU1AyMTNQZFhqQS1WZkJiSUk?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
+   "source": "Yahoo Finance",
+   "time": "2026-12-03T18:07:02Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjlmNG41UURabjRqVU1RYXBmbldNTlY0a29SVjZSSHNZUUtHaVhOdmhDOGY2M3lZMFU3UnlONUhoUTNJRV9hLVI5ZXdDOGp6VXJqT1FGTWswOXFTWDNTblZLVVkxX0FtUUJJSXcwV0dUVlJkU1drajliblhMQmhKSVJfZmhrcTlnZXpMaQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
    ]
   },
   {
@@ -584,25 +657,6 @@
    ]
   },
   {
-   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-   "source": "Reuters",
-   "time": "2026-12-03T17:04:47Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T17:02:45Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally",
    "source": "Forbes",
    "time": "2026-12-03T17:00:37Z",
@@ -617,65 +671,6 @@
    "time": "2026-12-03T16:54:43Z",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcHV1THB6UGxUX3NULXUzb1lrOTZtdlI4RVROZGVDQ3FqUndoUUx5SVNvZEM5NDVYX0o2TDFEU3RtTHUtLXVJbnVXbjh2dF9SNUJkTllyY2JrcEpKWjAzdXhiMWcwdXJERlhfeGhGUHdZbVhPTDV1ck4yUGxLYWtUeVZHVGl0UW8xZk5WalVGNWV1VGdIZEM5MTJXLWdNRjZoTHdwWWlwbFJYaVRWWTY2cWIwenVLRHNkeTZXWjRhZHlONFpIRVNFYVlPTGtnb05N?oc=5",
    "tags": []
-  },
-  {
-   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-   "source": "MarketWatch",
-   "time": "2026-12-03T16:54:00Z",
-   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers",
-   "source": "Kitco",
-   "time": "2026-12-03T16:53:12Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTJFcjN5d3BZRDljUWJMTFppazlDMFZhVGRDVXU4cmtSazhOYlVONEs0MEtkcEpZRHJmdGZqRkNIVWJkY1RxTTMyNkJvMlF2NEU5Tmh1U2VqeXZ0MS1BSlBjMGpJMzMtR0ZoZ2FqcUdQVy1zWmJhUjVGUWlWcW1VSk9pS1dpbkRYTXV0M205V0t3aVR0dldIQV9YMTZjMFZDSHNCT2ZQRExibExSaFhyb1F2T3Z5YWM?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CENTRAL_BANK_GOLD",
-    "CHINA",
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Confidence in US military slips amid Iran war: Survey",
-   "source": "The Hill",
-   "time": "2026-12-03T16:47:00Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEpmVW8zbktBWnlkdzlaelZQS1VWT0lxbWo3QjJUQXR1YUJBcVk5ajRkTGg1d3dTbEkyUTM4RC1jRTJQS2ZuWVYtaDM3Mjh5SmoxZWJGZF9RYTZsaTlZRlY3NW1tVWszSHhEN01YSzhpbl8zT0lTNlRRcXAyX1pYMNIBhgFBVV95cUxNcXdCSEhjQVhlY3VHbXNxZUdsMU9tWjI2N0dDbmlIVkZsSzhRWkxrUVpjTW9TTkxPUWoxeHlCRWJyc05jQk1yQTZNajYxOUhYMEZJNjc5OURDM3ZCU09HUmp2MC0xX0NOLWk2aVM4VS1HVzI1M1ZtdlpBQ0pKZGwxbjQ5WFBOQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "BRP reports higher snowmobile sales, but U.S. tariffs, inflation eat away at profits",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T16:46:47Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkFmOFdLU05OLTUwY0Jqa1ozYzFROHBEMjZCaFY3d2Uxa0ZGMzhIVVU0QXduZVE5VFJMX0E5OUlkZ2ctOU9YUF80RTB4WmJBNW5EZWhyUDFOWTQyc1lTSGxiTnpmVW1YWi1qbGhQbktyY3dnSXZBRldWYnV0VUYxRWtCaHVmajR4?oc=5",
-   "tags": [
-    "INFLATION",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
-   "source": "The New York Times",
-   "time": "2026-12-03T16:43:52Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejFzb0NzcjhRWXVVanpjRk9kRkhfcHg4Y0NUZmdXdGpMSmR3QWVUdW53VFN0Rk00SExsRkJ4RjdQSjViMVpUTnh4cUd2V1p4MlQ0dDVFT3pYVmtESEJuMnh2OVJtWmhsMVV5LW5LWUhsUXlkWVphVkhiMnJ5cVdWdzQzaVZrY3hGanV3Q3k1OE40R0RQVTl4eGxYRVo0eWl0YkpKVGYzdWYyRDZI?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "America’s Strengthening Dollar Could Reshape Global Capital Flows in 2027",
-   "source": "Investing.com",
-   "time": "2026-12-03T16:40:00Z",
-   "link": "https://www.investing.com/analysis/americas-strengthening-dollar-could-reshape-global-capital-flows-in-2027-200692859",
-   "tags": [
-    "USD"
-   ]
   }
  ],
  "fedCalendar": [
@@ -693,6 +688,20 @@
    "kind": "FOMC",
    "src": "fed",
    "link": "https://www.federalreserve.gov/live-broadcast.htm"
+  },
+  {
+   "title": "Discussion - Governor Christopher J. Waller",
+   "time": "2026-12-11T14:00:00-05:00",
+   "impact": "Medium",
+   "kind": "SPEECH",
+   "src": "fed"
+  },
+  {
+   "title": "Speech - Governor Lisa D. Cook",
+   "time": "2026-12-11T14:15:00-05:00",
+   "impact": "Medium",
+   "kind": "SPEECH",
+   "src": "fed"
   },
   {
    "title": "FOMC Minutes",
