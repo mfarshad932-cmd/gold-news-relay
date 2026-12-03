@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-03T20:45:49Z",
+ "generatedAt": "2026-12-03T21:14:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -61,8 +61,8 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 56,
-   "kept": 5
+   "items": 57,
+   "kept": 6
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 27,
+   "items": 26,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 16,
+   "items": 12,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 32,
+   "items": 30,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 3,
+   "kept": 3
   },
   "fed_calendar": {
    "http": 200,
@@ -126,21 +126,49 @@
  },
  "items": [
   {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "source": "BBC",
+   "time": "2026-12-03T21:12:19Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T20:49:33Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”",
+   "source": "ForexLive",
+   "time": "2026-12-03T20:48:07Z",
+   "link": "https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T20:30:29Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold price gains as crypto rout shakes faith in digital assets",
    "source": "Mining.com",
    "time": "2026-12-03T20:28:20Z",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1g5eUt6bnhnYjVEajdwU1Y3a1FaVjJVNmhKR1A3UzNIQVF6NVlKbXphaDg0QmtCQXlGVVI3aVoxcTNMbVYtbU9uTGJuZ3o0UHZUOHN6TUgzd0o5QURsMV9zSlF0dlRDeWFqVU8wTGRjRUo2QXV4Y2NnT0EwcDdZcDZNeDU5a2NRbVhsOTY0cw?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-   "source": "BBC",
-   "time": "2026-12-03T20:11:57Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -226,6 +254,15 @@
    "tags": [
     "USD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+   "source": "The Guardian",
+   "time": "2026-12-03T19:39:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZEtwSEJkQ3lZWEFDR1VGNXRFdUx6MFlKRGpiS1RxckNiZS04dnFmSnF2bVhZeU1GcEViQ2xyeVV4TFNZYk5pYzlZYUc4SGZMTER4Q05RUWZJRTV3ZTdlVk1RSjVSNkhHTFZIZ1hkZXY0RjBBb0c3QTFfLXVKUE42ZzBZR2t3MExVdHZUdmQwSHRCd25JSlpoTTNsUDJyamo5NGtVaVpvamlWSzRhZGVjMUQwV2laNmFCaGxHLTdXOVp3dXdaSTZOTEdzMlcyV1lFMWdPVXNiak9WZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -407,6 +444,15 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckxQU3JfODBMRGlWdWdRN0lmMWJCa3VFVk9wMGRLTDlZWlBueHdfODd3RFk3Z3VmbXhZWklfVUYySEJWU09hMjZCdjFXTFFIYWhQaktyeFdlNXFhT09SMVF4bGtEYWZDZGNlTU9pc2ZvSGdSV09zN01IWGNiRktmeFVha0NUV3kyaWRqVFgxZG0taUxJcWl4SmJNV0Rsc2oyQWowdjNQMzBtSXlKU0RGTW5n?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rallies As Bitcoin Dives 10%",
+   "source": "FXEmpire",
+   "time": "2026-12-03T18:10:56Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS21sRm9ObUllZXo5QTI0TUxOek9iYm5uckVuV3FxNnM1S0hvdG5uNW5mTDkweml2eHktcUV5OWxrTHlQNjI0WkttZld1X2Z4SFdQR1U4dG9TWE9KY2w4d0FldU1RWGppWmRrclYtUTBycW5qc29aUlhPV0VYRlJqeEZyMFhRd3FaWm1JX2dvVy1ZR0sySDllbjZDaE5aakEzT04zQ0dfV2gxcmw2UlpPQjNpWmw5b3ZtWi1GZVZn?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -629,52 +675,6 @@
    "link": "https://www.investing.com/analysis/americas-strengthening-dollar-could-reshape-global-capital-flows-in-2027-200692859",
    "tags": [
     "USD"
-   ]
-  },
-  {
-   "title": "France opens investigation into former Assad adviser Hassan over war crimes",
-   "source": "Reuters",
-   "time": "2026-12-03T16:38:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHRvU21RRHBoTno4ZVl2MzNtMEVlS2NGU0tnME1JWDNCTkEyVlFWdVhrQmQxR0o3TmpyWVExaTJzTUhRN3BSZVFrN2hwZDkxeE54X0I5OWM4bHBXZGhNcVBRMklVRGpfUHkwNTZTaU5HMGJpbkJUZ25tVlN4QUhaQ0FfSGN3ckRjZjB4UG1xb281aWcwU0w5SUlWUmhVYlYxZXh3dkJSSFJfYnVsbmY2TDNkYUEwak1U?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine",
-   "source": "Forbes",
-   "time": "2026-12-03T16:33:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWxBS0lSMHp3LVNHMEpYd2NhZ09BeVZTYzlDb2pxWWpPZ1YybFhvM1Uyc2ZveHExNEV5UTRtWnlVUDVLTnljOFRFMlJXM3Aya0hWWm1PMXNiUE40Ynd1UzdqSUxpSVZ1UURUZGdDTDN6QXZ2MUhXSFlGYWVjVEdLYlc4aDlyeUVncy01Y3JadHJaeF93bHU5YjVzWDRROTJ5bXRfRzhobzZtd3YtOG5SRG1DMzFnQlB6VldOcE5BQ0s?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "VSXY: Sales momentum lifted FY2026 guidance, despite temporary logistics costs and tariff uncertainty",
-   "source": "TradingView",
-   "time": "2026-12-03T16:26:39Z",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQLUMteF9SNXJNczJSdE52aVlqT3NON1JkWjQzMVpqMFpkNkdjWU9DS0psVGJ1YlMtODJ5cF9yYlBHT0JTQk9iT2FTeWxvaEE5Y2N3V3FGQkd6TFpublNrTk1tY2l1TmlqYTRybEpzdXp5SEp1bURJLXVhUnJwNmJiOWlHUkN5MmF2cUVqWF9iMnQ1MS1RVVRxMlM4TUIzbl9FZ0lITW9UcjU1dWdxejZabWNMdUFDa0NuMU1nWV9oRlYzYnczX3VHeTluWk13N1VGNXNjTi0zR3NrTFN4ZGFLRnUxWmN6WHd2SEZ0TEZNWF85dm9YNy0wbGk1WVlzWmJVS25qYVE4Z0JRbzdybUJ4d0FvajU?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T16:23:46Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2RVTGhwYzVNUWNBTEJIS2VzeFZRVDNWV2dpcTRZMWEyaldrQ2h2R2o4UUJ6T1MzV3E4Mm5lWnZQQWtHX3RteFZXelZNWnBxR1NGZl9lX2FEM1ZzVXdsLWdWZ2pGendlSHVCNm1PRlVvVHhvcy00dGhSMUMxWXpPRVVrWkJmVTZTS1FLeF9tWWFubW15RVVDT1VxdS1oWERtaWdSZmNPMDdFbWlFNnfSAbMBQVVfeXFMT0tXZjlmNkxRd3poRVVUa09PN2VfSXdqZTVORVVMSVdOZTlJY3QyTkRTaHN5UVJXc0FoUURaZHdEaGhMcWRGWlJUd3FqZFowWjlfYVJBVmctVlV5Wml4TjdTd3JqdTVwSUJQT3cxUVB2Z3NvUjFfSTlWUHRTLUl6X2dYV0dvN0RxRVhmM2J0d3dyYWFtZFAtMlRMYW0tc25FWHV3NmZwbWFObFBKUXZwc3p4TUk?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "The Drop In Gold Prices Provides A Good Window To Take Advantage Of AEM's Leverage",
-   "source": "Seeking Alpha",
-   "time": "2026-12-03T16:23:31Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcHh6SjE4bGprT3Z3OEtMYUczM3dZNERrSHpKR3RSSWRBOXVGMnN0U2R6N0kwckhMN252VnhRazB5TlY5bEt0Qk5HM0pFU2N6T3FGZnNEb25ubXd6WGREX2Y0X2FIUG1Sa1hYRmRROXdqVEF5bGNvaUs3dWF6MXZxTnNUbE4tZmpmaHI0Y250RTlqb1ZkRnh0bV8wdHkwajRCNVdMVjdzSUR1c3kwdGR4akdKMU1PTmxmWHhLeTZMdw?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
