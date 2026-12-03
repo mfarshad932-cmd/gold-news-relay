@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T16:01:55Z",
+ "generatedAt": "2026-12-03T16:30:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,17 +47,17 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -81,43 +81,43 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 27,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 18,
+   "items": 12,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 16,
+   "items": 12,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 15,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,73 @@
  },
  "items": [
   {
+   "title": "The Drop In Gold Prices Provides A Good Window To Take Advantage Of AEM's Leverage",
+   "source": "Seeking Alpha",
+   "time": "2026-12-03T16:23:31Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQWlJeHRwNW5JbDZBUTFrUlYtOW5UdEVsc3B0Y0oxblE5ZFUwM0RxTHhFZnRYdW5FLUFHamlXOFlxMFN5VURYQnYtc2NFU01BSDBGbFAzVmFFRUJQc1ZMUlhtbXd0cTFKWHBBYW9oT2JrUEFyaHVBeTFYLTlXcFdQUTBLaUg3MklDSDNQWGljYndGMDhCSUxqdEgxbVU4V3NULUJ2YkMwaDhQY01qOWFjZHJUZXY0N09zVjVZNFg0R3ZiM0JVTGhpM1Y1T3p2bWR1TFQ1Y1NpR00?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "source": "CNBC",
+   "time": "2026-12-03T16:18:43Z",
+   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Fed Might Buy T-Bills Soon—and Warsh Could Tolerate It",
+   "source": "Barron's",
+   "time": "2026-12-03T16:16:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQV9tTW90TXhJdkNoQUxNd0tVVGtnR2lFdVNTTmI0SVRzWEVtZkdwalBObGx1VlhjWjNGSFlKd3NSUWRneG5ZaGtZOWU0ZkRqMHZLWUtTbWtvc3JyaVRqN0prb0l5WnJGQjktZ0FLQzV1LW9WdVpvdVRXTS1xZVBxZXFpVTBFTnFZ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds",
+   "source": "Bloomberg.com",
+   "time": "2026-12-03T16:08:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblJzLVk4LS1yTEdkUmVpZ0NmZUllMnBLdnZYdmRmZUkzcnhrWXk1TWVoU3ZVS1FZUDNnWWVjazB5YmNydTczcktOVkQyZ1MzVFBkYmpWck5GOHlRdGdaLXdrOHBPZGhhcndWU2pRWk1vM3AyMVRDY0ItTEw4dlFkSGRMV2s5WGxqVGI2ZjJKUzF1aVRvZnhZN1JnalpUUnFQank2bU1RVnRCZnF6MFcxcWhGcw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold Up 3% To Two-Week High Ahead Of US Jobs Data",
+   "source": "Forbes Middle East",
+   "time": "2026-12-03T16:00:35Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc09McGZ2NFYtUG81ck80ZnlIN2Y3amVNb28zTm9kOS1ZcDJsQ0dqLU83RVA1VE5Pb3AwNXFPYjJaSjM5aUtWTmIxcS1HRkRXXzJhUFZmSkVSbEhDSWRoZkxRLWhibEJWVFhxSFFhS0t3b0IxaG1YZmR2bFJwZWZkZnU2ZHhlLVpNQlFIRWcxY2J3X2pKLWUwMlZ1eWV4WFlmNjA0VlAydThyQXNVbkJ3bDFhQ3Q1WjV5WnIwSQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gulf Spends Big to Shield Its Economies From War",
    "source": "Bloomberg.com",
    "time": "2026-12-03T15:54:11Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHZjeHJOakR4TEtXT3AwUXRra3F6c3pNN2RaR3hZOG9NUkpKSFQ4UHNSU25ub1RNQXVqT1pIWjRKTF9oaHJiSDNtOHBPdV9tTUo5a0ZFZE0td3Q5T3JzTndtYkxpVVQ5STkxSWRXdlJqZndIVGZtZV8teTI5M09aelA4NFdJRldhek1oVG1IaWRCaVpncmFTcDhRTHUzdUpxWnBQMDByUjNXQ0hGRjNwVlVHbmZ5Ni1leEUzUVRzUEs?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
+   "source": "Al Jazeera",
+   "time": "2026-12-03T15:53:12Z",
+   "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Watch Gulf Spends Big to Shield Its Economies From War",
+   "source": "Bloomberg.com",
+   "time": "2026-12-03T15:52:32Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbUFnWFlXcWlrQlFEU3p2OUNkdXJuRWhwd2VhVW9aajg3cU1hRkJxa1MzQURZQlZib3dsRU55WXdrQmRIZWJlRFhxQnVWOUJndlV3bGRfRkpnTVBhemhBQ2pFOFJWVFJ4dW8yZjQtOER3bUlrTXFqRUJhYS05blU1RTBUX2xVaXhlWkpXSUxKa3duMHVCTVJNWWpuYkt2cmFGdE9nMzlB?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -328,15 +391,6 @@
    ]
   },
   {
-   "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-   "source": "CNBC",
-   "time": "2026-12-03T14:40:08Z",
-   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "The price of gold today, Dec. 3, 2026 — and the best places to buy",
    "source": "CNBC",
    "time": "2026-12-03T14:38:38Z",
@@ -458,6 +512,15 @@
    ]
   },
   {
+   "title": "Russia-Ukraine tensions flare as OSCE meets with future uncertain",
+   "source": "Reuters",
+   "time": "2026-12-03T13:52:48Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHhFelBfa25ZR0dHSVZGVkpvRlMxZ3Y5ZFJYLTkzS0JfZFdqU2xqRW5kN2JoRGhUdWlNOXA0Vk9XRnVyMmxjcmliTE5HeUVvTHNqTFdDcFlHdGxJNkk3TWhKN21pY1c3YVZyNi1NdnhaZGpDbFBJRHhtangtRUo1dENFVmI3anN6OERyMTlPVFBwMFJybE9qOFdGSnMwd3RVUWRYUnNYVktLNzd2Uzh4RzQ0VVhRclot?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
    "source": "Al Jazeera",
    "time": "2026-12-03T13:52:13Z",
@@ -473,15 +536,6 @@
    "link": "https://www.investing.com/analysis/gold-surges-past-3740-amid-bitcoin-drop-bull-trap-or-breakout-before-jobs-data-200692849",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Spotify Wrapped sparks backlash over data and links to Israel and ICE",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T13:49:40Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/spotify-wrapped-sparks-backlash-over-data-and-links-to-israel-and-ice?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -620,57 +674,6 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "VSXY: Sales and margins improved; tariff refunds lifted YTD results, while Adore Me faces a wind-down",
-   "source": "TradingView",
-   "time": "2026-12-03T12:42:27Z",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkdkQ2tDdG53MS1ZTjM4NFJjdE80N3d3LW83S2JvTnJVeDlmeFc5Y0w5aGltSFU2VFd2V3Nwa29jdkV3NU01bFFfQW1WWkxBanQ0QUhwYmhicURZbXBIaVZKUUE2UlJ1c1dqWjJWQ1A4MEpUR3NVWDRlMjR5MzNUTW9aSFdGZHYxVi15UGFfN3RnMHdvM0oxWU4yTXdZcjVDajBibkVyMHI2RUZKZWJRbjRKNi05NUdtM2JGU0RhaGNlaGtjQmhJZjlWbXNucGd1cVNGbEFNeXF2VlgtS09RWWMwUmxpWkxXVTZqT3ZVMm0wSHVQQmpCUW1Wa2FMNG51VEN0Q2tsZ3dRNG05WWc?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Why the stock market frets over 5%",
-   "source": "Axios",
-   "time": "2026-12-03T12:32:33Z",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Wall Street futures fall up to 1% as investors await Huang’s Senate hearing",
-   "source": "TradingView",
-   "time": "2026-12-03T12:30:26Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTTN0U2kwbUFtZGlDVTV1SmVrT1FFSHRtcXFXb3IzMEhuZVo0SWZLbVhzRW1fZ0RBcUlrX3o5UEd1ZDZYVjBPRTNCOWhSMWw3NGxyRDFhb0lWNkVPa1NYMDhXcHpTTFhOSzItYl9ORzE2MEhwczJ4M1p0dmJhUVFUYjJhSFVtTFNiLWFaMWFORTluSDl4Umo0SDIxRkVnS1JsTUtvaGtzcDMzMXJhaDQ0VUlxZEwtZy1UeHduT0l5WEo0ZnFYMVlrd0JwYVlaMFpaQnlJ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Indian State Miner IREL to Test Rare Earths from Vietnam",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-03T12:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazJMNGNKbTFBRXNid0pLUm1rWnpwUXkxbjJsNEdvSjVkSEkxWHRvaHJ4dEVyY09YUHBUbjRKT21haHhGc2xDbTFqaXZQakx0aWtlamtSUVZPbE8xYVhIZEFfdjRvYnVIN2V1SkI4a3pxYmhHMzFEbVgweGxUT190UTFlSmFFQlctWHFfV2VraEkzM0hZek5EUW5qQlc0X2JfLUI1bXFNNFZGZUwzOXA2NGFn0gG3AUFVX3lxTE5XaGFLR3VlOTROcTA3TWhhTDFrU01kVHJ6SzZnRzBndTJNQWNLc19kYnM1WWJ1U1RkRGlpZnBuYWszdkRzZ1pIbVhsNE5XMmJ6WUdjaTlQczJNSmlSV0hxWVhyUVJQemtVTkkyRjBLazVQMUZqZk4wNnRqTmZpcl9TNzRUYW05UHcyU0wzLVhLdEJuaEVmZW9vQ1B2OTJSeWZTR3hDOTN2TzhzcHZMZXpCWFFYaHZLcw?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-   "source": "CNBC",
-   "time": "2026-12-03T12:29:29Z",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Gold prices today, Thursday, December 3, 2026: Gold prices firm ahead of tomorrow's employment report",
-   "source": "Yahoo Finance",
-   "time": "2026-12-03T12:19:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYmhPdVRuanlHVXRQVU5NMG4tVktSR29CNTd0TUxtaFZvWTFpMHBZYlNGaUFweThBbkNUVXphd0NPVVV6Nk5KY29HYXhPR0JKckRUMkdJWXlEWlQwb1dDNmxvM0RsS2lRdHEtYndZbmJxS091T0paTTc5VHd2TkNDUHJRdHo0VHJkbzdoS2ZOTjEyazNmeWFuNGVZbloxS0JIdjBweGthZnhINFQ3bzJWeHBGRmd6Z3RQVHVscWNMVUFLbWJzaW9COHlfN1MwR3VMNmZ4YU5lSnhYUmJ3aWFFM0M3M1p3dGZfUWpwTll4Ujc2b3FfeFVxRVJWc3RUUkpWSlE?oc=5",
-   "tags": [
-    "JOBS",
-    "GOLD"
    ]
   }
  ],
