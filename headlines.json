@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T19:20:43Z",
+ "generatedAt": "2026-12-03T19:49:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 3
+   "kept": 1
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 35,
-   "kept": 7
+   "items": 37,
+   "kept": 8
   },
   "aljazeera": {
    "http": 200,
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 27,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 15,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "gn_war": {
@@ -101,23 +101,23 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 17,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,44 @@
   }
  },
  "items": [
+  {
+   "title": "Opinion | A sweetheart deal for Russian oil",
+   "source": "The Washington Post",
+   "time": "2026-12-03T19:47:15Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUk5kRkUzR21FU005TEhuV2tyWm5FS3drLUllMVRlT0FmSVNZTmhIM01CZGRzQV9EeEJSNTJSNWtaQXlPNWlmR3FralFoVzhEclZMTjV2cjlac2hiM2hMOHZUNzNSXzNaMmlfSWhMUmlDLTBhM0hTRkZuamhqQkJOSTZ5dzBoR1lBNU9MdkgtNGxvZzdVZHRNS3NybXZGQjJqYjlSNTBtQWRGN0Z4?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold soars as Bitcoin plunges 11%, USD hits new 20-month high",
+   "source": "FXStreet",
+   "time": "2026-12-03T19:45:21Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUZwU3psY3h2cmo0c1lUX1AwWGwzZ3MxcmU4NjlWcFk5NnFidUtORzB0SUR0RjRGYzgtcWtBZFQtVk92QmNtN1gwR1dMMXFEQ0ZkLWdkU1NOeDZSVE9ZbHBURGd3WUU1cjhRVVlKODRjaE9qbTdaS0RSc1VfVEpQZWFsd2tFZWQ2M2IycDZZal9YTmk1MFVQOHFXOTl1aHFYNERMcQ?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold is back on the menu because there is no new math that can break it",
+   "source": "investingLive",
+   "time": "2026-12-03T19:31:31Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNURZRUFnSXFmT0xkOWRpc1RWMG1QUVpWTXVNckUtMk5JTkVFMzJsVGJIMlpkZlBwVVNSM2JTTFdvQ2E5Rk02YVo4YUNQUzlMSUlwYVR1QkNjOG1qN2tZcHItZU1nTHg0bFA1RmNRV2VaZ01zeVpTVzFkR1N5blRVdjZlM3E0Y0gxZzNoaDN5UldueGoxQWxhbFlUVFJKVHBrdVFSZEFoNmtlcUZVZnJF?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+   "source": "Investing.com",
+   "time": "2026-12-03T19:19:34Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "tags": [
+    "JOBS"
+   ]
+  },
   {
    "title": "What Japan’s Yen Interventions Did to Gold and the Miners",
    "source": "FXEmpire",
@@ -162,7 +200,7 @@
    ]
   },
   {
-   "title": "IDF urged UN to address Hezbollah's role in war, deaths of civilians",
+   "title": "IDF responds to UN allegations of war crimes in Lebanon, urges for Hezbollah to be held accountable",
    "source": "The Jerusalem Post",
    "time": "2026-12-03T18:56:07Z",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85QkhJbjNfQnI1ZlY2eTl3TDQ0Q3dUdmVVbmtvdjdzS2padm5tOXZ1SWpyTG9NRTFRMkpKS2NkV0NNT21ZRlRzWHRobkZFQTVzTTc3MjM4Y2FKVklp?oc=5",
@@ -253,6 +291,15 @@
    ]
   },
   {
+   "title": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-03T18:31:53Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEhTbk56SFo0aHpVQXF5RlhDa2tqdGstcmVoQkJ1SHUwSXNqMWQ1NUJaNnlUZGdVQUkwSHE5cFFVcF93anlyVWlkcmxMUVQ3SjNOZ2w0YkxqcHlvNkNaRWxJRGYtZ2R4SERod2dwemdfeGhONUpKc09CR0xabmJ5dXEyZWRXTGRaclNENWs1eE9oSFZwd21Gci12aXBKYm9VWExMb0VWdGU2UDlmQ0lhTzVERDlLX0HSAbwBQVVfeXFMUEtnbFhnby13N19pTlctV3Z0dmEtaExEYXl6QU55ZmVMaS1VRmpTNFRWd0FjZDlRMkU0SXVHbWpWOFliN2o1S25HbDhCM181dVVPYXNxeUhqb2M4Q1g1eXNOektYZFlxTzBzcFpXTmgxSXRlemxPV0xxRW9wS3VldHZvTU01VFJJbVhlbFhDTHRtNW13d0NXN25Lb2hsbU5EU3lSQ1l0ZnVSVW1YR3ptTXcxdDdvdXRwSFJFd04?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
    "source": "Reuters",
    "time": "2026-12-03T18:19:43Z",
@@ -289,6 +336,15 @@
    ]
   },
   {
+   "title": "Putin Faces HIV Epidemic in Russia Alongside Record War Deaths",
+   "source": "Newsweek",
+   "time": "2026-12-03T18:06:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BHN2EySlZQdTc1ODNWTUlPbDROR25ZWGUza21zWTJvOTNfYm52NnFYNmVrYU1MZGJxQndLV3dCOW9CSDhuTjlicGRnelRFdVJpM25maEQ3QkFzTk10Z1U3dko2cEhEbTlweUxmek1VSkVRclJfbi1xTmc0QVRrWGVIRmFWcGpqVHFfZ3hsX1VEeTNNVFBzdWs?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Rubio told NATO Russia isn’t serious about Ukraine peace talks, WSJ reports",
    "source": "ForexLive",
    "time": "2026-12-03T18:02:54Z",
@@ -317,6 +373,15 @@
    ]
   },
   {
+   "title": "Gold price surges as Bitcoin rout fuels safe-haven demand",
+   "source": "Mining.com.au",
+   "time": "2026-12-03T17:36:14Z",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GMkE4VElxTFRZc0RjWHpEQThEZ19mbFIzZlpIdFIzbm5JQmowcFNBWjBiWTNaMjFYZ1JMR2RpRDVTbjJmdF8xbmM0NnZRaW43Q3AzUnJIUUxLR2wxYzVPRW1WYUZ4RDY3SUx4Z3NQV0lyUQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
    "source": "MarketWatch",
    "time": "2026-12-03T17:36:00Z",
@@ -324,6 +389,15 @@
    "tags": [
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "BP Sets Aside $6.1 Billion for Deepwater Horizon",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-03T17:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkhNNEJvc2JQalBrVDRvSzlpdzdKeU51VGJKQlEyald1dWRFanF0MkdpM0tleWI0ZGtoN1NabHNlM0ppOXlmUFYwNEtaSlpKSXh2U3BzWndzOTBRRzhBbXdNaWVOV09wem5vd1pBa0dKRWZWX1JEcm9PUE9lY280Qld6TE5GWXBZbkI0bUFwRVVscG11V25KQldKN0ZOMUF5b0R4WNIBqgFBVV95cUxNODNhbXpFLWZ5ZEtWSlA2Nlc0cmNyVFZ5Vk1odFdvTFRwa0NDRlJMZUtIMHFwaFRSQzFYOE4zZ2w0Zkk1MEMwM3MwSlppOGpnck5Ha04yRTdqOEVPMHBTcHFtVGtNcEoydXk0ZHNKSmM2bEJuNlR6U0E4dmVnYllUcncxR3Jvc19VdnVDNzdSSzAzSDNnWDVzTmxOQXJPV2JVLTJOVXRuRUFYdw?oc=5",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -342,15 +416,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
-   "source": "Investing.com",
-   "time": "2026-12-03T17:18:22Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-   "tags": [
-    "JOBS"
    ]
   },
   {
@@ -607,72 +672,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGczNDBwUHlVQnNFQmVmYW12NlBTc1MxV0tlRkZRWmpZQW91Tm91c3B5Yk90eTc5ZHAzRkxVMmpyem8zMXlEMFkyaVQ5SzVyTk1UdHZtODdOaXdhX1ROVXUzNHp2WHNYNFh4TTFEMDB2U0ZzaWZkVTVVeHVoNHF1WTVWb2RLeGtOU1Fka2pILVdHNFpScGdnSjhxM0lGTVpYcFpfaEV4ZVk1Sk0?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "The price of gold today, Dec. 3, 2026 — and the best places to buy",
-   "source": "CNBC",
-   "time": "2026-12-03T15:25:27Z",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xdldjS3JLOWlCRGZacmt2Mkg2MTdsY1pVWVE1NzJETk9CZVNXei0tMmlDTnRHR3EyM29lTC1pNTRZb3g1TDZNMGNJNkFlOFZVTjd1R1A3VENVVXNUNk1SZVpRRWZ6ZXU1VW53NTIycVjSAXZBVV95cUxPQkFOWEUxc2tIM2FGWkhvei12M0dNalFteDNfR2hOcXFvX29SSUpHN2hZeFJCd011X0pvOXoyQ2FBTDA0ZmRGemhSdTBzamIzZzVLUlhUbFNweG9CdlRLY0o5dG5zb1JDcUZYUTBaOU96ZlR1S2NB?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "US Dollar Hits Highest Level Since March 2025 as Treasury Yields Climb",
-   "source": "Investing.com",
-   "time": "2026-12-03T15:12:53Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnFoUW5RX0JwRk9FdXZsTWRwX09PRGYwQXM5LW5DaTJhaWlsamU5d2ZtY0tvWWlmS1Y1ZzdZU3RreVlpcVNXOEltSVhkbVF6cWF0dmNJcFlxRnJZS1k2MWFvOUFLTDlGQ0tGUUVnaTRrelZlSHR1RG9ZaVRaVVVaM004NFdXWnUyYkhRNE1FV0szLUZjVF8zVlZSTk5DOGJpcUxjQUFCMkQwTExDZnJNMERvNFhRZw?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
-   "source": "Reuters",
-   "time": "2026-12-03T15:08:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3pxa1JYa1ctaDVJSThZemVpQzdvd194ZDliVk9ZQzlwZ3djZVRjTjJJNDRxNE9WZF9pTl9rTW1NTGFYS1MwSlFINXpJVEdNSmd3dGFMdzBUbjhHVWRiRnkxS1pWcEpvNU96WHZfSndIZG55TUoxNm04WEw5TU1oczI1ck1pZExCUnJxSjZoTXQ4bDB0MEYyWWNhMzlXRWVmd2R0azM1Z1ZvT1JSLWhfYlMyNGJaUG9CRUNoWkxLZHNzNVlDaU92SXpaOA?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Inside Iranian fish market near Strait of Hormuz as war unfolds",
-   "source": "CNN",
-   "time": "2026-12-03T15:08:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnFhRUlRVExhWVk4dFlMcGVCR3F1Zk1KenlRNEs1THdGeFRPMk51S2IyWi15SlBDQ3dDMHVuRHRseEtqYzNqMEJQRDhjSDVlU2dUUnZiOEl5ZVNReUFrUWhnRTFNS1YtOVo5S2FzWWt2YUtMTGhBclZWUVVLYlMtQkdwWnVRdFhCTWFLZg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "IDF threatens sanctions against settler farms linked to extremist violence in West Bank - report",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-03T15:00:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMlptWV9VZ3V1MWdvTWpocURsenZIWnM3TjVEUHE0RGNER2pObUZuREljaDVVa1RZdGFyOS1sYlRLTWdwVUtEcF9JRUZnZHQtWnJXQ3Y0NGo0Q1ZX?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "EU Sanctions and Ukrainian Strikes Put Russia's LNG Trade at Risk",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-03T15:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUUJVd082QXlQYVM4YndEWFdHMVB0SFpxSTdocXVRYUtXdERLcHNJMG00TXlNNzhZSWhVaE8yeXMxdzR6bldUR0dSSFd1b0VZN3Q0aXlsYTVOYzhka0hDNGVEWnMtTWNIcW05N2V4T3NpZkNEU1Y0eHZUcF9rcV9jUWJWNmVJM2lxRzZ1Z2ZwbVhlX2JBcHZ6THFTdl9MM3dfajVBTF9lckdTNWdpZFFSZEd30gG3AUFVX3lxTE14Z3FKZ3FqMThCWFNLajM3cEZqdzdlUmhMMEFlMXh0R20tT0tMRHF4dm1TNjdqNVhFOE1KSGJIWFZoUTdlaXJ4Y0MwOXFMU1JfYnFyemYzRmhDRndpR1ZXSXBmbHYyU0sydUgzWkowd1RvR05sR2ttUzlLZFA3elQxUGNaeXREQ1RkS2c2VFpodGNMOU9GX0hyVXVQTzl4emdxc0llT2FWdTNhMjd5UkdOUnJhTlNodw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Israel’s business leaders cannot afford to ignore the boycott threat",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-03T15:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQMjZHdFBvcGRGWTlvRkxROGotUnZSOTBDcHVQTTVqZEhCdlRobnpZVnZJYnlwTXdLZXNsdWdtc3VHUXg4a2pkSVdqMUNTQ1BGRUFMQVFWWQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
    ]
   }
  ],
