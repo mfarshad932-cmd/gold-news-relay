@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:47:10Z",
+ "generatedAt": "2026-12-04T14:15:29Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,17 +37,17 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 12
   },
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 38,
+   "items": 37,
    "kept": 9
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 22,
+   "items": 23,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 23,
+   "items": 26,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 13,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -126,13 +126,96 @@
  },
  "items": [
   {
-   "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+   "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
    "source": "CNBC",
-   "time": "2026-12-04T13:45:25Z",
+   "time": "2026-12-04T14:14:58Z",
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Treasury yields slide across the curve in response to the latest payrolls data",
+   "source": "Seeking Alpha",
+   "time": "2026-12-04T14:06:41Z",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTlQzdmZSU25CbnlqakVxVVlOaXU3MnlPSWZQTlpraW8xdDJkZzk1YzJnWE5UQ3BJcDRLLVM3U3VGd3hwZFBHRjJ2dVpSRElrMzB2UmlSWXVTb1RHU3Mwd3RZMDl0VldNcm1BZkFKMndKY2Fnb0wyTktHZDh3dkllQnBHZXdWbk0yR2VDYndoc0NHalZReHF0Vzd1MktsS0NxSXpwcmJud1pSNEpGSS0wX2JiMGZsTFl6ZGRkZGF4M0J3cm00XzIyc2xhZjJRd1ExaUJFUDhPXzVnU2pFRnlhWWRvQThKUjV5ZzFRRllySWdsLUVzbGJZNmtxLWZ2MU41Nm1sVzZ6QURSY25KNkE?oc=5",
+   "tags": [
+    "YIELDS",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T14:06:02Z",
+   "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Economists See Fed Hiking Twice More Over Coming Months",
+   "source": "Bloomberg.com",
+   "time": "2026-12-04T14:05:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "U.S. Treasury yields fall after shock payrolls contraction By Investing.com",
+   "source": "Investing.com South Africa",
+   "time": "2026-12-04T14:03:45Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUsyQlNmRkNSUlZlT0VrWngxMWpPS082bUtzY2VoNlpBWVdQbkVsZDQtcTdpRUlJRm50dEg5YzJFX3FkcllHYXgxWEtLZXJiZnVTNloxRXoxREpuX09YYjZrVWlhUnd3eFlFbmlzT1ppempmSGtUWG1IOURJYkF1VHB5SzFyakw3R05DUUdQYmV0SGV1bkZxUWYzZXpuUGx1WVF6b2FMQ0JwdERTNmpiaXN4ZUdvWTdXc3hmLU9B?oc=5",
+   "tags": [
+    "YIELDS",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "U.S. payrolls unexpectedly drop in November",
+   "source": "Investing.com",
+   "time": "2026-12-04T14:02:48Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-payrolls-unexpectedly-drop-in-november-5067412",
    "tags": [
     "JOBS"
    ]
+  },
+  {
+   "title": "US job growth stalls in November, muddying the Fed’s outlook",
+   "source": "Politico",
+   "time": "2026-12-04T14:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG82Ym9IOFE5TTVKbmhHcmxDb0Rzbi0zMTc1MTBMYzJCOXowYVRkRkd0Z1BUaHVKdUU4S3ZfaG1QRFFVWTd5NUF3alBkb1p2ZElEMW1DNzVlUTJFSEpkWFI4LWpEeTl3aEJlb0N2aDhSZ18xQmtORTB5ZFVCbFh0RzVjQzltTkNvWlQxakw3dHI1cEYxM05YX3VOTVlJTXI3ME95ZE9JN3gtclMz?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Russian journalist detained by DHS over alleged sanctions violation",
+   "source": "The Washington Post",
+   "time": "2026-12-04T13:47:40Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGlmX3l3bjczY0VnZDFGem5SUEYxdF9oZklVR1NwMFI0dlZ2QW01YmkxdG02NUJmVzh6N1NLaEdfWVg3WXBSejBqQ3hnTHJSajNNWV9yZTdnYm10ZUZVVXlOQUhMS19xNTlfRDI1bE5VY0U1MEJMMjNiX3dac3hlUE5lR1pMX2lWSUdnQXJJQTVCMzI4NjBPYWdyX3N4Z0RBRTlFTWFpNUo3SXN3VEdGcXZUZnJXdThoSF9LX20wdkYzMHA0eDRN?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat",
+   "source": "FXEmpire",
+   "time": "2026-12-04T13:44:51Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0czRnpscjRRT0xCZWNvcDhKbzdWSUNkQ1Z3OTh4OWZOR0FvTUdGN3JHc0hIUEVfRlE1bG5PZ0dDcFFPd3htaWR4UEYzenRJUEF1R2tpSjAwaV9QaWk0akJtX3pFN0VyaHkySEtHeGZmTDBESlktMWRJWUtuaTA1Sm81NVlELXF2TzBuSlgyRXBSbWxBbUZkakQ4SG1EMFVmVnhMQ3ZBYmhJd3dpcHhUZVJFaFlTYlJ5MEZB?oc=5",
+   "tags": [
+    "USD",
+    "YIELDS",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "US unexpectedly lost jobs in November, report shows",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-04T13:41:15Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
+   "tags": []
   },
   {
    "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
@@ -171,12 +254,48 @@
    ]
   },
   {
+   "title": "Canada Employment change for November 23.9K vs 20K estimate",
+   "source": "ForexLive",
+   "time": "2026-12-04T13:32:16Z",
+   "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "U.S. Nonfarm Payrolls Unexpectedly Decline, Missing Forecasts",
+   "source": "Investing.com",
+   "time": "2026-12-04T13:32:08Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-nonfarm-payrolls-unexpectedly-decline-missing-forecasts-93CH-5067402",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
    "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
    "source": "MarketWatch",
    "time": "2026-12-04T13:31:00Z",
    "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "Canada November employment change 23.9K vs 20.0K estimate. Stronger than expected.",
+   "source": "ForexLive",
+   "time": "2026-12-04T13:30:18Z",
+   "link": "https://investinglive.com/news/canada-november-employment-change-23-9k-vs-20-0k-estimate-stronger-than-expected/",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "US November non-farm payrolls -6K vs +90K expected",
+   "source": "ForexLive",
+   "time": "2026-12-04T13:30:13Z",
+   "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
+   "tags": [
+    "JOBS"
    ]
   },
   {
@@ -233,6 +352,15 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObEotSUs0c05lYS02MDdhQU5hWHNUeFRHMXA1cnMyc1RwMWF6QjdNaTlMYW9GaTB2TzJrc0JjeVQ0dElWcldaRkhuTm5PUENUUG1saV9NaGMyRTFaNFNMRHo1NC1lU0FKZmMtajMwcnVGdmVDa04yMGIyTWJLQ1ZmREM1M20xeXlVX3pSYXJWWE5IM3RjbUU3ZVpqOHpBYVNJdjA2OTdKdmVNZlRRei0tRkI5Q0pYQQ?oc=5",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "Locked and loaded for the November edition of non-farm payrolls",
+   "source": "ForexLive",
+   "time": "2026-12-04T13:12:11Z",
+   "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
+   "tags": [
+    "JOBS"
    ]
   },
   {
@@ -325,6 +453,16 @@
    "tags": [
     "JOBS",
     "GOLD"
+   ]
+  },
+  {
+   "title": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T12:14:02Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vR29yNzlubXJDaFYxcENXZUZveHN0ZHlKazY4aEs4X21NRUF5MHJ5djRnVWlrbUZvUEhkWVdsLXlNYTRCS1FKLThrRWV6M1YzRExMV094Z1NtbXBvaFdzRllnMjcxTDJIb0lJblBhUlZMcmhweG1ZbUoxMFRFU0U?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
    ]
   },
   {
@@ -430,12 +568,13 @@
    ]
   },
   {
-   "title": "Economists See Fed Hiking Twice More Over Coming Months: Survey",
-   "source": "Bloomberg.com",
-   "time": "2026-12-04T11:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
+   "title": "Allies to discuss targeting fuel supplies to Russia, France says",
+   "source": "Reuters",
+   "time": "2026-12-04T10:56:44Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
    "tags": [
-    "FED"
+    "GEOPOLITICS",
+    "SANCTIONS"
    ]
   },
   {
@@ -536,145 +675,6 @@
    "source": "Bloomberg.com",
    "time": "2026-12-04T10:06:31Z",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmF4ci1MalRFTXpXTTVsTzlpb2MxRE9XaHcxRzYxWGNZeERhWlpXa2NZX2lKTEJxM0tXZkZJVEFreF9Lbl9kWnJSdHp3d0YtT0piQkRoTnZjQU05ZFlqNGhnczM3cjBtUWRKbWtJWmN0N01IY19fVWtqYWdNaV9vd18tNkdId2l6cUYzSExDUlM3azJLRk5veHpqTFJ3QVFPQmhYcThISHkxSGRDRVk4clh6bzQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
-   "source": "WSJ",
-   "time": "2026-12-04T10:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Fed interest rate outlook set to test US stock market's rebound",
-   "source": "Yahoo Finance",
-   "time": "2026-12-04T10:01:49Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Melania Trump goes it alone on Russia and Ukraine talks, without her husband’s envoys",
-   "source": "CNN",
-   "time": "2026-12-04T10:00:15Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGFiVlpsS2gwM18wZ1pyVU9SamJJOHJTbFItOGk3MUZxdk9ZSEZEOExGN1BhSE5sb205VUFDTldyRXZoSjkzRGlxSGlxTUNRS1Y1d1pUNUJQc0lVZXNMTDZCbHRWdnVzS2kwc085aTE0T05MTjZNTDdMQmdKR3h4XzQ3MUg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "source": "NPR",
-   "time": "2026-12-04T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGlMVDM0VHpnN3JwcS0yUjdwclFvQVBiMmtMMG1tbVJocFVlMWVEdkFodmp4RWFSS1RPQ2dHTlp6M0wzM2EwZm5mTjF3dUhvUEswY2VZaExmbk9JSU9heDQ2N3hGbkZjWnhkSUhtejlhZ1pZY19hdUF1Mi1hclVaMGp1MEpVRHM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "GOP Warms to Iran War Restrictions on Stopgap: Shutdown Tracker",
-   "source": "Bloomberg Government News",
-   "time": "2026-12-04T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDBvYlZQZ2pkNzNEWmJwNlZleEZmdEhCcy1VX21hRkdQQmVkbzVkaEVTNWpmbFRnTnVnc2xTRUdrM2ZfUmVKanpXTVVZcTVWVDNHa1B6LTZjRk95Zlo4RWdSVUh2VS1rVnFSOW9kVnVlZlRUN1k1NmxGN2oxaTBra1BFVXA3TUZvdzMyS3hYUHN3VjZ5SjNiUllFTlQ0ejBtMWVnelJTX3diOHp0bEx3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin Doesn’t Need Russians To Believe in His War",
-   "source": "Newsweek",
-   "time": "2026-12-04T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2Nka0FpNjJUbHBZT2ZDdTgwc0ZfQ01uVlQ3UGQ3OTFwTzVYSVhjeWFpaGRaNzE5Z2IxeXVrblVEWXV2clNnSlVoQkpHSFdlV2N6ZFdESW5YbDFRWTB5bnMxU2hZZkNoMWtWM1NWUUhuNzRfOGRMOW54X0M1NU9Fa2FleHdFMDVZT0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Young Africans increasingly keen to study and work in China, report shows",
-   "source": "BBC",
-   "time": "2026-12-04T09:59:28Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "source": "CNBC",
-   "time": "2026-12-04T09:51:03Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
-   "source": "Yahoo Finance",
-   "time": "2026-12-04T09:50:07Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjNka25IcFQ0VG9fX0ZOMkhmVXdFbVNxSk9Ma09vNzA0VUx5dkpseVNySWxWNldGWmJzcF9HSFFHSzdBTXItV1Bqd09QaVc5dVU4akxvdW9xZnFDSElPak1sQmlKRlRkZGhaT2NkcDJwczJLOWNhQXZDd05ObjVEY2tqR1hOVnpJLWI0MTFDN0JZNk1GY0FJ?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Why Trump’s tariff ‘pressure tactic’ offers India slim gains at steep cost",
-   "source": "South China Morning Post",
-   "time": "2026-12-04T09:46:32Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
-   "source": "NPR",
-   "time": "2026-12-04T09:42:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWhOanFMYmw1Z1VuZF9fNjRvMTBnT3Z1N3VPNGVuM3RDQlIxcE9sbFJNRnZGemVQWTdxRUpwWk1lSHg5NlpjcFRWSjBWbmxibmprc1FROWRhbHFSTjJTSlVEWFgyWG1RY294bXpWUVN1S2V5WnBud1dfV3FIQng1NGNEN3AzQ2lod05fZWZSNE5DZ2Q1UlVMUHVtVHl4cUxJUzhIQkpJSW9ZSVhGNEVrUmdiWE5WTXVSYmR2ZzVocUw4dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Woman recalls her friendship with 'America’s littlest diplomat' during the Cold War",
-   "source": "NPR",
-   "time": "2026-12-04T09:41:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVdVa0JYWTRzSm8xb2RqUjFpUEFYcWRBenN2MVJRQ3FYVEhnTmJwTk0tWDB0Q0xqcTRDNmFRQUNsaVpGcE80MUI3a1ZCMERscS04M1BwbVZQYml2bWxJalA0MGROMjJBSU9lMEFwLVVsM0dXbXNNVW1MX2paeWswUTFJQk11OFBuZF9rMU5XVGg3MURfTlY1T21iOEg1R01BOFlsYnZXbUFFWmVwTmxkUExxS1B5VkZMMF9VblVYclNZSWM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
-   "source": "NPR",
-   "time": "2026-12-04T09:41:05Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY0syXzlSOGt0WDl1bndCWkdwUkZyNTFUZm55THlXamU3Y1JhTi0xSk10Y1lMVWlSSGJPRmt3ZlRlZzVRVFZBNW5WRWs3TElHazJ0c0xSWkNsUV82NTE5d2FOQzRXRE5mbWF1LV9qVGhPb1YxYl9MdENMUkV4YzlMUGdwcnFRQUIxc3o3RW5Ba3Q5Y05IYjNqTk1WcWhxUEV1dWVkaHhpYmszUWRpeGNqTmNSdXBwUFFMMnd1aU1jd1hEdTZ1QVE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "5 Top Gold Stocks For 2027: Buy The Dip Now (NASDAQ:RGLD)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-04T09:33:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTcySmVNY3EyOFNSMEUzVzRKT3NTQUVPLThWdzQyOEtZc1gxamZIQmw3XzdwWW8tcDBTY1Z3dThBbnQtU2dwZ24wSzZrTzB4X3Exd1YyNDB0Yl9LbzNmUGRSTU1MM2xWLTZ5cEdnY1lJQk8xc19EOFNOWHdKT0FCbWJ1Ymg4R1FDWmE4?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-04T09:09:16Z",
-   "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
