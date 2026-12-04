@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-04T17:33:43Z",
+ "generatedAt": "2026-12-04T18:02:04Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 0
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -57,7 +58,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +67,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 33,
-   "kept": 8
+   "items": 35,
+   "kept": 9
   },
   "aljazeera": {
    "http": 200,
@@ -81,12 +82,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 28,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 36,
+   "items": 37,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +97,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,18 +107,18 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,15 @@
   }
  },
  "items": [
+  {
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "source": "BBC",
+   "time": "2026-12-04T17:30:48Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Slower jobs growth won't thwart Fed's rate plans",
    "source": "Axios",
@@ -162,6 +172,26 @@
     "FOMC",
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "US Treasury yields fall as tech stocks tumble and payrolls show unexpected decline",
+   "source": "TradingView",
+   "time": "2026-12-04T17:04:59Z",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMjl1bTl6dkJkWkozeDFtVkpaYjZhZElVX0VneFE0cWVtNHd5OHhRUHNCdlNPek1MZkszZnpuQzZNUkttWDNvVFMzZXh5R0J6LXlodUF5Q2VocWpRcjJnWXdEY2JCeEw0SkVpOS10QXNiajdkNDU5SHA4SUpGaUJVUWxFR2lJd2g5dnM4MDdFcG1tNkUtUVV6MXQtTjJid0Zwc1I0bEk1MTgwYXRkbmZxVkh1X05BRGZXOXdsTVhwZXVkdkt0ZEI2azJFejc3M1FCbE1OZTFIejVvNkVmcjZabm00cm5kNDA?oc=5",
+   "tags": [
+    "YIELDS",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+   "source": "Reuters",
+   "time": "2026-12-04T17:00:58Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
    ]
   },
   {
@@ -540,7 +570,7 @@
    ]
   },
   {
-   "title": "Estonia Warns Russia Risks Losing Baltic Sea in War Time",
+   "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
    "source": "Bloomberg.com",
    "time": "2026-12-04T14:19:17Z",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmF4ci1MalRFTXpXTTVsTzlpb2MxRE9XaHcxRzYxWGNZeERhWlpXa2NZX2lKTEJxM0tXZkZJVEFreF9Lbl9kWnJSdHp3d0YtT0piQkRoTnZjQU05ZFlqNGhnczM3cjBtUWRKbWtJWmN0N01IY19fVWtqYWdNaV9vd18tNkdId2l6cUYzSExDUlM3azJLRk5veHpqTFJ3QVFPQmhYcThISHkxSGRDRVk4clh6bzQ?oc=5",
@@ -658,32 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG82Ym9IOFE5TTVKbmhHcmxDb0Rzbi0zMTc1MTBMYzJCOXowYVRkRkd0Z1BUaHVKdUU4S3ZfaG1QRFFVWTd5NUF3alBkb1p2ZElEMW1DNzVlUTJFSEpkWFI4LWpEeTl3aEJlb0N2aDhSZ18xQmtORTB5ZFVCbFh0RzVjQzltTkNvWlQxakw3dHI1cEYxM05YX3VOTVlJTXI3ME95ZE9JN3gtclMz?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-   "source": "The New York Times",
-   "time": "2026-12-04T13:55:06Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "US unexpectedly lost jobs in November, report shows",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-04T13:51:37Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Russian journalist detained by DHS over alleged sanctions violation",
-   "source": "The Washington Post",
-   "time": "2026-12-04T13:47:40Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGlmX3l3bjczY0VnZDFGem5SUEYxdF9oZklVR1NwMFI0dlZ2QW01YmkxdG02NUJmVzh6N1NLaEdfWVg3WXBSejBqQ3hnTHJSajNNWV9yZTdnYm10ZUZVVXlOQUhMS19xNTlfRDI1bE5VY0U1MEJMMjNiX3dac3hlUE5lR1pMX2lWSUdnQXJJQTVCMzI4NjBPYWdyX3N4Z0RBRTlFTWFpNUo3SXN3VEdGcXZUZnJXdThoSF9LX20wdkYzMHA0eDRN?oc=5",
-   "tags": [
-    "SANCTIONS"
    ]
   }
  ],
