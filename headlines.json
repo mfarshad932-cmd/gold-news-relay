@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T13:18:51Z",
+ "generatedAt": "2026-12-04T13:47:10Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -26,7 +26,7 @@
   "bea": {
    "http": 200,
    "items": 51,
-   "kept": 1
+   "kept": 0
   },
   "fxstreet": {
    "http": 403,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,27 +81,27 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 21,
+   "items": 23,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_yields": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -126,21 +126,113 @@
  },
  "items": [
   {
+   "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+   "source": "CNBC",
+   "time": "2026-12-04T13:45:25Z",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T13:40:33Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjFPRGhyMlpmVENUelNVdnBwa3I0ZlBWQ0RzaW9oYWIzeVMyaXcxc0xLZDU3OEVxcUROTjZ4SFBidjl5eFRCb0I5dmRtZFNRdXRwUng4OHhXYUp6bUJzS1REaXNkeXI0TEwwUnFRZjhfUGRoUEFsVVRlbWptR1N1TF95aGJld0hBT1I1Y1p1NGJmYmdOUGQ4QmUwOWpGWUExSjhBV3dYNDNTTGPSAbABQVVfeXFMTTdSUmlYVEFPUE1qbHhqanVkU2JFa0NuSjhPRHZyR2t1WVdxcDhaSDZwM2RZRUwtMXJvREloV0R5MkJLd2tZNWJ2WkFlTnRkRFZDcVVYbjBIald2RzE5ellRR3hRLUhHQ3lmX3VMVUI1ak5SZzR3bmpzNENPSGVYVVp5LWZmOVFuX0tXdGJWRXBmbnFOUTU1NXJlb2s1eGk5ZFZYYnhTVjBrdUJQdWxad3A?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "source": "CNBC",
+   "time": "2026-12-04T13:39:52Z",
+   "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T13:36:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTN4VmdpN3pETHRsRUtJRzVGdGpURjlKRkxpUnlTa1NjalZPSHVzM0IxX2pCZ2ZfVUI4YUNtVTlRQkU5T2NvQURKaE0xbGNTcGFaSmNMOE9oOGM2OVNkMFFuSHZ5dWtfR0E4NS15bnlPRzJnc0JORXZnc3d2ZmtKLVY4YmppYVl4eTNHTFFnNVVsajlkQWtIQXBEVG40RFFJUjFRVUVEMGdyQdIBrwFBVV95cUxPdktxZzVFbTdXc0xZZGpjT3RoT1dQTHhBRHd2SE9lRWFhVUE2d3Rnb0NHbEF5dGVIZFFxVmE0dkhrRTRuUmhXSnk3QXY3dDNVdXJfWnNXd1MtYXk0WElkXzJrNlpKMzNpMl8zbXhoOGdLeHFnOW9lc3RmeDA1cHZfcUZoVmxnOHBfS2RWVXRSVlY4Y0FvdjJoQUFZNURycTFZT1YySWtKeE5mNnVGTEJN?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November",
+   "source": "Kitco",
+   "time": "2026-12-04T13:35:58Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+   "source": "MarketWatch",
+   "time": "2026-12-04T13:31:00Z",
+   "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Investors slash copper bets by $9.7 billion in eight weeks",
+   "source": "Mining.com",
+   "time": "2026-12-04T13:27:52Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDI5S19JbEpXd0JXbEFUYU5zT2ptVE5XT0hMcG94aXJlUlkzQ0N2b3gxbTg4eUo4aGItUUpBdnZyOUlHajlBV3ppWVlDeWJsdVNtVkZDRmhJYnBldWlLZXQ2Zmt2R0xENllOYksyQndBZnJxd0lxcmd2UTBzc1h0WVh1Yk44WmRz?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+   "source": "BBC",
+   "time": "2026-12-04T13:27:11Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "source": "CNBC",
+   "time": "2026-12-04T13:25:44Z",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve: Strong growth could fuel more rate hikes - Nordea",
+   "source": "FXStreet",
+   "time": "2026-12-04T13:23:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdVA3VHMwM0dnOEQ2enhzbHpGNURmNFZWb3lxbkxRV0s2Y0ZhOGRTQmFBeUFZU2llcXlzT0RKaHdjUUplM1dHMDhVcm40QjVyc25XOWktSWFUMXJOR3EzdEQwZkdnWTBnR01TRkxTQVdZMjZvbGg2Y2hlWmswdkZGT1pIZ2ozUnNWX1JhQ2FqLWVrODIwc19QUWVqREk2dU5IRGJDdVpJdmpuZw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
+   "source": "Reuters",
+   "time": "2026-12-04T13:19:01Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand",
    "source": "FXStreet",
    "time": "2026-12-04T13:16:14Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObEotSUs0c05lYS02MDdhQU5hWHNUeFRHMXA1cnMyc1RwMWF6QjdNaTlMYW9GaTB2TzJrc0JjeVQ0dElWcldaRkhuTm5PUENUUG1saV9NaGMyRTFaNFNMRHo1NC1lU0FKZmMtajMwcnVGdmVDa04yMGIyTWJLQ1ZmREM1M20xeXlVX3pSYXJWWE5IM3RjbUU3ZVpqOHpBYVNJdjA2OTdKdmVNZlRRei0tRkI5Q0pYQQ?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "source": "CNBC",
-   "time": "2026-12-04T13:11:14Z",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -169,15 +261,6 @@
    "tags": [
     "USD",
     "JOBS"
-   ]
-  },
-  {
-   "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-   "source": "MarketWatch",
-   "time": "2026-12-04T12:48:00Z",
-   "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-   "tags": [
-    "RATES"
    ]
   },
   {
@@ -334,16 +417,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
-   "source": "Reuters",
-   "time": "2026-12-04T11:19:16Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -533,7 +606,7 @@
    ]
   },
   {
-   "title": "Treasury yields move lower as investors await jobs data",
+   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
    "source": "CNBC",
    "time": "2026-12-04T09:51:03Z",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
@@ -598,89 +671,12 @@
    ]
   },
   {
-   "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-   "source": "BBC",
-   "time": "2026-12-04T09:21:24Z",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
    "source": "Al Jazeera",
    "time": "2026-12-04T09:09:16Z",
    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Five Questions for the IMF’s New Chief Economist",
-   "source": "Bloomberg.com",
-   "time": "2026-12-04T09:00:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQek1jNkg1a2Q4elFNbW0tazBxZXNKV2RJdlpPTlI2NmUwbE9ZRmdqSllMNVdraTlGOThFcVpjNXhnV2FEZU9oNmxnZVFtaEF2TU9DSTFiaUZXWENkZWllNnI3MWF2QjJieF9yOUFZLWdMUnl6LXdMNjlWU3JkUFRyTFI4X1BXMW5mY0RvUFVXNWo2T2FETG52WW9BWFpOUTJ5VmtJdkVyT1I3b1Q3VFJFRVd6M3dwMTJKX0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-   "source": "Al Jazeera",
-   "time": "2026-12-04T08:54:56Z",
-   "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Fed holds interest rates steady as inflation hits 3-year high",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-04T08:54:54Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "You asked, we answered — What is gold's optimal portfolio weight in various macro environments?",
-   "source": "World Gold Council",
-   "time": "2026-12-04T08:54:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEt1T2FoM0Y2MlRGOWphRXZmR09HTkhqZmZyejM5bXMySVVtTUlTcjd5dzlDbF9OaTBqV0hSbUlVV0oxVDAyeUlhYzVfVzNOWnloaEZwR1NvZWhVQUdBVEt3V0hZMk1DZHRmX2szMkRodmJydEhOX2NDQ2JIa1JMTnl6a29CQkxua3BhX2tCdzFiT053MVIzQ1NCT3lnZEw5QUM2LW1uSG91dENYUTQwdzZMazU3Yk96Q29R?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Is Falling Again as Bitcoin Driven Rally Gives Way to Monetary Policy Reality",
-   "source": "Investing.com",
-   "time": "2026-12-04T08:17:00Z",
-   "link": "https://www.investing.com/analysis/gold-is-falling-again-as-bitcoin-driven-rally-gives-way-to-monetary-policy-reality-200692905",
-   "tags": [
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "source": "ECB",
-   "time": "2026-12-04T08:15:00Z",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "title": "India central bank sees no systemic risk in gold loans, urges restraint on auctions",
-   "source": "Reuters",
-   "time": "2026-12-04T08:14:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2VhZjhvY2tZU1hwQmxHZjhja0pzOUtRNkJhSDJDMEgzbHFhV0xIVm9PaXVuX1Vka01FR2o5RGlEYXZUdzExVUJuN1VTbzdRM182ejI3R1FPZWdHZ0FqMTFKWmduYzdVREV0SXFjWUg4dGcyZmhwd0NsblRDTDhxT2lwQVd2UGZYMXNiYkxBZDJwT1FId0p2MnRXZkNodlZEMHVXWl9KeWFBSm1mSHVXS0I4ZW1ZWnRwUHp1ajE5OHVydw?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "CENTRAL_BANK",
-    "GOLD"
    ]
   }
  ],
