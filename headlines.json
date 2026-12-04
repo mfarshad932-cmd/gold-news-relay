@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:02:11Z",
+ "generatedAt": "2026-12-04T19:27:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 4
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 32,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 34,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 20,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 13,
+   "kept": 12
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -133,6 +125,72 @@
   }
  },
  "items": [
+  {
+   "title": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks",
+   "source": "FXStreet",
+   "time": "2026-12-04T19:08:19Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1RyU21KdG10LWxJUHJ6eDIyZjAtSEZZZzY3d1dIai1sUk9UbmhSa0VjNER5ajJ5Xzd1LTFZcTdlTXNISDFQSUxORGs1UXlMd09wNDRTLWhDVHJPU21CWEs3a2JocS15MXRjUnVmS1JRWU9meDgxc0l0UEFnQnpuY2R1aExWVFBHNVZra0ZvMUxwcVhGQjBPZmNtTFROZ3dERzhUXzVDbm1IU3pUYXc?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Brazil’s trade surplus rises 33% as higher oil prices boost exports",
+   "source": "Investing.com",
+   "time": "2026-12-04T18:49:08Z",
+   "link": "https://www.investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Canada Outpaces US on Job Growth Despite Trump’s Tariffs",
+   "source": "Newsweek",
+   "time": "2026-12-04T18:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTA2elFydUV6YnlzU1V1WGFaNE5OWjY2bVlwMDQ4akpmeE5oN0RJWUduRWpacUdtNFEtTDVZSTVjSklVNXV0dFJiV1FGQ2ZYalVIcFlTNGctTWdwSmx6REM3VTU4eHNsVnZlTmRpNm1YYU4wY2lRbjBRa2NIRzhQbUpVNnNzNzlEZElINVN5UnNxLTg?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T18:47:22Z",
+   "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears",
+   "source": "Investing.com",
+   "time": "2026-12-04T18:43:11Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUpTQXRJQ281S3lvR21fTEg4TEtlRTl3RG9Eb0JMM1hhd21jSXJyU0F5Yy1aOWhjQTlMUmlhYnNSY3BVZ2RObi1aMHBjT082bmdyTlA4Y2ZDQk9FS0tXa205UHVzVE43VFB3NTdXYXBjVDZJTjRvMElFLVE5YzNtdXFVcWRSeHdKZ1gxN3hJcjg4WDRLczg1UlFMTWtjRWhFbzA2RFl4dmVhMjQ?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Fed rate hike seen next week, with two on tap in 2027",
+   "source": "Yahoo Finance",
+   "time": "2026-12-04T18:38:43Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmdrNnBDYU1aelFpdUtDVzM3UVlVVjhyWUUyQU5MQQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Bitcoin Sank Toward $50,000. Gold Jumped $352. Is $5,000 Next for Gold?",
+   "source": "FXEmpire",
+   "time": "2026-12-04T18:34:55Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR1dEdk9fbDRENC1PWWU2WnlvWGdoblJpWU9MSlNxV0hoUkJSSEhNbC1YWHJmLU5PYVRsY1RMR3c3ZkNpR0RxdGNxMXVDdEctY3FEUDVkVXZPS3k5Mm5lQjlYSmpvUXJBYmpOM1NfR0JFbE9iU0pxSmI3d1h3bzZJS0h2cXp1dGEzaUd2UnFwMDZUVjVsd2ttNGM0U3hNaE1Nd3BDcHdHemFsU0JhVTFsMHZpQ3I?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
    "source": "BBC",
@@ -150,6 +208,15 @@
    "tags": [
     "YIELDS",
     "JOBS"
+   ]
+  },
+  {
+   "title": "Kavango expands Zimbabwe gold portfolio with Nara deal",
+   "source": "Mining.com",
+   "time": "2026-12-04T18:32:46Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmg1NC1IeFQ5YVllaXhSVUlsMjhoSlE3LUJiVXgxQUFQM0Y2NnFKYVRVR3FNa0xKVWpPVV9ybV9lZEFpR29OSkx5enBQR0NSRk1pZ01tU3V4bnVPMVBLR3Q2MGhDZ0E0MWZaNDJVT2dVZlB0VUVVR0RqX0NnTEt1WjhxWk8?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -214,16 +281,6 @@
    "tags": [
     "GEOPOLITICS",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears",
-   "source": "Investing.com",
-   "time": "2026-12-04T17:54:00Z",
-   "link": "https://www.investing.com/analysis/gold-stocks-show-bullish-divergence-despite-fed-ratehike-fears-200692951",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -348,16 +405,6 @@
    ]
   },
   {
-   "title": "Fed rate hike seen next week, with two on tap in 2027",
-   "source": "Reuters",
-   "time": "2026-12-04T16:08:12Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
    "title": "Record profits, expansion and tariff protection: Have LPP's best days passed?",
    "source": "www.marketscreener.com",
    "time": "2026-12-04T16:02:28Z",
@@ -419,6 +466,15 @@
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind",
+   "source": "AP News",
+   "time": "2026-12-04T15:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXNIODctYlIwTDk2VTBfTnZPS3ZWcTI0dnluM2VOZ0J2ZkgzZXpGVzRYLVZYR2FxMDZ6ZjlMM2ZrcXVnVWZMRU11UHk3WUpvcGdqU1NVak1lN2YwZWNCOFQ1REx3X3ZVNmVGSVlNaVB0VHNkY1ZLM0Y1bWJVcEZrZ0dIS1RSeWZaaTdWdENEcnZCSWtZOVFV?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -629,71 +685,6 @@
    "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
-   "source": "Bloomberg.com",
-   "time": "2026-12-04T14:19:17Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmF4ci1MalRFTXpXTTVsTzlpb2MxRE9XaHcxRzYxWGNZeERhWlpXa2NZX2lKTEJxM0tXZkZJVEFreF9Lbl9kWnJSdHp3d0YtT0piQkRoTnZjQU05ZFlqNGhnczM3cjBtUWRKbWtJWmN0N01IY19fVWtqYWdNaV9vd18tNkdId2l6cUYzSExDUlM3azJLRk5veHpqTFJ3QVFPQmhYcThISHkxSGRDRVk4clh6bzQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
-   "source": "Kitco",
-   "time": "2026-12-04T14:16:10Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHdXUS0xOTgtRUh4d0xjejh4OEJzYmttcFBrOGZhREE5UW1XUGotUWJuaTZyaVNTU0p5cTRYSHRxZFhlcV9Ed3Z2N2c1NElzTVU4cnhQbnZMbWRpdV9LVEFsS0MwRXd3TldWbGsyYnpPcmplcGZGN3pDN0tRRzF0T2x0NF9TR1Y5d2RwcVFDbGFuV0RDd0E2cHpfUVR0S294aDlJUk9lUjF1eHROZVAzd1BxdG8?oc=5",
-   "tags": [
-    "JOBS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "BMW Reaches $23.7 Million Settlement Over Allegations Of Evading US Tariffs",
-   "source": "Yahoo Finance",
-   "time": "2026-12-04T14:15:16Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeG9CeFprbmNBTHozdXVIc0lqb0tmM2pOaTZjdVNYZkFROFM4Q3ozazc3aUxqOUVyNUotQzZwTUk2cW5qR3NZdFVlTFlidEJVMUlQQVN5ckJGcEZENmtZVGdDMFNUeFN6S2hxTjhvalVLVnFLYkxfQ0pBSU1ab2RNa09DQzBQcVZHckZZQlA3NXMzc0U?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "US unexpectedly sheds 6,000 jobs in November",
-   "source": "BBC",
-   "time": "2026-12-04T14:14:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYW9LaEI3Nm16Q2RHYngyblZZd0RIMVJjOVgxRlRmeU1KUmN3WEw4NTA1VUotTXlqQnE3Tjc2WjhHLXNyTm94bnRwR0cwT2RiZ0U2Nk1LUU0wY1lWRWc?oc=5",
-   "tags": []
-  },
-  {
-   "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-   "source": "WSJ",
-   "time": "2026-12-04T14:14:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Gold rebounds above $3,700 after disappointing US Nonfarm Payrolls data",
-   "source": "FXStreet",
-   "time": "2026-12-04T14:11:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5",
-   "tags": [
-    "JOBS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "U.S. Treasury yields fall after shock payrolls contraction",
-   "source": "Investing.com",
-   "time": "2026-12-04T14:08:13Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejlqR05WYWlZdk1EVGJhNElRS3dCTzBSaTdNakozYTV0WWV3OW4zRDdCWVhRTGtsVHMtRjhiSUNKS0ZMYjdyQ2xfbGY3QWN3NUZVdVBqVjhaRnNZc21tZHhRM0VOTGpPcm1wMUVsZ0xwWTFFSDVpWF9LVXJId0lfU2d6M203MkNfLTBLbnlfQW1sQTZjY0t4Y2RpVGVXYU5mNTF5T01kdWFabHlZVjYtUUZNR0FyNlVVZFR1TXpQMA?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
    ]
   }
  ],
