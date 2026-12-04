@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T18:30:26Z",
+ "generatedAt": "2026-12-04T19:02:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 35,
+   "items": 36,
    "kept": 9
   },
   "aljazeera": {
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 25,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 29,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 11,
-   "kept": 11
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 26,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 10,
-   "kept": 10
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 14,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 6,
-   "kept": 6
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 10,
-   "kept": 10
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +133,34 @@
   }
  },
  "items": [
+  {
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "source": "BBC",
+   "time": "2026-12-04T18:34:47Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "source": "MarketWatch",
+   "time": "2026-12-04T18:33:00Z",
+   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "tags": [
+    "YIELDS",
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+   "source": "CNBC",
+   "time": "2026-12-04T18:25:37Z",
+   "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
   {
    "title": "Five killed in explosion at Russian nuclear centre, officials say",
    "source": "BBC",
@@ -139,6 +175,15 @@
    "source": "The New York Times",
    "time": "2026-12-04T18:14:30Z",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTldIU3UyV1lQcFNiTHFaOXRFd3F6RlZzWThLZUh1ZHhHb0xROU1lZ3BnaXUtVDNiaUQ4WVpYZVdCcVB6Vi1aUzFLZldnbUZaN2RGbFhmTFFKekRxRGJTcEJVYjhodm83Q3RxczZ6YzZ3bjlSZVNmQWNZRmpfdEZHejVoakJmTXNMbHFKak1MaWo5MUlO?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T18:12:02Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -179,15 +224,6 @@
    "tags": [
     "FED",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-   "source": "BBC",
-   "time": "2026-12-04T17:30:48Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -309,16 +345,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "source": "MarketWatch",
-   "time": "2026-12-04T16:16:00Z",
-   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "tags": [
-    "YIELDS",
-    "JOBS"
    ]
   },
   {
@@ -668,25 +694,6 @@
    "tags": [
     "YIELDS",
     "JOBS"
-   ]
-  },
-  {
-   "title": "Treasury yields slide across the curve in response to the latest payrolls data",
-   "source": "Seeking Alpha",
-   "time": "2026-12-04T14:06:41Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb3RyZDFRSHBOTlhUUU16eGFXUDI5Q1BMNzV1dDlnOVdFVl81YW1Jdkh1X0ozdWFzM2Z4NzJUMXRGbnM0V1lTT0RGcFFGalY3dUQ4ZzMtaWRuZ1dWMEk4bnEyU2Y0S1JHeC1WT1g4VzhITUtDbnRYWUdzM2V4Y0pXb1Q3ck53RlNZdnpiRFdONGhheHBESXNMdEFNY1JJUzQwcXdnU28yUmMxdkVjbmxIZUhuTUwyNGs?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
-   ]
-  },
-  {
-   "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-   "source": "Al Jazeera",
-   "time": "2026-12-04T14:06:02Z",
-   "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
