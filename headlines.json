@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:17:15Z",
+ "generatedAt": "2026-12-04T05:45:36Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 12
+   "kept": 11
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 3
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,27 +81,27 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 30,
+   "items": 32,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 20,
+   "items": 12,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 12,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 25,
+   "items": 27,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 17,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 16,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 9,
+   "kept": 9
   },
   "fed_calendar": {
    "http": 200,
@@ -126,14 +126,59 @@
  },
  "items": [
   {
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
    "source": "CNBC",
-   "time": "2026-12-04T05:16:07Z",
+   "time": "2026-12-04T05:34:09Z",
    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "tags": [
     "RATES",
     "INFLATION",
     "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Tale of Two Bridges Encapsulates a Fractured Europe",
+   "source": "Bloomberg.com",
+   "time": "2026-12-04T05:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmh5d0lJazVvT2dIV0N2VUx2T1NQYzJMMlRMcmljN0JQd01mNGxtWXNRTjZRRmxEQktFdm5kRWc3Yk1xazhUVzc3Z05rdmw2R2Q5Q2NTSDZQdDZ0QTEwM3ozNGJCWkE5a2dyRTJfUGVQWFZYdjVQY0ZYUmpJV2lFQzVjdlhuc2piMnBfeS13cXV1cklEZ0lJU3ZZYlNjQ1A4eDBhOTUyOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T05:29:46Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3UtRnNXX2QydTIwb1FpVUNYTzdmaGtkdkVtVTMtNHpwUUdOTm40dVNVMnFJenlIWlRBTlBHZjBPaFA5aXhoZ1ZwUFY3TFp4WnozNjlaeEwwOGowenkzUGRjQkRSanhvNlA5ZWZYd2lGOHlJMkVOZ3ljc19kd1hmQnY0NWpaOWN6ZjZ0S3Bxai0tMTBzSlhydzRlQWVhZlRTdExLOUgwZk81cERrYW9UcGtLa9IBuAFBVV95cUxNUjFueVYtWEFsbWpRdW1Ca29CSHhXQ3VZLUwxbG9nRXVzSTh4TjV1TlJCOFB0OWgtN2ZvNTdrM0psZ0lTWjZkX185UVpDangyRjhEVUpKMnNCTkRLV2xUWlNheVFjakc4OEhKN0xaWnFKak9jQUFYTzFSQS1VcE91aWY1aUwydVdmNmJlVzYtYVhnWl9uSFpFNnZfRWRGVTRnRUwtdTNFRWtpUnl0Qy1DZG9QNTJZUnRT?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+   "source": "Al Jazeera",
+   "time": "2026-12-04T05:24:06Z",
+   "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Russian journalist detained by DHS over alleged sanctions violation",
+   "source": "The Washington Post",
+   "time": "2026-12-04T05:19:20Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGlmX3l3bjczY0VnZDFGem5SUEYxdF9oZklVR1NwMFI0dlZ2QW01YmkxdG02NUJmVzh6N1NLaEdfWVg3WXBSejBqQ3hnTHJSajNNWV9yZTdnYm10ZUZVVXlOQUhMS19xNTlfRDI1bE5VY0U1MEJMMjNiX3dac3hlUE5lR1pMX2lWSUdnQXJJQTVCMzI4NjBPYWdyX3N4Z0RBRTlFTWFpNUo3SXN3VEdGcXZUZnJXdThoSF9LX20wdkYzMHA0eDRN?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "source": "CNBC",
+   "time": "2026-12-04T05:17:33Z",
+   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "tags": [
+    "CHINA"
    ]
   },
   {
@@ -184,21 +229,21 @@
    ]
   },
   {
-   "title": "Russian journalist detained by DHS over alleged sanctions violation",
-   "source": "The Washington Post",
-   "time": "2026-12-04T04:47:40Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGlmX3l3bjczY0VnZDFGem5SUEYxdF9oZklVR1NwMFI0dlZ2QW01YmkxdG02NUJmVzh6N1NLaEdfWVg3WXBSejBqQ3hnTHJSajNNWV9yZTdnYm10ZUZVVXlOQUhMS19xNTlfRDI1bE5VY0U1MEJMMjNiX3dac3hlUE5lR1pMX2lWSUdnQXJJQTVCMzI4NjBPYWdyX3N4Z0RBRTlFTWFpNUo3SXN3VEdGcXZUZnJXdThoSF9LX20wdkYzMHA0eDRN?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "Gold Prices Edge Higher As Softer Than Expected US Jobs Data Support Sentiment By Kedia Advisory",
    "source": "Investing.com India",
    "time": "2026-12-04T04:47:06Z",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3QxU0ZROTZjeHFjZ3B3a2FPbEZQRVlSR3hLYTZUaEZYclpDV1FxM3dPcWpuSjhpVTd5dzV6dk5DZnBxNnpmRkZjQm5KUW1WcEcwS01qVVFlMmFuVTNKYm11VWM0WGx6SEdUWkhRcS1GTlBtQjMzRW56dGN6Rmc3MW1tU0JFaXBUOTZYSXZMNGx2bFd0QklvaWxyS3I2eWdoSXpnMk5Zd3VqT0I3UEpjS0ZGUkVGUHd6M3FWel9ybVNzYV94Y2ppcFpxOFZLUQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Jio Platforms stock: Global brokerages initiate coverage with bullish calls; eye tariff hikes, broadband growth",
+   "source": "TradingView",
+   "time": "2026-12-04T04:03:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQM0c2QlRkRTZZaWg3ZU1YZXVPWjU2ZU5tX3NzUXlyQW84ZmttNlpBMWlYLVktUzdwam1HNlYzSDdneC1PS0QyZzhvWTBUb2g5eVVFakhZamczWUZ1VkRGMWFiWlR3VVIta29rSy1rWWRhSWFIcU9UYThVaVdWcnVNU3ZtMS1kUDBzMzhFMC04cG9Ha0x1VVNhNlFqYXlWRl9NRFVOeWJGODg4aWhJNDNkRHZHZ0UyWHlOSWxSd0hGVllCY1pwdEJxZ1RGWUpPRjYtanZpaUhlRUNkQ0gwTmxPLVhiOE5NR0JnMU1hLUNhVzAxYnBFMzFRUnY1NV9RUGlj?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -382,7 +427,7 @@
    "title": "OPEC Is Fighting Over Market Share Before the Glut Even Arrives",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-04T01:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVZvcmFidjlSRXRwVGFfdnI0LV9lcWlUYVR1M0F0UjQ0eUZKYnhaN1VHcHBfeWIzUGtHNHotRjNUZ09JVV9mTFB4MU5jcDJaWEd5MkRhNWxTUm14RGJpWmtud3RITHRJcUdFWi05NkhpbWZoNGg3dUFwVzFyMFMyOGctN3FzNEZodlk1bzhIUTNKeE5XbFN4a09FN0g1Umc3NUdIY0pDNDVFUdIBrwFBVV95cUxPS2M5eVhHZ01TbjRPNXVuSzVLaWFnOUxMZDBNc3NxMVhRN2hDYnN1MTBVOXZKUXFxdmsxTjdIZ0Nld05rZ0ZoNVBVUXE2MXk2dzRFbVVEQzRlcjBMQzUtajZOTUtkdE56c3JXOHN1Z1ZWQ1JCcHVqNGJXZFRCZGYwMDZtZVUwQzVXS1RQQTJmMkNHQ0lSdGZONng1SmZCemxHUC1WRnNYWkJtV3FPQkZZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2M5eVhHZ01TbjRPNXVuSzVLaWFnOUxMZDBNc3NxMVhRN2hDYnN1MTBVOXZKUXFxdmsxTjdIZ0Nld05rZ0ZoNVBVUXE2MXk2dzRFbVVEQzRlcjBMQzUtajZOTUtkdE56c3JXOHN1Z1ZWQ1JCcHVqNGJXZFRCZGYwMDZtZVUwQzVXS1RQQTJmMkNHQ0lSdGZONng1SmZCemxHUC1WRnNYWkJtV3FPQkZZ0gGvAUFVX3lxTE9LYzl5WEdnTVNuNE81dW5LNUtpYWc5TExkME1zc3ExWFE3aENic3UxMFU5dkpRcXF2azFON0hnQ2V3TmtnRmg1UFVRcTYxeTZ3NEVtVURDNGVyMExDNS1qNk5NS2R0Tnpzclc4c3VnVlZDUkJwdWo0YldkVEJkZjAwNm1lVTBDNVdLVFBBMmYyQ0dDSVJ0Zk42eDVKZkJ6bEdQLVZGc1haQm1XcU9CRlk?oc=5",
    "tags": [
     "OIL"
    ]
@@ -636,50 +681,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0VYMGtDbWU2QWd5dllKNUlkaTdlVFEwckxaYjd4Q0RKdUtOTnE0UlJYMHBjS2VMdmJRTDhzOU5Ma24wZEZ6a2JtZ1BPMUJjS3JhNmtJNG5tbjJpRFplUXAxakNoSmR1ZFlxamc2ZlVYUDNoU1dReFItZzhNQ0prdHdrdDdYWmpWWXc4QWFvc005NHBsWGJseHMzUUNUSzltckJiTDBLU293TDAxVi1mY0tSTUZVSGFVMEVnUnFR?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "source": "CNBC",
-   "time": "2026-12-03T21:28:10Z",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-03T21:27:11Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDd2ZUNZNEZLTXM5OUtHby01XzFMZGpESUlCVThCLVNpN1pLV0k0dmhDWkZZRkJROHhvVlk1YzBLZzI5Y2pITlVwb0d3dlpKOFV2MjI0cGxPOWI4dWV1MnpNTnJIOXZUdGFaU1lqeTEwNjB3MVFIUmhtZEdXTE1FdUVFOHVvaU9ZMWRwbk42R0RXRGV2UWNNVG5RODRZb1dDWXJyY0E2ajlZcmFZanExTzlWNEMtQdIBuwFBVV95cUxObW5FWHExSlZwYndtaDlxbWpRQ2Y1UThSQTUzUl8tWEc0TnlIUnFuU1BtbE54Q0t4UHBRMUxRMG9pZ2s3Zm1yY19iR3VZSlVMTDhrQ2xjbnpNUkQwMERqbFljQUxsVWtfLTgwa1hkaWxnbThuSU9vb05CWGJuaDduX1lJRXB5S0RCMXNENHdhRVpqTmx0dkcyU3dPaWM1bmYzT0E3OFVCQ2lqMVV1dTdMRERDMWJZRndlNmM4?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Copper smelters encouraged to deal directly with miners at rare meeting",
-   "source": "Mining.com",
-   "time": "2026-12-03T21:23:15Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaG9HOGpCWEp0VWdadHdZSV9OajhPWjRkd1Q2cF9uUGhLbVNzX1BzVEZUQmpjaFY2bEdqRHg0NVRlSjlPdWtOZC1Mbjc3VHZ6S3NQSXpMam5XRXpNeG9kUGFTOXprdWxwNERMemtpVjJWNVlqc3N6aEFJSXZNQlJ4U2VlblFzMnZQMWxwUzFyelVPOEMwbzVjcEx4QjRIMU1M?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Treasury Rates Today: December 3, 2026",
-   "source": "Forbes",
-   "time": "2026-12-03T21:18:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-   "source": "The New York Times",
-   "time": "2026-12-03T21:13:16Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhKODJJdW5QcFMwYkVyWkpNN01YZERtLTNsT0NrTzJOTXJlOWNQU1FIQmlQUjJFbUFJRzFBX3JvRjlEX2kwc1JGeFZUXzBuU1BENk9JUDJvX0lZZXY1TEJ4UG42UWloa0FMbWhtT1B6dmF6d1lFTDd4WnpCMGJrcWNFcEc4a3lNUzZNdlVZYVNEZw?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
