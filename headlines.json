@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:43:48Z",
+ "generatedAt": "2026-12-04T15:12:09Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 5
+   "kept": 4
   },
   "bea": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 37,
-   "kept": 9
+   "items": 31,
+   "kept": 8
   },
   "aljazeera": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 26,
+   "items": 28,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 11,
+   "kept": 11
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,53 @@
   }
  },
  "items": [
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "source": "CNBC",
+   "time": "2026-12-04T15:11:15Z",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump’s tariffs have a congressional Achilles’ heel",
+   "source": "The Hill",
+   "time": "2026-12-04T15:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnBZamhsVDhBMkJBRC1iU2U2aE52VzZ3Z29JT0tudHFaejUxeWJMdkdwR3dYUTF5X2FxbUN3Q3ZkdzJlR3EtNWpVVjNoSjJ5NktPNGdINU44WlFxem1wUVNrM0tZdXh5NlFWdHl2NDZVSmJOcnpHMHdiR1o0RU5qLXoxMGE4SnMzelBYTHA4Z3PSAZYBQVVfeXFMT1dvSTg0Z1Z5RlZScHVtcmpNcVJudXlEUVktOTFJWHFHcTktZUFmaUxWSW55VnBwcXpCZndBNFViZlZoR2ZLeXlTcmp5bzFuUzYtLTVrSHpNR3hLa05sSFE4SGFCTTNaSm9qOXIyOEpQS2ZTdjhOdWF3RnFNekdWTFMtbUxKdDI3RGl4NVJmLS1jOWp2cE5B?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "source": "BBC",
+   "time": "2026-12-04T14:59:42Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "Fed seen sticking to rate hike next week",
+   "source": "Reuters",
+   "time": "2026-12-04T14:45:32Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Price volatility boosts Perth Mint gold, silver sales in November",
+   "source": "Mining.com",
+   "time": "2026-12-04T14:42:48Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2RwcHh3OTczYUZkRmpWNUxqbkZaQVRhTWZvUkVfcVlhVHpmUDRPT1hMWVhXU3FZdUZ3aU1MNUZaRFJLQkFFSVk5Zl8wWUoxRFVjTVhpN1Z1VHVDNVZyT1BiNE9YejVVSnhWVkxSQ0RlMDJwaUhfbmM5bW9fTWlRVkhkdl9xWU9sSkZ5ekVsWVhRcWtDZ1NV?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
    "source": "Reuters",
@@ -136,12 +183,13 @@
    ]
   },
   {
-   "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-   "source": "CNBC",
-   "time": "2026-12-04T14:39:57Z",
-   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "title": "Soft November jobs report complicates Fed math",
+   "source": "Investing.com",
+   "time": "2026-12-04T14:36:44Z",
+   "link": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510",
    "tags": [
-    "FED"
+    "FED",
+    "JOBS"
    ]
   },
   {
@@ -205,16 +253,6 @@
    ]
   },
   {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "source": "BBC",
-   "time": "2026-12-04T14:22:07Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "FOMC",
-    "FED"
-   ]
-  },
-  {
    "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
    "source": "The Guardian",
    "time": "2026-12-04T14:21:00Z",
@@ -224,20 +262,19 @@
    ]
   },
   {
-   "title": "Soft November jobs report complicates Fed math",
-   "source": "Investing.com",
-   "time": "2026-12-04T14:19:40Z",
-   "link": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510",
-   "tags": [
-    "FED",
-    "JOBS"
-   ]
-  },
-  {
    "title": "What we know about deadly accident at Russian nuclear centre",
    "source": "BBC",
    "time": "2026-12-04T14:19:25Z",
    "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+   "source": "Bloomberg.com",
+   "time": "2026-12-04T14:19:17Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSmF4ci1MalRFTXpXTTVsTzlpb2MxRE9XaHcxRzYxWGNZeERhWlpXa2NZX2lKTEJxM0tXZkZJVEFreF9Lbl9kWnJSdHp3d0YtT0piQkRoTnZjQU05ZFlqNGhnczM3cjBtUWRKbWtJWmN0N01IY19fVWtqYWdNaV9vd18tNkdId2l6cUYzSExDUlM3azJLRk5veHpqTFJ3QVFPQmhYcThISHkxSGRDRVk4clh6bzQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -270,6 +307,16 @@
    "tags": [
     "JOBS",
     "GOLD"
+   ]
+  },
+  {
+   "title": "U.S. Treasury yields fall after shock payrolls contraction",
+   "source": "Investing.com",
+   "time": "2026-12-04T14:08:13Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejlqR05WYWlZdk1EVGJhNElRS3dCTzBSaTdNakozYTV0WWV3OW4zRDdCWVhRTGtsVHMtRjhiSUNKS0ZMYjdyQ2xfbGY3QWN3NUZVdVBqVjhaRnNZc21tZHhRM0VOTGpPcm1wMUVsZ0xwWTFFSDVpWF9LVXJId0lfU2d6M203MkNfLTBLbnlfQW1sQTZjY0t4Y2RpVGVXYU5mNTF5T01kdWFabHlZVjYtUUZNR0FyNlVVZFR1TXpQMA?oc=5",
+   "tags": [
+    "YIELDS",
+    "JOBS"
    ]
   },
   {
@@ -335,6 +382,26 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaG82Ym9IOFE5TTVKbmhHcmxDb0Rzbi0zMTc1MTBMYzJCOXowYVRkRkd0Z1BUaHVKdUU4S3ZfaG1QRFFVWTd5NUF3alBkb1p2ZElEMW1DNzVlUTJFSEpkWFI4LWpEeTl3aEJlb0N2aDhSZ18xQmtORTB5ZFVCbFh0RzVjQzltTkNvWlQxakw3dHI1cEYxM05YX3VOTVlJTXI3ME95ZE9JN3gtclMz?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand",
+   "source": "Bloomberg.com",
+   "time": "2026-12-04T13:59:24Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlhtZnlXS19YdWdwMUVqMzl6RXB2RGVyQU5XN19CVzdwZDR6TWlPRGFoUHBEbTBhVDhNRk52cmFNbjlXeHZHQmNEMTJYZ3M3aUFSNU92dWlrSXo1ZFJoYTJhSmZUbWxEVzJ6VGZfNjlRTldJZzViSEVfNzJlUE4yOUwwQ05DUDJaNzVTd0I0cDF2emJjSVI5Q3F5MjNtYWxpbmRtbDkzRUhTY3Uwd1VWXzJR?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+   "source": "The New York Times",
+   "time": "2026-12-04T13:55:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -616,71 +683,6 @@
    "source": "Reuters",
    "time": "2026-12-04T11:54:53Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGU5RUZPa1JCNktpWDg2YVVjSTJSU2NUb0h0MlVZQ3Jkdkw1aGMxZ0lGSjdscDNVdi1oTmpoeW5LLWdqNjFZdnY2YlFSOHk2Y3oyQUZXZF9nZ0RTQU40YkplbEo1Yk9kS2RnYmFWQTRKM1NnUUg3bU5NQjJUNjlkMjYyMjh1bF84bl9jR05selZRY1RrSHE5WkxrcUFYS25vNHBCenJoQkpuaVZGaUE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold price in India: Rates on December 4",
-   "source": "FXStreet",
-   "time": "2026-12-04T11:49:18Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEpfcW9nQ3V2VC1TVkNrU2h3TFlBVldzbHMzczlHRU8xazVwQ1FZSUhtMlhVc0E0SDlQcVA0RjhXRTl3UU9PU1dmckpOS0V4T0JFc2FwajI4Y0lWLWFoUDBoNTlmc3cwOEFCQkZkQTZTTEZrSEE1WmN3ako2ZGwtNHAxSmlGUzhocDNIb2U0d0lRd0JFbnpLd2s4UWpiT2xKTzllcjZB?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
-   "source": "NPR",
-   "time": "2026-12-04T11:40:42Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFBkYnY1UUQwd21RVFE3ZW1yQ3N1NGFlT3g5VlMtczhXdW9kd2M1LXZYdXZmeEdkeElKa1hTeWFWSEIzSENzTk03RXJaWlNEZHpnbjRTMHhjdlIwOE8wNTQ5cE9kWDdHRnE5eWd2azhfeWhqZTFBdlFpOXRKZnhqMnFZVFQ5N3RROUptcTB1TkxEcVZQR3NtZ21pdU1ibld4S2tNV2M0cDcza19EbFQteGUyZTg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand",
-   "source": "Bloomberg.com",
-   "time": "2026-12-04T11:37:10Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlhtZnlXS19YdWdwMUVqMzl6RXB2RGVyQU5XN19CVzdwZDR6TWlPRGFoUHBEbTBhVDhNRk52cmFNbjlXeHZHQmNEMTJYZ3M3aUFSNU92dWlrSXo1ZFJoYTJhSmZUbWxEVzJ6VGZfNjlRTldJZzViSEVfNzJlUE4yOUwwQ05DUDJaNzVTd0I0cDF2emJjSVI5Q3F5MjNtYWxpbmRtbDkzRUhTY3Uwd1VWXzJR?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded fake",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-04T11:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1hsTUtJWEk2S2F1VXpMVVI3dHVRODdrT3h5NHF4ZmNUTmFYc0swUVBtVGFCOXdGdVY0Y2taLWg4QnllUFNaWmlTMlpCWEVIVVFPYktMR2ctelU2NEh2WUd3Yks4Q2d0NGFOU1AzcW9vQ2FKeXgyblBhd05vNWk4elpSZlFrSm1kaThwUVRpaXR3UFZQMUt1T2kwb25ELTdNdFEzakR5VlltcHJ0NjdUa3VaTdIBuAFBVV95cUxNZEx3UVdId2E3S29MLUdyMjdWZDA0WUFYNUxsTzBHeXFZZjlIcE5Velo3VmhGT216bnUxTm84RzhHWVBSNDNBbkJiQ2VXa24wZDVPb3ItMW82X09Fclo3NHdMajdEdWpuOVRieW04eHpqT1U1akhsQ3hWSUU3akV0V2ZLNUhaeFozQXZIMjNSN1BlMHZRaGxEN1ZIdkl1N0VOLUM2MVk0dkJ2T3dnc0xVeERiYU9haFJp?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-04T11:36:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWdYWDU4LTl4Q01FNVUyVmg0Qmp5eGxzNy0xeUx0N081UFJyUjRXVFFuWHhWZmR4dmY3cGlqalhvczBsSlU2UnZuaVZMVVVFVnM0ZkFWTU9nMTZFcUxWeE5GUjI2bnJzcUFNYzhtSWJITGl0RnVkR0dPLTluQWtlLWtfVmhsY08zUlNpWVAwMmJuNU9tS3NUUTJpRS1FRjFJRlo2OG9MTElQUdIBrwFBVV95cUxQMW1mVFdVa2ptVkR4cFB5TWFUSWxDQVZCT1BodlBBYlQxcm80bHNMWkQ2b054TjJsTGtZTDlUUzhGRXYxVTFWR25palhrMEpZWnhKT0Y4LUVBeUVELUQzQkw5dFN3TFJVbjd5MUJKRjZ3NWxORC1LcEV6VWNwYjRjdEk0YkNRaWNNTlRVbFljcHVfcFdfbTZVWk56ZE1Gd3hjTXotNmlDOXpRUHczTnJv?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "What is the distribution of forecasts for the US NFP?",
-   "source": "ForexLive",
-   "time": "2026-12-04T11:31:09Z",
-   "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Trump administration's mixed messaging on war with Iran: ANALYSIS",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-04T11:29:50Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnZlazZqV1FLUHJPRzZ2VWhxYk9lc3JDVi1iUU9RU212dDN1VFh3TDZzVVlMMDZXbVBXZHRUNUZfeVRsNjk4VHJ0dkFZSHVWcDdlOW5FZXhab1FVR1dBeEUyS0dKLVM3MjNoVXdHbkg4X3JzV056U0RyZHJFYnVzUDU0cElqbDRXaGpJTWdvU2xNamhza3l2Z3FvV1JOUkk2dFVfX0NR0gGrAUFVX3lxTE9tY2VhaVd1ck1ESUpBWXFvWS1pV0dwbF9Eb2lReU42dk4yNEVoZExtUUlOYW1tbWFGWHUybGdIcnBiSFJrYkxZSnBRWFN3YldWM09HWEJScG8xR2hQTnVsaTA3TU45cjduU1FFMFE5ZGlUSW9DVmZEYWlHaHNmMHh4ODFSdlZkcmR4ZlZHWWR1aHVCdkxkd0JGdHRqbDlvNEtxa0xhcU0tcjJhOA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
