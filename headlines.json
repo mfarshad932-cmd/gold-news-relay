@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:33:46Z",
+ "generatedAt": "2026-12-05T11:02:06Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -86,13 +86,13 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 26,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
@@ -100,24 +100,25 @@
    "kept": 12
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,33 @@
   }
  },
  "items": [
+  {
+   "title": "Gaza families face winter storms in fragile, flooded tents",
+   "source": "Al Jazeera",
+   "time": "2026-12-05T10:54:13Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Leaders at Doha Forum voice frustration as US-Iran war and Gaza strikes drag on",
+   "source": "The Washington Post",
+   "time": "2026-12-05T10:46:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFBEUkNpcHpVcEo3WUN0ZnJ1bG1ldTdjS296OC1fMnBzYWNiSWdLSTBtOVdwUDNkQV8taWc2NkZRZFZSQVBCaVdkTkpJN0JwYjAtSTNHWVhya3BqWnRPOFBkbUxVc0ExYWxESFdtbkVQTGFNSC05cHBjTFI3NTRScUJGSzNrS0R0Z3Y0endPb3JUcWNIT25NQmp1TVpVeFhBSUhZeTlTMm5qOFhkcVBoanhYa3lBY0RhSTg1WEJfM0NUQ3JVZUMyd2pB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Stopping war in Trump’s age of hard power | Episode 3",
+   "source": "Al Jazeera",
+   "time": "2026-12-05T10:39:19Z",
+   "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Gold Swings On Weak US Jobs Data, Rebounding For Second Week",
    "source": "Forbes Middle East",
@@ -144,6 +172,24 @@
    ]
   },
   {
+   "title": "Key takeaways from the 14-point memorandum of understanding between US, Iran",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-05T09:58:52Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0JvcU4zV3c4MHE0N1B4R0pfM2luakY0Z3hXVnRrYTJJVnJnWjJpTEQtYjZqVHVpWUFjd3BNVVRuelVzYkdEOERLR0pkUzQwRDJjTXE1STdHNXM2RVdJVUhrTnVTNWVrSTBkdUk4UnRpNFVvejF3c1V1UWlHakw4M0xlRmc5Q2t1TVVMdTFDSllvV2dOTTJSZFFybHB4SlZyLWhWM3NB0gGrAUFVX3lxTE1KZVRsT3NjbnhWMEo5Z21uN0lFOVdSb0hhTHl5UXlzdFJMX25NdTY5Y3NOQnNmN2lFVlpHQWZFbElTSkhHb0xNNHNuS1hicGhIZXg2cG9ZX3M5bFZYaHBjMWYwYjVYc1Q3SWpTZ2J3eWFTd1dnc1Y2NDVKTDlQNG9qVlprYVJvaWljcFRZQnpfUk5CMy1yVmk0WjhadUZDUlBPVWtUTDU1UVBsbw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump administration pays out milestone $100 billion in tariff refunds",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-05T09:51:56Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
    "source": "Al Jazeera",
    "time": "2026-12-05T09:27:29Z",
@@ -159,6 +205,15 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLV9mSS0yNVRwMk5IQWUwNTJhQ3VDejMxNkNYRHNwM2hfa1ZqSDlRdm1OZEczdDJmcUl0a1Q2NUI3NkZRQVhTYzFvX3pXb3hiamNySnJUazlMWFV3QzZ5MW9ZVU9RSTJVa2laaDJYMlhMb3FzZGdvYk9PQ3pkYkZaRW9iMVdxRFMtUFFMUDdQa24wRnlqNE5HTi1kRnR4ZXp0cVVsZlV3UmNTNTDSAbABQVVfeXFMUHZQN0d4NzViM2FuWFJMWDNEbDRRWXNBRWR0cENyUVZpRWI2bnMwZ3BKYkhpTzZNNEEwcVZPQmtXTTU3UTRqeXY2ZnJsdExKNi0xdDBvTk5ZYUp6bWlwV3FCMzZ0MGw0UTRhekUwbHNuWUN0eXo4aUVUVXRTc0d2RmpTb3RtQ21iS0V4OUQ3d1d0U1Y5RTUzYnl4QUNNeUFYSFBUd0IxN0M1aWM1dGNuVjY?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Trade Rep Greer says tariff policy 'hasn't changed' despite SCOTUS ruling",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-05T09:06:10Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdS1kSUdLMVlCZjZOT2YxYjVPMVlrVlZjb2pLRk42ZzVXdEsxZlAtcTIxM2FXS2NkMl9FOUVNYU1UaXdRblhCVEJCZzk5SEhuMWJvNThLem50empkS3pyVGNVUy1hLXF2MmhRNFg4ZGpLcFhWLUtKSGI1VzBwNFV4STFFcERCNXh6OTBhakxNXzJqTmdOVEdLU2hR0gGfAUFVX3lxTE9BLWdtYzR4aWs0NHhrazhZUW9ZcUY1SndkYkJxV1JKeHVySm9NWjItUzdMdVh1VzlMWXV3bnFVRDZCVUdMcmwwU2NBMFU0SFJfMEdFT3RyOW4yQzBLTG43Rk1XeWpxODRkVnh1NDJ0b0FBcHdMbU5ERHdXZmlGZENTVVhZVEhoWTc0LUZ4a3ViWVVOM3poektYLWRXRTgyWQ?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -243,6 +298,15 @@
    ]
   },
   {
+   "title": "At least four people killed in Russian attack on Ukraine",
+   "source": "Al Jazeera",
+   "time": "2026-12-05T05:28:55Z",
+   "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
    "source": "The New York Times",
    "time": "2026-12-05T05:01:18Z",
@@ -315,15 +379,6 @@
    ]
   },
   {
-   "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-   "source": "Al Jazeera",
-   "time": "2026-12-05T03:10:28Z",
-   "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "Trump strongly defends war with Iran even after midterms drubbing",
    "source": "The Guardian",
    "time": "2026-12-05T02:38:00Z",
@@ -339,15 +394,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR1dEdk9fbDRENC1PWWU2WnlvWGdoblJpWU9MSlNxV0hoUkJSSEhNbC1YWHJmLU5PYVRsY1RMR3c3ZkNpR0RxdGNxMXVDdEctY3FEUDVkVXZPS3k5Mm5lQjlYSmpvUXJBYmpOM1NfR0JFbE9iU0pxSmI3d1h3bzZJS0h2cXp1dGEzaUd2UnFwMDZUVjVsd2ttNGM0U3hNaE1Nd3BDcHdHemFsU0JhVTFsMHZpQ3I?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-   "source": "Al Jazeera",
-   "time": "2026-12-05T02:14:48Z",
-   "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -367,15 +413,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVNNNXFrSEV3ZGlIWk5LUG9pWEZpZllkMFU1Um0xVlVXVFhJV0d2SlpHUVhTZDUzaFVSQ0x2cUh2UUx5dllqeDljRmpBaTlITHk1WTB6anFHSERqZkx5ckU2RDFEVDBqSU9URW1lMUVRUXdBSG1EenI1WHBZOTFndzh3UlE3YnA3R1AzZmhB?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-05T01:21:19Z",
-   "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -638,46 +675,6 @@
    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
    "tags": [
     "YIELDS"
-   ]
-  },
-  {
-   "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-   "source": "CNBC",
-   "time": "2026-12-04T21:09:31Z",
-   "link": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "source": "MarketWatch",
-   "time": "2026-12-04T21:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Gold price trims losses after weak US payrolls data",
-   "source": "Mining.com.au",
-   "time": "2026-12-04T21:02:54Z",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51cEFiT1JIODFuLTJfTThmUEV1MkpwR2NFM3hiYjdfQnZyLXY5NTVXSmFIYmxLNG5MbVlJb0xLQXhpZWRXSmtNSm96cFZXSFRYekxHU1oweE4xWXBRWE5sS3c1RnhlSjUySXc5eS1Mdmc?oc=5",
-   "tags": [
-    "JOBS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "US Treasury yields fall as tech stocks tumble and payrolls show unexpected decline",
-   "source": "TradingView",
-   "time": "2026-12-04T21:01:38Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcnd6bWh5OXltYms2aVNwSTk0ZkI5Tk91d2t2aG9wSmItZHBsdVRLazRQRklsbUQtemw4bUtjREVfMWozdlVDUklWOFNmRzFWbUNiUUF6cFBkOWZCelpTZE5Gd2J0ZUE1MXZtOHVQS0pPZ3pLRmRmQm1WcHMxOWV6cnZhREkyZTJEN0pldDhFeXBnM1VmOFhoZXE5OUFBZHJaUGFEUkhCXzVyRGM3YS1zVzV1NVBkTjN0VnJVWmR4VHhyQjdNal9tYkw5ZzVhSGRRNDZfTGVDdXhncE13SXl1ZmlpUkY5VEU?oc=5",
-   "tags": [
-    "YIELDS",
-    "JOBS"
    ]
   }
  ],
