@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:12:04Z",
+ "generatedAt": "2026-12-05T08:40:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 20,
+   "items": 21,
    "kept": 12
   },
   "gn_fed": {
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 26,
+   "items": 25,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,15 @@
   }
  },
  "items": [
+  {
+   "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+   "source": "CNBC",
+   "time": "2026-12-05T08:21:56Z",
+   "link": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
    "source": "CBS News",
@@ -373,7 +382,7 @@
    ]
   },
   {
-   "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+   "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
    "source": "Al Jazeera",
    "time": "2026-12-05T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
@@ -668,16 +677,6 @@
    "time": "2026-12-04T20:56:35Z",
    "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
    "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
-   "source": "Bloomberg.com",
-   "time": "2026-12-04T20:49:58Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
-   "tags": [
-    "FED",
     "JOBS"
    ]
   }
