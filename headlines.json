@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:38:45Z",
+ "generatedAt": "2026-12-06T11:07:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 2
   },
   "investing_news": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_fed": {
    "http": 200,
@@ -91,23 +91,23 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "gn_war": {
    "http": 200,
-   "items": 24,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 3,
+   "kept": 3
   },
   "gn_yields": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +126,31 @@
  },
  "items": [
   {
+   "title": "Republicans weigh a final act in power: Restricting Iran war funding",
+   "source": "CNN",
+   "time": "2026-12-06T11:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Opinion | Congress Can Make a Deal on Tariffs",
+   "source": "WSJ",
+   "time": "2026-12-06T10:49:42Z",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries",
+   "source": "Yahoo Finance",
+   "time": "2026-12-06T10:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5",
+   "tags": []
+  },
+  {
    "title": "Gold Rate Today: 24K Gold at ₹1.32 Lakh, 22K at ₹1.21 Lakh per 10 Grams; Is It the Right Time to Buy?",
    "source": "theopenpress.in",
    "time": "2026-12-06T10:30:34Z",
@@ -133,6 +158,24 @@
    "tags": [
     "CENTRAL_BANK_GOLD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+   "source": "Al Jazeera",
+   "time": "2026-12-06T10:23:58Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel says it killed latest Hamas leader in Gaza as deadline looms for push to oust Netanyahu",
+   "source": "NBC News",
+   "time": "2026-12-06T10:00:07Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjZ4NmhzTVdPa3k3WXZwQzIzZm1VUFZ6STJ5OU9sQWQ2S2MtRlRsSVZuTFV6TnJoNVRpYXVoOFBBMTlOUUR3SWZyLUZmWnhjT19JUWVGa1FPWTNyX1JNbHV6b3F3cy1aaXFWU0pQTENJNkUzeFZwMkZwVW5nRjA0a3l5VXpENUlvUm1OUzkzMDZVMmJUTUtwZ2xoOGJOQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -170,6 +213,34 @@
    ]
   },
   {
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "source": "WSJ",
+   "time": "2026-12-06T09:49:57Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+   "source": "WSJ",
+   "time": "2026-12-06T09:48:22Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
+   "tags": [
+    "RATES",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Royal Gold, Inc. (RGLD) stock price, news, quote and history",
+   "source": "Yahoo Finance Australia",
+   "time": "2026-12-06T09:39:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRWmp2WGd1ZWxzN3I1aTZvSGk5VVZIa3BBNzNnc19PU2k1T1hTWFoxS3Z5ZTlwMER0SDA5a3RyeGpFLTBCQkFDMmdKcVlnQXJFaHc?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market",
    "source": "Yahoo Finance",
    "time": "2026-12-06T09:26:02Z",
@@ -198,22 +269,22 @@
    ]
   },
   {
+   "title": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
+   "source": "theopenpress.in",
+   "time": "2026-12-06T08:34:14Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5",
+   "tags": [
+    "FED",
+    "OIL"
+   ]
+  },
+  {
    "title": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
    "source": "NBC News",
    "time": "2026-12-06T08:23:51Z",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
-   "source": "theopenpress.in",
-   "time": "2026-12-06T08:20:21Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5",
-   "tags": [
-    "FED",
-    "OIL"
    ]
   },
   {
@@ -227,10 +298,10 @@
    ]
   },
   {
-   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
-   "source": "WSJ",
-   "time": "2026-12-06T07:27:15Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
+   "title": "Top Guns: RAF Typhoon pilot recalls missile attack incident",
+   "source": "BBC",
+   "time": "2026-12-06T08:01:53Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dUx1UTVpOG9rYUFJWVJrR2ZjVDdsRVFhZE5fMy10ZjdsemtOaU1VVm5RV2FkazdWRzMxYXBmWUduYXBjM01haHJhendBNGhmWVhpbU5BZ1pVNWs?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -466,16 +537,6 @@
    ]
   },
   {
-   "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-   "source": "Al Jazeera",
-   "time": "2026-12-05T23:34:18Z",
-   "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
    "title": "Gold price faces a key test as $4,000 breaks and weekly support beckons",
    "source": "investingLive",
    "time": "2026-12-05T23:10:36Z",
@@ -608,71 +669,6 @@
    "tags": [
     "GEOPOLITICS"
    ]
-  },
-  {
-   "title": "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
-   "source": "The Times of Israel",
-   "time": "2026-12-05T18:12:10Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhyTXNsUGdHOHYtSFhpclNXLVBQN1hxR0hDeS1ybDUxbGwyUURsRFRXa0NZZ25mcl8xNGxsdUlnZTFocW1uZXdUVk5OOWpKcmtueDdfOTJXOVZKMTVQU2M5X2Vjd2ZMeEhXTF93ZEFvQ0ZnRXhrNW16Q1lmRXRVQWpJMS03OHJxLTl5ZmRDalVoX3hBVHplUWFGbjM4V2xDcktrVDU0SWlRZWdRUFRFNGh0a0kzZ3PSAbwBQVVfeXFMTlo0Z2ROSnl4aXM0bHNJTzNBMWk2LXFJUl9BWFJ6b2RyMFk1QWctejVfVWdtTlNTRXUyTnQzT3Q5VnZVMDlGMER4cE96c3JmQk9OaE1aWWxzSVhIMDFpWnNoSGt3ZDdoX09aWF9uQXZIQUE0c0pqSUozcThzVm5sOFU3YWpGRnAwWDEyT2JSVllyYnhFT0QwUVlDZnNRNWhoVXZFZndENmJER0hUV2l2dE5yaUE4MW9zVERXLUc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "China’s electric vehicle price war is coming to Britain, Geely boss says | Automotive industry",
-   "source": "The Guardian",
-   "time": "2026-12-05T18:08:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2tHbW9zelh3RXdPQlNzLU43aldKN1RtU1NxUUVUN3puWjFkSlRYa3A5dXo1dDQ3cVhZSV9ia2oySTFfWmM0LVpfQnh1N002VVR1UEViVVZ4WjkyRXY2d295THBEOG15U2dNcTIyQTcyNU12dnBCQV81dm9hWktfeWZ6UFU4LUxoUXNISmREMlFYNkRCV3V4dkZ6SXFUdU1hQnEyYVdYSVd2Q3VrU2hr?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "The world’s most powerful military finds a war advantage in Africa that it had lost in Europe, as NATO takes lessons from Russia’s war",
-   "source": "Business Insider Africa",
-   "time": "2026-12-05T18:00:34Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU0FlSGI4VDRoWms5SE5reUtER25uUk9IYnBBMk9XRUhhVHhmU2RVTjJFcjBVM3AwUk1XczNJSDV6T1ItZjc3LUUtZXo3Sjd1TWoxQjBieGd3SUpTYlBXSDAwU0JNUkQ2U2lkUkpIdXF1Q1BjeEh4RjdlNmU1bi1yZW5nSUVzTkxXRUlZMVYtemkybHFYUzF1ZVg2cTBmSGNSa0hxZEZkYkFRaEJWckZrb05fVmtEUkxfd0Z2NGZKa3h4cmQ3ODdFYS0wajdKdUlfNVNzQmFvSDJ1QQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "All sides of the Iran War are finding incentives to escalate",
-   "source": "The Hill",
-   "time": "2026-12-05T18:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjZHYkppdDBkeG1TcXZULThPOGNKRkNKS0dWcFNwbkVEcE41MzZQZVR1OE4xWVhZanVPTHJCSy1RcXVoOTJyaUlvWmVhWGg4X0RzbDNsdl9zaFZUeWs0eUR5Z2RnTEdKeFZScGxOekJfbndHSUp1UWNHdzJGUnk2c3lFbmhSSk8yVUJJVldB0gGTAUFVX3lxTFBxdXFPb2NWaWk1RzVPNHNEYzRsSWpUZkxzTHZteGZNX25tZ0E3LVVYclZWZVpDcnc2djM4Wm95SXVJOXY2dVZ5aVJ2OWVmUkgxa2JZaS1qMmNGRzZ6cGJfVlZ1V0s3cHpNaVlIN21iangtNjJjVUNNd3o0MXdLZTRXVHBJOEtGUW9yaXhCWFdmVW95NA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iraq’s OPEC+ Quota Clash Deepens Divisions Hidden by the Iran War",
-   "source": "Benzinga",
-   "time": "2026-12-05T17:45:05Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3hxQXZ3OWQwQ0ZkNXA3NTN2QWozVVhuTDYzRU9YQVhubUc3bFdsX2lmUVBPZG1JNFhreERONkNtZVR4eVNPdlItSlNEZFpNU0xPUktod1FaaVM4QjVHM0p6emduM0dyZWpRX3pQRU05WlJySkF0MGtTQ04wUml0QWdCS3Y4MlBwdm5nRnYyanJ3VVY0X3FQNXJTb3Q2NTdpRHhaVzh3eTlSamV1TnRGbEFxN1I0Uzg?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
-   "source": "Yahoo Finance",
-   "time": "2026-12-05T17:40:02Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9rVnFVRWZqRFZNQ250RGtNQS0xNkNhQ19zV0JRZTN1aHY3d2p0M2Mwd2hMRURFTjB5OW5HYXpfblJKSWxJeVJidk0zMTdJUk80OF9KamxRSDFhUzc5V3dkQ21sam1tdm0yWnRvN01SU0VrVHNEZVhCRm5na1pYTFEtakZHdGRzdWpMMEdUcGJjZjlVY2pPa1hqeERidw?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "U.S. Stocks Rise on Continued AI Strength",
-   "source": "WSJ",
-   "time": "2026-12-05T17:20:13Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
-   "tags": []
   }
  ],
  "fedCalendar": [
