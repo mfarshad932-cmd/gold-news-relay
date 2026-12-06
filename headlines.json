@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T12:03:51Z",
+ "generatedAt": "2026-12-06T12:32:12Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "investing_commodities": {
    "http": 200,
@@ -62,17 +62,17 @@
   "bbc_business": {
    "http": 200,
    "items": 55,
-   "kept": 4
+   "kept": 3
   },
   "bbc_world": {
    "http": 200,
-   "items": 25,
+   "items": 26,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 5,
+   "kept": 5
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 6,
+   "kept": 6
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 5,
+   "kept": 5
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 23,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 3,
+   "kept": 3
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 11,
+   "kept": 11
   },
   "fed_calendar": {
    "http": 200,
@@ -133,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "source": "BBC",
+   "time": "2026-12-06T12:17:02Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "source": "Reuters",
+   "time": "2026-12-06T12:14:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+   "source": "WSJ",
+   "time": "2026-12-06T12:14:23Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold Rate Today: 24K Gold at ₹1.32 Lakh, 22K at ₹1.21 Lakh per 10 Grams; Is It the Right Time to Buy?",
+   "source": "theopenpress.in",
+   "time": "2026-12-06T12:00:44Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3dxWmt1ZlV4U2IwSHhRVGRSeC02eVhvMEt5eWsxb25VYkdDSHZKSWl6WGpVc19UR3c5MnliXzM1a3lrWERsS0h1V0J1MXd0Uy1XMUJYdDhEcU9icVlrS3c4elNhUkwwS3FKOUVkd1dfSGE5czVxY081SGJNLXNmT1NySzM5QQ?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+   "source": "Al Jazeera",
+   "time": "2026-12-06T11:50:04Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
    "source": "Al Jazeera",
@@ -152,12 +190,41 @@
    ]
   },
   {
+   "title": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
+   "source": "theopenpress.in",
+   "time": "2026-12-06T11:18:49Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5",
+   "tags": [
+    "FED",
+    "OIL"
+   ]
+  },
+  {
+   "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+   "source": "The Guardian",
+   "time": "2026-12-06T11:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFJUbm9TUFdhQk5HU3NGVWZsMWFqcXhLUGVaeUJXd2sxYmwyTXY1dzVyOXg5VEE0a250MTlXOUhHRGMwZkx1dTlScW1oWkdNU084SC1hdHRDeHN5N3RBUm4yQ0lXZU1TdFJ1dkozb0JyU3VkUHVwcS0ySTFnQVo1aDNRdm01NDdObURUS3hXN25TWldncDBDLVRIaDhJZnB4a3JLRnBuVU90MVdQcTkwSm00WEFFdGc?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Republicans weigh a final act in power: Restricting Iran war funding",
    "source": "CNN",
    "time": "2026-12-06T11:00:15Z",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaVNmX0xybUExd2JzcG1YLTBKa181emhTcFl4T0tiUnVHY0UyR2lQaXdheEo5UnVjNkxXOFdrM0w2VmFSTjBpQlNGZUQ0VHd3V3FMcTNCZ3ZoUFp4QmZ1ZnN4NFZHUFBrWnVpcjhWSmtIcV81bnVJc2VYbGx5Zw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "‘We’re frustrated’: B.C.’s new premier wants Section 338 tariffs gone in any new U.S. deal",
+   "source": "BNN Bloomberg",
+   "time": "2026-12-06T11:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjZKLS1DS1hoZTJRdUJyYUNtMFZ1MHFPdnQ1TU1YR3ZmWnp0MXNmeHduc3FibFZlbFh4RmtLMWdRanBkUmRfZG43ZFN1T3A4YlNUQTR0cTZDVFhrMEFMcEJNcDNDSk5kdFZRbkxPSTQ1MTI1akJNcmpQUG9NRlphYTNnT09FdHBURUNHSmhpUUYtN0ViLVJqWHYxaXhVUWF5eGV0bUZWV1NTdVVyNDRhYzlPeWNLRER0a3FRSjBrejdWSi1GRnF4cg?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -175,16 +242,6 @@
    "time": "2026-12-06T10:45:00Z",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5",
    "tags": []
-  },
-  {
-   "title": "Gold Rate Today: 24K Gold at ₹1.32 Lakh, 22K at ₹1.21 Lakh per 10 Grams; Is It the Right Time to Buy?",
-   "source": "theopenpress.in",
-   "time": "2026-12-06T10:30:34Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3dxWmt1ZlV4U2IwSHhRVGRSeC02eVhvMEt5eWsxb25VYkdDSHZKSWl6WGpVc19UR3c5MnliXzM1a3lrWERsS0h1V0J1MXd0Uy1XMUJYdDhEcU9icVlrS3c4elNhUkwwS3FKOUVkd1dfSGE5czVxY081SGJNLXNmT1NySzM5QQ?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
   },
   {
    "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
@@ -289,19 +346,9 @@
    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
    "source": "BBC",
    "time": "2026-12-06T09:08:08Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
-   "source": "theopenpress.in",
-   "time": "2026-12-06T08:34:14Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5",
-   "tags": [
-    "FED",
-    "OIL"
    ]
   },
   {
@@ -376,16 +423,6 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-   "source": "The Guardian",
-   "time": "2026-12-06T06:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbFJUbm9TUFdhQk5HU3NGVWZsMWFqcXhLUGVaeUJXd2sxYmwyTXY1dzVyOXg5VEE0a250MTlXOUhHRGMwZkx1dTlScW1oWkdNU084SC1hdHRDeHN5N3RBUm4yQ0lXZU1TdFJ1dkozb0JyU3VkUHVwcS0ySTFnQVo1aDNRdm01NDdObURUS3hXN25TWldncDBDLVRIaDhJZnB4a3JLRnBuVU90MVdQcTkwSm00WEFFdGc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
    ]
   },
   {
@@ -486,15 +523,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTM2b2JicHpsWWpqMU1rZE9abHZGMHZaRXdrOV9zRnVzelNYVXJKdnRsRnNwSWxhbmJyT3VqWEVUSWltajBBNjBBdHRoc3VBd1BOWFNyVTNEV3c2ZVExT282cl93MHBPQm9tRkw5dE5fVkJYMV8ybE1FM0tfRE1SUWtvdmlZWG5reXRhWXNaNEFWdzRwcUlENGFsQ2F6QnBvYkZXQg?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "source": "Al Jazeera",
-   "time": "2026-12-06T01:04:55Z",
-   "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -641,42 +669,6 @@
    "time": "2026-12-05T20:03:29Z",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnpKMHRSRjhjZkl3YVQ4R2RHRUlLNzIyZmlaY3RMOWVZcHU5UU10R2kyUGs0Um0zekc0TEFsRmFfemx1dHFza3pWYkRwdVdpR3RteFRJQlhsdG9QYU55YVIxdU8yRzR2VXp3TkpMeDJyRGd2bWdPaU94U3Q3Ym9iTGVtVnJpck52R2c?oc=5",
    "tags": []
-  },
-  {
-   "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-   "source": "AP News",
-   "time": "2026-12-05T19:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "source": "BBC",
-   "time": "2026-12-05T19:04:15Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
-   "source": "AP News",
-   "time": "2026-12-05T18:59:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-   "source": "AP News",
-   "time": "2026-12-05T18:55:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
   }
  ],
  "fedCalendar": [
