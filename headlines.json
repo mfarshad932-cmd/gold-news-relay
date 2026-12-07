@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:47:40Z",
+ "generatedAt": "2026-12-07T10:16:09Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,11 +57,11 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
-   "items": 47,
+   "items": 48,
    "kept": 1
   },
   "bbc_world": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 3
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,18 +81,18 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 33,
+   "items": 35,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
@@ -101,13 +101,13 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "gn_yields": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,78 @@
  },
  "items": [
   {
+   "title": "BGOV Bill Analysis: S. 2934, Protect Against Sanctions Lawsuits",
+   "source": "Bloomberg Government News",
+   "time": "2026-12-07T10:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT3UyN0lfNW5ySnU5WF9tZGhBT2xlaS1jcDg2NFhLLUdiM1FPdFV1bWdhRWVzOUlMOGtwUnBVRVVGMkNabzNHazhLbTlMR3F3VmNPOWp4U2Vvc2haWTkyRUpKM1R6amlmWkpqTDNyTkxpUUdXLVQ5RDFUM1JpTWE1eUZTT1EtSmZIWGc2SXdOa2ZIRlhLLTBEcy1GN0JrbkthYk1lMldKTjFwUXVn?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+   "source": "The New York Times",
+   "time": "2026-12-07T10:03:01Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXo5SnQxbURxZlFyU05zZU5OektqRkJ4M3BORmJ3NklneWxCdmxSVjgtNFQyRXdKSlNYVkhXRXN5dDA1b2E4SzYzZjdSSUNGY29xMUtXekRSSmJQRHUtdlpIT1lwZm5jNFZKaG83VEhYVU4zZV9XaHdaRTM3SjliZjVORVN2aDlnREllUmpiMzg?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Israeli air strike in Gaza kills at least two Palestinians",
+   "source": "Al Jazeera",
+   "time": "2026-12-07T10:02:39Z",
+   "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "We Have Met the Enemy, and It’s Our Risk Perception",
+   "source": "Bloomberg.com",
+   "time": "2026-12-07T10:00:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORUh3ZzVzNlJNN0hNekF2VEJiWXpOOEZGX2lYT2dQX2YySGE2SE1aZUFCbnlwbzFZN3dFN0xyTnNYaG53MEtHZVk0bFBQMHl6NC04cmgzN1RFWGQtdlpNSUh2OENqR0dieV9Kc0ZreG9XQW9lOVJKLVBwV2hYWjd6bVQtMmFCUkJuWGZrRUZBN1lud2RoSHFwNGJ6cmZ5UFdLbUhOMlMyUzZBNDBnRmlvZ0ZRQVlFeHRkZUFTdUVNY25rbHk1aklReQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "UK Startup Reveals New Satellite Images as Iran War Boosts Need",
+   "source": "Bloomberg.com",
+   "time": "2026-12-07T10:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVAtQUZMT2ItOGZSaEhId0NUaUF1QUFaZWhjUG4yZmhaeWM3SVg4WEJyU2Q0dzI1SHhRenNDeDAxcUQ2dXhSTDRMNjZLSWYwY2MyV0Y4dDNzVUpzNTR5bGtOQk5XcDk5QkRyU193WkZoX21lbkdKWTdVMTF4MWZuSERJNzU0dTNlU3I0UUxQWlZQSXZiUXBvYXNPMHh1ZGRrdkV5b3ZXSG8xYjFad0c0TFZLdWg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "source": "CNBC",
+   "time": "2026-12-07T09:54:29Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRUNILUd0TXpubExuNk1yS01PVTNSczlZWW51dW9NclBzdmV1UEZnTFVfaTFVeTRIZVU1SjBqZEk1NnVqQzMwNGlDR0dRdWh5Q1M2V3lVa2FscXMzdmppamQyckZHVDMzV2RGSzJ6TdIBdEFVX3lxTE9lUDRqZVlzWGVYdUZYc3Y4ell5MXpPVmFkRmJKcG45c2pfMjFINnNzaFBMSi1QN1lYV2R6WEZvT1FHNzg2cnBiWkxxS0ZPbW1GRkJtWEktNVV2dU9FbW1WQjItX1ZMYjBBZWlKczY3enNjMEEy?oc=5",
+   "tags": [
+    "FED",
+    "YIELDS"
+   ]
+  },
+  {
    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
    "source": "CNBC",
-   "time": "2026-12-07T09:43:34Z",
+   "time": "2026-12-07T09:54:25Z",
    "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed",
+   "source": "WSJ",
+   "time": "2026-12-07T09:54:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
+   "tags": [
+    "FED",
+    "YIELDS"
    ]
   },
   {
@@ -159,6 +225,15 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
+   "source": "Bloomberg.com",
+   "time": "2026-12-07T09:30:11Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -231,6 +306,26 @@
    ]
   },
   {
+   "title": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-07T08:37:46Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHg4WWoxZW5HN2RzNEVDdjZMWVZnRnNhb0stWi1pYWp3QUJraE54dVU1WkE0Nm5Ba25CZV9KdU82Z1YyOGVSLVhreEpuUVhvbjlrd04yNVVzbTVKVldhdDZodk4zUHJ1T3dNOGFQM1lxWGJueE5oaTNIRUVFRGxoTFJPRzJOT0V1MEpaaFZwV3FoZElna2tBdE5TU1BISS160gGmAUFVX3lxTE5NdmRzdzlaRGtfLXp1bmpEdGxOUkRqY3p6Q2xwNEFBWjZSRGd4VVV3TTRGSWxHYzh5emY5ZnM0aFg1Z2F0Y21qbVYwaU1aNlZqWk9yNklCTWFuRk9wdUZfMUFhZ3BRenhEa1VXM1k5V3hKbENHY2puQVkwMWw0dGNtOXdZWS12WEl3OHhrTXNSNmg4aUREcTE5Uk0tLVNZOHVkaEdXRUE?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Trump set to impose sweeping tariffs on 60 trade partners",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-07T08:29:27Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "European shares edge lower as tech weighs; GDP data, Fed in focus",
    "source": "Yahoo Finance",
    "time": "2026-12-07T08:25:25Z",
@@ -246,6 +341,15 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1ZrMXlSWjBqdTJmMlhPdjVsTHUxNmtuQnJnYTVUYkx5cWdWQzVidTZLWkFvazRTcmZOb21SblNGcnNmMWlKUFk0Z1dmOGtEd2pqdnRqVFlRNnFQN1o0N3JzdE5iNE9sRWJKQVJGREZOc0RWSFZienJHY25jRzFRWXRPeHNfUmhZWlNRazRCQmlBMWQ2Sk1Ic1JqRzVOeFU?oc=5",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "House Republicans vote to rescind Trump's Canada tariffs in rebuke",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-07T08:20:31Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjVmbUJWQzBITTNoSjJxWC1DdENtWV95VzVOQXRJZ0t3TXZzb2poLXhhUEdCM2hoTEZMSWdJS1gza0RrYmpjYWI3NUYxVktxTE00b1ZFX2xXNUlUbS1QMDQ5RnFieUJoNVJPUndmaFVmeVdNdHZubjR1bEtZZ0k3VHI3TDNDdm5hV2RjV3NxUkg4WjNJVlFpOFBpd9IBoAFBVV95cUxQS0lJTHFjWkx3RGhwRFp3MGM5SWpqRzN6YjFvTl9KRWFtREM1S2UxZ0x3djRHbDNOMzItUlBwX3pLS3ZRVnlMMFNZWEhHeXNwYU16OGV3Mkw2MVpsSm9YUHRlUnBDdWdUeElWUmJhbE16b040dmdfOXlSR0s5Y0dmNzUyM3Q1TjduTHFNMzd0dXZCdk96VTZBSDdiQWNucm1Y?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -307,6 +411,17 @@
    ]
   },
   {
+   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+   "source": "Bloomberg.com",
+   "time": "2026-12-07T07:52:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold: Monday’s Moves May Determine Volatility to Establish Next Directional Trend",
    "source": "Investing.com",
    "time": "2026-12-07T07:50:00Z",
@@ -354,22 +469,22 @@
    ]
   },
   {
+   "title": "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-07T07:11:31Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZHAzcHJybFVfTjFyVkZLVHF0VW1HUXgyU0Zza29UZndoWUc3OU43UGk3T1BuSXE5eXB1bHdacHVGcHhBTjZCa2xzbFRsbmVuLTV3VFNyVDV6aDI1OERodDI4ci1WYzJ5X29PaXpQYnVMNEVZVUxlU3RBVkZZdHowRkVwQWtPWUV3WWVNd05YWkd1VFVtYUhxdE9JN0RTUHVsWUo3blpKUFVpa3NCZXNfT2gzVE1KcnV6NlN4OQ?oc=5",
+   "tags": [
+    "FED",
+    "YIELDS"
+   ]
+  },
+  {
    "title": "Gold’s Breakout Test at $3,887 Puts $3,960 in View",
    "source": "Investing.com",
    "time": "2026-12-07T07:07:00Z",
    "link": "https://www.investing.com/analysis/golds-breakout-test-at-3887-puts-3960-in-view-200693003",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Edge Up, Fed’s Wednesday Policy Decision Awaited",
-   "source": "WSJ",
-   "time": "2026-12-07T07:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
    ]
   },
   {
@@ -411,9 +526,9 @@
   },
   {
    "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
-   "source": "TradingView",
+   "source": "Yahoo Finance",
    "time": "2026-12-07T06:49:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSmdtU3VNbTNKNkJ3c0JYRUQ1WmhIUXhPQTJzZ2Fra2FUR0otQU14TmRsN3l3ckoybXFDcnQ2aENhWF8tZkZaejAtZEExaWdCeUJWTlVSLWZITFg2NzhmeWVlSDZiOVBsdWRWU0lKMDJJZjZCY3BIbENEYXdrSzdGUk05eDJjYndkaC1IdTVmZmVkY24tWWRTVGVmdmlaLW9KRDlQbUdoMWpJVmZndzZnNGNFT2N5aVlHamNnRFg3QVdpekRjLTY0cFB6ZkR1UXhscDdtYVZzNTJVOTFrZ19pYVFxZnN3LUVUdENkcGZjemF5RWxvUk84bFZRb1hYcDllR0kwaw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenZxbWQzYWwzYUtEQ3ZRNk9PTEI4WVo3N1d1dUNvY28tOTRqeWUtREFvZWdMZ1ViXzl2WmJVQXB5OVAwd0ltWWVjdXdwdzNJZjNaMnZXb29yT2gzQ1RGc2JVUmxZTGh1OTNzYmRablN4LURJZHdQd2tkeUQ1dlE1RW53UklLVUlqakJsTTZhOUZjS1ZIMkYzQy1XcFE?oc=5",
    "tags": [
     "FED",
     "RATES",
@@ -573,122 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbTV3MFVWVEdRMjBEandGcWpHR0JKVVNqN3RHa2RIVVVQZnVHbktoS3htMUdXWU1ycGEyTXpzM1lRcHhsX3BTYWtueGlHaHFoakw5aGNxdm9KVkVvT1I4V1p5ZDk4elpTYkFOQ0lMVDhJckdmZ0h0R001TWUwSFdrRWZWaHVVSlVSYkZSdktVbHpvUEpac1M0UFdPWHF3MTJNd19FbmV2aXpYSTFWVzZtRk9kY19BTlVtQVBWRWY4SU9xdW9SRFd4eUtB?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Weekly Recap: Shares gain on top-pick nod and U.S. exports seen avoiding tariffs",
-   "source": "TradingView",
-   "time": "2026-12-07T05:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa2JtU3JZd3EyRGVWbHlYaGI5QTV0TGFmcFc2UnVENjZSTy1rM3o0SVR6akFLUUpMeU9YeGhuZjVsMlJZMUJxVWJiUC1xZFJ6UHhocGliRVdrd1k2RUNSV3Ata2pmaTUwZWZDamYzYlIzZmVIRGZhcDlmVjVhSHdaMWM1azltb2lSS1Q4NVN4NEE3MDZPZTlrOUJTc1ZPbWFBbFBiclRKTGQ5RDZRZFB1MkQyejBOelBmbHdHaEl2YU16SWZVVWtmcVh0cnlLY3F0a29mMkljdw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Thomas Begay, one of the last two surviving Navajo Code Talkers from World War II, has died",
-   "source": "AP News",
-   "time": "2026-12-07T04:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "$3,800: Gold briefly recaptures that level as the Fed week kicks off",
-   "source": "FXStreet",
-   "time": "2026-12-07T04:47:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVY1a0RkQko4YXRPNjZ4enpzR244YmxzSktSeDBlQWhxbnF0cUxOak9zVDlTd2w3VE1zaU1TVDVrUjlJemEwcTdmem5EbGlSNjF1eC1WY3ZTSlZFdURHMWxReS1HcU5vQmo0VHhJQndVSmdaMmVnQnZtQjloUGl6YzBjRW9CRkxlblM1cmFCZk8zTEwzXzZ6NnpTLWtQSVc0bFgxMDVYS1VSNlRIQmZYeDR1Zw?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "UAE non-oil growth hits 32-month high in November, PMI shows",
-   "source": "Investing.com",
-   "time": "2026-12-07T04:36:45Z",
-   "link": "https://www.investing.com/news/economic-indicators/uae-nonoil-growth-hits-32month-high-in-november-pmi-shows-5069922",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Gold price in India: Rates on December 7",
-   "source": "FXStreet",
-   "time": "2026-12-07T04:35:29Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0s4akdUVTlsM3p2S1VWNXBGUEhXSkpyUk5UQXBUeVBDNE8tOF9rcFIxS3IzWHowVUxtZEIxRjFrVmxCaUl4ZjNqU29xdndFQ0doa2xXRjFrQjJpRDRjbnRUb2JXam9TU0xOT3cwY082RU9NaFRLdnFkQVZuYkR0MFM0YlFZRERWZUNPd2w0S29qZ3VId3Fzd0JhNUlROU1XWXJTNlB3?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Dollar stands tall as traders turn to the Fed",
-   "source": "CNBC",
-   "time": "2026-12-07T04:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTC1zU3RDYTI2ZGVBRXpid0JEY1hQZzF1Z0h5M0VENWMxeDJaQUdTOWJUdmFKYlZEX1hPTzk3U1JMdEZONFhyS2J3ZkN6TF9tU09vNkNhbngwTzRnNGx3cHJqZHhYdnFqOGNCWU80RE1EcS14T1hpU2hyOWdrYmg4MUNJTGtQbFRNQXZmQlRIVdIBjwFBVV95cUxPTC1zU3RDYTI2ZGVBRXpid0JEY1hQZzF1Z0h5M0VENWMxeDJaQUdTOWJUdmFKYlZEX1hPTzk3U1JMdEZONFhyS2J3ZkN6TF9tU09vNkNhbngwTzRnNGx3cHJqZHhYdnFqOGNCWU80RE1EcS14T1hpU2hyOWdrYmg4MUNJTGtQbFRNQXZmQlRIVQ?oc=5",
-   "tags": [
-    "FED",
-    "USD"
-   ]
-  },
-  {
-   "title": "Morning briefing: EUR/USD comes down towards 1.0700",
-   "source": "FXStreet",
-   "time": "2026-12-07T04:25:26Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWw1eWFqcmNfOEZfWlpILWd5Wm11Uk9yOVJYelFlYWdwNUR5aGZ1Z3hRUXgyaWhka2dPR2twV1c5NFZGVVcxV1FJZXIxU0hWYnJCZmtfWGlOYXk5eHNlOEV6Q3JhS3pUZmNxTVlTek9FRXhycEoydGhzdHhoRTlIbWRMTmF0emt4QlJLdFJNT1Rmck5mSmRFQkJsWDI?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Gold, Silver Prices Fall Ahead of Fed’s Last Rate Action for 2026 - SPDR Gold Shares (ARCA:GLD)",
-   "source": "Benzinga",
-   "time": "2026-12-07T03:51:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajNmbzJOOHFNbVlqbzBKUlNRZUdCakRTRm1yQUs3dmxnUmM3NlpIY0dTNzJ3U3o2eXFaV2dDVmpwcEsybmZBLUpidnZLQlJQVnBVaERiQUtkMGRHdnMtTmE3bDhPVHc5QXd5S3p2UWlhUWZXem1FMndDUDZrYlg5ank2OVlhbnpCT3Rzc1Rua3FaUmpwS19YWnVjT1JWc0Q4Sk5ncUhqeTFuTlBWeXdrelFoZw?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold and Silver Price Forecast: Rebound Faces a Fed Hike and CPI Test",
-   "source": "FXEmpire",
-   "time": "2026-12-07T03:50:41Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0ZsYjlqb05CSjZzZ2puMXhfcEY5djNPd01nazFpTW1xSGt4VXVuOXdaZGpFX3RCSUUwQWJLN3ZvM3NzcG9HWk12ck1qNG92OTFPOTg4dGs3NUxFWERtQVQ0bmRxcGF0UEJZUnVWdjBNUUtWVzFtSGU1M2c2SVpCRWNsVXNLQ2Z5QXU5a2ZqVU03RWpuWkNpeW5FUFprUXIwd0ExLWE1SGYyYklwdVBBcXc4Y0RKZG1hb3ln?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Rate Today: Global Gold Prices, US Market, Dubai, India and Worldwide Gold Rate Analysis",
-   "source": "theopenpress.in",
-   "time": "2026-12-07T03:31:58Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QmNrOVBiMFN1bnQ3ZUhmMHlvd1hNUkd4M3lER2Z0SU5CQWZ3RXNiT2RzSGJLRjdTb1J3NmdSTlJTSUNlOGFLcHk3SkN2aDhycDVzeWZSbTZ6NlFFRVVQNExQVDlWZVg0MXh2RmRzOVFNZkllQmdXa1BIM0VJQzQ?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "US Dollar Index (DXY) retakes 105.00 at the start of FOMC week",
-   "source": "FXStreet",
-   "time": "2026-12-07T03:31:36Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdURrQkgtU2YzQ2dqS2d4TXk5Sl9ibnMzTjg4Y0FBZGhpZWI0dG10dDA0THB6TmE0Smo4MWhtMFZYTThYMTZ0aTZuWTJFMnk0cXVRTkdySmhoSzVmOFdjRWtGOEFwLUIyVDJ5LXMzYUtZZ0VGVVYzaEVJZ0dEQUlEanFHbDNJZFVrSXpKcTR3OEpyWGRBZ3RmZHF2RXhmODY0V0RIMGZHblc1VW9oeGNkbmxBXzFFUQ?oc=5",
-   "tags": [
-    "FOMC",
-    "USD"
-   ]
-  },
-  {
-   "title": "Gold Rate Tomorrow: December 7, 2026 Will Gold Prices Rise or Fall in India? Check Latest Outlook",
-   "source": "theopenpress.in",
-   "time": "2026-12-07T03:27:39Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM2lLTTVCakJEWmxjYk00eVMxQnNfZU9aYkdSTXFXVGlyU2VpR05xdDlBWVQ2bHdFM3hNYy1BYkxKQTcwWHA0T3dLSGxMSTl0emNkVm5NRUJnY1JabHVBLWhSMk9HV0s0WFVqcG5IQWdHUTBHVXd4cWpRZGtXM2ZIX2FRdnJ5dw?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
    ]
   }
  ],
