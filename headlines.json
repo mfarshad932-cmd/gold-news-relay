@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:44:31Z",
+ "generatedAt": "2026-12-07T11:12:54Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 0
+   "kept": 1
   },
   "investing_commodities": {
    "http": 200,
@@ -57,11 +57,11 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
-   "items": 48,
+   "items": 49,
    "kept": 1
   },
   "bbc_world": {
@@ -81,18 +81,18 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 19,
+   "items": 20,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 36,
+   "items": 34,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
@@ -101,13 +101,13 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,72 @@
   }
  },
  "items": [
+  {
+   "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+   "source": "CNBC",
+   "time": "2026-12-07T11:08:31Z",
+   "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+   "source": "CNBC",
+   "time": "2026-12-07T11:01:00Z",
+   "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+   "tags": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say",
+   "source": "The Washington Post",
+   "time": "2026-12-07T11:00:38Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump’s War on Friendly Fire Should Extend to Ukraine",
+   "source": "Newsweek",
+   "time": "2026-12-07T10:53:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGlrQW5aeFFNT0ZRNUpTZkxGaXdxUUFmS3FvQ3pkYVI2eGZmTHJBdUlhaDdLTHZ0QTFMQUpyUGVGOG5Dd3ZpUjhtVUpMMzFlLVk1SzJfWFYxOXBLZHRNSHBfOWh2eThCMHh2S0V3QkM4SnVoTktxMTRDYUhFbWNHOUFYUk8?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold and the Macro: What Lies Ahead of the FOMC and 2027",
+   "source": "Investing.com",
+   "time": "2026-12-07T10:52:00Z",
+   "link": "https://www.investing.com/analysis/gold-and-the-macro-what-lies-ahead-of-the-fomc-and-2027-200693002",
+   "tags": [
+    "FOMC",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "source": "BBC",
+   "time": "2026-12-07T10:49:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in India: Check 24K, 22K and 18K Gold Prices in 20 Cities",
+   "source": "theopenpress.in",
+   "time": "2026-12-07T10:46:47Z",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GZlVYbDZ6VENzcWp2eUstMDBSZXRwNGZmbGN6aUxha3g0NHI0SUNzWmFoYVhHVE5Xc25RMURLZHo4bFZUR2hfQW1SRVZTTDZsbkJkRDVSRXFvX1VQb1RLa0k0X1JyempZZ3RFTm5WRjVVSEhoSGRleGZTZFM?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
   {
    "title": "Polish Billionaire Sebastian Kulczyk Doubles Down on Namibia Gold Mine Bet",
    "source": "Bloomberg",
@@ -142,6 +208,35 @@
    "tags": [
     "FOMC",
     "FED"
+   ]
+  },
+  {
+   "title": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
+   "source": "ForexLive",
+   "time": "2026-12-07T10:16:50Z",
+   "link": "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/",
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+   "source": "Bloomberg",
+   "time": "2026-12-07T10:15:23Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Barrick Gold stands out as UBS warns of spot downside in gold sector",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-07T10:15:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVMybFZlY2dLX3lKY2lhelhkUGREamxTaEZkNHpCcGRqakVuM0pFN3BuSHdZSzdVcHdUdnBCQ0c4NlJxRUo3cUtaTjNiU1dhQ0RBUUNMbVI1QzdyeDBMQzZuSWk1RUs1ZklrYU1HbzJxbTNNdWtwQS01VVZ3LWtoclQ0RzI?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -248,12 +343,29 @@
   },
   {
    "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-07T09:30:11Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xyaHJBZVhPQ09IdWdkZ3FkMHN2cnU4Z1BQaWE0eF9obk1DN3BkbU5wSDdQbVFpMzQ4MENOUElQQUxaUjlIRzFaLTF3bV9PcTQ3WW9vM3ljQk1IY3RnTTdqRklzRWlpQmpCWlRYNzBnb19qM0xZcWMxME1xZGpZS29OSWtJTXZnZUtjbG5WRGZUYzNPa2hWTWNISGhxUUJrZG5HVTA1U0tPazU0N0h6YVllaw?oc=5",
    "tags": [
     "FED"
    ]
+  },
+  {
+   "title": "Donald Trump calls for 'giant' rate cut ahead of US Federal Reserve meeting",
+   "source": "CNBC TV18",
+   "time": "2026-12-07T09:28:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMi1NNkVzTW9reWxLVUxfekdPN2F0WkNnWGxrVU9EYlNhZFJLdFRsbnhzc0xPXzdCczNQYi13cm9WNlEtc2V6Y0NiUTNxN0lGYWdBNUhaczY5MjhxTEZYMkxSUmc2Qk95SVR3WFJ1TDVmS3lnRElrZFoySUdtUEVEMHJzV2lDU09NcXhBMGhmQlNEei04UFNBbm5wWUVxVFZ1aTU0Z0Q1S1hqcE0yLU5acWJDQlZNQ3p0YTJV0gHAAUFVX3lxTFBjcndvVGRpNDE1X1JOd05PXzdBakE2YlRrOG11Rm92ZTNrSkM0MU1KUlhRM0poTjRET29tX19IQ1J0YTRQTExwWVQ3TTJ0Z3hRRTF4UkRmY0pkNE9pZ1NnVzhqQU1mVDYwSVBHdTFqZXdJSjFIVWNBZkJXSFN6VHNweEZjVV9sSC1QdlBNLUtwWlNBWWQ3UzlpN3pfbHdaSXIwcGhPX29hVVRtemZuSDZKOGpPSUJTaGt1UlBVWlZ2VQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-07 — cnbctv:6953cf128094b:0",
+   "source": "TradingView",
+   "time": "2026-12-07T09:28:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINmxuNmtsT2JnV0dnSVYwbkZDVnU3TFFzUkRHem1ydmNtbENFOXU1SlBHRUFBcGtsWVVLQ1Z6STQ3Q2VtYUdNR1k3eHFWeWNqSnBjVFBIMWpLWUFMcnJrQWN3TWV5Tmc?oc=5",
+   "tags": []
   },
   {
    "title": "Gold Options Into Fed Week: Dec 11, Dec 18 and Dec 28 Ranges Side by Side",
@@ -381,16 +493,6 @@
    ]
   },
   {
-   "title": "Gold Rate Today in India: Check 24K, 22K and 18K Gold Prices in 20 Cities",
-   "source": "theopenpress.in",
-   "time": "2026-12-07T08:16:06Z",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GZlVYbDZ6VENzcWp2eUstMDBSZXRwNGZmbGN6aUxha3g0NHI0SUNzWmFoYVhHVE5Xc25RMURLZHo4bFZUR2hfQW1SRVZTTDZsbkJkRDVSRXFvX1VQb1RLa0k0X1JyempZZ3RFTm5WRjVVSEhoSGRleGZTZFM?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "China continues its relentless gold buying spree in November",
    "source": "investingLive",
    "time": "2026-12-07T08:11:17Z",
@@ -438,17 +540,6 @@
     "FED",
     "RATES",
     "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-   "source": "Bloomberg",
-   "time": "2026-12-07T07:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
     "GOLD"
    ]
   },
@@ -598,100 +689,6 @@
    "link": "https://www.investing.com/analysis/golds-wild-ride-200693008",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,727 as Citi Sees $5bn Index Bid",
-   "source": "FXEmpire",
-   "time": "2026-12-07T06:20:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLVJ1dTNmUzZxRTEyYjNqdFBFMFNUeE1aUVFibDNieXlXQ1pkVGxIdS1MWEV2TUFDMzRqNUtKY1hjM3BjVjZVZVlmMHFSZlZCNk80cTdSTC1EWUViYnB3N0RmTUZVQ3JOR3pJclZpbHRsbzczb0otVE51emsxWHVPVVEwMTI2Z3loQzc0T0dRVk5Ud3I3Z3YyWUF4UUl1UC1IRlpkNlpkRlJCdXEySUQ1T0JoY3hTd3NWWlZ2TV9TMnVPYXJwN1E?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Malaysia sends migrants back to war-torn Myanmar",
-   "source": "Al Jazeera",
-   "time": "2026-12-07T06:19:17Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUhDc0xKNmtqSE1peDNiUEZ2LVNTZS0xeDViMjIyM2VZNTJ0MWpSd3JIREdLYWRsa013ZHc4Um1EbzJVdDJ4OEtQVFpUbEtnOGpEM0gxNVBlbkd5U2hVZHNIX1R0WTRnLUFDZW40RTVBazlPdEgtQkxlNzNOSXpxUGxmX1Aza1NfSEpLWmtNSFVndmk2SGxPd1pBSjlZSnY20gGmAUFVX3lxTE1mTU1la0JYaTRHS3ZuVEw2RHRTMmNkaUxfSU5ZU1p4SHRMU3VORkI1ZHpoOEFZenp6Y1VuRHh5YVkteEhDdzJ1VmVNVzFWWExBbm8yNU5UN0l3M0dDdHA3OUJDU1c1UHZJV0ZKektScWJwQ0d2ZWVaNWZoam5OVlVMRTh0ckg5QWZ1TzBDMU5BQ1hjVXczdnVVcEhWeDRVSktaVnFhR0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold prices retreat as investors weigh Fed tightening outlook By Investing.com",
-   "source": "Investing.com",
-   "time": "2026-12-07T06:08:13Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFTOUJKWGUyVWNKTVozc0JQb0ZUUHVmMHEzdG14R2lVNEdGNFJvcXhaNHBNYnpkSHNQT3BPSHJLSFU5ME1HQ09aQjNkNmw0OWYwS0RmNTFTanE0ZWtJdVJfV3F6Zk4xWU9yTjc0ejRRd0xvelpKdF81dWNRbno1eW1oMklBR0IwQ3F2cWVxMzZZOEhtRE13UUtYWTgyLXZPUkJKUGhaRHl6WkJBd3ItamwxOVB0ZVFDcU11N1pYb1phUlVrUFZIb2JLS25kTWxk?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-   "source": "NBC News",
-   "time": "2026-12-07T06:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDR1SlA3MWpRSHJES3FfOUhoSFotNzRqVWg1Q1QyUjZBTEJIMzd1QTlmV1dLeVZEbnRGbjNNRTZZVEtsRmo2ajBkOS1XT28waVRYMjBtWTZ5SnNlSjRLWmVjZWVQNDFUa0lWN0JaLTJNek9EMU5ZYzdMaktnb2Y5TEVGVG5iR3M3d0lwTnY1UjRaSFlVZHRMbUZnYm9yZDQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold, silver prices decline on MCX: Key triggers and outlook",
-   "source": "TradingView",
-   "time": "2026-12-07T06:01:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rNGtmX0NZVlFzd3A1YTlicV9JTk9KYjFJN0U4V0ZhclBhZFRmVXpzb1l5NFNtMmtsN2t5ei1nY0hjWWN4TU5jcmlkYzVpQTI3Z1JERHNSQ3hkWEZsaVVPR3lrX1JzYUE?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold and the Macro: What Lies Ahead of the FOMC and 2027",
-   "source": "Investing.com",
-   "time": "2026-12-07T05:52:00Z",
-   "link": "https://www.investing.com/analysis/gold-and-the-macro-what-lies-ahead-of-the-fomc-and-2027-200693002",
-   "tags": [
-    "FOMC",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Breaking Ukraine’s Will",
-   "source": "The New York Times",
-   "time": "2026-12-07T05:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tbEdCX1FMTkVnT1pTQzJwUFc5QjE4MzdjQnpnN0xqQ1FQT2dQamE1OUVhLS1kUzVnekY0eTEyTDZwQWsySnZMMHVTWm5jNUFYTTUxZmpqbjFPYjdWenU2UnVydS1xYU1hX3hfSnJReEtzazRtb0FsbWp1TQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Interest Rate Forecast: December Fed Hike Likely Despite Weak Jobs",
-   "source": "FXEmpire",
-   "time": "2026-12-07T05:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWdYTHdSenlmUVhiRmhtTFFCajR2MGN4ZmdoM09kTXBpZUtHN0wyelFNMzZCVHgyWW1rZmJpSXRSM0R1NVp0TWxWN1Zid2RRN2FWVXVsdkRjQlctRWhFdnVia3RWVXdwM3hZcDJRZVlQREdmZUFJTERaUDFkTXV3S3FEU2xMQnNOYUNiMkFyX2ItLXJzbnhQWFpmX0hUX1dHbmJXUkczemdSMTRyeEYtWWlyaDJtMVk?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-07T05:40:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjNJamIxOWR3cmRBZTRhZjhEbVdDcGl5WUxnNTdkRFNKeVNWYzc0bnFyX3l2VWZoMWZCU241NkU2UThTXy1MRmJsR0JtQTg0d25zSTJqNm1RTm1YTFU5RmZoZllfMld1a2lUcVJYb05Yc0V6QTc1WWEydkN1V0dHSWdvVEs1Q1dxYV81d1hCbjdldmJyYWdQZ2pEajhNV0FmS1Zha0JzTzNiRmdSOU9Rb0E1ZVVGSEJf0gG-AUFVX3lxTE05RE9WcGJhQ3R2MGh2YmZ2Q0dCZzRkQUZCVHkyWmwtcUhjbzQ2QTNObVE5d0pUZDBtLTIxZnZiajZsQXNheDNGZ2JXNUVXM0tfMTVNU3I3SmRUVlpOd2xyXzhuam5uWEI5cGtzc0t4bW43MlhhUkpLSzZUc2VlTkFHNHJkMXN0SUR3WVJUalVfQXBVbjdVTWRodFcxdzJWRGFuU0Vua1VGZGdSVVRPVGJJUk9ncUxoUFhQVk5yZEE?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Trump Demands ‘Giant’ Fed Rate Cut, But Crypto Traders Are Betting on Back-to-Back Rate Hikes — ‘Housing Market Is Dead Because of the Fed’",
-   "source": "TradingView",
-   "time": "2026-12-07T05:23:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPelh4N2VzdU56SXV4MHRxM3p2eXVsZ2l2cUhXc2RVS0lMZVBYUmV3ZnphU3IydDVQMnU1Zk1IOExSUERnLVIwNGZrODdSYXdFWDhoX1BmWHhGQzd4SjdncGVjX2hTYTFSQmxoOTRPN01OV09nNjFtZk94OVBnWS13NDVvVVp2VS1wLVhaWGExd1VjN1lGUE5LX0RqR2hteVpGMzk4SjlfZjFXcGdsakc3S2s5QlB4cUI1MVRfU2doelBwMERZNnI2cWdnaFhTeUtEaEZ3a05tLVFRZFR0b1pHVmxubGtJdENPVGlaV1JJblVoczU5aGxGTVRlT0c4UWY5Q25WZjBBbnBoTlhvZGlvaWc1eTZ2dWlESlR3?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
    ]
   }
  ],
