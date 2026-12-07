@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T11:12:54Z",
+ "generatedAt": "2026-12-07T11:41:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 34,
+   "items": 36,
    "kept": 5
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 20,
+   "items": 19,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 34,
+   "items": 37,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 23,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 11,
+   "kept": 11
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,33 @@
   }
  },
  "items": [
+  {
+   "title": "Zelensky warns UK that Russia 'hates you'",
+   "source": "BBC",
+   "time": "2026-12-07T11:38:45Z",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Does the US have an exit strategy for the Iran war?",
+   "source": "Al Jazeera",
+   "time": "2026-12-07T11:33:53Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGNHNVNweWFIYklDNVJKRWhreEpiRGF4M3BLQnJGUElxYm9vaFVpNUNzc1ZNeUNXdnhSWjlaWHplWEhLNlZMMy1BTVBUMFBlWWZ1WjUyT1ZKZDIzM0JEQ1NTaEgteEk3MmxlUWVBSV85NjZJa3NFVXZxV1BqeFExNVBtVHlUMzBoMVBkSm4za2VlVV9UdXfSAZsBQVVfeXFMUHBSZXNXZVNERlZYaHEtUmxUV19leUVyNEFEV2ZNMG9mNV9sZVFrM241cXotWDBNdzBXTlNObVZGdEMwdm9MeFpuaDRPUk1iQ0Y5cUdVM1dQX2JpZGxSc3BzUlBiRXFaTmY1Nm1qM2EzUzNnWERHZlU5Qmo2NnhGS0VYVkdwTkJhMDFBWXJNa1dCbEVoS0c1YzRzbTA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+   "source": "marketscreener.com",
+   "time": "2026-12-07T11:11:27Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUFzU01EYnlDRmVIYlZqNmlHMTBsRE5xbnNqaXdONFVTRkNveXJGcGlNVzJvTEplTlpoUFMwS1lBamJXRkZlUm05Uzg3X2t2X3FoTnpNZElXM05PZzBzdksxMmN5d1JfME5WM2ZidEhfQzVvdVFEODZFZ3I1b1pab0l3c3h5SGJfVXhLTlhkY3VqQjRpcS1xaUw2bmZPaVE0Z3lWMTNQemtSb2tIeGZ3NWJmeW95WU0wcVRHZnV1ZU5uQS1W?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
   {
    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
    "source": "CNBC",
@@ -136,21 +163,30 @@
    ]
   },
   {
+   "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+   "source": "Al Jazeera",
+   "time": "2026-12-07T11:02:46Z",
+   "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say",
+   "source": "The Washington Post",
+   "time": "2026-12-07T11:01:05Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
    "source": "CNBC",
    "time": "2026-12-07T11:01:00Z",
    "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
    "tags": [
     "USD"
-   ]
-  },
-  {
-   "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say",
-   "source": "The Washington Post",
-   "time": "2026-12-07T11:00:38Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUtsdzNzcDN5ZVl0VVlCSlc2bVAtcWhROHpaVURuMG9LTGpqbU9sWko4SF85T2d3V3h1VXcySThYcUpZWHFMaV9GbTVUaUVoWVduVUNWQzJCTFNQOHlOMGpndk0zZHZta1hkeWxsUzNSa1lHcHRhV2Y1Rm91RHZfdnotRm54YTRaa29xRVUydkxjOWdqOEdiSy1iX3FJeGdTVjNBem90RnR1Q05aYng5RURNVC1SV2FWMkJfUlRfRFo2cWhGMklSTE1tcE9nLXNjYlpF?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -182,12 +218,32 @@
    ]
   },
   {
+   "title": "Polish billionaire pours $450 million into Namibia’s oldest operating gold mine as it targets a 33% production increase",
+   "source": "Business Insider Africa",
+   "time": "2026-12-07T10:48:54Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZmJrMUNLTHN1T0NMeXhtRjJRRjNTQzNvQ1VrZVRTbVpEU0drLU81QmV6Sm03Njh5ZHl6dGptUWxlMXF2TkVqY0ZVZW9hQ3JsN1hray1Pem9pdTNZWFhROUM1NTlhWmFOZjg3dElIcDBfdGYtOGtPNWthaTJWTDhucmZQRzJ0RjY3RGxzTkNyTXFhUzJLS2JNRFhWNERvbzUzTUthZU5leERkUlpZOS1xeE13Y1c4WTFJUWY0Q00xdVpCTUNhRWVjRmdac3o0aDR2MmR5R3h1WQ?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold Rate Today in India: Check 24K, 22K and 18K Gold Prices in 20 Cities",
    "source": "theopenpress.in",
    "time": "2026-12-07T10:46:47Z",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GZlVYbDZ6VENzcWp2eUstMDBSZXRwNGZmbGN6aUxha3g0NHI0SUNzWmFoYVhHVE5Xc25RMURLZHo4bFZUR2hfQW1SRVZTTDZsbkJkRDVSRXFvX1VQb1RLa0k0X1JyempZZ3RFTm5WRjVVSEhoSGRleGZTZFM?oc=5",
    "tags": [
     "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Falls 0.7% as Investors Assess Federal Reserve Rate Outlook Ahead of December Meeting",
+   "source": "Yahoo Finance",
+   "time": "2026-12-07T10:41:06Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmN3dFJTV1M0R296b2tmZUh5R1kzUWFtQ2VZM2JRSEJqLXdCU0w0TEpPYjh1dFZIMzlXMnQwRURROFZpV1daOGRrTFhqbGNnMWdfbzRDcnpoRTNpVUM0bGZac1ZGS1hCdVc1QVRSN2l4QlJ4SFZJbHoxQTAwX0hSdjg2bG9TY0l1VHZoQUV3WElwc2taS01WWktR?oc=5",
+   "tags": [
+    "FED",
     "GOLD"
    ]
   },
@@ -249,6 +305,13 @@
    ]
   },
   {
+   "title": "Federal debt tops $40 trillion. Here's what it means for your wallet",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-07T10:04:36Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0ZxQzFWdUZnWEdMeFFScDdLYVpfRkZpNEZidkdtWHIybHdNemE1c3RudTdwbWtnbHJnZmd6cHNvLUNXU1ZkRzA3NE1LeVJnYll5NmpqeTNRdGZ0a0c5R3F0bVhOWk4wS0M1bUpTNFk5S0hCWHRNY0lBREdsb0l0VlFmV0VnaDFRRm1kOFlXb3p1WTNQ0gGaAUFVX3lxTE9sZ3Fpb1FscnNRVVZGRmdQd0JIZ0tNaV9KZjFjSzVFb3ZCTWVEVDF4bHM5SmFtZk4tYkpDRXM1XzRhaHVFTTJxeWRfdFQ0SWZfSlVVd1E3RnJlRktMMS1jb2htSDYxTkpLemZ2VDluZUZmZ0xnS2ZkdU81WXdEeWQ1dUJUOGZxNkx0T0V5Ql9sZHgzRzN6aGdmcVE?oc=5",
+   "tags": []
+  },
+  {
    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
    "source": "The New York Times",
    "time": "2026-12-07T10:03:01Z",
@@ -265,6 +328,15 @@
    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Opinion | What on Earth Is Kevin Warsh Talking About?",
+   "source": "The New York Times",
+   "time": "2026-12-07T10:00:31Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUhlbVZnQmphWmxRUlVHWFZXVFd2VktmMVQ4X3JmeE1QNzhTYzhmS2NKc0R6T2VLVHVCeFdLM3gxN1hmVWN6OS02T0JVRVB1U3VhYW9wVXVWdUxjeF9ESjh2QnZSWG5iUXRVeUl3ck9JSHM5NFJka3RDRjJaNXBWQlU5ZWE?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -374,6 +446,16 @@
    "link": "https://www.investing.com/analysis/gold-options-into-fed-week-dec-11-dec-18-and-dec-28-ranges-side-by-side-200693027",
    "tags": [
     "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold chart of the day: Is the stage set for a run towards $4,000?",
+   "source": "investingLive",
+   "time": "2026-12-07T09:19:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2NyWWFkbmpsa0t5LWVRUmlrSWpFQkFvOXFyeXhaalhDcE0ycTFqdWtKNE9nel9tNm9fYmh1UnFQMmVGV0NlZkRCTGxlRVBBdlEtdTBEYVpheDRkZEpUX0w3eWt4QVpobzRBT19BZFFnR2FIUVBIelJjbGRNRW5zMzFqb29Lek9TaG9sb2dkLVptRU5Rajg4Mmp5eklfYjVTaEpv?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
     "GOLD"
    ]
   },
@@ -573,15 +655,6 @@
    ]
   },
   {
-   "title": "Zelensky warns UK that Russia 'hates you'",
-   "source": "BBC",
-   "time": "2026-12-07T07:41:57Z",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
    "source": "NPR",
    "time": "2026-12-07T07:28:30Z",
@@ -616,78 +689,6 @@
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ2NodGJwOVJzdjJZc2Z2NFVNRkI3bkQ4UTRObzF6QTRMdmstZ011WUVJQmVDUWtvdWdoS2lVS1JwRlR6WW1ieEpLd2xIOXJlRkM2U3JwejI2M1lyYzFwVkVUSVh6dUtHOVBYTDdnLXR5cWxEUE05YkpRaUQxOXFwWmxqNmFGTHNBRXpzWTNVVlhNYnJ6OGNhekFCVS1nNktETUt6MUZxWHVuMkZqTEh6dmRRM1h6S1VKR0hSMHh0czhsVXR4OFNWdHRYa3c3QXhiSnF3Sm1HOW1lZ2JYdnBQMEc0WDNycTlsdUt3b2V3dw?oc=5",
    "tags": [
     "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump Tariffs Keep Kia’s Global Electric Van Out Of The US",
-   "source": "Yahoo Finance Singapore",
-   "time": "2026-12-07T07:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0NRVi15YjNkcW9PWGtncU5VeXhWWmpROTV0a2lVNU9SRjlHamprUW5PVHlLcTlQV1hVMmF2M2ljRTdKX2g4M3loN184bzB3SEs5SXRvMVBTYXRjYVRPbmdONFZfV0UwdElZdFYxLXRQMFRHbTNpRy11ajU1b0FJUW5lSkI?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "UK November Lloyds house price index +0.2% vs -0.6% m/m prior",
-   "source": "ForexLive",
-   "time": "2026-12-07T06:59:51Z",
-   "link": "https://investinglive.com/news/uk-november-lloyds-house-price-index-0-2-vs-0-6-m-m-prior/",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Tracking U.S., state and county gas prices, in maps and charts. Updated daily.",
-   "source": "NBC News",
-   "time": "2026-12-07T06:53:52Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWgwSVltbkxJVmRPeHZtbUNLb0wwcEFVUnpnc0MzdEsxSTVTd3NnVGI3TGQ5Y2t2RHVad05VZmF2UmlIZFhFSS00Q05xTEpJSW9nbnJXMndOLVU1bmFLUkJCeGtnSE9uODE0NnFWUmU2YS1rM2FfbjgzNDRObmZpYk9DMWoyUTlUMkZBMU04THAxTFFLdEJockxn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
-   "source": "Yahoo Finance",
-   "time": "2026-12-07T06:49:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenZxbWQzYWwzYUtEQ3ZRNk9PTEI4WVo3N1d1dUNvY28tOTRqeWUtREFvZWdMZ1ViXzl2WmJVQXB5OVAwd0ltWWVjdXdwdzNJZjNaMnZXb29yT2gzQ1RGc2JVUmxZTGh1OTNzYmRablN4LURJZHdQd2tkeUQ1dlE1RW53UklLVUlqakJsTTZhOUZjS1ZIMkYzQy1XcFE?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "source": "CNBC",
-   "time": "2026-12-07T06:47:44Z",
-   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "A force cannot peacekeep in Gaza without a peace to keep",
-   "source": "Al Jazeera",
-   "time": "2026-12-07T06:36:03Z",
-   "link": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-   "source": "TradingView",
-   "time": "2026-12-07T06:25:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUZMQXV6Y0hGOWd1WnFFYVBhQ0NCSlhTaXU1aXdINjNrUjN6R25aVnFBZ3VsRVFKcnNHWmZXa1hFYjB6aER5Y29lZW5Od2Z3d1NZdTYwS25aZXZjbHhDMldITXJwRFJFRDlMNDRUd3dBNmNmeFhiaWV6eFM5WGpKaWNIaUZ2Ny1mUjc2aXZtTkNHTFg4VnVvSzBGbHBnR3NVbUdJekVPWXlTUQ?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Gold’s Wild Ride",
-   "source": "Investing.com",
-   "time": "2026-12-07T06:22:00Z",
-   "link": "https://www.investing.com/analysis/golds-wild-ride-200693008",
-   "tags": [
     "GOLD"
    ]
   }
