@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:20:00Z",
+ "generatedAt": "2026-12-08T19:48:22Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 9
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,33 +81,33 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 33,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 34,
+   "items": 31,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 37,
-   "kept": 12
+   "items": 0,
+   "kept": 0
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 20,
+   "items": 24,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
@@ -125,6 +125,33 @@
   }
  },
  "items": [
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "source": "CNBC",
+   "time": "2026-12-08T19:42:28Z",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "source": "CNBC",
+   "time": "2026-12-08T19:31:25Z",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lcU51MXVXMllKWlYxLWJTWnFoelB5ZU5fZ0lLakVQMWFPRzdaQzAzdWtRZ3BJMTJkX0YzVWpyalBCdnFXYTBidjY2REZELUxUU2p0T3dMamxPVzMxN0h4QUtZVEpTZnk5STR6OUN5MzVtUkRBbXfSAXtBVV95cUxNSHYybnByVlZJeWlEOW1DRW5YQllpNW0yTDRCX2ZkMW4xVzdJc0hZVGdLemo3TEZuY1U2X0tkTWpxb1dld3NVVHEwZnlEUjE4VWhqNGZNZWVJNWNzbE9YaVVvdnh3RTZrbXM3N0std0RqaXRjQzllR21Sam8?oc=5",
+   "tags": []
+  },
+  {
+   "title": "Iran oil revenue targeted by Trump administration as Scott Bessent announces new sanctions",
+   "source": "Fox Business",
+   "time": "2026-12-08T19:18:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBndUFHX1l6OUY1MnVCZkpLUzZNUnB1U1ZfbThjbTQ4UXYtTEJLdDZWVXV1UHNIS0FUc25TTl85XzJVenJ3SmxVY01Gd05xVnZKcS1tcFEwRjhEblk?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS",
+    "OIL"
+   ]
+  },
   {
    "title": "Gold price rises ahead of Fed rate decision",
    "source": "Mining.com.au",
@@ -147,12 +174,22 @@
    ]
   },
   {
-   "title": "4 reasons why inflation may have peaked",
+   "title": "4 reasons inflation may have peaked",
    "source": "MarketWatch",
    "time": "2026-12-08T19:05:00Z",
    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
    "tags": [
     "INFLATION"
+   ]
+  },
+  {
+   "title": "FOMC decision, existing home sales, and oil inventories due Wednesday",
+   "source": "Investing.com",
+   "time": "2026-12-08T19:04:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkZRUjJsLXN6cWxCN1VMX3hqRV95SmlyVlIxdnkxQ3dWci15LU5LenpaSDNhb3YxdXpkMXY2aGg2QV9iWXBDYXk3VHVVRjA3ODBkZ3ZkaERRUXNfdjJyb1dHVkNnVzllRFFfVkdaUnM4aGhDZHRlMkVQa3RNOWwzZ1VpRkZ0dXliWjRwYlR3U3pLa2wzMFZaSzRtY3ZLRldFZG96S3V2a0Rkc2FNR1M2MTJPbkUyZ3FMNGhKTXJ2a3FxVDhZbzhQYw?oc=5",
+   "tags": [
+    "FOMC",
+    "OIL"
    ]
   },
   {
@@ -217,15 +254,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYlZLY0dGdHFySUVrZUhXQ1VXMWlQclV4Yk5iNHdOdnNMMUpEM2FvNmZVZ0tPcDhnSm9LUUFWTzViUkwzeUlfX2dEckE0QWN0RVRNMU13aVhDYVRJYThHSVJGcklpMHl6MUxSREc1VHZSQ0l1SkFFZmdaWnp5dU1iZmYwczk?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "source": "CNBC",
-   "time": "2026-12-08T18:44:42Z",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -393,9 +421,9 @@
   },
   {
    "title": "FOMC preview: A 25-bp rate hike is baked in, but how many more will follow?",
-   "source": "TradingView",
+   "source": "Seeking Alpha",
    "time": "2026-12-08T17:49:40Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajFBQW0xWjE5ZEloMFpvUjNabzc4a3ZNSVhNdGVQQnhBTG5xN3NMN0V1czV2Nl8tXzRJdUEwa3dvQXRDMnFGeExSTmZKMjd3SzBsd0QyUHlZbmNPNENVcUpmaTZINjdWU0pWUUtUWDZ3ekM1YUFrSDl6TExjRXAwWlI1UzF2N1Y5bXF5NkdmZVJsaFpzc3dXZ2k2aURmVkd1bmFGOV9WMU1oQThXRFN6MXpORUFZX0U0QVZNaXpsTElxY3l1VGxLZXdnWFdCY1Mt?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHg5ZUNRak53Sm5uWUwxbENjdTNobjdnb1otcGtrZmtCdndhTi1PWlBWcWRvZnJXa1BPR1gxQWlLWFFsWTZPdk5SRFd5Ums4UDUwYnhIWXRIbEx5Z2F2ZnZrYUpsTmpsWGNsZUM3NUhxMW5Hc2k0NFdRREpMUmNLa25DbnVfYmJwMHJzVDJ2QnlzT1FYYm9iZTBWdGlMQmMxMUl1ZVN1aG13dVJaRGxr?oc=5",
    "tags": [
     "FOMC",
     "RATES"
@@ -428,6 +456,15 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbExYR2IyNV9YMTFjSWR6dnJjdWE3QWZWXzl1MGtRS1lnNGx2dlFabFBJbU9mTGR6UzR1YXh5QmF5MVl5WjdRZkx3ZDgyQi1BRzF5eFl5aWc0RXgxbWUxOFpraE5NTEEwd0dwRF83UUJaczIzSmtrWUhWb3hlX2wwY0dVT3FNTEJfTHlIU2REZXVURndKelE0MmJrVXV5dm9Ga1dHMHpwSkNISF9qXzExQzZB?oc=5",
    "tags": [
     "CHINA",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
+   "source": "Kitco",
+   "time": "2026-12-08T17:33:51Z",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+   "tags": [
     "GOLD"
    ]
   },
@@ -526,6 +563,16 @@
    ]
   },
   {
+   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+   "source": "Bloomberg.com",
+   "time": "2026-12-08T17:00:41Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
    "title": "What to expect from this week's Fed meeting",
    "source": "Axios",
    "time": "2026-12-08T16:59:22Z",
@@ -550,6 +597,15 @@
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "India relaxes financial terms for releasing bulk Scotch imports in UK trade dispute",
+   "source": "Reuters",
+   "time": "2026-12-08T16:53:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkNVSGhGVEx0TUtYb3JUM1dmNjFaNWlqRUhCX1ZlSUJFX0Z6VEh5TERucjIzR3JfNjdLUmNhdWxfVFRiaDlaM1VhRnlRbDU4b3Etb1hRbU8zVmVaQmFxaUlXU0lxcUFvcHcxMUpkVTVzUEFXMWJVTHFCSjl2Yy1YOHNWWkZVT1ZJRlRpeC15VlFXNEN6YkMzOURvYXJ4Zkt6NjZ6M195OGpoUVAybTdyOTZJZjh6Qmd1djhfdW5VcXI1TmM?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -623,7 +679,7 @@
   },
   {
    "title": "Watch Bessent Lays Out Next Phase of Iran Sanctions Campaign",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-08T16:18:15Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQUtmRDE3aEJibVFKcjg5RkNVTGY2ZzI0Ny1Kbjk2R2VITmpsS1I1MExKOHNlM0xMeUJrWEFTYy1TZ210OFBab1BveXE0TjBKV1ZzVGFuZGlFMUl0emRXa3VXN1dIaTZleGNqM21TV0o3SUprZ3ZOQnY5dXZoUWk1MUVQRW40d0VlQTVUSEpISjlxME4wMnZVbW9iOUczdWpTQTdNcWdJSHB0TGZ4aGc?oc=5",
    "tags": [
@@ -638,61 +694,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UjVnaXNFdjgwcFFCUWhtbV8zR19PRnZua1Rpa1dDdUV4YXhsVk54VGh6NUl3VVdncFg0MzE5LVVwR3hoSlJWcXZhVkdpTkwzdFpmQ0hJZ3ZCdUg3dUE3T2Y5akVsZUtRRXRlajJNVnnSAXZBVV95cUxQLVdVNkZ3ek5YVkhIZ2dCRGo2YWpvYUNmOXZ3YVFuazVxY2xrYllpOXBuOTk0OXA1N0xUUmozOFllSUhXZ2E4NzZlaDVSSUtYVmVUUUxnNTlQSWR2SmVlU2ZOQ2ZwNG91ZFlDYjlyMEFncUhGb1BR?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "A German State Has a Far-Right Government for the First Time Since World War II",
-   "source": "WSJ",
-   "time": "2026-12-08T16:14:40Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1dlNGFUdXZTang2UFVhN3lxY2RmNVdzZFVKVG55MkZWcnEtT0pHX1VNUDhHVkVmRnJtNGc3akJjWTA4WXp6bnpVYmN3SEFSZlJIcEg2SENmQUVWYU04TnhzT2FDSGp0Y2szR2l2SllGb3lncHNFUk84bG9yT3NlM05LZ2xKSjJKaHZLazUzckVMOTJGQkRwbm0xalQyMEdCem9PVHdoY2JoZ2ozVk41M09Lb3hNQ08xZnNYekxR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "France’s Macron announces major nuclear energy expansion",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T16:08:45Z",
-   "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "source": "CNBC",
-   "time": "2026-12-08T16:05:05Z",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T15:55:48Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTndPYWRUUUcwTFViTlFSNjN5dUtGV3pSSi1IQjVvUFJ2MWpxWGY3dzdCalJ3TnczLVdnaWstMS1OV1pOQTB3bWl2djNDaWNkNVRQTG5lT2t6VDBkaGdtQm9EWmtCVW5nX1JxMlZaekpieFZjZ2xmT2k1bUY1cW5UVDZ1ck04enFRUnBRaDRuLWRXSlRFTEJPSGNLamlhZkx1X1pfStIBqgFBVV95cUxNWHB6NHJfaUZ0eVAwV01zeUpnWUF1ZUNZUUltT3V3ZGQ5Sm95VERPTXo3V2ZYZkQ0QnROcVkweUFQaHZVTUJWdzZlUjNUaV9RbUl6MGo1d1ZoWmx0ZUUzRElsbExCWU1kLXJZTVZuNzFSQWJYSWFfX1JRTHhvbWl0Z3o5Vk5kdHRSY2lZWm92eVFSS3M5aW9MaGJVbDNKNXZaQWE4bGZyQk1IZw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Hunting season starts soon: Gold's strongest buying window opens next week, says SocGen",
-   "source": "Kitco",
-   "time": "2026-12-08T15:55:01Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFJITkVFQXZnVmpJMXN5TEMxVHBPRkljMzVGMkNKcUU1NGFwY09mQThESzg1TmxTMGxvenhGSmcxM201dkJWSTBUU1JQV1dWbVFEQnp5TF9odnB0bWg4dFVOVUY1cGt5MjkyX1JqWExzSDhsOGdhczZxU1djamk4WC1rUGVuTHFZS0dxTlFBcmYtU0QzaE9mMXVBRTlCdE5KaXNncGtsa1duM3VxOWgzMmxhb2czV1QzN1E?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "The Energy Report: Free Oil Shipping for the Holiday",
-   "source": "Investing.com",
-   "time": "2026-12-08T15:55:00Z",
-   "link": "https://www.investing.com/analysis/the-energy-report-free-oil-shipping-for-the-holiday-200693138",
-   "tags": [
-    "OIL"
    ]
   }
  ],
