@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:46:24Z",
+ "generatedAt": "2026-12-08T12:14:42Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 11
+   "kept": 10
   },
   "bbc_business": {
    "http": 200,
@@ -91,17 +91,17 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_yields": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,12 +126,61 @@
  },
  "items": [
   {
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "source": "CNBC",
+   "time": "2026-12-08T12:10:35Z",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "source": "BBC",
+   "time": "2026-12-08T12:08:51Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU Targets KuCoin for Ban in Latest Russia Sanctions Proposal",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-08T12:01:33Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ2lQa1ZkLThiaVl1ZUY0QmNhVGpNd2pTX1pMZl9BSGYwNm1tdDVab1F5bUtTWVhlelhidzEwVzRTSzc5ZHNCdmZnV3JQS1cxNjM5MWVtSTFJcUFldm9Jem1GN0t0eGU5ODZ4UlhEYTB2cTNRMnpCalp4Q0Z4c2RRZ2FxWmdlRGR0Ni1jN0l6dWxsSG82eGNUOVNCU0ZNTk9QNGNQOW9WLV9RX0Qwc0xSb0dXNlM?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Far right takes power in German state for first time since World War Two",
    "source": "BBC",
-   "time": "2026-12-08T11:42:25Z",
+   "time": "2026-12-08T12:00:20Z",
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Australian PM hits Trump over tariffs and Iran war oil spike — but not Putin invite",
+   "source": "Politico",
+   "time": "2026-12-08T12:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3gwOUtpbWhhMTBFX1JfQ3pLZFkzWkQyZTNaSXVycnJUX0xPQllrSWVZNUtpRTB4amtHWmdCN0ppZUVGNFBtV2VUV2c2a2ZwdFdQNEt6OU9wakRUYS1xOGNfQklQdnMtNDlBeXZWUFlMYnotTWNfM2NrV2dpMkdOaExGVjJjeWdEZTgyY2cyYU1qUDdDVmFicVV3RUlkMGlXV2c?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Coe warns of tougher safeguarding sanctions after Ethiopian runner's death",
+   "source": "Reuters",
+   "time": "2026-12-08T11:55:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLW9aS05HTmRjOFAtbFMtemFDeVZZR3JvcjZyMTQwR0JTNUJGOEdiUUw4RXFSRXRaYVNidW9sUGJJRzRtVjdxb0xabFI5YnVudE45bDZjQVgxQ3QtbDdiYVphQzNKcFAyVldqZWtOS05Ba3BTeXc3aUNJZUMwLTRCaWFZTi05bW1VZEpxcXdZM0J6SUcxWUt4NWZTeVM3M3NPNmNCaDNJQW1YZ0NIX3YxeXRVcw?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -140,6 +189,15 @@
    "time": "2026-12-08T11:39:44Z",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0I5Rmw2bTJRM1lGY3F2TGFyUnQ5Ym56QW93Nl9oRlRwdWVpVWxyQU5Fc1JoVDZoSXg3OXlGT0ZNckQ2OVNsRk9xcWpmRm9nOGdGOGpMYU5pMGZrUFlXbEhmb29iXzAzWWo2WFF3SmQ1TDRwckJ2UGNxbE1lRFJMZjFtYVZpNThwVnZObXBLdjBmbXhmNlhn?oc=5",
    "tags": []
+  },
+  {
+   "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+   "source": "Al Jazeera",
+   "time": "2026-12-08T11:38:49Z",
+   "link": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
   },
   {
    "title": "Raising Interest Rates Demonstrates The Fed’s Ignorance Of Inflation",
@@ -210,6 +268,15 @@
    ]
   },
   {
+   "title": "Iran war boosts struggling German chemical sector turnover",
+   "source": "Yahoo Finance",
+   "time": "2026-12-08T11:03:23Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXYtd2Y0TXVhbjh0QUptMmdUNEEzRVdOdDJDUjRUdm92aXdWTi1rMlYta2ZjNHZfRU5UZFJYbFVadUx4am11VzljcU9EUk9ud0VzLXZxNUVZa0VIX2VVMnRSMWRZbmVic1VlNkFqUDJoMEplRjJwd0wwU2xrMkpDWGFXaVgwUmFBS3RhWFh1ZjJPRGZzanc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
    "source": "Reuters",
    "time": "2026-12-08T11:01:44Z",
@@ -275,6 +342,16 @@
    ]
   },
   {
+   "title": "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More.",
+   "source": "WSJ",
+   "time": "2026-12-08T10:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmhXM0tQMVNfbXpuWW9JQnMzR3JISS01bEVNM19qaUJuQTZxSVRKcVU1c0JiQnZFTnNpNTBmSU5SOE1BLTVhdnNtR3hPT0o3NUJUVEtIM1lKYkJnZmtRQUFWdzZBRmdOV2Z1MmFaV2g2akRuMHVuY0U0Rk5TbnpBdV81YWF6ajFyQnZlckx6NGNVTUY0R0Y4LWJzYzNpMVpnLW9EN1pINEg2MlNMWEtHVHh2OXVhRkM4V05ENVVlcw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
    "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
    "source": "Bloomberg.com",
    "time": "2026-12-08T10:29:38Z",
@@ -295,7 +372,7 @@
    ]
   },
   {
-   "title": "Israeli Defense Firms Race to Develop Interceptors Against Hypersonic Missiles",
+   "title": "Inside Israel's race to defeat hypersonic weapons",
    "source": "Haaretz",
    "time": "2026-12-08T10:29:00Z",
    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNYTgybThMU21YM09qdW9iQnBhVWQzcW5HZXZOS0FDQzUxWmx6NVdyT19vU2dGd0FTU2haODNCTnhrRjRqSkwtS1JzNEliNG5HWVMxWlhySlRqdDZzZ2ZxQUJVZkVLNlR3ajdkR090VFRZaWI0NllueFU3TnBrd1ItMjVGX2NzY2FMcEd0MFNZU2MxZE9KZlJIbDAxUHpBYThQS25TWGtPd3NmZXJQdExxY1cxUV92WnI4YWxTN2VhNVdLT25qb0FxU0doUVhVZmZoeUIyTVBLdnJ6QUxadEtudDhKV2hQcmtmeThWTHFGUkZzRzVJRHlmdGZCNjF2bGlmRzZOZ0Z4LUl6VkZ5TjlkWU81c3BPang3bktBYndEeUlhVEI5QzBoZEZDWW9vbmJX?oc=5",
@@ -320,15 +397,6 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "source": "BBC",
-   "time": "2026-12-08T10:21:37Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -627,72 +695,6 @@
     "GEOPOLITICS",
     "OIL",
     "CHINA"
-   ]
-  },
-  {
-   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "source": "CNBC",
-   "time": "2026-12-08T07:53:49Z",
-   "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-   "source": "Bloomberg.com",
-   "time": "2026-12-08T07:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU-China trade relations may be headed for another sticky patch",
-   "source": "ForexLive",
-   "time": "2026-12-08T07:44:50Z",
-   "link": "https://investinglive.com/news/eu-china-trade-relations-may-be-headed-for-another-sticky-patch/",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Chinese experts traveled to Iran to help rebuild missile, drone production, documents suggest",
-   "source": "The Times of Israel",
-   "time": "2026-12-08T07:34:05Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWk1DdS1vUGRrb1BVcXVldVlTMlNhUUNhdGFRQkcxU0F5bGRaU1pWOUc4MnhUakF2SHp6dlBSYW50TWs3WHppcmhUR1BvNE0xS0xnUG5JY2s2SkxQak0yQWxyQ3Q0OHExbUVLdklXajVONHFwRWx5NHJxaGRhQ1M4bmxORWVkU2lmZ3lYajd4dkNUX1k2bURhQ2V0LXNlN2ljZjFhS3U0QWZPTC1raTNjb1EybHp2c2lQX0dyOFRUTkMzY0tQczZ6NjA5TGNIcnFfaFVz?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "source": "ECB",
-   "time": "2026-12-08T07:30:00Z",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "tags": [
-    "ECB"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-08 — cnbctv:6df48f289094b:0",
-   "source": "TradingView",
-   "time": "2026-12-08T07:24:35Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DY1l2N28wU3NpNUxmRUtBSVdHd014M19MeUwyZGdHeU9OaXFYZ1pOSi1UN0J4OG9teDdRVzB5QTNPMlplNmR0dkhIQkxSYnF5Nk9EeWdiTjR4QUpHWWwxaldwcjRlVEE?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Treasury yields little changed ahead of Fed’s December meeting",
-   "source": "CNBC",
-   "time": "2026-12-08T07:17:47Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSlB6UDRYRHZMQS0ySGhNZGFBXzlhcHlIbTR3ZUJTRkw4T1FTOEJyWEo0Z0tac2RhTW42c0drbjJuaHJyMHFFdEQtdU5KQnk3U1U1ZmVISVEwQ0pjZGZSb0xDSlh5eTk5ZV8zeGJuc1FXNU9rbVZqMU9PNFloYkNUQUhoM3NGZ9IBiwFBVV95cUxPaHpiTlhnUlVna1poU2lzeERRcGJ0OTZZeTYzQXgybFd4bWJNWFNrM2FLTk94ZFdRS1gycmxSMlJULWFzTEZQcFlkaGM4Nm8xRGRxWk83b1luWUk4ZzhmU1VaRHp4MElCYnRoSFJJaThVV0hnNXlfQndobW9EYVVFM2h1UnhsNDZudkRJ?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
    ]
   }
  ],
