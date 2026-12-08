@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:02:48Z",
+ "generatedAt": "2026-12-08T07:31:09Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   "bea": {
    "http": 200,
@@ -37,12 +37,12 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 10
+   "kept": 12
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 34,
-   "kept": 5
+   "items": 29,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 24,
+   "items": 23,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 33,
+   "items": 31,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_oil": {
@@ -126,12 +126,81 @@
  },
  "items": [
   {
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "source": "ECB",
+   "time": "2026-12-08T07:30:00Z",
+   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "title": "Treasury yields little changed ahead of Fed’s December meeting",
+   "source": "CNBC",
+   "time": "2026-12-08T07:17:47Z",
+   "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+   "tags": [
+    "FED",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
+   "source": "Reuters",
+   "time": "2026-12-08T07:13:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike",
+   "source": "WSJ",
+   "time": "2026-12-08T07:09:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout",
+   "source": "Reuters",
+   "time": "2026-12-08T07:07:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbTBEbVVxR2htLXN4UkJqaWQ0Vy1CWGtma08wN0J0SEl2WjBlc0VDcWdGY2tyTzhDelNET3JDcUdPQkVOT3ZJNURHOF9IYkVLNF82a3dnSmhBMGZ4enl0c2dOOEs0czlGVGV3ZjIxbGVsNXNxdGFKM0IyMXExSHVZaG9tMXZLQmJ2M1N4QXpRRHAzTFJ0emRDN1pQSmxOczRCNnJ4dmU3MkVWSjZmb29pUWZHbEdNUUo1T05RREtsUmt3alU?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "source": "Investing.com",
+   "time": "2026-12-08T07:03:00Z",
+   "link": "https://www.investing.com/analysis/silver-reclaims-its-vc-pmi-means-ahead-of-the-fed-200693083",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Attacks on water systems are now a common feature of war",
    "source": "Al Jazeera",
    "time": "2026-12-08T06:50:08Z",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVktIVXhNbHVMTkxwSFNJdWJCN1gwV004LTI4TmVQTWV6b2x0VUNsVVFBcU9HY2dJTkpYWk9nSUpkY1g1OE1CbDdYWlR6Z3hMNEMzYWhCRTJSZnp5UmV2b1paZUdFSG9HbW1iWGJ5ZVRobjJmWUNQRTI2c0RPLUlOZzE3SUFmTXJ2YXVoYjhQaDZxa2N4VXF5YkpqSTdJRUxOOWU40gGoAUFVX3lxTE5kU2JRZU1CVGpqU21uYWg1ZXpwRVF4cDEtanp3Y1dYUHNQMnRSSzZRYm1JUG9yUDFQUUZtLVM5UEZCc3UtdllNdWlsU1FYRnNEU21adHNhSmI1STlxZUN2Q1lSb1p1NDJROFlrTFg2cl82WDNGWXpIanlyX21ZRmtDbVdNVDNhcE9ZRTVxS1lESEg5TzVPUEsteEQ5LVhmQWhuQ05ISDduQQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China's export machine is still humming, so what of the US trade war?",
+   "source": "ForexLive",
+   "time": "2026-12-08T06:47:17Z",
+   "link": "https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF",
+    "CHINA"
    ]
   },
   {
@@ -150,6 +219,17 @@
    "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting By Investing.com",
+   "source": "Investing.com",
+   "time": "2026-12-08T06:26:05Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzZaeEIya2M1QW5OelZOMFlCTkhDUGFfMi05WXNjcm1rS3Q2QXJWWnBkTXRYajJyVGtLY1hMTHlyUmYwUV9paUVnY3BQUDRzMHBoSldGUXp1aVczbE1PZFNic1BzSms4Y0Jyc3Vveld6amQ4VXg5dWQwaGpib01qWmhWN0hCZ2ozRnhrbXlBa0p5d3BVUThsMWYxeGxaSXZEMlprZ2xyQ05CWHBCVk5xeWItN3djVlFsY09GT1UwMjd2QW00alpz?oc=5",
+   "tags": [
+    "FOMC",
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -536,17 +616,6 @@
    ]
   },
   {
-   "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting By Investing.com",
-   "source": "Investing.com South Africa",
-   "time": "2026-12-08T01:21:09Z",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYVJfQ2h5MXlwZEtDWnRva1dwVlpHNXpPd3VyLWY1MUpWUTRfSGw3cURPV1JTaHloNzMyYUlWRVdhd2dKWHc4OVkzZ296QUJKWG9XYlFiclpEU3AzVEpCdWxrZ3RXcjlDRFFjVWF1YWJvVmZxRjdoMTdMQ0k4cU1mcmMtLWVpM3p1d1BoSkRHbGM1YTRBZDFLa3g1TVB3NEZ0N0xRSFp0dWlpNTRwUENTT1VQNTNpM3pCVWdXeVN0eVd2QjFLZTlhZ3RCVGUyVThfZFBqSHV4M28ya21abG90N2ZaS0NuLWFqcHVYSTh3NTktcTIwbDJJNFNQSjNWM2VTWlF2TzJtcnBmemNiVHpuS1pSZk55N1Q5VkplNUFMTVhlZ1ZRck5WcklId0E?oc=5",
-   "tags": [
-    "FOMC",
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
    "title": "WTI slides below $80.50, over one-week low as supply concerns counter geopolitical risks",
    "source": "FXStreet",
    "time": "2026-12-08T01:20:58Z",
@@ -562,15 +631,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-   "source": "CNBC",
-   "time": "2026-12-08T00:55:47Z",
-   "link": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
-   "tags": [
-    "CHINA"
    ]
   },
   {
@@ -626,61 +686,6 @@
    "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
    "tags": [
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
-   "source": "Bloomberg.com",
-   "time": "2026-12-08T00:01:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
-   "source": "WSJ",
-   "time": "2026-12-08T00:00:27Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T00:00:00Z",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
-   "source": "Kitco",
-   "time": "2026-12-08T00:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter",
-   "source": "Mining.com",
-   "time": "2026-12-07T23:55:59Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVmFvNHpBMzRWNkhaV3ZUY0NQSUJXR04xeW8yajNRUV9zR1NlRE92VVA4U2RTSWxvT0pobWpFV1c5UmlSTEhyTjZxa2dTdUQwNFNPOGhXMk4ySDM3N183LWQxcVJtekViNXVBU1pQSUJLNXpXQ18tYm9jeUVEQ254dE5MM1phczJSWkVnUklmT2k0YXNZUEhfcl9YX2NwSkZsWFR4RUpsN2tkbUE1cllxXw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
-   "source": "ForexLive",
-   "time": "2026-12-07T23:55:11Z",
-   "link": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
-   "tags": [
-    "INFLATION",
-    "CENTRAL_BANK"
    ]
   }
  ],
