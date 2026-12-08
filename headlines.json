@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T22:10:03Z",
+ "generatedAt": "2026-12-08T22:38:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -86,12 +86,12 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 39,
+   "items": 34,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 22,
+   "items": 21,
    "kept": 12
   },
   "gn_war": {
@@ -101,7 +101,7 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 23,
+   "items": 22,
    "kept": 12
   },
   "gn_yields": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +126,43 @@
  },
  "items": [
   {
+   "title": "Navy discloses 14 suicides across carrier strike groups since Iran war began",
+   "source": "CBS News",
+   "time": "2026-12-08T22:31:19Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "source": "Reuters",
+   "time": "2026-12-08T22:20:09Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+   "source": "MarketWatch",
+   "time": "2026-12-08T22:20:00Z",
+   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Chile tightens oversight of Anglo American’s Los Bronces mine",
+   "source": "Mining.com",
+   "time": "2026-12-08T22:18:45Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTS10eWc5V2ZjaU1YZDNXTUF6X0w0X2htQ2c0LTB1cGRtSmZ4RFF2cmtlVDlxMHR4a2ZkU3ZLeExLVmZoeHlMbGZTU1oxcFYxVzdZTmhTcXFwQlEtb2VsaXo0T2hMdU9yN1BXZUZtVlVKeDdUZ084NXJVVng2VDJ3WFE3c0ZSa0JtR0hiNg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
    "source": "MarketWatch",
    "time": "2026-12-08T22:06:00Z",
@@ -136,12 +173,31 @@
    ]
   },
   {
+   "title": "Crude Stockpiles Surge as API Reports Higher Than Expected Increase",
+   "source": "Investing.com",
+   "time": "2026-12-08T22:04:06Z",
+   "link": "https://www.investing.com/news/economic-indicators/crude-stockpiles-surge-as-api-reports-higher-than-expected-increase-93CH-5074863",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Navy reports 14 suicides, 124 attempts across aircraft carrier groups in 9 months",
    "source": "The Washington Post",
    "time": "2026-12-08T22:02:41Z",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTI2cDNqSVZrQWlUdW5TUG0wMTFXcTJTV3NMUEZyb0dITVhQVmFUeHJwWmZjVUNmeHdrcFJDVV9UNmU1R1dudXQ5bk9wVFRTMEtxaThoVFROZThSTkFfcXpWeEl5WG1nbkY1UDNwZjNRSndaNzZWMDZfLTBOck95ZmpoZDhlNGdyOXZjTEpNc2NwM2k4enA1YnBSYzN5YVZqdDNRT3U4MFdJMGhVdF9STWI5NFViWHlOVTZzdGM1R3BZZ1RxcWd3NXIxbTA1emZER2tXSw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
+   "source": "Kitco",
+   "time": "2026-12-08T22:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlN6REZhSU1vMEtoYnFzWl9PNXdzcFJ6Vm91U21id1RNWU9lbV85UGh0S3pDaTBXdmdocVlReUtFeTZuS3dNRGRYNkZiaUxGaE1EREQ4cFFyMWwzSTYyN3RXSTNuN2RZZVpzNXJMRmVXWTN6RDZaQk9DcXVTQ21KNEtkODRBT2VaQkw4cFFzbXRwcndjSW83RmgzdDZOMV9aVHFyamRUY19haDVoRklhRXdSMXRBc180Y0podEhB?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -178,6 +234,16 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjNWRzJXQVpFWTNJRkFHMkZnMklIa2Y5MlhKMHlYX2I5TGhPb21aUzVRZHd6dXBxdm9oYkZBRTdlYXRGUnJ6ZVNETW92ZjlEY1I3eUFnUDNvd0dYMDhPSGliNktJQ0NVWFFzUG9YTVBHT3NfTXc2dC1lRzgxTVVWLW5VaVIyX1ZMN2tadExLRHBpMWZxcE9EdElxOXBFV0paTXlmZTdBTGsyV1lydEpMOA?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "New U.S. Sanctions Target Network Tied to Iranian Oil Smuggling",
+   "source": "WSJ",
+   "time": "2026-12-08T21:48:00Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNczRvNXpNWkhNeURBRTRmQXp2NFFSd0VxNlMwMzQyRVFrRjlqWWZraTRndmJuTEgwYmVHUlBPbHRkN2J3UWdxZjZSZjdsWkVGVllLSTZWT2tvRlBfM3c0eU1SR3NzZi1HR2FGU21naUpfcjFkOU9MbHEwMXFtZXp0ckh5OXk3dk9vblZQNzBfcERyMFRWTmQ3bGJ0YklxTm9E?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "OIL"
    ]
   },
   {
@@ -218,6 +284,15 @@
    ]
   },
   {
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "source": "WSJ",
+   "time": "2026-12-08T21:36:50Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "US stocks advance ahead of Fed decision",
    "source": "Yahoo Finance Singapore",
    "time": "2026-12-08T21:33:53Z",
@@ -227,7 +302,7 @@
    ]
   },
   {
-   "title": "Beijing residents react to NYC Subway killing of Chinese immigrant",
+   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
    "source": "Al Jazeera",
    "time": "2026-12-08T21:27:41Z",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
@@ -357,6 +432,15 @@
    ]
   },
   {
+   "title": "Investors should own ‘true scarcity’ and ‘gold will be one of those high-convexity trades’ in 2027 – Wells Fargo",
+   "source": "Kitco",
+   "time": "2026-12-08T20:56:07Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ19DbC1pX01zWXR6OXJWUDlKRWVYRWNFSXpFRmJycmpPM2I2OGVMUDBSRjdOUkM4SF9uOEM1N0E4QW92WDJRYWhhblN0TzJSMUpYcnVpSVJVTnF4amxjWTVUX1FFWld2VlNDZG9rWGI2VV93TlU0WXY1WndLQUh1LTFsMF9yTjlOblYwejFUM0dOY3FfMERlTXdTTERmZnhFYnBGYkNVcHlYMGt2X0pRVHVR?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
    "source": "Reuters",
    "time": "2026-12-08T20:54:29Z",
@@ -462,28 +546,10 @@
    ]
   },
   {
-   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "source": "MarketWatch",
-   "time": "2026-12-08T19:56:00Z",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Paul claims Trump administration is ‘acting in an unconstitutional fashion’ on Iran war",
    "source": "The Hill",
    "time": "2026-12-08T19:55:00Z",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORHU1UG15ZGNocjNWQjJPLXVta1BNVWZENC1tLVVlUWlXQ1FLWE1MWm1waFpqcUFGRzhoejN4WFhIVnVtSUg5VnRjM1pieFJzalVlS0dZV2MyRWFMeXEzUFVKT3dSS0UxSVczckxVVzNEV3VTcG8tQV9UNkVsSWxaR3NHRFFJbFnSAYwBQVVfeXFMT19pdTNqbGxNU0I5blZWdldxNXF4Q3RpSlZDNUFkaTltZTRtY1ZpZ2huRlJlbGtFRTlpZl80ZDhLYkxXZmpxWUNUZUhlY1JRVklIZ1NyRTdzemxXUENHNzRZQmNTUlpFdzZ0X3NxYXprNGhJMlpQOVI1dDRoTXk3a3NOMXFqUURQdjlWaTU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
-   "source": "WSJ",
-   "time": "2026-12-08T19:44:47Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -617,69 +683,6 @@
    "source": "The Hill",
    "time": "2026-12-08T18:52:00Z",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlMR2FZTktYXy1PVWYzcGswRnRNR2hTcXdzdUoxYVMwRzQwWE1VOGhfV2R0X2s2MlNyME1nM092aXNhOWZHOUMzZnFBejI2RG1taGhLRmJ3TlFzRDVuTE9MbXUyZUtBam5MNWliZGlVNEIyc2Q5akk5c3F0eHl2Y2diaU16a0dQUUE4ZHpZZllPUdIBlwFBVV95cUxQcTVJbVp6d3J0VVBZeEh1Rl9yYmZpa1g5ZEYxb3FlRUtNWVBPcFBoYkVjbWVlNjVJRVRGQW10bmZYOFlfRGhsYXlLOF82MkVLVmdmOUoxdlpxTjM4bFNPel9EUWhrSkNaeXdweFpiRV9LVDZwX0R5a2NZbzdwb1llUGZUSlhDWXZ1QUxOdUd3SHZVQ2V5bWlJ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Bessent says additional Iran sanctions ‘will be a reckoning’",
-   "source": "The Hill",
-   "time": "2026-12-08T18:49:00Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTRkaElGb2JaclRTWDluWE9RTWYzVF9XdkhzMnVRdE50elRRT3FpM3JDd0FqZXRfVzZ5RkZlRHNXM1luS3c4Zm5ta2pQU09tQlNJbWhNSnkzWndhZy1jWVlGMTJlSWxXNFEyVWpPYUsxOUM1d1ZYem94MFVVTEpEVjVIZFJsNTgzYmpUbjYzM2VHcm9JZDNKaW9rLXAxNnhf0gGmAUFVX3lxTE1IanJsLWIyd0thejU0amw2ckZKVURJS0V6YU1IRkw4UFNUMVNralp6QVYtcXlZaEFqa0Z6LVE2ZUF4Tkl2MjlYYUVkSVJzVzdXdjFfVFQwVWNwdjMtUHBzeGtfOVRubzUtaFFDX19YNk95c0k1U2dYclNZR3E4ZlloX1NjUGNxOXBXS3RRcjV4NFR5UjFvemxpQWFhd0VmUDJoOUhLV1E?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "AfD to lead Germany's first far-right state government since World War Two",
-   "source": "Reuters",
-   "time": "2026-12-08T18:48:43Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Albemarle takes $2.6 billion hit after Australia plant shutdown",
-   "source": "Mining.com",
-   "time": "2026-12-08T18:48:36Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVNwSDViY0V3U01yakN3RkRhUkZ3cDZqYzRGZEo1c2pMOVJ0dmNrWGtvNTVaSGdSTXlhdTVHRHF4OE5oaVlTbUgwZlZ5S0tmcUUxNHcxMGdwTUladDdmblBON3F4UU5QbTRtbVYyYVM2S29IM1FiS2trYU1UTEE5XzFlUG84N0o2NE9QSXNMYjdMdnlz?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-08T18:45:58Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYlZLY0dGdHFySUVrZUhXQ1VXMWlQclV4Yk5iNHdOdnNMMUpEM2FvNmZVZ0tPcDhnSm9LUUFWTzViUkwzeUlfX2dEckE0QWN0RVRNMU13aVhDYVRJYThHSVJGcklpMHl6MUxSREc1VHZSQ0l1SkFFZmdaWnp5dU1iZmYwczk?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-   "source": "MarketWatch",
-   "time": "2026-12-08T18:44:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
-   "source": "Bloomberg.com",
-   "time": "2026-12-08T18:41:14Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
-   "tags": []
-  },
-  {
-   "title": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
-   "source": "Reuters",
-   "time": "2026-12-08T18:41:11Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
