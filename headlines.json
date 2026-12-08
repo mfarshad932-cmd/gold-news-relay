@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T16:01:27Z",
+ "generatedAt": "2026-12-08T16:29:50Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -81,29 +81,28 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 40,
+   "items": 37,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 18,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
@@ -117,7 +116,7 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "fed_calendar": {
@@ -127,13 +126,49 @@
  },
  "items": [
   {
+   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "source": "CNBC",
+   "time": "2026-12-08T16:26:12Z",
+   "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "source": "CNBC",
+   "time": "2026-12-08T16:05:05Z",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
    "source": "Al Jazeera",
-   "time": "2026-12-08T15:51:59Z",
-   "link": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+   "time": "2026-12-08T15:55:48Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTndPYWRUUUcwTFViTlFSNjN5dUtGV3pSSi1IQjVvUFJ2MWpxWGY3dzdCalJ3TnczLVdnaWstMS1OV1pOQTB3bWl2djNDaWNkNVRQTG5lT2t6VDBkaGdtQm9EWmtCVW5nX1JxMlZaekpieFZjZ2xmT2k1bUY1cW5UVDZ1ck04enFRUnBRaDRuLWRXSlRFTEJPSGNLamlhZkx1X1pfStIBqgFBVV95cUxNWHB6NHJfaUZ0eVAwV01zeUpnWUF1ZUNZUUltT3V3ZGQ5Sm95VERPTXo3V2ZYZkQ0QnROcVkweUFQaHZVTUJWdzZlUjNUaV9RbUl6MGo1d1ZoWmx0ZUUzRElsbExCWU1kLXJZTVZuNzFSQWJYSWFfX1JRTHhvbWl0Z3o5Vk5kdHRSY2lZWm92eVFSS3M5aW9MaGJVbDNKNXZaQWE4bGZyQk1IZw?oc=5",
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Hunting season starts soon: Gold's strongest buying window opens next week, says SocGen",
+   "source": "Kitco",
+   "time": "2026-12-08T15:55:01Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUFJITkVFQXZnVmpJMXN5TEMxVHBPRkljMzVGMkNKcUU1NGFwY09mQThESzg1TmxTMGxvenhGSmcxM201dkJWSTBUU1JQV1dWbVFEQnp5TF9odnB0bWg4dFVOVUY1cGt5MjkyX1JqWExzSDhsOGdhczZxU1djamk4WC1rUGVuTHFZS0dxTlFBcmYtU0QzaE9mMXVBRTlCdE5KaXNncGtsa1duM3VxOWgzMmxhb2czV1QzN1E?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "The Energy Report: Free Oil Shipping for the Holiday",
+   "source": "Investing.com",
+   "time": "2026-12-08T15:55:00Z",
+   "link": "https://www.investing.com/analysis/the-energy-report-free-oil-shipping-for-the-holiday-200693138",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -192,6 +227,15 @@
    ]
   },
   {
+   "title": "A German State Has a Far-Right Government for the First Time Since World War II",
+   "source": "WSJ",
+   "time": "2026-12-08T15:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1dlNGFUdXZTang2UFVhN3lxY2RmNVdzZFVKVG55MkZWcnEtT0pHX1VNUDhHVkVmRnJtNGc3akJjWTA4WXp6bnpVYmN3SEFSZlJIcEg2SENmQUVWYU04TnhzT2FDSGp0Y2szR2l2SllGb3lncHNFUk84bG9yT3NlM05LZ2xKSjJKaHZLazUzckVMOTJGQkRwbm0xalQyMEdCem9PVHdoY2JoZ2ozVk41M09Lb3hNQ08xZnNYekxR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
    "source": "CNBC",
    "time": "2026-12-08T15:27:32Z",
@@ -208,6 +252,16 @@
    "tags": [
     "SANCTIONS",
     "OIL"
+   ]
+  },
+  {
+   "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+   "source": "Reuters",
+   "time": "2026-12-08T15:25:52Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "CHINA"
    ]
   },
   {
@@ -241,7 +295,7 @@
    "title": "The Federal Reserve (Fed) Should Be Abolished or Radically Reformed - Jay Hatfield Launches ShadowFed.com to review the Fed’s history of policy mistakes, advocate for radical reform and provide real-time economic data",
    "source": "The Manila Times",
    "time": "2026-12-08T15:09:30Z",
-   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPM01tVVJuemdkZThEcGJ1TllGVDdyZVRMSXhoekxDdWdwakh3allpMzk3bDZXQmYxYlNrNGhyVGdfbGlwbmJySllncElXT2c0eEFSNXJuSjVETlN0dzhRYklNak9TeEY5MHZCeG5pZFBhQWRaWWxoMWY1andmMTJfX0k1dVlZLVctMG1kRG5fNHdUbVpVU2RQVkEtT3h4NUhkaVN3ZHlDVW9YeDN2elA4eG5vMUN4TzFNR2RqRW4tSGl4RUNuMWhEOTZFcWpRQUJBQTVVS1ItcEQtWjJ1SVJMek5JOTdKZ0xNTU9mcHFjQXlYdjZ3VWMzOXMtZVl6RFB0N1dXVmhDRWlrMmRWdW12cVVBcnNyeThqMDNuNFNSYklJTXdOTGdnbVluLWp0QklFRlhJak9McUM3TkhPU0NNMzJaS3dCRjN4Qmk2WlNsNENIX25sMnlmRkVqMGhRaW1pcDJWekIyZkhnb054bUpFVlBTemppUm1qUjFWLWtFTEx2X2ZwYUZpemJDbTFRWVdTT3VkakdtRdIBnANBVV95cUxPTHgtRXBWWVhDcGw3cEVnUS1nZ2RpcGNJT3BLYnRTZF9odUtOa0JjQ29IdmROSjUwcmpaTDZqYXFPcHR0TlJlQU1wNkxFSEg1QzBQclBPRjVGTjJOX0huY196ZkNkdWVmVzRPNUo5RXdTWFhqTW0xM3MwVDZyVUVTVEl3YlJNUmY0aFE5ZjFkVjA5eXhLYmdERlBuRktBOTd3cklpZVEwS2NsTGItZ0pweTdrTm83aFU2dUxLRG5GUmhONVh0anRtV0g4TEM1UE5UVThCOXkxMC12UmRBRFVSNnVEX09ZRENpTWotcXdSQzVzdS02QzcwZFhzXzJQRzRTLUdLNDdPNG9BVGN6NXVuLUNLcExpckJwOFZXWFctWlJwNmZSZEE1Q3VxRmdVQXgtOC1ZeVBMMndvZVZqN0JvSUtoX1d4VWY2Qm1xMXVWTjV3bzEyRWFSQlRDOTlfWkdNQ1JyQUxmNm8wdVR4bW11Tkx5blUyOU9nbDBHdXF5Mnl3YnRSUk1NaTBQNU5GTnB6RFdnVk0zN2gteExk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPTHgtRXBWWVhDcGw3cEVnUS1nZ2RpcGNJT3BLYnRTZF9odUtOa0JjQ29IdmROSjUwcmpaTDZqYXFPcHR0TlJlQU1wNkxFSEg1QzBQclBPRjVGTjJOX0huY196ZkNkdWVmVzRPNUo5RXdTWFhqTW0xM3MwVDZyVUVTVEl3YlJNUmY0aFE5ZjFkVjA5eXhLYmdERlBuRktBOTd3cklpZVEwS2NsTGItZ0pweTdrTm83aFU2dUxLRG5GUmhONVh0anRtV0g4TEM1UE5UVThCOXkxMC12UmRBRFVSNnVEX09ZRENpTWotcXdSQzVzdS02QzcwZFhzXzJQRzRTLUdLNDdPNG9BVGN6NXVuLUNLcExpckJwOFZXWFctWlJwNmZSZEE1Q3VxRmdVQXgtOC1ZeVBMMndvZVZqN0JvSUtoX1d4VWY2Qm1xMXVWTjV3bzEyRWFSQlRDOTlfWkdNQ1JyQUxmNm8wdVR4bW11Tkx5blUyOU9nbDBHdXF5Mnl3YnRSUk1NaTBQNU5GTnB6RFdnVk0zN2gteExk0gGcA0FVX3lxTE9MeC1FcFZZWENwbDdwRWdRLWdnZGlwY0lPcEtidFNkX2h1S05rQmNDb0h2ZE5KNTByalpMNmphcU9wdHROUmVBTXA2TEVISDVDMFByUE9GNUZOMk5fSG5jX3pmQ2R1ZWZXNE81SjlFd1NYWGpNbTEzczBUNnJVRVNUSXdiUk1SZjRoUTlmMWRWMDl5eEtiZ0RGUG5GS0E5N3dySWllUTBLY2xMYi1nSnB5N2tObzdoVTZ1TEtEbkZSaE41WHRqdG1XSDhMQzVQTlRVOEI5eTEwLXZSZEFEVVI2dURfT1lEQ2lNai1xd1JDNXN1LTZDNzBkWHNfMlBHNFMtR0s0N080b0FUY3o1dW4tQ0twTGlyQnA4VldYVy1aUnA2ZlJkQTVDdXFGZ1VBeC04LVl5UEwyd29lVmo3Qm9JS2hfV3hVZjZCbXExdVZONXdvMTJFYVJCVEM5OV9aR01DUnJBTGY2bzB1VHhtbXVOTHluVTI5T2dsMEd1cXkyeXdidFJSTU1pMFA1TkZOcHpEV2dWTTM3aC14TGQ?oc=5",
    "tags": [
     "FED"
    ]
@@ -265,12 +319,32 @@
    ]
   },
   {
+   "title": "Dozens of individuals, entities added to US list of Iran-related sanctions",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-08T15:01:24Z",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwU2l4UmcwZVdOcE9fak5CWjdTQklFeXhrNmV5dWo4YVUwTzVzY2FrVGlSS2xvMEVrLVNTY18yQnl4VGlGNEZwd29yWk1Wc3pENUpUc3VienpCby1zWkhiQkgxTElOMi1oQWc?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Far right takes power in German state for first time since World War Two",
    "source": "BBC",
    "time": "2026-12-08T15:00:06Z",
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury sanctions Ukrainian-turned-Russian national and companies that helped transport Iranian oil",
+   "source": "AP News",
+   "time": "2026-12-08T14:54:38Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tDUEJOclNqdXRucW1PTjdaRFhZaVNqelRzWW1GZXNHOVJhQ1RXQWtKMEdsbmFCeGtrazExUS1vUmc3anZRVk94MU5oaWtYVlViYktRZTNJU3ZpVFVwejNCQ2FLUHJXaERhUlRNVzlUVURsd1BodWhkSEJsMklrcVdVckhzS2cyUmgxeU54VnhhTDJkNGln?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "OIL"
    ]
   },
   {
@@ -320,22 +394,22 @@
    "tags": []
   },
   {
+   "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
+   "source": "Reuters",
+   "time": "2026-12-08T14:41:02Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
    "source": "Al Jazeera",
    "time": "2026-12-08T14:40:36Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "EXCLUSIVE Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "source": "Reuters",
-   "time": "2026-12-08T14:36:47Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-   "tags": [
-    "SANCTIONS",
-    "CHINA"
    ]
   },
   {
@@ -415,16 +489,6 @@
    ]
   },
   {
-   "title": "Dozens of individuals, entities added to US list of Iran-related sanctions",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-08T14:17:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwU2l4UmcwZVdOcE9fak5CWjdTQklFeXhrNmV5dWo4YVUwTzVzY2FrVGlSS2xvMEVrLVNTY18yQnl4VGlGNEZwd29yWk1Wc3pENUpUc3VienpCby1zWkhiQkgxTElOMi1oQWc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "Gold Faces Downside Risks as Trump’s Iran Exit Strategy Remains Unclear",
    "source": "Investing.com",
    "time": "2026-12-08T14:11:00Z",
@@ -474,12 +538,12 @@
    ]
   },
   {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "source": "CNBC",
-   "time": "2026-12-08T13:44:05Z",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "title": "93% of SMBs Say Shipping and Sourcing Disruptions Impacted Their Business in 2026, Ship4wd Survey Finds",
+   "source": "TradingView",
+   "time": "2026-12-08T14:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOGczb3VuNzN1WE12RWJpbGM3VW1jQ21FZUtyelBwY0YyZTc4d2NOQUo1YkdnNjNZSnBFMVFXZ3Y1dkNITE1OeVpiTXF1bjBxS3JLN0UtSUp3enBWRG1LNmVBWktIR0V0cGZOTk5ucXpfUDBGdVdRY1NTTXRjVGlrcno1eDY0VndZOXZLeXdtZklvZVVSUDZmOVVNel81RWsyMW9Kb3EzbkxUTFhQblU4WUVKZGpjZnpTdVNkVWFNNmlOWUtZZmxaX3FMVHpfSHNETWxiSkZoNWxXc21BWFNyV1lZY3dXYk9NRDBvbGVwT1Bubm1I?oc=5",
    "tags": [
-    "FED"
+    "TARIFF"
    ]
   },
   {
@@ -621,72 +685,6 @@
    "link": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
    "tags": [
     "USD"
-   ]
-  },
-  {
-   "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
-   "source": "CNBC Africa",
-   "time": "2026-12-08T13:03:38Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMW8zOEROMERBaUwxVEdBaU9oYURxNGJ6SlJqejhWY25WMl9SQUVrbmhrQlNpdDIzN1g5OGJtZmRBc1NtemdVSF90dFlheTZRMjJXUnY3cFJWYlYwcmhXSlR6c0k5ZmVkRnByRkFjUF8wVU9hMkp0SUNWbk50ZjFmMjBXRFVsd19DTWxVZjBCUUl4b3JjSTJxcVZxSElYQkdiVkRHNGVod1Q3SV9iR1dtMnpRWDM4UU00SmZDM3VCNA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Important to avoid any EU-China tariff war, Poland says",
-   "source": "marketscreener.com",
-   "time": "2026-12-08T13:00:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDF5VVpuTy0tQWM5d0ZUeW5zQkdBbllOX0pXNUVpd0N3VFpPdUd2cHpXVGRiVEJjQWJZWFZTbUV4ZjE4dDV3NGxweE1lUWJYZU9VSmZLM3JZckZpcUdvbkRzdm1rUFIxOVV2cGpQMmR0RnJzSnBvMGZ1aTdVRTMydVlDcVQ2SDQzeWFEckVJOVBfaGxRT2FPSmVyemc2LXVrdUpXN2NRWmxZbkU?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
-   "source": "MarketWatch",
-   "time": "2026-12-08T13:00:00Z",
-   "link": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "The Federal Reserve could be the stock market's next big problem",
-   "source": "Yahoo Finance",
-   "time": "2026-12-08T12:56:42Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "A German State Has a Far-Right Government for the First Time Since World War II",
-   "source": "WSJ",
-   "time": "2026-12-08T12:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1dlNGFUdXZTang2UFVhN3lxY2RmNVdzZFVKVG55MkZWcnEtT0pHX1VNUDhHVkVmRnJtNGc3akJjWTA4WXp6bnpVYmN3SEFSZlJIcEg2SENmQUVWYU04TnhzT2FDSGp0Y2szR2l2SllGb3lncHNFUk84bG9yT3NlM05LZ2xKSjJKaHZLazUzckVMOTJGQkRwbm0xalQyMEdCem9PVHdoY2JoZ2ozVk41M09Lb3hNQ08xZnNYekxR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Futures rebound as two-day Fed meeting begins",
-   "source": "TradingView",
-   "time": "2026-12-08T12:54:51Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2l2TmFnSDNhVURINnZ3NjVwR3dNZnBiVDRDcDlweGlQTmJEVGRfbmltQUk4cWxfejl0eDFleTVNWnJtcUE1dFVuV3BfVmpRNlpRMzBicHBCYzdrcXpQSGdxNmV4a0lyajNCRHFHdW9kYmFoMThQTnlZMEVLU3pNMFZDWEQwYjl0NXk4dk9rbTFEQTBwR3hQakdEa0EyUUtHWmJCaWltQ0stZW1W?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "WTI Oil ticks up above $80.00 but remains near two-week lows",
-   "source": "FXStreet",
-   "time": "2026-12-08T12:52:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVNWUzM4dVJKLURJZ1VTdGRYTFdXOWVBTml4U0VPc1JlbUp3d2JENkUzTHd4LS1taTR0cmJiRkV6eG9CaW5NSWlTUkxDSTJSRWRyMS1yVENGczVsR3VzVDlmSUhXdHN0UnFSbFZfYXlGNkY1Sm9uVjhXV3ZjNkp6bjREb3RDZXRrbC1DaFdhUUZJVjczcEl0SWlWOHRmelgwd013?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
