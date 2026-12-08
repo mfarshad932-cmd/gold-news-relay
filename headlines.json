@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:33:04Z",
+ "generatedAt": "2026-12-08T16:01:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 26,
+   "items": 27,
    "kept": 5
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 38,
+   "items": 40,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,18 +96,19 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 37,
+   "items": 39,
    "kept": 12
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 19,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_yields": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
@@ -116,7 +117,7 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "fed_calendar": {
@@ -125,6 +126,71 @@
   }
  },
  "items": [
+  {
+   "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+   "source": "Al Jazeera",
+   "time": "2026-12-08T15:51:59Z",
+   "link": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "AfD to lead Germany's first far-right state government since World War Two",
+   "source": "Reuters",
+   "time": "2026-12-08T15:47:44Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+   "source": "Al Jazeera",
+   "time": "2026-12-08T15:42:45Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFUbm9fTEhnZDhrZGJFYlRSRlFFR19Eb2g4VkgtVkgzM2lnRnMtQV9ZaXkzYWFqYm9yRDgwQ0xGUXJNTDg5U1ZFQXM5X05TY3V2SDlkQkZBMmZYWTRndmlGekt0RzFsYnExNjdqZjM0SjRPWC1tdllfYU9QakJ1Mjc3ZF91dHYzaDlEdXlNSXVxeVp3NWdjM091b1JuRWJqSHkwREJkS1hxeVhT0gGyAUFVX3lxTE04V2tLdnktdU8xR0l5MEstTDE2UThiRUxoV0s5Zi1ST3o0dG02dlMtOXlOYk4zUFNZZUxWcjBiQkVsY21pN2VoMVlrMUV4QzBmTEdJcC1uVlBsRXJBY2hIbVJ5ZHlyNlE2RzhrUGJZWVFLNzhsVE82aVhIelpOS09VX2ZtRVdtRG03WC1YRFEtRnBkeGtVZGRsckwyek5xdy1ITjNId3NOcExEU0p1S2NXb2c?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US-Iran war not over, experts say, as Hormuz attacks continue",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-08T15:42:22Z",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Could China hold the key to ending the Russia-Ukraine war?",
+   "source": "Al Jazeera",
+   "time": "2026-12-08T15:30:55Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDIwMnR1NmRwMmQ0alZPQ2FaUWxRWTJVSm5Ib0FGekpOVk4xUDBpU2lmckJKSWo3OEo3R0x3WU5iVnFSelFjaHhPY2Z5bGp3MTh0LW8yb1Q4WEY4c29peVM0SGV2a3c4QjNZd2owWG5vUEtLOFFPWVAxVE5hRDZKNUR4UlNRX3g1bk5EVGZrbVVRRDZrRXZwNkNYV1dhRngteE5ud0ZWcHF1c2tw0gGyAUFVX3lxTE9hVXlQU2V1dUxZYnZ4alFDdGJYbTFoZEU2cFJ2VzlYaXFpMHdGMldRSFQybFFwSXJMcFhmYy1Rb0hNLUpIeXMwTFhlY2ExX3RDWTBBblR3MTVncjczOWJKQW1FNFkzQ3NIbFRDbVQ5eUYtNkUzM2pTTW1Cdk1DTGduWEZUbHlTTlN2ZlhnT3FGdHR2ejZUZjhVWU5YLWFpZndfWUJjek5zUmFlM3N2VjBuLVE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Pentagon eyes removing Canada from US-led war games: Report",
+   "source": "The Hill",
+   "time": "2026-12-08T15:29:00Z",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jazRYUXJCWFRSb3Y1bG03ZkdYRGhHQ2tiY09SQk9VSW1vVVRnRkFLYi16VURCTjRLV1lhSC0yMlpETm1NbnFXR2pnckNBTjhQaTN4ZEVMNnVVVWtYRjFSRTVMM0k2N1NhTXBQRVlXSjVIY1Z1Vk1UUGhXMHRXUdIBgwFBVV95cUxQTldHWjM0SjR4RGVVbzcwbFFIR2xoVGJCSktEbFF1V1Q4WnVsaHNOWGg4M2NaQmZqLUk4dTY1a2tvVjVhd0N1c1VrUXFsZFZfQVpQSm9FU2FYR0hqaHM2cWpiMGJURjl2alVUTlMxLXFMQ1plb2JTeV9kbEh3Y0wxekl4SQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Watch live: Senate Dems take aim at Iran war funding as shutdown deadline looms",
+   "source": "The Hill",
+   "time": "2026-12-08T15:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnhHX3ZGOGFzSnQtdk9PbnhpN19rbTJLZUZQcUQwN0JkcWdkZmVVSVpUN1RVTEsza1Y1TW9wX012V2lfdGZIUVhsek9pS0Z0YlhOWFoxNHRSQ0RhVHhIa20tTm11ZjFwQ0hUWDYtNkdJVERpa3c3SmpobFpVemtBdTFRaktQTE5naHVtLU9lS3NNcFB1TFh1S0FtdEpqVjNxOHVuemJIWWNwZGtNYzFDY0UyTkxSRWlOeHd5NGN3Y1kyeHPSAcgBQVVfeXFMT2xXMXpPSlI2U3l2MFFIdElhaFptSERhZ2pNZmw3Sm8ta0ZBOHBsSFZJSEYzbTZkZ1NaV2JpMUZnNjFQM3ptZlNncEhyLWVNRGV2dm1PbGM4cTJiaHk5OHd1OXhQMXRRM0liS3J1dmJrZzhuVjdtSjB6OEwxWEpjRURKX2lJdk5KOGVkNXFOWm1Bb0Vqb28xRTNFQkN2RGhoZ3l3cWdHNDVPRGtHQmpBaWtsWWtEUHhZRU91Zm9LeGlZNC04VmhvNEc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
    "source": "CNBC",
@@ -142,16 +208,6 @@
    "tags": [
     "SANCTIONS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Could China hold the key to ending the Russia-Ukraine war?",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T15:25:05Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
    ]
   },
   {
@@ -188,6 +244,15 @@
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPM01tVVJuemdkZThEcGJ1TllGVDdyZVRMSXhoekxDdWdwakh3allpMzk3bDZXQmYxYlNrNGhyVGdfbGlwbmJySllncElXT2c0eEFSNXJuSjVETlN0dzhRYklNak9TeEY5MHZCeG5pZFBhQWRaWWxoMWY1andmMTJfX0k1dVlZLVctMG1kRG5fNHdUbVpVU2RQVkEtT3h4NUhkaVN3ZHlDVW9YeDN2elA4eG5vMUN4TzFNR2RqRW4tSGl4RUNuMWhEOTZFcWpRQUJBQTVVS1ItcEQtWjJ1SVJMek5JOTdKZ0xNTU9mcHFjQXlYdjZ3VWMzOXMtZVl6RFB0N1dXVmhDRWlrMmRWdW12cVVBcnNyeThqMDNuNFNSYklJTXdOTGdnbVluLWp0QklFRlhJak9McUM3TkhPU0NNMzJaS3dCRjN4Qmk2WlNsNENIX25sMnlmRkVqMGhRaW1pcDJWekIyZkhnb054bUpFVlBTemppUm1qUjFWLWtFTEx2X2ZwYUZpemJDbTFRWVdTT3VkakdtRdIBnANBVV95cUxPTHgtRXBWWVhDcGw3cEVnUS1nZ2RpcGNJT3BLYnRTZF9odUtOa0JjQ29IdmROSjUwcmpaTDZqYXFPcHR0TlJlQU1wNkxFSEg1QzBQclBPRjVGTjJOX0huY196ZkNkdWVmVzRPNUo5RXdTWFhqTW0xM3MwVDZyVUVTVEl3YlJNUmY0aFE5ZjFkVjA5eXhLYmdERlBuRktBOTd3cklpZVEwS2NsTGItZ0pweTdrTm83aFU2dUxLRG5GUmhONVh0anRtV0g4TEM1UE5UVThCOXkxMC12UmRBRFVSNnVEX09ZRENpTWotcXdSQzVzdS02QzcwZFhzXzJQRzRTLUdLNDdPNG9BVGN6NXVuLUNLcExpckJwOFZXWFctWlJwNmZSZEE1Q3VxRmdVQXgtOC1ZeVBMMndvZVZqN0JvSUtoX1d4VWY2Qm1xMXVWTjV3bzEyRWFSQlRDOTlfWkdNQ1JyQUxmNm8wdVR4bW11Tkx5blUyOU9nbDBHdXF5Mnl3YnRSUk1NaTBQNU5GTnB6RFdnVk0zN2gteExk?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Far-Right Party Takes Power in a German State, a First Since World War II",
+   "source": "The New York Times",
+   "time": "2026-12-08T15:02:37Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGhvZjF0SkFUa1NtQmdLQ1ZtLTZCRndJclhtSDdQLVFvbTJJZ0k3blpzRlB1bzdfcVVERndJcFV4UW03UXhyaGpGNXdiNVcybVJ5cTM1Wk0tc1VUc0UyNFVSLTZBY1VYSTRkeG1pWWJNUk5MUnkwSVJPQWxya1dmbDZPRHBZTklEZG5PYjNONlFtUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -259,15 +324,6 @@
    "source": "Al Jazeera",
    "time": "2026-12-08T14:40:36Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM3hLN21WNjhxTW5Ham85d2ExWUhMMWRDazlWSVpyN2d5eS1BOHFIQ0JtM0QwazJmVE5VZlBRTjhiUUpnY1NwcGRpbmpldnd2aDBGdDBhazNtSWQ0RHZia0lnRjNhNEs0czRkTVJrWEVabS0yTUZrWlUtZTFOUmhtNEwtMmNxQ0FoTEs0ZGoxSFMzMkhHYXROVnVSTEhqNkXSAaQBQVVfeXFMTmtFLTVPUVl0cHgxamUyNEx1MGt4Zm8wSXZnUU9nUHUybjBHYVR2X3BKQWJDVkRaVFdqSUk2b0w3dVNnNDl1RkN5enpucmpaTzFhMEZBRzh5WktlN2w0bld5ZTlFclRPdHVKd211RVlKQ1NrN2ZzeFZSNEZLME1WM1p4Ymk1cW1nRF8wQXlCdU9FNVVtUUpFMktDTzdHUnpEMnNoSDQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "AfD to lead Germany's first far-right state government since World War Two",
-   "source": "Reuters",
-   "time": "2026-12-08T14:37:12Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -397,6 +453,17 @@
    ]
   },
   {
+   "title": "European Stocks Trade in Narrow Ranges Ahead of Federal Reserve Interest Rate Decision: DAX, CAC, FTSE100",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-08T14:03:28Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZU1hRC04MTF5WUltSVVZWWgzcGNrYVBOSVQ1Z2p6RVo2amV5WmhkeElnWXllVlVVcE13bV9kTGgyR3BVbmZKblVQQ19hRmlvYXF5aXo3X1ViNG55NVlVNEMtOVM4YWc1RlJiWjBBQ2JtRzdta2dERVYzekFNWmtRYjA3Z1dlenFvX0FVcg?oc=5",
+   "tags": [
+    "FOMC",
+    "FED",
+    "RATES"
+   ]
+  },
+  {
    "title": "Gold, silver slip ahead of Fed as productivity gains ease labor-cost pressures - Kitco AM Report",
    "source": "Kitco",
    "time": "2026-12-08T14:03:04Z",
@@ -515,6 +582,7 @@
    "time": "2026-12-08T13:17:31Z",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzV2Y3dTa0JYT2tUTVlxcTVPblFjQW5zS01mdjh0Tnp2N2FXWklPOEM4R3diSEJmM2lZT0NOSm1RaW9ubURfZWJIZHdFOVJrWXdsMFhrLTdGeVlpYXBEUkc2YVdzNGZfWmFkRFVjS21DQ0xjS3FIOEpQVjViOUthVlZsNHdOc3cycU84TA?oc=5",
    "tags": [
+    "CENTRAL_BANK_GOLD",
     "CHINA",
     "GOLD"
    ]
@@ -526,15 +594,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWmV0RDRtRnlLNjJhYXBKNG9PRlkySURoNzdkSDRuNGNhbmdUbE16STdPM0ZEcENNazJFUUYyVXBUTmg2anhyd0RtdDh4WjF4Sl9YdEhsY2V2R0N6b0h2QjFTMF8tTllCNjlHWlJiWWRNZUJYNEVGZ0xycmx3dEtoTkl0UlVxYzI1X041dzZFcVRQSEozZG1JWVQ3WVA1Qk1kUkUwVzlwVmtsdk8yQmV5QlU0aXhGUFBkRl9YU0tJZV9NWXpyTFE?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T13:13:06Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem5qMmIxNUpVWWtmYXpsWHdzNFZSMjBtOXptdDlvbHZNcHdDZTZnX0V4VUh0elhzaTZNczNGaXp5UXMwNE1WNjl4Zl9kdWZIRUxrVWtFUHV5eTlWMlloa2pvUFRnb25RTzZKQm5LUDRITnlRT2tWU0RXZzZsOXduQ1daZTdFSmdjNllNb3Bxemh5enAyYjhqUzN6Qi1RazdTaGRnZXgxcmQ3Q19zdVVJd1N5RdIBuAFBVV95cUxObVpVT0NXdW1NZzRDZjZtS010cHBTdzBaYlJ3TVlBdTNGaThhUEdSRmFORHkyV24wWWRBNTBFMFAtSkl0cVRHVHRUWVN6SjFkdzJBT2pWVUZZSE9SNGFkR25GN0ttWXhURW52V0kyUHFxUGdmRGN0Qk9QWEk5RVc5X09zcHMzNTJ2QlRLbndMX3BLUWJtbjk2MDdQbnNnX1RXaFFDem9wLWVpSktfZktlSy1yb2RXUHVF?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -628,64 +687,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVNWUzM4dVJKLURJZ1VTdGRYTFdXOWVBTml4U0VPc1JlbUp3d2JENkUzTHd4LS1taTR0cmJiRkV6eG9CaW5NSWlTUkxDSTJSRWRyMS1yVENGczVsR3VzVDlmSUhXdHN0UnFSbFZfYXlGNkY1Sm9uVjhXV3ZjNkp6bjREb3RDZXRrbC1DaFdhUUZJVjczcEl0SWlWOHRmelgwd013?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Watch Top Challenger for Nigeria Presidency to Prioritize War on Graft",
-   "source": "Bloomberg.com",
-   "time": "2026-12-08T12:52:15Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDZBRnEtb21zMFV1aG9fZldjMW4tdDNsb254SFdRMVRIU0FkTHZTaVFOZWlScTRWSVZVRmFyOGpkTVA4dEhEVnJkOEhWRlpXWUFCY3VKYWpfcGxTaGdoa3JEVzBnZ0tiMmoybUpidHpPeHNyeG9teWo3cERtc1NrOGZxODRvWVJUTmMwSXlxSmlXc3JKa2xTQzd6QnF3SHlPU08xZ19kcm5XZllEekE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold.com, Inc. (GOLD) Stock Price and Data",
-   "source": "Business Insider",
-   "time": "2026-12-08T12:45:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zdUcwaDB0VHhOZTdzMWVOVmh2ek0zTjZVcmdWU1AySFFESlRWd0VZOVZOcWZwR3JXZ1Y4SmtMWVBYYmlqbGZFX09KaWZDb2dYc01yOHc1T0lwTUUxXzNqN0piSWNRNzc2?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
-   "source": "Reuters",
-   "time": "2026-12-08T12:44:47Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
-   "tags": [
-    "FED",
-    "USD"
-   ]
-  },
-  {
-   "title": "3 Gold Mining Stocks for 2027 as Investors Weigh Inflation and Rates",
-   "source": "Yahoo Finance",
-   "time": "2026-12-08T12:38:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ1U4TmVqbUI1R0NjN1JDMm90aS1EUGhSMVhvTFVXTXJDcDBoYWpwM2htZmpEbmtCYjlLV0pZbnJIQlZ2dGQxN3ZuZkpRV205TElZNUN1UG5NS01rYnl2aGVkbEJSSlNmVUF4N1J5b1JLLWwyM2o3VUhhLVhzUDFvQXhjeWR1elgxaUtvNTg5Q2l4Z2ozaW9lcFpDYw?oc=5",
-   "tags": [
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
-   "source": "Reuters",
-   "time": "2026-12-08T12:37:52Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "PRECIOUS METALS | Bloomberg Strategist Sees Gold and Bitcoin at Risk of Topping Amid Fed Factors",
-   "source": "TradingView",
-   "time": "2026-12-08T12:36:16Z",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSGR3ZDFaWTI1TDQwa1RSRk5jNDFtdDlIbWNtVFhHTnhGRkJLUlBKRlJ3YlJHS244ck9sWE1PYUpLcWRwSlh2ZGdlcW4yYkJVRjBMaldvV1prREtqbXZGYzB2aWk3RHppZW1FQy1ZXzhINHRISGxYbzRjUGp5OFpDNi0tb3RfbEY0NFFRcnV0eml4enltRlRnLUNkeE4xMi1GNXB6RGFOaGcwbWt5NW52R1QxVjBraHVsVV9WVXo0dG5NQXBkekQ3cUIxektmSDdWZl9CYnd6ZC1uTTI1cTdmYzdSWVVSSXNxRTNWOVhn?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   }
  ],
