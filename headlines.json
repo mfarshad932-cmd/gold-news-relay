@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T09:24:38Z",
+ "generatedAt": "2026-12-08T09:52:59Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 4
   },
   "marketwatch": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 23,
+   "items": 25,
    "kept": 3
   },
   "aljazeera": {
@@ -81,32 +81,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 21,
+   "items": 19,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 28,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_oil": {
@@ -116,7 +116,7 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "fed_calendar": {
@@ -126,22 +126,69 @@
  },
  "items": [
   {
+   "title": "Benjamin Netanyahu attempts to 'manufacture war' with Iran, US officials say",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-08T09:38:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdXE1RngtUGE0YzZEc21nckFtWFhHbmxkaU5WZjRNc1hsWGZwS1hET1JUdXFLZ0l0aXNUSlBOQjRXdEtDTXJYRGRuT2pYZGFfamk5X2xKNi1FSzNFZEYxMFltSmY3MlF4N1E?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Futures rebound as two-day Fed meeting begins",
+   "source": "TradingView",
+   "time": "2026-12-08T09:32:35Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2l2TmFnSDNhVURINnZ3NjVwR3dNZnBiVDRDcDlweGlQTmJEVGRfbmltQUk4cWxfejl0eDFleTVNWnJtcUE1dFVuV3BfVmpRNlpRMzBicHBCYzdrcXpQSGdxNmV4a0lyajNCRHFHdW9kYmFoMThQTnlZMEVLU3pNMFZDWEQwYjl0NXk4dk9rbTFEQTBwR3hQakdEa0EyUUtHWmJCaWltQ0stZW1W?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Can Hong Kong Set a Yuan Benchmark for Gold?",
+   "source": "Investing.com",
+   "time": "2026-12-08T09:26:00Z",
+   "link": "https://www.investing.com/analysis/can-hong-kong-set-a-yuan-benchmark-for-gold-200693108",
+   "tags": [
+    "CHINA",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Why Couldn’t Gold Hold Its Gains as the US Dollar Weakened?",
+   "source": "Investing.com",
+   "time": "2026-12-08T09:24:00Z",
+   "link": "https://www.investing.com/analysis/why-couldnt-gold-hold-its-gains-as-the-us-dollar-weakened-200693107",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows",
+   "source": "Reuters",
+   "time": "2026-12-08T09:21:48Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Opinion | Congress Can Make a Deal on Tariffs",
    "source": "WSJ",
-   "time": "2026-12-08T09:20:02Z",
+   "time": "2026-12-08T09:21:00Z",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4teFBwdjFzQUxCeGRaS1ZBZE1CTWtVNXpleFl5dF9zLWo5cTZzQWZJVG5HNER6NDM3ZjNhTW1jMjhReXRlN3NDelpuX0tvSGRiWHFtYzRiQjQ2UHhydm9OWDJzZ0l2MnUzdDh4OVJrTmxZak1NRU90UHhtMHg?oc=5",
    "tags": [
     "TARIFF"
    ]
   },
   {
-   "title": "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows",
-   "source": "www.marketscreener.com",
-   "time": "2026-12-08T09:14:17Z",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdlpIOS1EeEE0YWpiRm5WYXF3akg4c3lHRjZmTlB0LWRoTGg5Y0Q4aGR0SWtVVnJHMmVHS2dMWVlTWldBSzJtMURLbVpzV3UzNkFMaUNZVFBtZUVXZXp5ck5xdFNaSjVIdmNoSDdGY0xqbVZLZTlZdmxibDFkOTlBMmZQVDRoNExoMnNOSTRKb1pTanBiSG9hNTEtLXJ3UE11alNHQl9XUER3aEVpUVA1aHFneE96OGM1dTJJcS0yZmk1V195TnJkYVlLOU9NQ2pzWUw2SzdfMS1mVHFSMm9UVjZYVQ?oc=5",
+   "title": "UK grocery inflation jumps to 3.2% ahead of Christmas",
+   "source": "Investing.com",
+   "time": "2026-12-08T09:19:28Z",
+   "link": "https://www.investing.com/news/economic-indicators/uk-grocery-inflation-jumps-to-32-ahead-of-christmas-93CH-5072886",
    "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
+    "INFLATION"
    ]
   },
   {
@@ -151,6 +198,15 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+   "source": "Investing.com",
+   "time": "2026-12-08T08:56:00Z",
+   "link": "https://www.investing.com/analysis/brent-crude-slips-below-90-as-traders-shrug-off-tanker-attacks-200693106",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -178,6 +234,15 @@
    "source": "The Times of Israel",
    "time": "2026-12-08T08:36:16Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnNZcHlyM1hpeVUyT0xRRVJiTzJZNEM4OG42Nmg2VlJ5RWpRd1RuRmlPWV9OelFzRkhqYVo0TkNtbHdnbk1reWQwczk5bWpaekQzZ1dBUHMzbFVxVXpHeDdzS0NBRnFURWNlYlpRb3FEM2lsM2JwZXVQRERUN1lyam0tXzJVclZGeGdhWU40a1VNQTJoOElmM2kwOTd5VUJSSXoyeTFaSmJJLURkYmI2bmZBNNIBuAFBVV95cUxPc1V6TGpEZ0M2cVZLUzNodGFYbnpxN1V1Y1FWOGFmNW5TOHlrTkF1WlJISFlpUHlLNFlPazQ4NXVmQ0VDT2o3QjJMYXFTVnBiQVJ5aVZoZ043c3BFT05KV1Z6eFRmdy1Mb1pCbm9XTlliQVYzSTdUdWVqdTlYSGNRcGpYSU5VVnZNMTJHUWZUTE14N2RxU3NwWVFPN3psS053MVlkMTBqallPSUctRVh4T1Z2RW9NWV9K?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "source": "WSJ",
+   "time": "2026-12-08T08:34:56Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -228,6 +293,16 @@
    "tags": [
     "GEOPOLITICS",
     "CHINA"
+   ]
+  },
+  {
+   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+   "source": "Bloomberg.com",
+   "time": "2026-12-08T07:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -478,15 +553,6 @@
    ]
   },
   {
-   "title": "Morning Bid: The Fed after 'peak Trump'",
-   "source": "Reuters",
-   "time": "2026-12-08T05:39:14Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Gold Outlook: Could a 50bps Fed Hike Trigger Another Sell-Off?",
    "source": "Investing.com",
    "time": "2026-12-08T05:32:00Z",
@@ -541,16 +607,6 @@
    "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Tests $3,802 VC PMI Pivot Ahead of the Fed Decision",
-   "source": "Investing.com",
-   "time": "2026-12-08T04:41:00Z",
-   "link": "https://www.investing.com/analysis/gold-tests-3802-vc-pmi-pivot-ahead-of-the-fed-decision-200693082",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -633,62 +689,6 @@
    "link": "https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/",
    "tags": [
     "OIL",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "China trade surplus widens as imports beat forecasts, exports growth cools",
-   "source": "Investing.com",
-   "time": "2026-12-08T03:04:23Z",
-   "link": "https://www.investing.com/news/economic-indicators/china-trade-surplus-widens-as-imports-beat-forecasts-exports-growth-cools-5072385",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD defends key 21-day SMA as focus shifts to Fed meeting",
-   "source": "FXStreet",
-   "time": "2026-12-08T03:01:30Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFNrZUFrNklLUDlkTTN5QmF3WExvdUpIZHVuQ0JJbWk4ajI0VHhlTmtwbE9sX2ZBVjJjRTZjZ0kxaVhXUm1OS3RhOS1Xd2FsNzAxLTRjNlZRMHUtQlpScl96NkNjVzUwaGtlT0lCOTQtMW9FT19YTGhaTk9tWEF0T0lTX0pzbjVsVGx0YzdYOXd2UzdTbFhIekNITk42VWU3WnJjNGJTNXpjVjV1R1dvUHpDSzNkS24xSzVrSWlsa0ZmTFJITTFR?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
-   "source": "WSJ",
-   "time": "2026-12-08T03:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZ3NWNjSUdNYTlsakFyQ1JUZWdmU21XUVp4MDYwaUpBTEFua0VvMmxPNWFHUVNKemdDRDhqUFQ5bGdKR1NLSW8wNE1sanRSc2tKTUN1UDFSY3AwbjVTbVptdUJOMWVOVjNqWGYtVXF3N2xIdFNvcmhfSkdGM3B2blpkQTVSaEd3dFJ6SElWU2pYT3I0SjZzeVAzbFBidmZiLVE3OQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Democrat Introduces Trump Impeachment Articles Over Iran War: Read in Full",
-   "source": "Newsweek",
-   "time": "2026-12-08T03:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0ZjRG1GVFRlbnpFbTBOaE5XdEk4VVpXbkxaUXhueGVkOGY4aExxR3RsdGUzWkRac2tWVUdWdmNuWFY4R1RUYy0zcGhoZGhDLUc4bS1YRDJnbDNkRUp5RFBaZGo2SURvMkJiRWpoRXIwdHo1R3lxaENQNFIzZVY4M1hWckNvb0RYQ3Y2RXkySkFqWG9CSVFyWFkzb1BaWE9mMWlWUzFuR1NLUDQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101",
-   "source": "The Guardian",
-   "time": "2026-12-08T02:31:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Australian police arrest citizen accused of spying for China",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T02:29:42Z",
-   "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-   "tags": [
     "CHINA"
    ]
   }
