@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-09T18:57:36Z",
+ "generatedAt": "2026-12-09T19:25:59Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 0
+   "kept": 2
   },
   "fed_monetary": {
    "http": 200,
    "items": 15,
-   "kept": 0
+   "kept": 2
   },
   "fed_speeches": {
    "http": 200,
@@ -57,12 +57,12 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
-   "items": 48,
-   "kept": 6
+   "items": 49,
+   "kept": 8
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 37,
+   "items": 46,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,28 +96,28 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 34,
+   "items": 31,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 18,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_oil": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -126,17 +126,247 @@
  },
  "items": [
   {
-   "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+   "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
    "source": "CNBC",
-   "time": "2026-12-09T18:55:12Z",
+   "time": "2026-12-09T19:25:24Z",
    "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
    "tags": [
     "FED"
    ]
   },
   {
+   "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+   "source": "CNBC",
+   "time": "2026-12-09T19:24:43Z",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+   "source": "CNBC",
+   "time": "2026-12-09T19:19:01Z",
+   "link": "https://www.cnbc.com/select/how-a-fed-rate-hike-could-affect-your-credit-card-debt/",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+   "source": "The Washington Post",
+   "time": "2026-12-09T19:15:53Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "VIEW Fed unanimously raises rates by a quarter-point",
+   "source": "Reuters",
+   "time": "2026-12-09T19:14:43Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Gold price slides as Fed signals 50 bps more tightening in 2027",
+   "source": "FXStreet",
+   "time": "2026-12-09T19:14:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2xxTUVqRUVuYU9NM2tfdDl1RGhmNDIzWkFvTGM4VEJWQlNvcTd6YzJQbElDLWlWSWM5MkgtcUFrODdUdnMyUi1rQjJOMFlMcDhDcWh0Q2pfZkRRN3VLQzRBSVBHaTFKY3JXTUdTRk9nLVUwanB0X1pJUkY3QmhXSzdkUGFnZW5ROF9MSFltWnBxQ2w4cElEZTZSU2xVWlY4YktUeFlLamN4QQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Federal Reserve hikes interest rates for second time this year",
+   "source": "NBC News",
+   "time": "2026-12-09T19:13:25Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjBCRkNPT0p5Xy1DakxQQXJzejZUUmZvbm1Za0FHd3F5UFMwb09ZTU1kMll4cDRvOEZ3d0FXTnNybzF0Q1JYS2hxN19KcHRGaHoyVlFtQ1AwczJzaEpySWdHZ2c1OWJGS0FoSnRzVndfWF8yVWpUSUI3Q280QzFOY25xaHdac1FBS2pHVU90SEFIdE9rZUNwV3hvdGprRk9xNnZPTWE4d1d3WG9ialE?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "source": "BBC",
+   "time": "2026-12-09T19:12:42Z",
+   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "RATES",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027",
+   "source": "Kitco",
+   "time": "2026-12-09T19:11:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM25MNExRckVWNGdGVnBuRUNFM2R6Wmo4cmJFNXFJZndqVXVELWd0ZExjckNrRkMyc2p6THh1Y0U3MUlwZFM3bmV6WXdKNmdmLVRtd2MzV0dtQkpmcTZSc0dVV2pLemNUQlZwdGdXNmxXejF5dkc0c0k3dnR2TVpTUzJmSlFnZXp6WVVkTTdlLVQta0hhZlRGXzUwRTNfeVIzQXJXX3NGWC1SOGhTVy0yRlhoTmdQbWhOdXFv?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Federal Reserve raises key interest rate amid inflation concerns",
+   "source": "Fox Business",
+   "time": "2026-12-09T19:09:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "US Federal Reserve raises interest rates in final meeting of the year",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T19:08:51Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpdw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Federal Reserve raises interest rates, ratcheting up inflation fight",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-09T19:07:30Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+   "source": "AP News",
+   "time": "2026-12-09T19:06:00Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+   "source": "NPR",
+   "time": "2026-12-09T19:05:41Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+   "source": "CNBC",
+   "time": "2026-12-09T19:04:33Z",
+   "link": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve raises interest rates by quarter point to combat inflation",
+   "source": "The Hill",
+   "time": "2026-12-09T19:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "source": "CNBC",
+   "time": "2026-12-09T19:01:25Z",
+   "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve ignores Trump’s demands, raises interest rates",
+   "source": "NBC News",
+   "time": "2026-12-09T19:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Federal Reserve hikes again, bringing rate to highest in over a year",
+   "source": "TradingView",
+   "time": "2026-12-09T19:00:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3ZqX1RaTi1Zc2VmU0Z3UHlXbEhzdU1xUDFjdlBwNVdlVGVjQ04xN2NmejR6Wjd0SlhKZ2ZaeWs2Q3l3bVdWYlVvZjl2QlRxQnRUSE1UUWQ4SEM0Um1wb2tmY2ZOMUVYcTh5WG5wZjVLVlJ2bmxYaEphd1lycmRCQmtzUVZlSVVxZWJKRXFJV3Y5TmIwYWFYQ2xwTUpIR2FaelZ0UXA5Wk9KbG9NYndoSEs2SXd2MHE2OFNLdFZiTDNHOFlXVHJIWGN3?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Key Takeaways From Fed Decision to Raise Interest Rates",
+   "source": "Bloomberg.com",
+   "time": "2026-12-09T19:00:01Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHVRTDJoN1N3VjI0OTVsRjBGX1BEVHBOaFg1NHN5cWx2TkJmd0wxNWRudENqeW9OLWlSTHlCN0lweGs5RnBpS3NPS2NQZVBrRzRlV2I5YlZKSFdEQ2toQko0Q1Y4TkY4Tm9ZbmdTSks0ZWFWQkF5cUdMcW5tN3ZoakxYY0FFRlo3VUc0LVhyQmtGTlRBaDF3UzB0dEVUSF83ai1JTFBha1VSUQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "source": "Federal Reserve",
+   "time": "2026-12-09T19:00:00Z",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "source": "Federal Reserve",
+   "time": "2026-12-09T19:00:00Z",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "The Fed raises interest rates as inflation remains stubbornly high",
+   "source": "Business Insider",
+   "time": "2026-12-09T19:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnZLM1NTbDAzLXV6azlRMUxrNEF6QURvNGdIY2pNXzliaXNYV29LNU1GbnI5UDZmSHpCUEIzeG91YmU2WS1aTnM2eUhLNWJzXzlEYWxtR195T3RNWS1lXzAxOVlnVlhfcU93Mnh2U1lvVUhuZ1lIdmVRODVkTGlpcXhKMWpLWmFWa0FwMThMUFhjdWc?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold price climbs higher as markets await Fed rate decision",
+   "source": "Mining.com.au",
+   "time": "2026-12-09T18:55:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1d2SURwbVdzd0xKZzJDMWlCZ29OT01OeFJYVlRXTG9xdktQT1lvcFR6dnZzbmFzR1NLWV9TZW53UzhPeDIwUjZWYlVVc3VBZXhBSjI1eFBtam1UOTR0UllRTmttdnZvbkM0MktpRFFGSDZuMkNKLW9TSnF5RVJ3eldncmlRQWtCNHc?oc=5",
+   "tags": [
+    "FOMC",
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Republican senator Moreno says Audi has received details of proposed US tariff relief to build a new $4 billion plant",
-   "source": "www.marketscreener.com",
+   "source": "marketscreener.com",
    "time": "2026-12-09T18:53:03Z",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGxoa3JQV25RLXZWc04yVG9CYktfZ01jRmx5Q1dvVGxNVjhlTDljXzFGWVZLcmdQRERJSGEyVHBPM2Yycm5nWHVHbjBNSkFFMlBOZHFaU1podkV3ajA2d2tJcjlvX1hneXQzTWJvbmVOOWJ3Y3lrTElTSnB4ekpucFg1bERWdTZTZjJzTGlMSHU3b0QyUlk4ZXZpV0pOaXJBX3B6eWdUWHJWTWRyQkFvRU1kNzdnOVduQkFzWWxKRkhyWmtackMyNXJOa3NWV0hkanVsYTdlbXNZb2pXVzJ1dVNxUWtZVnlD?oc=5",
    "tags": [
@@ -164,23 +394,30 @@
    ]
   },
   {
-   "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
-   "source": "The Washington Post",
-   "time": "2026-12-09T18:48:52Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+   "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T18:52:51Z",
+   "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
-   "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-   "source": "CNBC",
-   "time": "2026-12-09T18:41:22Z",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "title": "US details proposed tariff relief for new Audi plant, Republican senator says",
+   "source": "TradingView",
+   "time": "2026-12-09T18:50:24Z",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUW80Yk1hR3c3QmNhR2xPQy05Ulo4Y0k5aS1kQnR0bUtOb25QMHhUd1E1Zmt2c3FrMlhsa0M0Q01HZzBXUFBYOWZSbExFcnNlWFAtX2xQOHNBSnlMX0xvMW50NDl3UUVYSU01WXN0RzR6cFFMNkRET1dpaTVRaFFtQkY0SDN5WlVlSmFtZExveG5rV0RYUzhfRHhmUlB5dXZGdVRWb09pVlFWamxFWTF4Y1VHczUySWhLTFplOTc3MmVGQ1RLS2o2bjVNa3lNcm5yOVlMWGdJSlBFZGFNR3lB?oc=5",
    "tags": [
-    "FOMC",
-    "FED",
-    "RATES"
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Oil to Trade Lower on Supply Surplus",
+   "source": "Investing.com",
+   "time": "2026-12-09T18:48:00Z",
+   "link": "https://www.investing.com/analysis/oil-to-trade-lower-on-supply-surplus-200693240",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -190,6 +427,16 @@
    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold’s Downside Risks Mount as Expectations of a 50bp Fed Hike Hang in the Balance",
+   "source": "Investing.com",
+   "time": "2026-12-09T18:32:00Z",
+   "link": "https://www.investing.com/analysis/golds-downside-risks-mount-as-expectations-of-a-50bp-fed-hike-hang-in-the-balance-200693239",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -278,7 +525,7 @@
    ]
   },
   {
-   "title": "Fed Rate Decision: Inflation, Treasury Yields And The Road Ahead (US10Y)",
+   "title": "Fed Rate Decision: Inflation, Treasury Yields, And The Road Ahead (US10Y)",
    "source": "Seeking Alpha",
    "time": "2026-12-09T17:45:56Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZzF0MkpoeTNSczgyTjBMQjFaZU9jNTNId2l6aG5UZV9wdmRfOUNEeVQzQ29FdTQzcW1CeHc5SENMcEZVTjR3X1pqRzJmVFJRZkxfV1VVYjQtYUdkdnd1RlJRVmpKQTJGLVBuV2l2c0hhSUh6V3FDWEZ5U3ZQQlJYbUE4M29IVmhaQWxHb1JJaHhpRW5jZGhkZGI2VGg2YnM5?oc=5",
@@ -290,22 +537,21 @@
    ]
   },
   {
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "source": "BBC",
+   "time": "2026-12-09T17:45:48Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
    "source": "CNBC",
    "time": "2026-12-09T17:40:53Z",
    "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
    "tags": [
     "FOMC",
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday",
-   "source": "AP News",
-   "time": "2026-12-09T17:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "tags": [
     "FED",
     "RATES"
    ]
@@ -461,244 +707,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Gold gains as dollar takes a breather, investors await Fed verdict",
-   "source": "Reuters",
-   "time": "2026-12-09T16:52:13Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
-   "source": "Reuters",
-   "time": "2026-12-09T16:52:02Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-   "source": "The Guardian",
-   "time": "2026-12-09T16:47:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZ6cDlaM2tZTkJ4S3RTeWRpdE5idUgybExnUzlRU1lmTUZybC13eGhyQnZpeVpOa1c5OEl0TEp0UlhtaVQ1U1ZVZzBFc0tpRWF1U3hDUTZaaFJ0M19xeEJYS0Jva19jbk00SHJjV2EtbUJrUDVwWEg3UG5WMENiY0tva2xHZ3c0dENsaEZqaXRmZE9BSnJRbkhrWFh2Mk1XZkl3M0w2anR4YjY3OXlUQUJqZGR1VWVUNXFIZ01Tc0hZcHdCTXc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "source": "CNBC",
-   "time": "2026-12-09T16:34:23Z",
-   "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T16:30:45Z",
-   "link": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-09T16:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjZJbXotVUFMbDhRRHhNUzNiRUZxUG9vVWhEek1TWW9oQzJPLWk5eXNiUWNMZ09HSEY2TmlMSEY2aXN4NUFlTWVmQnBaZjJzV3ZGdzdKMVpGSWxCSDd4SWdvc0xiUF9nRkRYUmFrbXh2VGVlSFdRRUltZjc2WTY1WXhvNWJoUmoxYnIwbFhpeTNfMTFkWVlSV3lqOEpsSnZYdjhrTEhHc23SAa4BQVVfeXFMT3FRNXdITzJEcnZjSDdMWDBmMjN1ZGpaZWZWMmxOcGlRdWY0VzhXWEdiNVBJb0hVUEh2OXpzMUhRLTRjRFlDUFlnV21ubDRJbnBEVDdJZVNqckhZY3l6bUNnbjhQUEFuc0puV1RnZHg5TnJzejhoYjcxOFE0elZFbWM3N1JGVVJENk03S01FTkpGcFktSHhSOXVkdUhZVkkxdmJoWG5KblMxUUdJZHNR?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Trump pressed Federal Reserve to cut interest rates in email to Board of Governors, sources say",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-09T16:14:16Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm00a2lDWXBtMUZuaUQ0QlRqOUVZb0pxbk5mLUtQWmpEdzBvaDRJZDFfaEEzT255V1BwN1p1M3pyaGp2RUdJZFNyTEJJRjdsZlFKM0J5aFhRQ1hZRGtLcmFJUkZBTG8zLXBvR1k4UHlNX0VQZFVHZmNpY0RqMkY1OUFaaFdjbFN5Y21jQzdJS2hVOFBwdE9ZZUVTOUpILS1UTWfSAacBQVVfeXFMTnhScUxkWjU4YkkyQ0dWZGxFSW53WmNSS2ptbTVRWHhLM0hwSUpFelRNTlRHcVJ3WEk3VkJnQmFlVlI4aXVBd0pBc05ITzBYNmtkTXdSa1k1RWp5REhsOG1pM0Q0STNKei10MDQ5OWRiRzRXZEw4TktpcENpdWlGS2pJMGpMblBpSkhxSjA4YWVoSExVOTJWTlE2ZmppaXR5ZzhUdzlOZ00?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
-   "source": "FXEmpire",
-   "time": "2026-12-09T16:09:20Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
-   "tags": [
-    "YIELDS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "source": "BBC",
-   "time": "2026-12-09T16:08:33Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "What is happening with US interest rates and the economy?",
-   "source": "BBC",
-   "time": "2026-12-09T16:08:33Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
-   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "source": "BBC",
-   "time": "2026-12-09T16:08:16Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "source": "AP News",
-   "time": "2026-12-09T16:08:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "BG Gold issues C$4M flow-through shares",
-   "source": "TradingView",
-   "time": "2026-12-09T15:58:02Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclZkU2YzakJPTmRRbVZFbmU5X3loVGFlQ2dNMnEwUGlVbzQxQmdzNVAwWl84dUdHd3FoR054VzU1U2NNcUdFbE9fd0ozNFZXV21VWjM5UjNDR3VYazhjek43ay1SZDgzTk5McklYT3JqRXFGeGZjTndiWEZLTmc4YlZLemxSZHlkN0t6bHdmODFsRUpzdmxDc25KYXJ1Qm5sSjVPWg?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-   "source": "NBC News",
-   "time": "2026-12-09T15:53:05Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2tCdFJMN3F1S3RpY2hBeXlJZ1NuQWZlZUNreTRrTHRkUndZbHpsNzIyaGI4RXVXLVNYNFdMd0N6Nm1YaGYwTVlueDRTTEM3U290ZjZNUVQ3TUNxMHZST3M0XzhMVllJYjJ2aHdKbEJ6REpfY1FyaVZaYk1MckV1LUtkam42QUdsSXdOVktOa25YRWlmaFhOX0dOckZpMjFjWmczVTlhZzJ5Z0dxd3U0UUo3bEw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T15:46:22Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnBsc2JDbHd0V21KanJxbXRmWGNGeWRWdlhkeUp6MGtfblpUc20zazM3czBsakdwMmQwZEdEQ0dTOGJmYnlfX2hUNy1JM3FUMm5SOFk0R05JOXRHSHJtY05qOEFyMGk2ME9mcHdLcGE1OVcxcUYyVmNoMVJwT3kyTnRjSy04c3BORnpiSGxuS0Q0SmFVbzBLUWdXRXNIcXJvbDJBdjYxTnkwd9IBrwFBVV95cUxQeEtkeFVXVXFrSEtRaVFWaGxJS190Q0tiTFh2MlBLbTNhR0J4S3R0YTZEOHlqQ0pMazdRWk40R21MeExxVFBlZER6WWI3VmtWVlA1YzZFYkM4Nm9BOUd4eUlvNTY3MEVRdndlcWxUMFgtRkdZOGNQdk5GZVRhNk1BX0JvcUNZTE1mek51NlNXb1A1cG51UTJxSHo3X0VmNjJCOGdvVTc5YTE2cFhDN3F3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
-   "source": "Bloomberg.com",
-   "time": "2026-12-09T15:42:50Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Indian Rupee: US tariffs narrow trade surplus – Standard Chartered",
-   "source": "FXStreet",
-   "time": "2026-12-09T15:41:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFRveW13NlhfNHNCbl9tYlBLUHpRNmVLQkxlQUlTV2F1MnpOU05XUnk1b1hRZzI2N1pDX0R2UVpKZkhEY0tEWWlTSnp4blZjNzhqcnp5a2FZTThNLW1wUVRzdkw4LThKN3FxMjlVVkZnUlpFNE5wZ0s1RHVFOGlJVENmVFNERldBaHhNb3gtcUlSdkRrM2JRVkpxYUF3NVN3X2NFWFhVTUppUQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Does the world still need OPEC?",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T15:41:33Z",
-   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say",
-   "source": "Forbes",
-   "time": "2026-12-09T15:40:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Crude Oil Inventories Rise More Than Expected, Impacting Prices",
-   "source": "Investing.com",
-   "time": "2026-12-09T15:36:06Z",
-   "link": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-rise-more-than-expected-impacting-prices-93CH-5076918",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "How Trump’s War Is Squeezing Iran’s Economy",
-   "source": "Bloomberg.com",
-   "time": "2026-12-09T15:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "France takes first step to develop long-range missile in bid to close Europe's strike gap",
-   "source": "Reuters",
-   "time": "2026-12-09T15:29:48Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWZEQWFkRlF1ZGtHV2lKYmRGWnBnVExVWDBlandZb3lXM001YWh1WFJwOU5JU2lncFAtb0NQMUZCTHFDdWdyc2g4Z3g0Q2ZIWHQtLTBFN0pkVmpCeWJqMTh0WVB5QVRkemVNaGJzNGRKZTFLNFdMWDFvTGMzLXpwUHRqS2xERjR6dEV3OHVPakRGakRXV1dWQk1nMlpTN0JsRHRLUV96SU95QmhNTjNtQmF6OVFIZVItcllEVDRZcEFWV3RRdnU3dUZyRnB1UVV2X1FJaHoxRjJJUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "source": "CNBC",
-   "time": "2026-12-09T15:29:27Z",
-   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Wall Street ticks higher as chip gains offset megacap weakness; Fed decision awaited",
-   "source": "Yahoo Finance",
-   "time": "2026-12-09T15:28:34Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Trump urges Fed officials to lower borrowing costs amid looming rate hike",
-   "source": "CBS News",
-   "time": "2026-12-09T15:25:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmYyZjg3WHIyNnJTbms0N2JxdUZ5cHJxRnBDRU93S1pIQ2t6U3gxd2JTY2pLOVBRUURreDhXTHhjc2V4Q0x2Tl9WaVFhWTlyLVBxRjIxMGt1RG5LODNMVFEwQi01NGFwQm10N2NsdlptdUhXTTh5VjRyWkxnMWR2cjRDdlU2eHhpRXc?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
    ]
   }
  ],
