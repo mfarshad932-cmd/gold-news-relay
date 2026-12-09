@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-09T02:25:04Z",
+ "generatedAt": "2026-12-09T02:53:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 0
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -52,12 +53,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -86,22 +87,22 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 32,
+   "items": 30,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 25,
+   "items": 24,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 42,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 23,
+   "items": 22,
    "kept": 12
   },
   "gn_yields": {
@@ -126,6 +127,54 @@
  },
  "items": [
   {
+   "title": "Gold’s CPI-Day Rallies Rarely Lasted This Year",
+   "source": "FXEmpire",
+   "time": "2026-12-09T02:40:36Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmd6MzljNEN2TFQxU3RSWEdFMWlDcHVuZTFvUjEzRDhoMVhadEY3Q2swb1NIbUVXV2lSYWR4SjcyaDMzTDhERnRQWmxmZ3o2N0RaallsVVdZU3FyeHBzaXNQd21VMk1vNFg3b1ZrTk0yLUxJRk10clVNcFdZclkyOHlmLXVGMFU2R1ZWMXpqSUNnVlFfTlJrNm1SN1U?oc=5",
+   "tags": [
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "China’s producer price inflation eases in November amid lower oil prices, soft demand",
+   "source": "Investing.com",
+   "time": "2026-12-09T02:36:21Z",
+   "link": "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197",
+   "tags": [
+    "INFLATION",
+    "OIL",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn",
+   "source": "The Washington Post",
+   "time": "2026-12-09T02:31:56Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
+   "source": "The Washington Post",
+   "time": "2026-12-09T02:31:39Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+   "source": "CNBC",
+   "time": "2026-12-09T02:25:49Z",
+   "link": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "source": "CNBC",
    "time": "2026-12-09T02:19:47Z",
@@ -137,7 +186,7 @@
   {
    "title": "Gold Prices Fall Ahead of Fed Decision",
    "source": "WSJ",
-   "time": "2026-12-09T02:18:00Z",
+   "time": "2026-12-09T02:19:08Z",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1VLQ1k2bHo1bU53ck4xU0tLYmZqMFpiNlRQM1BGMWVjcjlyNG1Tcm02cVhJRHNHYTlrUjV4Z2tDMTZCc1lQTFZJckg4SWhULWNfM3Fqc0trMjNaX2dDQzFzYWI1bWJUTVZEeWIyWlNtTU9JUlhYc3g5R0R4anNrNmMxOE1qN1FsQTlxemp3?oc=5",
    "tags": [
     "FED",
@@ -150,6 +199,25 @@
    "time": "2026-12-09T02:14:48Z",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5",
    "tags": []
+  },
+  {
+   "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+   "source": "Reuters",
+   "time": "2026-12-09T02:13:32Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T02:10:11Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2ZklieFNiUXJYbkhuXzVPRF9TS0R5TjFDQy0xRGtvTQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
   },
   {
    "title": "WTI consolidates above mid-$81.00s as Mideast shipping risks counter surplus concerns",
@@ -170,20 +238,19 @@
    ]
   },
   {
-   "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T02:03:45Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2Rjel9kT25JUVRpQkwtWDFoYlgxQnNzZk94eU43dk95dFRsbjhLRGlod2NodWxONGpPY1Aza2xpSDc2UUJJTFN5QkRYZEJ1R0tZVDI1Mkg2YWpCLVk2V1IxcGhndml3RzZLVzJfQlJZWXl5RXVWdUFCenBUWFdVbzFIZ3daNFRxSTg1QkxqQm5XR2VwTkNxQXhpRjNRRk9TLVV0NUc5ZWdDOFlDYlg1eUh30gG3AUFVX3lxTE5YWl9YQWo1b3hXUUphTW1oZWNDeXhfT3AyaDliWmcxM0FZUGpzZ0tKSEtxOWwtdWtNWnl1NTVHbTBITU1YNFBGRl92LUlPa1FvUDhPVW9xSVZnT0RhZlNoUFlOVTNVbnpjYkdlbVJoeWRXMHlhR0lHc2twczkyQnQ2M3BQRW1qdjdFcEUwVXpMcTl4dnRCTjB2ZklieFNiUXJYbkhuXzVPRF9TS0R5TjFDQy0xRGtvTQ?oc=5",
+   "title": "Provision to change Pentagon name to ‘Department of War’ missing in NDAA",
+   "source": "The Hill",
+   "time": "2026-12-09T02:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQW5yZ3NNMnMxS0ZjZE1xSlZycGViWTdzdmFrRE5pUElFSXpaQm1MY1MwUjRwVm45RE15SktvSjZoX0NLWWpxZFdwbGpiSHZfbzRmRC1tcTc0U1BTLWltWkQ2TUFHbUM2YmlXM2xTNkVCYnJ5UnNwWm5DdzhFWWFDTHplcHVFeUF3a1ZwbtIBkgFBVV95cUxNRjBFblZqRjBVeFcxSnJvQVVsOFNDdjhrdGRJQzA2dVBzVU4tOGxzWEl6TEU1SktsUVF6VS1CSWFOeE1sMlFhZGZwLUVMVmVxMEh6M2E2WUxnMFRLU0hqSlBUTTJVdzlqbHVYakhYUW1QRTdNMmVYMTQ2S3hUY3JDMjZZRHo0VFpVa2tZRW9CTG02Zw?oc=5",
    "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
+    "GEOPOLITICS"
    ]
   },
   {
    "title": "Can Indonesia, Philippines stomach political price of CPTPP entry?",
    "source": "South China Morning Post",
    "time": "2026-12-09T02:00:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNU5IVkJYR0hvWFhsZ19OaVZGc0xUZnQxb0ZTVVFRRkFuV2QwV3BkM2lldE5tVEhKZk43OXJ6SXZCeU9aN2ZKbkpaNVpFV0IyY2oxUF9xNzR1TF91SDAwRC16ZVFkY1Rpdm90Z0F5LUhRZm1qUXVidjV6VHNqWHRUUGViVUpXT2hHT1RzdkJpckViNzkyaTBobTR2RG9JY0RrSjZfVXl3aWU3YW1qYk5rMC1vZTdFOFNCaWpYajI4Z2ZhN0IzMVVURDJn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNS1VclEwUGNfTm5uZHQ2ZXNHaTN3QzNpbXE1YVdPbE9ZNTk4RFpWUDZ1Vl9hYXkxNklPUTJuT01yT1d1N2tSWlduSG9wWl9SdTlCQnFlNGFGVVlTMFVybV9fTmY5ZXFZbnJGRkJiMFNWNGpGQVhVQVpzWFRubXNjblZsbFFzc3RJakVRcFZqSTNVbzAwT3VxcllvTnBSTGtqb29aVWkzQ3JTTXY1cDNlOUlld1lWUmNBMmfSAboBQVVfeXFMTTZKUGY0b2hLLXV2WUxkQXlIbkliMVltQnpITTdONU16aHlCaWtXR0k2d043eU9wVDFiaHhhdlVxQVhlcGZ3dE80UzFaU2wyWThSRlJWbElXaXBGWFlGYm9vN1BpcFBpTUNDdWNRRmZtNDVvZE9TTk0zSmhtczBockhfMGdFdWs3TEtmZ2JTdUdGVXJWSU1OSzRETm5pX3JDZFJIQ1RhaWk3TnR1UDU0dmF3cms5Q0J4a1NR?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -195,6 +262,16 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+   "source": "CNBC",
+   "time": "2026-12-09T01:50:33Z",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "tags": [
+    "INFLATION",
+    "CHINA"
    ]
   },
   {
@@ -214,16 +291,6 @@
    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "China’s producer price inflation eases in November",
-   "source": "Investing.com",
-   "time": "2026-12-09T01:48:38Z",
-   "link": "https://www.investing.com/news/economic-indicators/chinas-producer-price-inflation-eases-in-november-5075197",
-   "tags": [
-    "INFLATION",
-    "CHINA"
    ]
   },
   {
@@ -266,15 +333,6 @@
    ]
   },
   {
-   "title": "Saudi Kingdom Tower damaged in Houthi attack in latest strike on landmark",
-   "source": "Reuters",
-   "time": "2026-12-09T01:26:43Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes",
    "source": "The Guardian",
    "time": "2026-12-09T01:21:00Z",
@@ -303,22 +361,12 @@
    ]
   },
   {
-   "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn",
-   "source": "The Washington Post",
-   "time": "2026-12-09T01:01:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
+   "title": "US, Canada eye breakthrough on key trade sticking point",
+   "source": "Politico",
+   "time": "2026-12-09T00:58:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold’s CPI-Day Rallies Rarely Lasted This Year",
-   "source": "FXEmpire",
-   "time": "2026-12-09T00:41:24Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmd6MzljNEN2TFQxU3RSWEdFMWlDcHVuZTFvUjEzRDhoMVhadEY3Q2swb1NIbUVXV2lSYWR4SjcyaDMzTDhERnRQWmxmZ3o2N0RaallsVVdZU3FyeHBzaXNQd21VMk1vNFg3b1ZrTk0yLUxJRk10clVNcFdZclkyOHlmLXVGMFU2R1ZWMXpqSUNnVlFfTlJrNm1SN1U?oc=5",
-   "tags": [
-    "INFLATION",
-    "GOLD"
    ]
   },
   {
@@ -488,15 +536,6 @@
    ]
   },
   {
-   "title": "US and Canada near compromise on auto tariffs",
-   "source": "Politico",
-   "time": "2026-12-08T23:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
    "source": "Bloomberg.com",
    "time": "2026-12-08T23:26:45Z",
@@ -517,7 +556,7 @@
    ]
   },
   {
-   "title": "Here's how much Trump's Iran war has cost American households",
+   "title": "Here's how much Trump's Iran war has cost you",
    "source": "CBS News",
    "time": "2026-12-08T23:24:00Z",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzNDTUY1NGNhY2hyaDVZcVJ2Ql81VEE3RE8tVjVfY0ZTSDlTTW9QQlJDeGMteDNHZXU1Q0U5ci14eXR4WGd5RG9na1l3MklMMU42Ukk1Qndydk9FU0dYZTFNQzlzZmpzc2FrYXlWdktZX0hrMElFY3BsTFN1NF9Kakk3Wko1S24tZG5OZVRFbnVTZEly?oc=5",
@@ -644,43 +683,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T22:23:32Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
-   "source": "Reuters",
-   "time": "2026-12-08T22:20:09Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-   "tags": [
-    "SANCTIONS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "source": "MarketWatch",
-   "time": "2026-12-08T22:20:00Z",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Chile tightens oversight of Anglo American’s Los Bronces mine",
-   "source": "Mining.com",
-   "time": "2026-12-08T22:18:45Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTS10eWc5V2ZjaU1YZDNXTUF6X0w0X2htQ2c0LTB1cGRtSmZ4RFF2cmtlVDlxMHR4a2ZkU3ZLeExLVmZoeHlMbGZTU1oxcFYxVzdZTmhTcXFwQlEtb2VsaXo0T2hMdU9yN1BXZUZtVlVKeDdUZ084NXJVVng2VDJ3WFE3c0ZSa0JtR0hiNg?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
