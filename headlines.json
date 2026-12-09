@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T06:11:53Z",
+ "generatedAt": "2026-12-09T06:40:15Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,12 +57,12 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 10
+   "kept": 11
   },
   "bbc_business": {
    "http": 200,
    "items": 51,
-   "kept": 3
+   "kept": 4
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 12
+   "kept": 11
   },
   "whitehouse": {
    "http": 200,
@@ -81,33 +81,33 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 35,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 36,
+   "items": 40,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 23,
+   "items": 24,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 22,
+   "items": 21,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +126,62 @@
  },
  "items": [
   {
+   "title": "'Oil cost are so high I boil a kettle to wash up'",
+   "source": "BBC",
+   "time": "2026-12-09T06:38:04Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Morning Bid: Poised for 25 basis points",
+   "source": "Reuters",
+   "time": "2026-12-09T06:35:21Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZUVQyblc3YjNKWnZndW5jbGN6UW5tazh2T3ZrRUFySG5TVnp6d2xOQXhZcU9OVFFYMEtpVEVvenhCSTBncnlYSWZiY2tEQnp1NWloUlAtcVEtelFKel82RTl3ZEdwQlFwWFhKRGFlT054SjN6M2pYSDNWRU1rVkU?oc=5",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "Watch Federal Reserve Seen Hiking Rates",
+   "source": "Bloomberg",
+   "time": "2026-12-09T06:35:08Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTI3QWxIdmxTV3p3S3VleHJHaGJ1d1MwdUZtbkU4cGlRN3FkeExVR0ZsdmdoVHV6amxHbEVVYVJ2X3J4LUw1UmlXYWZyM3lBNFdXb0lCbElMVzhSTjdmRTdESkYxVThNVGJZRUV4M0lkMGNnMzg0UkhkSHRCWjFqczh0YUlZM3NtcDJQVkt6VlFhZw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "source": "CNBC",
+   "time": "2026-12-09T06:24:15Z",
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Trump Aide Natalie Harp Emails Fed Governors With President’s Rate-Cut Demands Ahead of Wednesday’s Expec",
+   "source": "Benzinga",
+   "time": "2026-12-09T06:17:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX25JYkpnaUhCSF9rdlo5V2thaG1qalJqRDFOQ1UxUUlzbURIR3hyMktOWHFfOGVha2FiUE9lcS1IcUx0MVpIYTRfSHhiSW9iLTF1WlBNQURibDIwWW83X3Z0YXNVbVVvSk1KS21rYjVpdUc5M3hLdVZLY3h6Sm9DWG9HbFlpS2lTOHMwMXdLNWtEWXlTOWNfZURQU3JQenlBSy1SMzBnVkR4c0pKOUZ3Q1NfQjJRbjdPUkZEYmZ3OEVoT0daLXFFdEJfejdsNEt2cjd0WFhLd3lVckN4a1EzTndjMEpCdlltUTBRYWU4RnNwNW1aTnozNVl5Q3BnWUtNanlGSF84akU?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
+   "source": "Reuters",
+   "time": "2026-12-09T06:09:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
    "source": "CNBC",
    "time": "2026-12-09T06:07:01Z",
@@ -134,6 +190,16 @@
     "FOMC",
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike",
+   "source": "CNBC",
+   "time": "2026-12-09T06:06:42Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcWFxV1NqeW9jX0QyY3p3SDFmM2ktSHZod2FDSVNqTG9rZ1cwV2dZTm9qakZYTW9LZXVIY3d6UmwxSFhZS3FyLU1URUNLRkRsUTh5UGdXTzFMT1FxLWZwVlh0SkM3SDcyc004ZXlubHE2dzRWbEY2ODdjcTVZdDhrQdIBhgFBVV95cUxORUNHd095QnhtN21lQ0xGMGRmZnY3OWk2WVI2R3lObEVKY01KTEJFQTJyTzgxd3N4ZXNqQnFCTjFJclgtUEdLYlM5eWx6cWx2cnVQQTFNcUZIQWNWSmtKQzgzLTRCSjBPaXdlTnFUZVBZckc3WnNUUDhDZkEzb0xrLTRuR2VMdw?oc=5",
+   "tags": [
+    "FED",
+    "USD"
    ]
   },
   {
@@ -173,12 +239,32 @@
    ]
   },
   {
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "source": "BBC",
+   "time": "2026-12-09T05:46:52Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Indonesia working on agreement amending US tariffs to 18%, minister says",
    "source": "Reuters",
    "time": "2026-12-09T05:39:04Z",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGVBd05ZWkVkaHlxRHl6UXNIOUZtM2poc1VWSThpcXV4VVZwZ0Y4aVlvZHJJS3RxZFBkdUZXa1pmSENZcG5aeTAzUjMtSTlyTktLZ1E5MFprQl9JZXJqTkJYcWlobFhGVFRoRm1NeGNKM3Z5dWpuejFxRGFTb1VUTklHUjJYUHUtQjRuVGtrZnd0SU5yaWFQWGdGbnBEbm95dUdDOUYxTEtQdXJqTktWbFAzN2xldmZa?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+   "source": "Bloomberg",
+   "time": "2026-12-09T05:36:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5",
+   "tags": [
+    "FOMC",
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -189,6 +275,15 @@
    "tags": [
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "Democrats say they’re close to deal with White House to stop funding Iran war",
+   "source": "The Washington Post",
+   "time": "2026-12-09T05:32:37Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUxhM0xwd0J1SkI5aVlNbGtqMEt2bTNuN0sxbkxTZFdPNEpLeUQtbGpacHk2U0M3WTlHOFgzOGZVR25ZTnVPMzlGSjdqUlo2X3piWHljRnZ1TDBZblp4VTZHc3BWejYyLUVYZlZjM2lzNXd5dk9HZERBNGVrV24tR3kxN0xxTTc4eVIyM2xMWUdEemJqdGo2ZXVkYzljakhjYzBiRk9Zelg3V3IzVE9leWx6aldrbGNra3I3T2d4WQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -230,17 +325,8 @@
    ]
   },
   {
-   "title": "Democrats say they’re close to deal with White House to stop funding Iran war",
-   "source": "The Washington Post",
-   "time": "2026-12-09T05:05:13Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUxhM0xwd0J1SkI5aVlNbGtqMEt2bTNuN0sxbkxTZFdPNEpLeUQtbGpacHk2U0M3WTlHOFgzOGZVR25ZTnVPMzlGSjdqUlo2X3piWHljRnZ1TDBZblp4VTZHc3BWejYyLUVYZlZjM2lzNXd5dk9HZERBNGVrV24tR3kxN0xxTTc4eVIyM2xMWUdEemJqdGo2ZXVkYzljakhjYzBiRk9Zelg3V3IzVE9leWx6aldrbGNra3I3T2d4WQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Top Challenger for Nigeria Presidency to Prioritize War on Graft",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-09T05:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd1VsWGdJeDl5S0I3NUYzeXlZMlhUX09fQWxScGFfdTBpU0RqQ2ZnZzRveVh4Q0FpeEh5STZzcnkyb0FTOTNRcnMxX083WEp2S3FrTF9VUFJDa2p6LUVuc084R1Y1VnpUMzA5SW04UWpyOHExUjlZMnpmYnh1TGw5UGdqRGhNdGE5U3VmV19FMGlhaWhPVFhQSi1BSTBsVmFQaFBqWWpuRElMR2wzVlBjWkRxeWVCZw?oc=5",
    "tags": [
@@ -349,7 +435,7 @@
   },
   {
    "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-09T03:58:00Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
    "tags": [
@@ -481,24 +567,6 @@
    ]
   },
   {
-   "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
-   "source": "CNBC",
-   "time": "2026-12-09T02:25:49Z",
-   "link": "https://www.cnbc.com/2026/12/09/china-us-seismologist-trump-xi-meeting-.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "source": "CNBC",
-   "time": "2026-12-09T02:19:47Z",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Gold Prices Fall Ahead of Fed Decision",
    "source": "WSJ",
    "time": "2026-12-09T02:19:08Z",
@@ -572,17 +640,6 @@
    ]
   },
   {
-   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-   "source": "Bloomberg.com",
-   "time": "2026-12-09T01:59:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5",
-   "tags": [
-    "FOMC",
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
    "source": "Bloomberg.com",
    "time": "2026-12-09T01:59:00Z",
@@ -637,60 +694,6 @@
    "tags": [
     "INFLATION",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes",
-   "source": "The Guardian",
-   "time": "2026-12-09T01:21:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmZ0QWgwUzc1SXpxOEN2QmI2aUkwcmVXc01YVkFrSDZCOU5uR1FSUWZIWW5oclE2aFhxeUhUeTZKYk1SQkc2d2tzNFNsS0ROeFVISFVFWFNjZmRrWFdtc0I3SzkwaUJlMU0yYjVfNmMxWjNfTHhhRk9xRE9EMWpsU2dCMi1wVlhqcDRfWnVFMjlYblZTalJnREVHbUJ1VXY4N3dRcg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T01:16:30Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US, Canada eye breakthrough on key trade sticking point",
-   "source": "Politico",
-   "time": "2026-12-09T00:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1FGN1hOZlpjQUJEYndNNUlQTXI5Vm5kTWlNU25NSXEtYzFVZTh2WDJxa3BtaThOVkt1WmtNVUk1S25Cdk1heVRSeE1Jck9DSU1FbDhkZnEyQ205Q2Njd2tVWG5UcllLVHNLRGVBeWNTMjZHWlBYQXVEcnhldlFiRlU0bjl6eGVvN0FhWmQzY1JJeTB2cmVoU0ZQNlM?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-   "source": "Yahoo Finance",
-   "time": "2026-12-09T00:54:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWThTc3Zrd2ZKV1ZaWFRaODlMM3VoS3lzRk1oX2d2SmpzaDRxTl93M3FZNElvUGxpblRZR0xlSUpTR3ptdE9aanEtOWl1a2M2Wm10LVAyajZuQlFLMkZXcEZGSU1KT2tIajdHZWkyYU4tUVdaWFhCMHpZaENKMC0wZ3RqcjdhSDdfNTlaXzctMU5pQk1NWWc?oc=5",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
-   "title": "Solar panel prices surge 35% in just three months as new US solar tariffs take effect",
-   "source": "Yahoo Finance",
-   "time": "2026-12-09T00:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzEtZEJoQjFhLThaN0w5b1lWOExuZ2ZwRUJRSkpXeXoxMnNKOWY2Q3BKNVVGMFNrbVdISndoSC1CV016S3RpMUdzUk96QUZZTUNGUDBKMjB2Q3JDeWdpNzYwdEdvOHl2UlNZNEhJd1hmY3JnaGcwNTlzcDl0cHp4VEh2U0xxTVM5N3dXZw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Marubeni sees Japan aluminum premiums at $100-$250 in 2027",
-   "source": "Mining.com",
-   "time": "2026-12-09T00:12:35Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaDl4TzdHd256dHZEZUY1RjFjUFlyMVdaaTgwT2JKaWE4TW1TcFplbVBpTXQxeTRoVy1ZMlNXd0h1dVBaM2p2Z2xxdk1seFI1Ymk1NU1iZ3BnNVpCLW5RejZYR3ZwODFjcDUtSnl2VVJkLVJDYUJocnlYZ1lscjFpR0VNVzdsSnUtLURaNw?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
