@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-09T02:53:24Z",
+ "generatedAt": "2026-12-09T03:21:47Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 12
+   "kept": 11
   },
   "whitehouse": {
    "http": 200,
@@ -82,27 +81,27 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 41,
+   "items": 43,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 34,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 42,
+   "items": 41,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 22,
+   "items": 23,
    "kept": 12
   },
   "gn_yields": {
@@ -127,12 +126,70 @@
  },
  "items": [
   {
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "source": "CNBC",
+   "time": "2026-12-09T03:14:59Z",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "tags": [
+    "INFLATION",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Vietnam fast-tracks $920 million Trump Tower in Hanoi as U.S. tariff talks continue",
+   "source": "NBC News",
+   "time": "2026-12-09T03:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "A money-supply model says gold and silver still trade below fair value",
+   "source": "Kitco",
+   "time": "2026-12-09T03:03:26Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXy1ITDlTSF9OVmxhSGRicmJFZnBCNnU1d0RtckFhZHpqd0dwX29TM2NLZHR6LVlTR05zZjBJYS1OclJtYmdDZUxYVjlfdVhLbldlZlhLU0ppRDBWRGxQVEExYlNRVUtTTjRHSWFGSFpXcmQ2dnhfcXI1ZFRPLVBjX2lsNjRkSHRDa205ZGtYWng1N242cHNGbXpUaDJzRVpuMF9EZlp2VlR6YU5YU3c?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "source": "CNBC",
+   "time": "2026-12-09T03:01:08Z",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn",
+   "source": "The Washington Post",
+   "time": "2026-12-09T03:00:48Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Gold’s CPI-Day Rallies Rarely Lasted This Year",
    "source": "FXEmpire",
    "time": "2026-12-09T02:40:36Z",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmd6MzljNEN2TFQxU3RSWEdFMWlDcHVuZTFvUjEzRDhoMVhadEY3Q2swb1NIbUVXV2lSYWR4SjcyaDMzTDhERnRQWmxmZ3o2N0RaallsVVdZU3FyeHBzaXNQd21VMk1vNFg3b1ZrTk0yLUxJRk10clVNcFdZclkyOHlmLXVGMFU2R1ZWMXpqSUNnVlFfTlJrNm1SN1U?oc=5",
    "tags": [
     "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
+   "source": "ForexLive",
+   "time": "2026-12-09T02:37:16Z",
+   "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
+   "tags": [
+    "INFLATION",
+    "CHINA",
     "GOLD"
    ]
   },
@@ -148,21 +205,21 @@
    ]
   },
   {
-   "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn",
-   "source": "The Washington Post",
-   "time": "2026-12-09T02:31:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWpLYnZZMzFaRTFoaTd5NmJDSnFhd1d5MXhEeEZxejZMRWduZWhFTi1IS2gyRUJrRVIxZTNzc1dqRW9HRk1QWHhMNFVFSl9ZcmRXdEdfSENuQ19SSE4zZlMxaml1Q2p2Q2NwbVV4MFNRUGR6VDl2ZlpwSmZTRW5uTjlYbTZJLTJJVWs0Vmh6VlphZDhXVGg2V05ZN0lObTVMeHNLMUExRW9QM2RwQTVTc3d3?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Congress rejects Trump’s ‘Department of War’ rebrand in Pentagon policy bill",
    "source": "The Washington Post",
    "time": "2026-12-09T02:31:39Z",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQnBFSDc5QUZCZnV3U2pQcEp6VEhqc3JiV2xvUFdGcDExNmtvV01qZzlPSHdzQ283SEJIRHFDeXJ4WDlkVldUbnFhZVB2bUh1eFd2dWRSNlVTdVVGbHNUaWdjaG5odlA5MGRfQWF5V1NtV0xPbmlpNWpXR3lraFM3bXNXMWZ1dVF4cWFsOFFzV2pHZHQtcTBxVFhzUmNZTzVjYzNYaTQ2NlFEVGo1eXgxZXM0SWw2YUxEMTVfV3NmTERvZGFwV0Vn?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+   "source": "The New York Times",
+   "time": "2026-12-09T02:26:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVFadVFJLVhaeDUyaElsU1JpUzkycHA1YUpZMVBNai1TTzdWdVZjaVN0U1FCeVNweTR6UGx4c2lPeHM4cllJZjBxU29lRW9qUlR0c3YxcVlidTNPNmJUWXFIaVRXVlN0THEycTl1OE5ZRzlmNmtRZDBFMUZmMFl1dmdB?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -207,6 +264,16 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Bullish Momentum Faces Key Test",
+   "source": "FXEmpire",
+   "time": "2026-12-09T02:10:15Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjJvRUNUbUktOWEyVUFBQklSRVItVG92TVpJaVBQSkxfNlZlSEZtdDloUC1xMHl2QmFTb2kyeVd6NHhNQkJTcUREZGxTUUl6Q3E4MF9XdWYxRWhsbzNkUDRZbmZOMUhDZEFSaHBYTXdKdkdoMW9UY19TZWs0aERQcGdOSE5iUjNIV0lZNk9oMnZKZDUxdFZoS0drUHA5cWJ5SjBpaUZIUFItb2dwUnNB?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
    ]
   },
   {
@@ -256,22 +323,21 @@
    ]
   },
   {
+   "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+   "source": "Bloomberg.com",
+   "time": "2026-12-09T01:59:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "US says Iran’s economic collapse in ‘acceleration phase’",
    "source": "Al Jazeera",
    "time": "2026-12-09T01:54:20Z",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-   "source": "CNBC",
-   "time": "2026-12-09T01:50:33Z",
-   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-   "tags": [
-    "INFLATION",
-    "CHINA"
    ]
   },
   {
@@ -291,6 +357,17 @@
    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Gold subdued as US Fed rate decision looms",
+   "source": "Reuters",
+   "time": "2026-12-09T01:47:22Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+   "tags": [
+    "FOMC",
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -454,21 +531,21 @@
    ]
   },
   {
-   "title": "Korea Trade Chief Pushes Back on US Claims of Chip Overcapacity",
-   "source": "Bloomberg.com",
-   "time": "2026-12-09T00:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDdOdUNqVXJXajFJaUFkQzBmbk5UMm5MV1BGQUZOUDdlanlPeGl2QzFUallLSndPS0VuM044dVVKczBTcm5PeFFfQmp2V3JEOVNaeEJjdzBxdFlkSk02bUYwemJweURBSm9uV00xNEx4d0YzVUp0ZWxpSmw3M2Z5eGxQN2dqMHNzNHVJZ3dYVldpalU2VnhRdGp5dTh2YUFRTkFyUGtFeEFMYjN4RFQ3bUxPc2k?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Navy reports 14 suicides, 124 attempts across aircraft carrier groups in 9 months",
    "source": "The Washington Post",
    "time": "2026-12-09T00:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTI2cDNqSVZrQWlUdW5TUG0wMTFXcTJTV3NMUEZyb0dITVhQVmFUeHJwWmZjVUNmeHdrcFJDVV9UNmU1R1dudXQ5bk9wVFRTMEtxaThoVFROZThSTkFfcXpWeEl5WG1nbkY1UDNwZjNRSndaNzZWMDZfLTBOck95ZmpoZDhlNGdyOXZjTEpNc2NwM2k4enA1YnBSYzN5YVZqdDNRT3U4MFdJMGhVdF9STWI5NFViWHlOVTZzdGM1R3BZZ1RxcWd3NXIxbTA1emZER2tXSw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Korea Trade Chief Pushes Back on US Claims of Chip Overcapacity",
+   "source": "Bloomberg.com",
+   "time": "2026-12-09T00:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDdOdUNqVXJXajFJaUFkQzBmbk5UMm5MV1BGQUZOUDdlanlPeGl2QzFUallLSndPS0VuM044dVVKczBTcm5PeFFfQmp2V3JEOVNaeEJjdzBxdFlkSk02bUYwemJweURBSm9uV00xNEx4d0YzVUp0ZWxpSmw3M2Z5eGxQN2dqMHNzNHVJZ3dYVldpalU2VnhRdGp5dTh2YUFRTkFyUGtFeEFMYjN4RFQ3bUxPc2k?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -608,79 +685,6 @@
    "source": "Reuters",
    "time": "2026-12-08T23:05:24Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Lululemon Q3 FY26 presentation: tariff boost masks revenue decline By Investing.com",
-   "source": "Investing.com Canada",
-   "time": "2026-12-08T22:59:13Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcWMwYWNING5MMnI1enRrb1lzSkZaT3RCSWhmQnh2c0xPVm5VSTdWTDRTeVRjbXYwRUR5ZjNIVmdQQ0NoNkRsb0lpeXZrRXZuaG5EeDMycl9rWGczcU5qV0ptZTgzMWpRN24wN0Niang3Rzh2eXlHb01md1hjSzVSWndIQnJiaEhyWFp1Q2RmWW9Bc3NXSXRmamRDX0NoYUpzOW5lVkRiQVQ2Sm1BY3RYemp3emM2eGduaGt6Q1VFcTdhY3R0?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "U.S. Stocks Up Ahead of Fed Decision",
-   "source": "WSJ",
-   "time": "2026-12-08T22:50:41Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Editorial • Eisenkot must scrap the E-1 settlement plan before sanctions hit Israeli banks",
-   "source": "Haaretz",
-   "time": "2026-12-08T22:48:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNd3JWb3JmWENKUEtkNUFXTzdlRlRRLXNBakJKMG9OMWt3Vll1VTB4bzJfRHNaMUx1V3BXQ0tadl9hVDViWUFEaHA4Tjh3Y1NMeWxydzJvQWtXaTZuYWE3bkVTQU5zakNQVUY5Q1BjRzBnWHEta3haTE51WFI0c3BYelZNTjdmLVh0MDFFTnlUQTRDRHdmdnNKS3UzMzl6dTZVNlRXWm5pdFVUVjgyYzBfeW1ZbThYc29mc0VOZjdOWkJJMEV0bm5KT01pbkVJV05hMDY4bDk1Rm5KSEJnODBmMTZBZ3pPc2NyQWxhLUZuZmJVLTJWX3lQSU5IRVZPV25pa19fRGVWYU5CRUU?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Gold price seen struggling for 3-6 more months amid Fed tightening, Metals Focus says (GLD:NYSEARCA)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-08T22:40:55Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1VmXy16VVRLLTA5cGh5bG0wSXZ3c2pNek00WUNOSTYzS0Rhbng5a0pMTDJEeGN1RlNkT2N2N1R6ZklYMlNJeDBqdGZuMGNLZVlGTXlJb0g5ZzN2ZVBGQ2FUSmREQ2Nodm8teE5RZ2VBWV9BMlJpeGZDYWF2Tmk3dFF3REZtOWNLM09PUFllNVpHX0tvOUtPN21UampfM0ZBT1MzeDAwRmFnY0dkYzgtQmZUendHT3JjaG01ajZ4cGFpdUxvaUE?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Equinox Gold at John Tumazos conference: growth story meets execution test",
-   "source": "Investing.com Canada",
-   "time": "2026-12-08T22:40:16Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmJ4WDY3LU1udE90enZvdF9OcDBoT0hMS3hXNjNTb1RyNzdlMTRxRF84cWtBWmtFRldVWXZoemdxU09BODN0RjFpbnB4UHVRbEFLSmtMejE4WGNHeXd3Z2xCQ3FFWGxMR2xJeDNSWFg2a20xSmU0TkpBaUdyV2Q3TExQWjYtdUdRZGVYRV9UZFRjSlZSVy10cWMzTDBXNTc5b0RQWHhxbnFkS0xSRVBQaHhOaFVEeFVubGxwS2hpamM0NFBRVnh3cV9NZExmMzA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-   "source": "Al Jazeera",
-   "time": "2026-12-08T22:38:48Z",
-   "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
-   "source": "The Washington Post",
-   "time": "2026-12-08T22:32:06Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjNWRzJXQVpFWTNJRkFHMkZnMklIa2Y5MlhKMHlYX2I5TGhPb21aUzVRZHd6dXBxdm9oYkZBRTdlYXRGUnJ6ZVNETW92ZjlEY1I3eUFnUDNvd0dYMDhPSGliNktJQ0NVWFFzUG9YTVBHT3NfTXc2dC1lRzgxTVVWLW5VaVIyX1ZMN2tadExLRHBpMWZxcE9EdElxOXBFV0paTXlmZTdBTGsyV1lydEpMOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Navy discloses 14 suicides across carrier strike groups since Iran war began",
-   "source": "CBS News",
-   "time": "2026-12-08T22:31:19Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTndKbm5MUkVQelBvakh4cVdCR09zU0lRYnNnT0lqOFVtWjBQdnU5WlRXSldoeC01VkdFQ0x5MVMzZW5MS0JsMlhkTlY2NjlONEpncWhCaUVwWGdTMWZtWWtGeEI5aEZNcXM0NW9iLXpGMUhWVldNek0wb256cjFWeGdabw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
