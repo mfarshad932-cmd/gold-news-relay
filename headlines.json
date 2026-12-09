@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:23:43Z",
+ "generatedAt": "2026-12-09T11:52:03Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 36,
+   "items": 37,
    "kept": 9
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 27,
+   "items": 26,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 54,
+   "items": 57,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 25,
+   "items": 27,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 27,
+   "items": 30,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,13 +126,71 @@
  },
  "items": [
   {
-   "title": "Barrick Mining Stock: Accumulate While The Fed Fights The Math (NYSE:B)",
+   "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+   "source": "CNBC",
+   "time": "2026-12-09T11:39:59Z",
+   "link": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Putin says Russia will take all of Zaporizhzhia, Donetsk regions",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T11:33:10Z",
+   "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-09T11:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTQyRE9iU2NhVHNwck9DbGRHYlEza0Y5U3dCazdCSDdwZ1NfYTZUa19YcHhrMWVsNC1SSWVXdGZOVENFSVpHQWpvQXk2eXFnRjRJdnVpaGFtY3ltWG80T1pjQnNNYVIyRVY0SUZMYm5lcEpicmtuRW1rdS1CZ2libVBad2xoeTk3d1A4V3pEcnA0RENUdDctOXN5TklteERPZk50MUVKSGVxM1g0endRSXBBaknSAboBQVVfeXFMTVl0RlNsa3VqcjdLWVJBN3Z6TE1haEpRdHZmanRJNENaQkwtdzlRdEhXUk41d2RoS2h5OVdocDYtVkUySDljSFBjelZsdXl5VlpfMkJGdjVZZFYybFJ2RGtGLUxUUURzMHdjQnUtZWhGcnBXT09zVV9HOGR2TUJkaHpIamhUU3cteXY2bHpOQzZLYUJMMnJQTlhMQWRLbUxlMUNRODZjalBmaGF2NmY0MVVOQlp2NlRXQ1FB?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Return of the 'black box'? Fed's next dot plot could be its last",
+   "source": "Reuters",
+   "time": "2026-12-09T11:25:09Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T11:23:48Z",
+   "link": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Barrick Mining: Accumulate While The Fed Fights The Math",
    "source": "Seeking Alpha",
    "time": "2026-12-09T11:18:10Z",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnRUTWtCbC1kVmZYSFd6ZWtYTHZuQzJCQTUzaXl4bFNvaTFMdEhRSF83ZFVmOV9JWDR5dXRGTGtsV2tGenF1UlhxTmh1UkdLeW5BUjBVc0dGTGlPYUtXVkluOUZPNm5HT0tLNTBiOV9OalZOTmI0eVA1SmdmYjBkVXBkYWdXVmhBTGFXdFRxcVpzQ1o5M1o1RUphUW0?oc=5",
    "tags": [
     "FED",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Fed poised to unveil rate hike, updated policymaker projections",
+   "source": "Reuters",
+   "time": "2026-12-09T11:17:59Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
    ]
   },
   {
@@ -143,35 +201,6 @@
    "tags": [
     "FED",
     "RATES"
-   ]
-  },
-  {
-   "title": "Return of the 'black box'? Fed's next dot plot could be its last",
-   "source": "Reuters",
-   "time": "2026-12-09T11:10:25Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
-   "tags": [
-    "FOMC",
-    "FED"
-   ]
-  },
-  {
-   "title": "Fed poised to unveil rate hike, updated policymaker projections",
-   "source": "Reuters",
-   "time": "2026-12-09T11:10:19Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
-   "source": "CNBC",
-   "time": "2026-12-09T11:08:17Z",
-   "link": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-   "tags": [
-    "YIELDS"
    ]
   },
   {
@@ -222,6 +251,15 @@
    ]
   },
   {
+   "title": "TSX futures little changed ahead of Fed, BoC rate calls",
+   "source": "Reuters",
+   "time": "2026-12-09T10:59:43Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFZZWFJMU1QxUHZMVVBmbV9OaVo3TEl5X2wyV19Sbkt5Nzc4aXJxZ0MxSXFPUDhlN1BacGp1VUZfZk10TkYweUhiVlRNOXlDbHl1NWQ2d0d3eFFRT0Y0eG9UQjB6S012TmYyS1VFODZJVDlvLVJUSmVKSVNmTmdxS3B0d0hPeGtnZ2Z1VjdvVUNNRG1zRmFiWkxhU0RIb3d5bXRoRg?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
    "source": "Reuters",
    "time": "2026-12-09T10:59:28Z",
@@ -230,6 +268,24 @@
     "GEOPOLITICS",
     "SANCTIONS",
     "OIL"
+   ]
+  },
+  {
+   "title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
+   "source": "Bloomberg.com",
+   "time": "2026-12-09T10:56:09Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmZTOFhHa2pRYzc3OWJqVW45bWxyNEh5RW9PRUVSWjR0SWFQOTZlWklCLUk3UjBOckpHMGJFUVlFTGh5MzBqbV9DYVU0VmFEYWZCbGgtWi16a1NuVHpobjIta0N2dnczUThEbFpBOXZNeTR0bFFYR1BNbjRKSXZNblVfOGNyZ1otYlp4TnJOdlk4bDRBWFNfVFROYnNwWmZ1YUh1RmYzZ05TZkJYMUE?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs",
+   "source": "WSJ",
+   "time": "2026-12-09T10:55:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmJYLU02NVFmR05jRlQwSjIyeC1nNTVKZjE1d1dxeVItZy1xMUVqRUJhcnk3TVU4UkVnNklKc21reGd3azcweUxJY3ltNV9JdTBiVlJLTlp2T0VQV3k5bFdtR3VUM1czTC0zRk5VNzM3djNLcjd3UGthb0VVczdpVE9YNFBJZVJaZnY0dkZycml0VHhiWEt2YWlTTUozd2U1QXR6RWFpTFRSb3dyU013dk1ybFIwZXVoYlc4?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -368,6 +424,17 @@
    ]
   },
   {
+   "title": "Gold vs Bitcoin: Gold Leads as Fed and CPI Test BTC’s Rebound",
+   "source": "FXEmpire",
+   "time": "2026-12-09T10:08:20Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm9CVjJOVGh2ekxwVGRTTV91aUF3SzlRTUdSVE1INDRrOXluQmtfLXVHRHNRNUMzZUhHZ213NzAyWGZxcktDNW1ZaUk2QVhReG0tUGVJYkpUQi1xQzlIN3hVN0lXeGhwUzRxd1NOLWpBUUNfQ2hTcmJJRkJPUWNILWV5TjhCR3B5TWlua0lpQzFGeXduN0Y1a0dTeHc4UW5pYWpsclFaNzN1VXN1dGJr?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Greece inflation eases to 4.4% in November on EU measure",
    "source": "Investing.com",
    "time": "2026-12-09T10:07:12Z",
@@ -383,17 +450,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY1J0UFE0MHBxVC00YTJCUC10UDlhbFlWUFlKeUR3WUZ4NVF3cVpmcDdqMFR4cFV1T2lSZ2NvZF9zX0RDdnNFZ2tBdV8yb0JRX2tWQ3lEcEdmdkpMMmVQeE5aTlZtTUxSWXpycHUwLW9maW9zTHIxS0o4OWtieEdaaA?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Gold vs Bitcoin: Gold Leads as Fed and CPI Test BTC’s Rebound",
-   "source": "FXEmpire",
-   "time": "2026-12-09T10:02:17Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTm9CVjJOVGh2ekxwVGRTTV91aUF3SzlRTUdSVE1INDRrOXluQmtfLXVHRHNRNUMzZUhHZ213NzAyWGZxcktDNW1ZaUk2QVhReG0tUGVJYkpUQi1xQzlIN3hVN0lXeGhwUzRxd1NOLWpBUUNfQ2hTcmJJRkJPUWNILWV5TjhCR3B5TWlua0lpQzFGeXduN0Y1a0dTeHc4UW5pYWpsclFaNzN1VXN1dGJr?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "GOLD"
    ]
   },
   {
@@ -643,64 +699,6 @@
    "source": "CNN",
    "time": "2026-12-09T08:48:53Z",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes",
-   "source": "Reuters",
-   "time": "2026-12-09T08:48:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-09T08:27:58Z",
-   "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-   "tags": [
-    "FOMC",
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "European shares open higher on strength in defence, banks; Fed in focus",
-   "source": "Yahoo Finance",
-   "time": "2026-12-09T08:27:42Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2lDSWhWT1pOYkRDdzF6VG1VR0NSRER1cVJ3ZXBpRVNTUU9Nc0s0aVItUjNJRWsxX25MWmxyZXJZbUw3anFQbGVtdzZGSkdfWlFRMlBHOE1HMk1vc1BpRVBzVGRyM2JPSkkwVVM5UUd4RE5zeF9BZ29tZDdnaHdMUmFBVDgzQjFzanhRWDIzeDVtYldoekhtUUpBWWtWVW43UkJQS0JqX1NrX3RM?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Gold trades steady as investors await Fed rate decision",
-   "source": "Reuters",
-   "time": "2026-12-09T08:26:49Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-   "tags": [
-    "FOMC",
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T08:26:31Z",
-   "link": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Sudan's war is creating an opening for jihadist groups to gain influence - opinion",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-09T08:25:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uMjl2eG1jYXVsSXZyajN2dHlsT05xcWtQbHdsSUZzdlpSOVJiWjFid05Vdm9NdlZlMmxkeGxtQWxBXzlCN2VJZFFGVGZWYnZIQ1FYeUpKdw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
