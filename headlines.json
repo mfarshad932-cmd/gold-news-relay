@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:16:56Z",
+ "generatedAt": "2026-12-09T13:45:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,12 +47,12 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 23,
+   "items": 22,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 54,
+   "items": 50,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 34,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,14 +126,41 @@
  },
  "items": [
   {
+   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "source": "MarketWatch",
+   "time": "2026-12-09T13:44:00Z",
+   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
    "source": "CNBC",
-   "time": "2026-12-09T13:16:33Z",
+   "time": "2026-12-09T13:41:14Z",
    "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
    "tags": [
     "FOMC",
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "EU to target magnets, inverters as first step to cut reliance on China",
+   "source": "Investing.com",
+   "time": "2026-12-09T13:36:19Z",
+   "link": "https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "source": "CNBC",
+   "time": "2026-12-09T13:26:27Z",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -147,12 +174,51 @@
    ]
   },
   {
+   "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T13:05:41Z",
+   "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T13:05:31Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
    "source": "CNBC",
    "time": "2026-12-09T13:05:01Z",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84VUYxZjVuNmFCcE1zdXZCOUI2bE1GUmpqbWROY3dzOHRyMWhhVXJrcHI0ZHZaVktqYldDMVd0Q2VKTVkxUnJQMFF1d0xpWklxR0F4aEJkVXdLZGlmU0o5V0k1X2ZIYm9RdXg5NWJKU092bTJtWE1B0gF8QVVfeXFMT0lBTnFQUUZJdHdQSENCYTJpT3JfcWFiOXh5MWVvQXMtYUVfa01mSWFkWTRJblBWeU5NbS1HX2xzYmhBZ2d4aGZuc09MUUNYOTRmTkVtVXZZVkhOaDdKY0k3eHVsOHF2SmNpTm1RVVNobHJPM2FTSktHS1VkUA?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Trump directly emailed Federal Reserve governors ahead of rate decision",
+   "source": "The Hill",
+   "time": "2026-12-09T13:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS092WDgtaDlOaDdBT0xqTFRBX3JsaXpfbUJVb3RzQ2VsWUk2ZThWMmVTRnhzLXRuNFI2S1czdGNNNGoxSUlZMnI0amNub2dUUElGdVMwZW9mdWw2V21lQ3huQi1kWC1lNTYyTkF2OHRPall6N2Nhbjc5elRqNVVLRkdUSDlLaHZpTTBza19lMkYxZXdqa1EtMUpFdVJYemtSZXZ4c1JvNFY5M0ZOWkxTOWdPVFFHMVVXc1NYQkJBdEJSU09TcmFUaHNtQmLSAdIBQVVfeXFMTzYtRk1pWlBhc0V4d1FqT3JFckZ6eFN6VHMyXzZCVnZxd2R3aVdhLWxfQWY1bHl0Y1dZNnZkeEZ2YlFybDlIVWpna1ljN29TcWRmSGtKTC15NUJvQ0lTQm9ISTVucXRXUDhxaXhTQjV2T2FHczZzbnNlNjFLSW9nM0lNRnBSN3dSMm9JWjh0RWVoWklIQUhhWGV1SGlybmVwckFsUG5heU9sZXdUNmwwWkl0LTNVTU1SdzIxdFhXMU53X19KQzRnVXJUQzBtSGtpcVVR?oc=5",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "Sanctions-hit Russia looks to expand reach in China’s rescue helicopter market",
+   "source": "South China Morning Post",
+   "time": "2026-12-09T13:00:11Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQWFRU01VRHRfRkNGMWZ2Q2dETEhZSE04UDNURjM2TVRRQnRPVnQ0SVBHSnZHUldOeU5ueER3cm5QODkxN2tSbUlZUEVaQ3BlR05LbUxtQkswS3FVVWdJdGF1aTRtMmN2TkxuNGxsb21KMWZGdW5PbVg5SHNNMGpDeE5LeUxuVDl6YnhLZzJzU29KVDEyWjVSVGxScHBxUjZ0Tjh3b1UtMFZzQUFTTGRUT29tT2ltUzVJLUk5djFJeHNNeWtDSG5Z0gHHAUFVX3lxTFBXSjdORFhBNC1UR1N5bGRBT0FNV29hTnB1dGNEQTlWdHhOeWp6c1Vqb0pXRTVhRlRsZEpmUWVPNVlvS3BmUTczeWNsMG95ekt3N2tIdDByb3F0ek1BT3dVSTNhZnNCVmdRaTVFSTFucl9rV1NDTzF2QlE3ekt4WTFxV01yZ19QMkdRZHEzcDhyRzNSVFJJSVZSTVBudFFLU2hKUzd4MnpzSk1Qd2RTSjhSZGRnWjJLM2lsWF9YdU82NW13cEd1S0U?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS",
+    "CHINA"
    ]
   },
   {
@@ -337,6 +403,15 @@
    ]
   },
   {
+   "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
+   "source": "CNBC",
+   "time": "2026-12-09T12:11:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pbUxTM2IwS0hlVXk3RGgza2dHV1ltZjFHMGRzYndsc3ZyNTk5cXQwMVRJbEFlZGFHSUxDTElDYlVUdVNGLWxkUW9KQUZIVEsxWjFsRmFPTHA3SHhtTDNnM0FiSEVoN3pmYjBhSmg2ckU2VGNiaFZUTjh30gF6QVVfeXFMTmltTFMzYjBLSGVVeTdEaDNrZ0dXWW1mMUcwZHNid2xzdnI1OTlxdDAxVElsQWVkYUdJTENMSUNiVVR1U0YtbGRRb0pBRkhUSzFaMWxGYU9McDdIeG1MM2czQWJIRWg3emZiMGFKaDZyRTZUY2JoVlROOHc?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "When will war be over, some Russians ask before Putin's marathon Q+A",
    "source": "Reuters",
    "time": "2026-12-09T12:09:59Z",
@@ -365,6 +440,26 @@
     "FOMC",
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike?",
+   "source": "Bloomberg.com",
+   "time": "2026-12-09T12:00:01Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnpuMUwzVkwxZGZVT3I5NHBockVPWm1QQTZlWWlFWEpuQnlKb093Z0pqUndUWVJCMXF6NlZEVWJKcWo3UHBJVDFSb0pPWmUtQXlnamoweEZpUm01eWIzMGpjUnd4MTRIOHZmRWYzcTRBZFRXNmx0N2V4dGlPdmcxR1huWmI3YnJHQm1tTEVodHdBTnBJTEl3ZVhQcFBHSzduODdxMzNmZzBBVEMtWVpLYzNFbEs2MFpzN2RpZUJJMVdBNXhFX0xN?oc=5",
+   "tags": [
+    "FOMC",
+    "FED"
+   ]
+  },
+  {
+   "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-09T11:59:06Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkZGeURTcG5NaWNYUFl2UzhtWU1EdlVoR3pGWU9uV0xVaWl1b09wRFpseDBnSUxGYXNxdU1IYlNINXJPVk91elBnbWV3b2dDWDNYVV9NM2xYZWhJbFlDVkZ1LW5UbC1ONVVtWnBDQTUxS0cybEViSXp0OEdkN3dzUzVWOFUzRklxYnVNYlQ4dnpQWnFMakZ4MmhfY9IBoAFBVV95cUxPcDJfQVF0WHpNdnZrSEtvc1lKX3l6Nm1SVG8tRUMwQlVqYXFMNnhYNzUwZjBUQTdycnRvMS1Qc1djM1VQR3ZHMnJyZ2lHZkZGckVCUjh1S0I4NWEwTWJDZ2laWXdsU21rZEtHN2ZHRGUwdlJ3b2w5bDFaTFBYbl8tdHZnVkJsVW16WG90TEFNVnlJYk50VktVdElVTEtieW4z?oc=5",
+   "tags": [
+    "FOMC",
+    "FED"
    ]
   },
   {
@@ -447,6 +542,15 @@
    "source": "Al Jazeera",
    "time": "2026-12-09T11:37:30Z",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin vows to take Donetsk, Zaporizhzhia ahead of US-Europe-Ukraine talks",
+   "source": "Al Jazeera",
+   "time": "2026-12-09T11:33:10Z",
+   "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -596,111 +700,6 @@
     "FED",
     "RATES",
     "INFLATION"
-   ]
-  },
-  {
-   "title": "After fleeing war, Ukrainian family fights to survive U.S. healthcare system",
-   "source": "NBC News",
-   "time": "2026-12-09T10:47:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEh6dUx0ZlFzODMtejRrMHFOVlBTZ2twZ3diMU9Bc3BLVllCSmtPN3NYVFNMQ2hIM0Y4V2dDTXRYVHhxNDdpUmpSWFVibm5fa0pzRXowSVRnTjZObnd0NlJzekd4bm9GZkF5VVNMLUpycVNRNEZnT2FzZVpfS2xzejltX2FWdzk0YVdGUnZMTzVFXzhYOFBzQlJmV0FaQVEyX1FyazFJS1V2LWNpZXRReWpvR20wQ0xXNGcyNnpoaG9NQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Carter’s stock rating downgraded by BMO Capital on tariff and inflation concerns",
-   "source": "Investing.com",
-   "time": "2026-12-09T10:47:11Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ3Zjd0JjS3hkZWNsMS1nVjJoMkJIWlp4c3lWcGtqNi1EWGtBYkhPbm94cW9xckRtLXF1SnJQMFFHR3Zub0RPN3ZjRGxPUlpJMTB2cnpQVlRONmx5dWFRM3dpYkdWWEUwZ1pWMW1DZHAwU0E1OTk4MjlDYi13VWZPN2VFSm5pODdOenpjcm1fQjdNb3UtWFgwbXFYZXlEbmJUaGNBUDN6NmsySU1wR0o4ZHpaUHh0WDV4MkdDRzBjOW5JOHhJTUVueVZCM1hmUDdHOWZmbEJB?oc=5",
-   "tags": [
-    "INFLATION",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold: Analyst says \"I expect medium-term decline to resume\"",
-   "source": "FXStreet",
-   "time": "2026-12-09T10:42:40Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0c2emJHeVBqaVd2aUtFbm9MWkNKSExyOFhaYzZJclVwcjZlVks2MU13ZDVZQ0haOE44VzMyd2R1MTUwMW45ajcxRkl3MnI2Ty1VZXFhVkN2UXhBMzRKTmhQQXNWZ1UyMXA2eC1JcTdqWk5OQ0kzLW8yNUIta1NKYmduQXl2MUpza28tS2kxVXFxR2xkR1Rfa2pjUExMb1g4Z21HTDNR?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump’s Medicaid cuts strip care from disabled refugees who fled war and persecution",
-   "source": "NBC News",
-   "time": "2026-12-09T10:30:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVBGdU9PbmNLcVNnZ0FZaWpvYVd4UnZaVk9xTVI3YzdzNFlmZUFRX2NvZS1RNUJXaHFBT3o1RXBITUdXR093YnY1bktULTNDejJBbkdBS1R3YmNYeDB2M0stbGtlVVZoMnhrTExZcFNBdTlEcVZ6UmNUTXU5QnljQllidnVCVzhLblUyWFFOWU5ZckxWN0tuRldHSWdQbDVUazZRVEhuVVJqSF9tall1aTR6LXFJS2RF?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "The Apartment Market Is Hurting. It's a Warning for the Fed",
-   "source": "Bloomberg.com",
-   "time": "2026-12-09T10:30:05Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkl3YTRKMVNpVWR3aDFXc2phYVpPTDB4b0hhLUFuUy1PR1BlRkRrbGVTZmh4TEl4TmpqV0JXZlotbnhSTGdWOGFKUXBRT1JsT29qS25pTGlISW1mRUU0eFJqQjVkQnBzY3BlQXJoYS1aUFFMX2pFWW9DTmJZM01TY1BSVXEwUEZZN2lMTWJxaTU0d0R5MUNES0p0RXpqMmRFSXllQ2EzWi1pTzk4b2NkdmkzRXEwSFV6WElTLQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Gold Coils in Bullish Wedge Ahead of Fed",
-   "source": "Investing.com",
-   "time": "2026-12-09T10:29:00Z",
-   "link": "https://www.investing.com/analysis/gold-coils-in-bullish-wedge-ahead-of-fed-200693206",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "North Korea fires multiple short-range ballistic missiles",
-   "source": "Al Jazeera",
-   "time": "2026-12-09T10:26:45Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Climbs Above $3,780 Ahead of Federal Reserve Rate Announcement and US Inflation Data",
-   "source": "Yahoo Finance UK",
-   "time": "2026-12-09T10:25:38Z",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qVTVtRU1KVWpSaDNhSWkzMHR4SjBUU3VVNll0eTQ4TWJwQXlybFhzaXgxa0ZYVDdyaEVVZFp3R0ZVV0l5QW5DTVNqQVB1bm94RXN4RWxycC1ORHlNRlZaazUtUlZpYXM2b0JWOGgtZE1wVWJyUFBVc1pmSDg?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
-   "source": "Investing.com",
-   "time": "2026-12-09T10:23:00Z",
-   "link": "https://www.investing.com/analysis/brent-climbs-back-above-90-as-middle-east-tensions-rise-200693207",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-09T10:18:49Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTg?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-   "source": "Yahoo Finance",
-   "time": "2026-12-09T10:17:54Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkdrRlJYaUhQOHp5a0JTX1NnRnpuby1vdGVZODR5Y05qVkZEcWNvenJrbEVlUUd5dTE3SUIwc3RkdmltQUE5MGd1SlJlaUlVcE9tQXJzaFE5cEtGeUdNT1FFN2FBdzJadDhxQWg3cVp1VU9tQlUtemNacDM2UXhKS21MY1p0LWVxY0J3eTQyT0hIMjEtY1lDcDExTQ?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
