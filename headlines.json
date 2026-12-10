@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:03:35Z",
+ "generatedAt": "2026-12-10T19:31:59Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,12 +47,12 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 3
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -81,43 +81,44 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 35,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 46,
+   "items": 44,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 50,
+   "items": 48,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
-   "items": 33,
+   "items": 34,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 9,
+   "kept": 9
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,64 @@
   }
  },
  "items": [
+  {
+   "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "source": "The Guardian",
+   "time": "2026-12-10T19:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs",
+   "source": "FXEmpire",
+   "time": "2026-12-10T19:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NKell1Zm5uZTRHUzZIMHJwRW9jbC0tQWp1WjNST3Nnd3pjMnZSNllSN0o3MU1ORFNQeEkyQ2Rkc19NSzJhVkdLMVZlcDMwcGNWOTVueWVMQ1pMengtMFY5TUdwcDdaWXVKQTFFd19qeUxuWUJfdjkwNW1sWElwY0RldWYtdVhwV3V4UVhaTmNOLUluTzZQbV9Tby1ZV3p1LTlzeE1qeTRYbll0ZTczSmJMdlRFVGI2a1Vvcl82QnhCUVF6OEpfV291NW4?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "source": "MarketWatch",
+   "time": "2026-12-10T19:21:00Z",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES",
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Here's the inflation breakdown for November 2026 — in one chart",
+   "source": "CNBC",
+   "time": "2026-12-10T19:05:08Z",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+   "source": "MarketWatch",
+   "time": "2026-12-10T19:03:00Z",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "US TSY NOV BUDGET STATEMENT: NET CUSTOMS DUTIES EQUIVALENT TO TARIFF REVENUE $26 BLN, -19%; REFUNDS $6 BLN, +480%",
+   "source": "TradingView",
+   "time": "2026-12-10T19:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZHF3UTcyMXc2SkQ4TGUtZjhUa2tvWlNtN1RLLTRnWHY2VnJVeHcxdXFRRmVOYjczZ2piWGoteldUcl9nYWczbVFTeVpPc0daa1A0b3JQU3dWZHA4Nk8wWWRYS20wUHZNOU42RmNzeEN6WUNOWEdueDQwRFJZeDFUN0ktZGhTbmFJOG1neGhRUGFaeF9VeXh3aUo3ZndmejZVRkNua1NrS0tFX1kteE9TQUkxZVlFeWhYXzd5eVNuTTA2UUlPczdOazRmV2lJLVVVa3lmR2Vsb3IwVTJ3aS1nMmlUZEI1UWtFOWNIVS12UFFYdkxh?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Gold plunges as hawkish Fed propels US Dollar higher",
    "source": "FXStreet",
@@ -176,6 +235,15 @@
    ]
   },
   {
+   "title": "Fed's Warsh doesn't want to take on his Board, Trump says",
+   "source": "Reuters",
+   "time": "2026-12-10T18:15:28Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "'In relative terms, this is easy': Dakota Gold CEO on the South Dakota gold mine that could pay for itself in 17 months",
    "source": "Kitco",
    "time": "2026-12-10T18:14:43Z",
@@ -191,6 +259,15 @@
    "link": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "US Army missile unit once focused on Europe shifts to support Asia in latest pivot from Europe",
+   "source": "AP News",
+   "time": "2026-12-10T18:09:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeW1XYm1JbWs1Ukk0aENKN0tFM3pYeW9zZzVpdThZTm1Qem9uSDZZSlFyam1XdWI1ZlE0SFZjSHdOR3h0aWttSm55WkR5cGRpSG5wR096WGpjR2R2bTJRVkRGYVZ6dFA3bWRyNEFUTWQ5SVBxLXhQU2FVVDh5M2RxSVMwUF9RTnBlTkdSVFlwbmtIOE5tRjhQenAyRzBaY3lWV3lF?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -275,6 +352,15 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+   "source": "The New York Times",
+   "time": "2026-12-10T17:44:48Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdlZQZVN3aG5vRE1KSVNZRWVtS2ZIM0ZJTEJWbF80aVZRSWJHU0tWTml5aENXODFvOWFDVGhuNVZxVnB4SHd5WElycW1ZOWV5V0RpTHNIYmpHMU9rTkdaOGZtTTZWZGt5R2tzaG5fMTRqNzV3YmF5RkZxYlZtdVZraGlpSThiRWR4WmxsbnR0MA?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -455,15 +541,6 @@
    ]
   },
   {
-   "title": "Here's the inflation breakdown for November 2026 — in one chart",
-   "source": "CNBC",
-   "time": "2026-12-10T16:46:10Z",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "source": "Federal Reserve",
    "time": "2026-12-10T16:45:00Z",
@@ -567,15 +644,6 @@
    ]
   },
   {
-   "title": "Fed's Warsh doesn't want to take on his Board, Trump says",
-   "source": "Reuters",
-   "time": "2026-12-10T16:19:43Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
    "source": "MarketWatch",
    "time": "2026-12-10T16:17:00Z",
@@ -614,15 +682,6 @@
    ]
   },
   {
-   "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-   "source": "The Guardian",
-   "time": "2026-12-10T16:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT0ZIRG5jVFhqUjlaSWF0YmhZMWFyTWxybDRBVGZuMUJRY1d1YjlhRnQwZXhuNGRucGlFVG5ucVRrd2lKQkk5ODd1Vk5xTVVvdktNNHgxSVZBeS0tSlk1aHduRkRyc014a2VGNXZOT3NtWGwtTHhKS3NSN1UweWVmbDhmcXlNX3JSWWpNQ2R2Z25wd2lMWHdvNWRrdTctSkVxcW10SG5R?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Gold’s rebound stalls as the dollar and Treasury yields move higher",
    "source": "investingLive",
    "time": "2026-12-10T16:08:22Z",
@@ -631,60 +690,6 @@
     "USD",
     "YIELDS",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Putin Says War in Ukraine to Go On While Digging In on Fake Call",
-   "source": "Bloomberg.com",
-   "time": "2026-12-10T16:01:51Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2RZNVNGTl9FeFdTLU1RX0VLS2JxM2lrbkhjOFc0SldVc09TeGpDUGFrdG5QTGhqTFVYbC1EaDRlTG5mWFhOSkZBSERoUDRyMjFxZktWMmg3MTBNSUxLYmYtRi1xekxsbkh1RHcydHV6UjhOOXFwRTE5dUJQU19PNTMxS3Fkb3NHTEdIZjRIRnl1U0NHeDBtaVRnMlFMSm96blVCS29Gb2VWVHZvbC1GMVBaRDg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin refuses to give timeline for ending Ukraine war",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T15:52:34Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVNnM2pNMGR5OFdMb0R4N1NTdmZrOGdvQWJ2bFVxOU5HZ0x6b3VqQzEtcXZxbUZGR0NhSDNOUkZrNUkzYVRVZ3psUDZsRU5MTEtyd1VGOGpKTVVNcktHdWJIM0hIaC1xVFo5S2R0VXFYLTlZeVFvUXAtV2RjUmlyQjREMkx4SGdacjJiSkhOZDcwY1ZyVVUzVHhsaENuR0VvVFJqOHhIZ0bSAa4BQVVfeXFMUGZqQm5pQ3hVUm9SNU1tc2x1WThrUzlzUF9aeWdSRFVRc1ZxbG9Ud1dDd2pYZHoxRlB5NnhjT1lpVFExTm1uSGxYVGdiLVZGbGdwanQ3SkxqYkd3WklFQlBoeTZoVl95NVRUUmVTV2tndTRxUGVJTWJDalBBeE9kN3M4blFjZDRXaDRkaEVhVVRGNVVyYUM4U0dhNGhoV3NNT1JoQ1BXcmN5cFpGRkhR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T15:45:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVphSmFoTzJURTd0TzFsVnhKNlFmMVhBeXRrZmhEQi10YlpwTy0yVXhwaVgzRGdrRko0dWFBRXhRd21FT1Uzd1J6bVhJM0l0dGwycTd5THhHdWtIOGlvSEh6YWdFdTBOWDJKNkZFaW03SGNmcl9ocy1DeWljQTQ0eWpzRzlLM3BzeXJ6ZjZFRGFfTjh6MVpPeE9td2VENWlZMU5NR3VyYWVteFJBa0ZBMk4xV2g1c1I1MVFzTDBYV1FWQdIBxwFBVV95cUxOeDEzbUxZeWZQTmd2TUljRFZVcFJVRWJucXNmUVVlRVhKS2lyOE45MENMZmZwNVdYdUY3VktZSVZYRXRUd2owMFBWaWNFX1k4VGJ4VTIxN3RET3FhV3gxRE9IeFl1RGNnX3BXOHdCNkJwT3RvSVd1dVRTLUUyanRhc1N6eEtKdGI2RU9xUjJvZHlMaWJMWWRyMWE1N1ROWW5fcEV3U0p3NGs1WDJWSFVNNWt5N1pEX04yMnk1Zk5BUlVrcy1zVW1v?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "What Gadi Eisenkot Leading Israel Would Mean for the Iran War",
-   "source": "Newsweek",
-   "time": "2026-12-10T15:43:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbEsyc2l0SG4yY1IzelUyd2tkUVhSb3hVOXZlR2M5MmdaMmdRYjRjUHRnR1IzVnFIa0M3QWdqaGZYeGJYUmVGZl8wOUxXUUFrZXlQRFB0cjR4UmFJNVl0WWJJU0ZCWU1UT2ZFSE01aWs1eUVQcHJsRkp3b0xkcXZoWXIzbzdlZFl4WWduMWVfcHVNOFUxS2NrOUNMMA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin boasts about war gains and nuclear weapons in year-end news conference",
-   "source": "The Washington Post",
-   "time": "2026-12-10T15:40:11Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaVpWMy1OUzRIZlFsQTl4a0N6OXJsVWVNOVB4a3h4V3FtcDUwNmtWbEs1WjgydzVPNmRnak9iTTQ3bzY1eGV2T3NkZnBQZmRSZFpXd2tUZGh4bEVvRlBSQnJ3eFl2bGtOblgyMS1vSUVnWUpYMW1nSVIzRzE0VTFwQk1NUV9rTXJvOEpwNFNXLXh3bmM1a0lSbG9QLV81UFJFazJ4Z2hDUHJYaFhneE9BNjY4N3gxWE1vbFl5TWkxNHhHbHdXT0E?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T15:37:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2ZVZkt2Mmp3SURxbEUzTll6N1Y5YjBGaTN6b2ZsbFpvWmo2Y1NGOEw5MlhoUUJxaFpqcU9wM2NkMzUtaVNIaXVLdWVUcGtlNDF0dVcybnRuLTVjRjJZOU5fVFZiUDFITWVLZF95bkVjNjU5dV8xcERJY1RCOWZMT0JEUmZwaGUxMXFWUkJPRjZQaFYwNEtCOWFaUk1VdXZLakR4T3d0cjh0Z09RMVJlYWVOONIBuAFBVV95cUxPTi02U2NKVlNnZTJZTWpyVWV4aC11am1ydk1kbzFoR252LWcyQmtMMFYyYVlScEltYm1RV0VWT28tV1l1YVRsS2xhZklTajFycXdDNk1RUWhfQlBxNkVqQlEzSUVNTmxUbUU3a0lEOE53Z0tQUmItZGtMRGxsQnVVelNXN3doZ3hGMHQxUTNVb2dTUE1ZS0ZWZEhzRWJrNENmVEdKZXdOQjBLbVQwQnJnLU5UekdnYjBO?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
