@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:01:25Z",
+ "generatedAt": "2026-12-10T11:29:47Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 4
   },
   "marketwatch": {
    "http": 200,
@@ -62,7 +62,7 @@
   "bbc_business": {
    "http": 200,
    "items": 51,
-   "kept": 11
+   "kept": 10
   },
   "bbc_world": {
    "http": 200,
@@ -81,29 +81,28 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 34,
+   "items": 36,
    "kept": 12
   },
   "gn_fed": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 51,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 14,
+   "items": 12,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 35,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
@@ -112,7 +111,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 14,
+   "items": 12,
    "kept": 12
   },
   "gn_cbgold": {
@@ -127,12 +126,86 @@
  },
  "items": [
   {
+   "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "source": "Reuters",
+   "time": "2026-12-10T11:24:57Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "US confirms FBI’s Patel made unannounced trip to Russia",
+   "source": "Al Jazeera",
+   "time": "2026-12-10T11:24:39Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTdweEdsZHVHZTNSUFdlMHhUZS1UVlFYMDFGSTVBVFFaNFFaUzE4c2JRRVFmRlVWNkE5bkszRUlyd0hLcTUzNVEyM005UW1wOTRGaXJ0ZTVxaERfQzhyTjAzMzl5YXAyejFPOFl1b1g1TlFILVRHTUV4Q2tNSTV2UmRYQ294S3daTXkyVmZLRG8yYlVUVkswb3pfWUHSAaIBQVVfeXFMTUdlNUdWNDV2U29NcThneXMzbmpRaFpLNGZTUjFGY0tTeWQyOXl4eXZ6QlY0N2NhUzZ5VWk5ODB2WGFOUk8wWkJHWE1wSWpoTXhUVm1UajFyZkhVV2ljb1ctT0ZUZUVoZUwyT1ZJOGtLWlZJRzFyREJicURuWGNHX0MwcmhEcnhEYkM3cHlPYjUxdEU3ZUt5MTRUOVpISGZsbnZR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+   "source": "Reuters",
+   "time": "2026-12-10T11:19:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
+   "source": "Reuters",
+   "time": "2026-12-10T11:18:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+   "source": "CNBC",
+   "time": "2026-12-10T11:15:20Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2lwX05OaUtiVndseGgxenViMjVMUXJXNFdPR1dVT0Y3cDVMNXA5NUJfTUdCOUQ5WmtnTlZ3b21MeFN1WGZBNWhTbXRDRWpJcGtaSWZ1SDgyRmRrSENyVGVCSHZSdlhFdUhzOExBd2d6V0pHbkFxeUtkN1loMUFCUG9tTkNYMHpZMzVuVtIBkgFBVV95cUxObDlQVVNUcVFyNHV1TjlmSmF3RVVfbUlCMnN6SDI4YVA0ZmhxZDNjUmhJUXpDcTBudUdGN1RfOXc5VDlQS3VRYmxuRTlUZ1ZOdmV5S3V3dDM4OV8tUFBpQng4Q1RncC1GcVJHX24xbFpuanlzanZUaWxtbU03THJLd0h0YnNVYklwYXpDSlZXODkxZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-10T11:03:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
    "source": "Reuters",
-   "time": "2026-12-10T10:44:37Z",
+   "time": "2026-12-10T11:02:22Z",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Oil Falls as Market Focuses on Surplus Expectations",
+   "source": "Investing.com",
+   "time": "2026-12-10T10:49:00Z",
+   "link": "https://www.investing.com/analysis/oil-falls-as-market-focuses-on-surplus-expectations-200693301",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "BIRKENSTOCK REPORTS FISCAL 2026 RESULTS; REVENUE GROWTH OF 15% IN CONSTANT CURRENCY (12% REPORTED) AND ADJUSTED EBITDA OF EUR 728 MILLION, AHEAD OF GUIDANCE; SETS FISCAL 2027 TARGETS",
+   "source": "TradingView",
+   "time": "2026-12-10T10:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNajh6NnV3M0k2THNJaGRsWFUxN2JwQ2YtNXBMQ213by13MmQ4azhBYzdUVF9peVhPYUtfSEM2OWY3OXh5eERCeV9ONDZVVTlhWUxlVm42ekxuLVd6ZlUweC15UlgzZ0s0VndpRjhyQWx5SmtWMjM2d25yYVFzeW11MkMtdEtEUl9Fc0d4MWsxc1NNSUxXckVjRjFfSVo0UnM2cEt4Mk93ZlBsa1YtUElnX3JXYVdPTUU3bDlNR0pJMGJsa0llUkpLSzh5QVE2a2pldUhOTFYtWWw3WEJxakZtb2FkZzRURzBXdWVjellLNzNKV09YcTM3U1g0cWpVaW9NMk9ZRm5WOWo1bExqZEM4ZHlTaXBYZXlKU0xwNGV6cG5rT0M1dVYtQTdpQlRhN2xFWjdiWTE2aHhpQ083VExZNzBvcHo2b0wyNk9ZRTlaeklNaU92SUNv?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -140,6 +213,27 @@
    "source": "MarketWatch",
    "time": "2026-12-10T10:42:00Z",
    "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Braces for US Inflation Data as Fed Signals Higher Interest Rates in 2027",
+   "source": "Investing.com",
+   "time": "2026-12-10T10:38:00Z",
+   "link": "https://www.investing.com/analysis/gold-braces-for-us-inflation-data-as-fed-signals-higher-interest-rates-in-2027-200693299",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Recovery To Build Through 2027",
+   "source": "Seeking Alpha",
+   "time": "2026-12-10T10:37:00Z",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0OTJuX0MxOW55YnQ3blRwcEk3NmliZEhMNS0yUzR1NTNMVnRzMUU2ZFM3QTlyTEZuNGFjSU16WVphMVgtNkNuQklRQ015TVNXcmU0OVNZMWx0ZDI1QUl1ZEE2Qm1vNEVBYk4tcEwxTWlKQ0dhbHZreDhCRHFGQQ?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -173,12 +267,12 @@
    ]
   },
   {
-   "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-   "source": "Reuters",
-   "time": "2026-12-10T10:23:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
+   "title": "European shares slip after hawkish Fed signals; tech, autos weigh",
+   "source": "Yahoo Finance",
+   "time": "2026-12-10T10:24:34Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc2J2MDdDbVU2dHNFRVlfTWNVRlpIeVpEMTdlU0MyTTJWTHZ4czRNQldWdDZValhuUXpCY3dZaVBNT0phUFdZOTYwMXp3aU1semdpQU9ZU2FuUU9hSUIwZ2R1Nmt2a1RfODA0cGlINTk4M01xR0V2S04zZWFGQWdBYkZPOU00YmxCc25ucWlTdHUxTG1JYXoyQ3I2dTBqaXlRRUJBVDVIOA?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "FED"
    ]
   },
   {
@@ -358,6 +452,16 @@
    ]
   },
   {
+   "title": "Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks",
+   "source": "WSJ",
+   "time": "2026-12-10T09:37:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXA3TUpZVXdDRl9NN0FXNWJKaElrcFRJR2dIeF9OVEVTaXlwMUZ1akFvMlNnNXM4RHRBa1hXU0phNHZYeHBEaVB2bVFKMVRuSFF0NWctbjZfUTBNLUFvMFlLcXd4aVlOb1FNSTB0UmMtMktid21XN2NEMENHcFl4WXNFbGhOUkw5Z2Z0RDllVlp1dWd0M240XzVTMURsdEJIaVdtVUJVeVJNQWxVSmZIRE92RmVpR3NXUFhyUHJJTWVJZG9yMEZ1WTVn?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
    "title": "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift -- Update",
    "source": "marketscreener.com",
    "time": "2026-12-10T09:29:24Z",
@@ -529,24 +633,6 @@
    ]
   },
   {
-   "title": "Gold Faces Rejection at the 100% Resistance Arc",
-   "source": "Investing.com",
-   "time": "2026-12-10T08:15:00Z",
-   "link": "https://www.investing.com/analysis/gold-faces-rejection-at-the-100-resistance-arc-200693280",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Czech inflation holds steady at 2.4% in November, data shows",
-   "source": "Investing.com",
-   "time": "2026-12-10T08:12:49Z",
-   "link": "https://www.investing.com/news/economic-indicators/czech-inflation-holds-steady-at-24-in-november-data-shows-93CH-5078343",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
    "source": "Al Jazeera",
    "time": "2026-12-10T08:05:01Z",
@@ -585,15 +671,6 @@
    ]
   },
   {
-   "title": "Putin to hold annual press conference with Ukraine war among topics, Kremlin says",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-10T07:41:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDkwSXNlaUpseHBHN0dFTlBRUml1MWV1S2VVeDA3Q3A0MFd5Mk12bDhjMjUzMWlsbVJaM0dDVzYzcGdHSnlOdzVCT2std09LU002SjJ4dEJpUHg5Wmg5M2RGYjhzMnRMOW5fU3V3ald3aHpraVZwR095ZXV2R2E3N19PTjEtZUhURi0xUnZsY2c0RFNXS1UyMV9XWGxvZldnWEdKaHJKSGN0QdIBrwFBVV95cUxQT0VUQ2FXLThLZDZoNEVxdXV4MzdQemI0Y2h5cVJ0VlMwWW43MWRtZzZJQ21MV25JX2N1WTl1QXRfV0tmbzZIZjZmRVU2LWNTWkY2X3l0WnNIUVFMbVBLOFpSWjZ6TS1UNWZkUGxKdUlWWG4waUJiaTZNYmpEaU5ScU9IOXNPbEJZUnM1TjdrTDdmOUlJbmZ3M0NzQVJnVmxpTGdmcUNPN3BOaERxZGZ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "AI-powered cyber attacks threaten the financial system, Fed chief says",
    "source": "The Washington Post",
    "time": "2026-12-10T07:40:52Z",
@@ -618,83 +695,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-10T07:25:35Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzRIdlUzdnhONmxubTd4M0UwNXRzTDV4a1JvRjhwLVFhYm5ld2JzdS05WEc3eG1HYy1zWTdYTmRLbm55cFJBSmtMWWZSNjUwbTdmalppN3MwUWtiSUdmSDhLZXMtOVF5V2o4WktRTlBVUHF3YWc2NUctWVBpdnlaNEhuQkhSNUpNUzF1WEYzMkjSAZYBQVVfeXFMUG1KZmw3eHo0Qzlrby1vQnU3LVBqTzUwanNPM2ltV19WUDFMRFJBWWdfOW5sc3Q0N2thUXJOb2RzWVNMb3AxQXJTVzE1d05tRnUxV1pBcXdCbDVQQk5uMzQ0V3ZkLXZxUEl2cDlqOVgxZHV6YlBuMzNqMnd2UnBLaVFhNE8xLXhkaGtoRjU3SGllb2VVM2hB?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "source": "CNBC",
-   "time": "2026-12-10T07:24:51Z",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-   "source": "CNBC",
-   "time": "2026-12-10T07:18:01Z",
-   "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed's Hawkish Shift",
-   "source": "marketscreener.com",
-   "time": "2026-12-10T07:13:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQms3eWJTUUhiTUNzZ0d5TzQyME5TRGhaVHJMS19nT1lMak5URkp2R1ZJTU1CbEdzZmM2RTZIZnJnVm9kc3lueUxDNWFPMExiYzE2Q09CRjVQVVpsWHpUUVA2WTQxRFZ6MklfRGpndGdXRFBsVkc5Z0VxMWY0ZjE0Y3hCT0lud2U2eFh5b3E2WnBySGVGbE9uR0VhWlBZbUhnYkVIa0ExcVhBZF8xNlg4LUdrMU4yMEo1T0dFaVBQdlZIdw?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Federal Reserve: Only one rate hike expected in 2027 - Rabobank",
-   "source": "FXStreet",
-   "time": "2026-12-10T07:11:15Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkZJUDNhUDllZXdSQU9NRVNZMDMzVDVWdnhNMUN6eWszSDBBcVlYLVRvY3RlYmxOb2hfTkFCRTVjbW1ZdHhLNm45U2ptczBqVGtpZUJ2MTZvS3VPSkRhdGRTSkFQbFNfTUNNVnRHS3Z0Q0hYU3ZHeVhFcWFiWlppRTVNQVE5dDVQNlktTnI1U1Zpc1VwcUpUNVVJb2VmM0Z3VDhIbWp3?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Egypt Inflation Quickens for First Time Since July on War Impact",
-   "source": "Bloomberg.com",
-   "time": "2026-12-10T07:10:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHd3Ny05Q1Vjd0p3MmhtQ3pxdWZmR24wMEY4RWVBdEtmci1WQ05Zb2VWN0NDY0ZDWWx4ZjNhLWlSUlZMQlpQWmlzemlOdDdSRDI5U0lhd3JDODVUMnQ1WjR6QVZoVDI5eE1kcnpIdDlqNTlzc3ZjUmhpeTF3OFdXRDhWOUtweGdMWDBCLXZESzRVMzkzNjlOT012cjRadjFmSWxHX2NwRjJrOFRUUWxVR1JSZGtSdw?oc=5",
-   "tags": [
-    "INFLATION",
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact",
-   "source": "Reuters",
-   "time": "2026-12-10T07:08:34Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Chinese tyre giant targets 42 million tyres annually in North African nation with new $1 billion factory deal",
-   "source": "Business Insider Africa",
-   "time": "2026-12-10T07:05:27Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTkdpMUJ6NXA1dzVwenRfOWowM2s3dVVSN2kzbnduUDJTRHJCT29sTW05NS0tSW5SbzUyV0c5SzZpelU3S2ZBUFZxSDQyYXNsbGdnRG02bTZZU0hSUmJoaDFvNWRyVmpXY3VRTHBGUWhzeW11OWczYlIxVHpfWGRmQjd3TW83UE5YZzlEcllNWTJrcjc0SEhGMmxEZVNlYTBUR3FfVWZJMDVBc3A1RTBYMWJ0R1FJTnhnNmgzRHlxNGxJMm1nSDI3TWFlZXFuZlJ4ZXFfLTUxZnI3QQ?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
    ]
   }
  ],
