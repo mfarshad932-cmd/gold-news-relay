@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:25:25Z",
+ "generatedAt": "2026-12-10T21:53:46Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 12
+   "kept": 11
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 11
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 38,
+   "items": 40,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 41,
+   "items": 39,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,23 +96,23 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 46,
+   "items": 45,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 25,
+   "items": 23,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +125,63 @@
   }
  },
  "items": [
+  {
+   "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+   "source": "Al Jazeera",
+   "time": "2026-12-10T21:44:43Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold ends six-session rally amid wariness of Fed rate hikes (XAUUSD:CUR:Commodity)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-10T21:39:32Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM05vWkFwZlNvNVBpVmFMV3U1QkZ0eERrcXlSTGotSjl0TFYtOFhhbk91TzAzbTVkLWVCSENPM3daYVpVdGhRUlZnWUVUT3lPbzdpM0pFREwteXh3RlRtcXprRnE2eVVfMkdLdHNBTlBYRFFZVFlOY1NDaG5YN1dzOF9OSzJDUS1rNG9CMXZ1RjFoX3lvSUxMQm00Nk1ZUQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "source": "MarketWatch",
+   "time": "2026-12-10T21:39:00Z",
+   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+   "source": "CNBC",
+   "time": "2026-12-10T21:36:33Z",
+   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs",
+   "source": "FXEmpire",
+   "time": "2026-12-10T21:28:59Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NKell1Zm5uZTRHUzZIMHJwRW9jbC0tQWp1WjNST3Nnd3pjMnZSNllSN0o3MU1ORFNQeEkyQ2Rkc19NSzJhVkdLMVZlcDMwcGNWOTVueWVMQ1pMengtMFY5TUdwcDdaWXVKQTFFd19qeUxuWUJfdjkwNW1sWElwY0RldWYtdVhwV3V4UVhaTmNOLUluTzZQbV9Tby1ZV3p1LTlzeE1qeTRYbll0ZTczSmJMdlRFVGI2a1Vvcl82QnhCUVF6OEpfV291NW4?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+   "source": "Al Jazeera",
+   "time": "2026-12-10T21:23:28Z",
+   "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Copper output at Chile’s Escondida mine falls 16% in October",
    "source": "Mining.com",
@@ -152,6 +209,15 @@
    "tags": [
     "FED",
     "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold’s Immunity to Cyberattacks Is Becoming a Strategic Advantage",
+   "source": "Investing.com",
+   "time": "2026-12-10T21:10:00Z",
+   "link": "https://www.investing.com/analysis/golds-immunity-to-cyberattacks-is-becoming-a-strategic-advantage-200693348",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -200,12 +266,13 @@
    ]
   },
   {
-   "title": "Defense act containing chip export controls fails to advance in House vote",
-   "source": "CNBC",
-   "time": "2026-12-10T20:42:26Z",
-   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "title": "Gold price slides on soft US inflation report",
+   "source": "Mining.com.au",
+   "time": "2026-12-10T20:43:03Z",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vNjRnaGNlVjFRb1ZCQlVwMDd5NDl4bTh3Q2loSUNhYnZtZ0RodmEtN0R6clBDdjVQMVFzb2dLWlctZ2pVNW5WWGtsemNEcGlDVkxhRHdBUkVlOUIzc2lPTTd1NlQyaUFUOE5rbTBXQVRrejd1c0NJ?oc=5",
    "tags": [
-    "TARIFF"
+    "INFLATION",
+    "GOLD"
    ]
   },
   {
@@ -225,16 +292,6 @@
    "tags": [
     "FED",
     "RATES"
-   ]
-  },
-  {
-   "title": "Gold price slides on soft US inflation report",
-   "source": "Mining.com.au",
-   "time": "2026-12-10T20:37:30Z",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vNjRnaGNlVjFRb1ZCQlVwMDd5NDl4bTh3Q2loSUNhYnZtZ0RodmEtN0R6clBDdjVQMVFzb2dLWlctZ2pVNW5WWGtsemNEcGlDVkxhRHdBUkVlOUIzc2lPTTd1NlQyaUFUOE5rbTBXQVRrejd1c0NJ?oc=5",
-   "tags": [
-    "INFLATION",
-    "GOLD"
    ]
   },
   {
@@ -319,21 +376,30 @@
    ]
   },
   {
-   "title": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T20:01:57Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say",
    "source": "Reuters",
    "time": "2026-12-10T19:54:21Z",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections",
+   "source": "WSJ",
+   "time": "2026-12-10T19:44:41Z",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeU81N2lWdU1NSU4xN3NBWVBUMHE1bFVyeVpnRTF0R3lZMl9mWDNSRzkzNUhzMmRoakpUYkM4YUdyX0RtVDQyc0FmWU9SSXpsVzFRNW94dmRRemxLNmZTbC1tV2NzR1VBZGt1ejJTcXljMzQtVVFaSzhHUE5yQzNiWHpnN2FYZUxtT2YxejVud2RpZTZaanNFblRyOXpYMkdBdVdwd1lHN0NxWEVxaktzdmhYOV9uUTlsTFMyS0FjbGtBUTV1S3hWb0l6dFVEd19FM295TzdWNW1OWVZlN3U5MDZZSmQ5QkNQdVlSVTFxUkxDLVE4V3VQa2xSWDQ2STg?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates",
+   "source": "Bloomberg",
+   "time": "2026-12-10T19:43:18Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -370,15 +436,6 @@
    "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
    "tags": [
     "JOBS"
-   ]
-  },
-  {
-   "title": "WSJ Opinion: The Federal Reserve Raises Rates, Despite Donald Trump’s Objections",
-   "source": "WSJ",
-   "time": "2026-12-10T19:34:34Z",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNeU81N2lWdU1NSU4xN3NBWVBUMHE1bFVyeVpnRTF0R3lZMl9mWDNSRzkzNUhzMmRoakpUYkM4YUdyX0RtVDQyc0FmWU9SSXpsVzFRNW94dmRRemxLNmZTbC1tV2NzR1VBZGt1ejJTcXljMzQtVVFaSzhHUE5yQzNiWHpnN2FYZUxtT2YxejVud2RpZTZaanNFblRyOXpYMkdBdVdwd1lHN0NxWEVxaktzdmhYOV9uUTlsTFMyS0FjbGtBUTV1S3hWb0l6dFVEd19FM295TzdWNW1OWVZlN3U5MDZZSmQ5QkNQdVlSVTFxUkxDLVE4V3VQa2xSWDQ2STg?oc=5",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -432,16 +489,6 @@
    ]
   },
   {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs",
-   "source": "FXEmpire",
-   "time": "2026-12-10T19:24:23Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NKell1Zm5uZTRHUzZIMHJwRW9jbC0tQWp1WjNST3Nnd3pjMnZSNllSN0o3MU1ORFNQeEkyQ2Rkc19NSzJhVkdLMVZlcDMwcGNWOTVueWVMQ1pMengtMFY5TUdwcDdaWXVKQTFFd19qeUxuWUJfdjkwNW1sWElwY0RldWYtdVhwV3V4UVhaTmNOLUluTzZQbV9Tby1ZV3p1LTlzeE1qeTRYbll0ZTczSmJMdlRFVGI2a1Vvcl82QnhCUVF6OEpfV291NW4?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
    "source": "The New York Times",
    "time": "2026-12-10T19:22:50Z",
@@ -454,7 +501,7 @@
    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
    "source": "MarketWatch",
    "time": "2026-12-10T19:21:00Z",
-   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWkRES3R6OE1KNDFiSGF3dlFMak90Ujl5TFNVN2lsRjRoWVhzQmF5T1JDVzNtbEhmZGJsRjVlZ0IxN2dFaVR4dHJSeGM5TFpwOHdvVU11eEJHTlNKbEU4OGNCZnpYNnZPbXdqaXlGUTZNUl9VRloxMzlQQ2JYRUYzWmtfTUp5V0phVFNHS2RlUzFLakFVU3lGXzFiUjR0cWNHZkZVWUJRb0RrUExDc01wNlJMV3hFaWN2MXZQMUtEVTc5czZiRldVMDI5cVRpLXpCMFdzOFVn?oc=5",
    "tags": [
     "FED",
     "RATES",
@@ -589,6 +636,16 @@
    ]
   },
   {
+   "title": "TSX futures drop as gold slips after Fed decision By Investing.com",
+   "source": "Investing.com South Africa",
+   "time": "2026-12-10T18:27:53Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEwwdDB5MWgwaUNNTjlOZmlxRlBla2lRTWtIN0FxMVJPeWxSOVdjSkVkT0NNTW9uRWhCSVdpX3Z6bEFNdndUZU5mZ3NKYlZsRnhqRG1oQTJsR1NZWldoUC1BSE13NXV2ZHJSQXJMSFVpYTRGSWtsWjVBUzJkdEQ1aW16eUFlNkt5WmVQb3BqTkJEMXlacXpjWVF3SXNIY3k2QUp3Wk1lTGg?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
    "source": "CNBC",
    "time": "2026-12-10T18:22:39Z",
@@ -617,15 +674,6 @@
    ]
   },
   {
-   "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T18:11:34Z",
-   "link": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Gold’s Decline Raises Concerns as Spot Prices Lead Futures Lower",
    "source": "Investing.com",
    "time": "2026-12-10T17:59:00Z",
@@ -642,52 +690,6 @@
    "tags": [
     "FED",
     "RATES"
-   ]
-  },
-  {
-   "title": "How Fed chairman Warsh is viewing financial risk",
-   "source": "Axios",
-   "time": "2026-12-10T17:51:47Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UNWtLQnNuY1JUeGs5RG1RZzE0WVdidmgzMDRyZjljbzlMWlQ3OGY0ZzRNMWk4Q0lBbExYcEptZ09BRlNRbzVyaWI5bGRmODZ6d3k0QmdsTTNVOWExZjJ1MzBRVjVzcnV3M2I2UXpPN0ZPTHp2dU1YenBMbw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "White House Keeps Monday Hearing on Fed’s Cook Despite Rebuff",
-   "source": "Bloomberg",
-   "time": "2026-12-10T17:46:08Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3JKdmpra3ZFdXJvSzl2cDhqd2ZiNkQyZTdZUU5uR2Q3Z0xaLXVfZng1VzNjNmMwaXItWmRQU2o4Q0pnMnhIYzdqYzNBNHpQRXFBRkVzN2M3WkhaYWRGdXdpRktHaVp3ZWVMTWN6U0lnWkVUNHp2TmliZnBZdXJPUzVZNmllQzYzTHZ3N3NHUWd6bUlNRnZra3dkVTVXVF92NHhqU3VJYTJjNVhTMFphT01n?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows By Reuters",
-   "source": "Investing.com",
-   "time": "2026-12-10T17:45:48Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjJzUjRkNkR1U0c3amZlYUJYQ3dtUXRVNEZfUW5oRVZtMG9wWk40R2NPdnZTT1g5RGFuZzh1eV8tWmU0eGQ4ZFM5aDRzRkQwTjdYYjE4ZS1vZW9IWHhVOUg3bzBUcUtEOFBpVWlwdHVZcW9TWkNqcFZ4b2h1MlJQc2Nzcy1qajUtMlJYemlQMlg4Wkh4WkNucmhzNHlJQWVnSWNMeHJONXZQb19PVkV1b2Rwa19lS3BUZjNrTWZEYmRnXy1EUzFzSHd1LXJiTUlK?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
-   "source": "The New York Times",
-   "time": "2026-12-10T17:44:48Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdlZQZVN3aG5vRE1KSVNZRWVtS2ZIM0ZJTEJWbF80aVZRSWJHU0tWTml5aENXODFvOWFDVGhuNVZxVnB4SHd5WElycW1ZOWV5V0RpTHNIYmpHMU9rTkdaOGZtTTZWZGt5R2tzaG5fMTRqNzV3YmF5RkZxYlZtdVZraGlpSThiRWR4WmxsbnR0MA?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-   "source": "WSJ",
-   "time": "2026-12-10T17:38:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWlDQTd1enJEQlVnbmNDSnptLUlVY2hLRmFDOUtFOTIzcjFmVDJHdlBWN1o5RldXanNHR1FDZXhwWlAyREpXYXlrVjlQN3JMOUQzNVlCQVVDU1NhYUhtd1ozb1dLOTlhRXZDZmU1OUlvaFQ1aG5rNThHTUk1NnV3ZzZsTjVsV0FGR1pKNHVfekx4NkZZcWJTVjFxWmRoTmZ1WVE?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
