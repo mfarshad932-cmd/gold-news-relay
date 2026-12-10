@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-10T08:39:37Z",
+ "generatedAt": "2026-12-10T09:07:57Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 2
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -67,7 +68,7 @@
   "bbc_world": {
    "http": 200,
    "items": 39,
-   "kept": 10
+   "kept": 9
   },
   "aljazeera": {
    "http": 200,
@@ -81,12 +82,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 36,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 52,
+   "items": 51,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +97,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,7 +112,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_cbgold": {
@@ -128,10 +129,19 @@
   {
    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
    "source": "CNBC",
-   "time": "2026-12-10T08:32:12Z",
+   "time": "2026-12-10T09:07:41Z",
    "link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Putin Faces Marathon Annual Press Conference As Ukraine War Grips Russia",
+   "source": "Newsweek",
+   "time": "2026-12-10T08:59:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXRvTk9MbFhuOVRPN01fYnh0YS05ZUhzUmpITlY1TTN2MVRJZXFiVHpINjBIbFlUdERyLVNCRlNGb0RKNFZ1TWJEOXhxYm14TlE5Zi03ZUpQSnJ3Z1NtSTlCX3pfOFBfV01xNHRGVGNrMGNPME10Z0pSTGxJdjEzS1A3LVFIQS1Xc2pFS0szamV4blQ5dk1ZYUlEZTgzVV93cmMzX1lOTGxlZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -228,6 +238,15 @@
    ]
   },
   {
+   "title": "AI-powered cyber attacks threaten the financial system, Fed chief says",
+   "source": "The Washington Post",
+   "time": "2026-12-10T07:40:52Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUFtZ2lNUFlMdnJMY1RYM01MeGc5aW5kMjhuRjhxS0ZleEtOR2sxSnNkNXdXSjlJRW5QR0pWLVdRTmplZ0l6RTJvbzZ5a2xNZS1WUWREY3lmNHNDeXBxM2p2Y0FRWGttc1ViUEZraWtlQUZ2OGNoRUdwd3pEZ2YzYUJqbHM1N2ZWUnNPS2VNdXdwX0RCVlF6cjZjMnVVaThaNjZHcXVmYXFnckpMQjlzVlZiNnhKSEhmdzN0ZEpnNA?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-10T07:30:00Z",
@@ -288,15 +307,6 @@
    "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "AI-powered cyber attacks threaten the financial system, Fed chief says",
-   "source": "The Washington Post",
-   "time": "2026-12-10T07:12:49Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUFtZ2lNUFlMdnJMY1RYM01MeGc5aW5kMjhuRjhxS0ZleEtOR2sxSnNkNXdXSjlJRW5QR0pWLVdRTmplZ0l6RTJvbzZ5a2xNZS1WUWREY3lmNHNDeXBxM2p2Y0FRWGttc1ViUEZraWtlQUZ2OGNoRUdwd3pEZ2YzYUJqbHM1N2ZWUnNPS2VNdXdwX0RCVlF6cjZjMnVVaThaNjZHcXVmYXFnckpMQjlzVlZiNnhKSEhmdzN0ZEpnNA?oc=5",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -450,6 +460,15 @@
    "tags": [
     "USD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Rubio says Zelenskyy being ‘ungrateful’ to Trump and US",
+   "source": "The Guardian",
+   "time": "2026-12-10T05:42:00Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPenJ1VDQzOE85dGh3bGdVZW95akZMd1F2OGR5dzQtMUpoNktoMURLcTdMT05MYk54dENLV1RzUE5yVHlOcnlNaFBoSVhZMEtTbkhLOVpfelBrSk5wMmUxYjl5OXpkM2lUbXY1MTFQZkRTNlB0U0Z6VXBHVEVjVFdQTV9tRHl6d2xKSDBMNkdZcjliS2VHd0JkazBtcG1xang0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -666,24 +685,6 @@
    "tags": [
     "FED",
     "RATES"
-   ]
-  },
-  {
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "source": "BBC",
-   "time": "2026-12-10T03:59:52Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T03:58:23Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnlfRVNzY3VNNVRSRU1nUUtiTHVMZndFckN3dmYwOFAtaWhlcmRTSXRSa21jR0FmS0FqSmt6NS0zMjZWOGpnTGJtaWN6RWRkVlQxWWJ3YjZrem1EcTFraFdla0dPaFZIYWtTUmhSMnA4NXo0VVhlT0RYSUhmbmtVRlRhd2JKeHNtVmFYaDl2QWtYajJYOC1QRTFSV0hFMXg2MnJIY3JsV1BXVHRNazYyVW5uSjAydVnSAbwBQVVfeXFMTVpXbjh3ZUJpeV9fd3AtbWJoeDNrYW1xOXBTR09SMzNNR2pYbnNfYTdBY2FzR3VCVUdGVU8tbVIwNmMwVnZzZUhUMEhPV29zaVZ0bG01TjU2VzBMZ1U5WmJ6M0lFbzdjLVJlRlV0ang5ZUVRQ3pNYUotTzY5N091NjdYaFNVbUIxR1o5MjYxMjZ6WHMxSFpnT2dmMEwySC04VDU3X3YwZ09nMWZZR1A3Qlo2aWRXS3o5MmY5TGw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
