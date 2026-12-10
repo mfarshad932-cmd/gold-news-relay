@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T10:32:58Z",
+ "generatedAt": "2026-12-10T11:01:25Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 10
   },
   "investing_news": {
    "http": 200,
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
@@ -85,9 +85,10 @@
    "kept": 12
   },
   "gn_fed": {
-   "http": 200,
-   "items": 51,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_tariff": {
    "http": 200,
@@ -101,8 +102,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -111,7 +112,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_cbgold": {
@@ -125,6 +126,24 @@
   }
  },
  "items": [
+  {
+   "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
+   "source": "Reuters",
+   "time": "2026-12-10T10:44:37Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "source": "MarketWatch",
+   "time": "2026-12-10T10:42:00Z",
+   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "The Federal Reserve finds itself in a tricky position over rate decisions",
    "source": "Reuters",
@@ -140,6 +159,15 @@
    "source": "BBC",
    "time": "2026-12-10T10:26:20Z",
    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Opium Fields Expand in Myanmar as Civil War Rages, UN Says",
+   "source": "Bloomberg.com",
+   "time": "2026-12-10T10:25:53Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEJPOVNBRUZYVURZQUVJVGlKUXpnX1BueVZuVFhXdlNkWjdLZC1jYmpYbEUzMEVtd1pvWjB1VnI5MUFlZXpGRWdicnBpRnR0aU82UE15VUoyTXNabzJSblVFbXUyM2FqbEE5Ykl2ekpWMnlISEN0bUpJRlJ2aHlVQ2xFY0RvNG9jMmp2TzFqQ3haWkpacFpHV1RCallaR1ZOT0dZWDlpWXYzdXVT?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -281,6 +309,16 @@
    ]
   },
   {
+   "title": "Japan deepens Middle East oil ties despite Iran war risks",
+   "source": "Reuters",
+   "time": "2026-12-10T09:57:27Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
    "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
    "source": "The Times of Israel",
    "time": "2026-12-10T09:53:09Z",
@@ -350,16 +388,6 @@
    ]
   },
   {
-   "title": "Japan deepens Middle East oil ties despite Iran war risks",
-   "source": "Reuters",
-   "time": "2026-12-10T09:17:43Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
    "title": "How Putin’s war is wrecking Russia",
    "source": "The Economist",
    "time": "2026-12-10T09:16:51Z",
@@ -370,9 +398,9 @@
   },
   {
    "title": "EU-India trade deal: Member states give green light to signature",
-   "source": "Yahoo Finance UK",
+   "source": "Yahoo Finance Singapore",
    "time": "2026-12-10T09:16:43Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTZrNXVKb2ZDWnFiUVpPeFdXb2t1WVljZllxcndaUXpEd2pzUFRIVV9JVmlJOUZkZ1hxOWJVNktISW5wc201eEJlcWlIWXdMeWV2M2YtSDFHS0pmYUZfUVpaR0o2Y1N3ekJIakJPdTNzOWpTWktWVTV5cVhlb0Q1aA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjdNd3FPQVVwTk84OWhEWnZucmtZTWQ0VEZEcHRpcTdLQzYxQ3pOblNHMWpvZy12cWZaSy14dEF4bVUxZ1FjSmdJM3p5bHRrSG10em5CLUM0RHctS0hvMTFKQURmX2lRU05ldFV1WjdmQ2dZVkktelNfMGZ2ZnplVA?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -440,6 +468,27 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXRvTk9MbFhuOVRPN01fYnh0YS05ZUhzUmpITlY1TTN2MVRJZXFiVHpINjBIbFlUdERyLVNCRlNGb0RKNFZ1TWJEOXhxYm14TlE5Zi03ZUpQSnJ3Z1NtSTlCX3pfOFBfV01xNHRGVGNrMGNPME10Z0pSTGxJdjEzS1A3LVFIQS1Xc2pFS0szamV4blQ5dk1ZYUlEZTgzVV93cmMzX1lOTGxlZw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed Delivers Another 25 bps Rate Hike as Markets Assess Hawkish Dot Plot and Warsh",
+   "source": "Investing.com",
+   "time": "2026-12-10T08:41:00Z",
+   "link": "https://www.investing.com/analysis/fed-delivers-another-25-bps-rate-hike-as-markets-assess-hawkish-dot-plot-and-warsh-200693290",
+   "tags": [
+    "FOMC",
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Silver Is Falling Faster Than Gold After the Fed Hike - Here’s Why That Matters",
+   "source": "Investing.com",
+   "time": "2026-12-10T08:38:00Z",
+   "link": "https://www.investing.com/analysis/silver-is-falling-faster-than-gold-after-the-fed-hike--heres-why-that-matters-200693286",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -536,16 +585,6 @@
    ]
   },
   {
-   "title": "Gold Returns Above $3,870 After Fed Decision",
-   "source": "Investing.com",
-   "time": "2026-12-10T07:49:00Z",
-   "link": "https://www.investing.com/analysis/gold-returns-above-3870-after-fed-decision-200693274",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Putin to hold annual press conference with Ukraine war among topics, Kremlin says",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-10T07:41:49Z",
@@ -597,15 +636,6 @@
    "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Norway core inflation rises to 3.0% in November, topping forecasts",
-   "source": "Investing.com",
-   "time": "2026-12-10T07:20:52Z",
-   "link": "https://www.investing.com/news/economic-indicators/norway-core-inflation-rises-to-30-in-november-topping-forecasts-93CH-5078293",
-   "tags": [
-    "INFLATION"
    ]
   },
   {
@@ -665,33 +695,6 @@
    "tags": [
     "TARIFF",
     "CHINA"
-   ]
-  },
-  {
-   "title": "COMMENTARY: AI is forcing the Fed to break things",
-   "source": "Reuters",
-   "time": "2026-12-10T07:04:02Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Germany inflation eases further in November but core prices prove sticky",
-   "source": "ForexLive",
-   "time": "2026-12-10T07:02:10Z",
-   "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "source": "ECB",
-   "time": "2026-12-10T07:00:00Z",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "tags": [
-    "ECB"
    ]
   }
  ],
