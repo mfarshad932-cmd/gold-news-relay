@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-10T12:26:33Z",
+ "generatedAt": "2026-12-10T12:54:55Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 2
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -37,7 +38,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "investing_commodities": {
    "http": 200,
@@ -52,7 +53,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "cnbc": {
    "http": 200,
@@ -86,23 +87,23 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 50,
+   "items": 51,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 40,
+   "items": 39,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +127,87 @@
  },
  "items": [
   {
+   "title": "Covenant raises $500 million to scale long-range missile production",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-10T12:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wbzFxQXZDNURPb3hZcWlNYk9COFpKWG9uNUEySV85RzFndnNpeUthaVZpYWhSckdPbk5BT2l5bG5xSlRoZERsdVlDY0N3bXNVNVBmeEZmWlBCdFZBZmdJRVVfMA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
+   "source": "CNBC",
+   "time": "2026-12-10T12:46:25Z",
+   "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+   "source": "CNBC",
+   "time": "2026-12-10T12:39:53Z",
+   "link": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Migrant caravans in Mexico break up after Donald Trump's tariff threat",
+   "source": "Fox Business",
+   "time": "2026-12-10T12:36:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2UmdvM01ua0ZEYV82a05Vcm5lMWFHczdKNURfQktCZXdnSjdISWtZUjhxODRLVXF5X2tCQXZ6ZFByUzdtX3VHSU5Zdldhd1VWZ3lJYnBtMF9jRFk?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Israel live: Eisenkot faces Knesset vote to form new government",
+   "source": "Al Jazeera",
+   "time": "2026-12-10T12:30:00Z",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-10T12:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjFva3VQNkQ2UDQ5MGdUZ25hNnl1d200dDVxLWRXNEtTU21jTHdPY1ptcjR0dThjT0tHZHRESHlOb0FlT0Z0bDVJb3NtWGI4UDlEZ3dOeVdZUjRxNUJpR21pZGRjZmQzQXFGMmhNbGtIMWtydGloTXNWTHdVSHNPU2R6NkhMM1JrUmdOckdKaHByWW5Qc1BIc0hlbVpaOGR2Z3V4cjJJYWpiSndmQzNhRE5uNjRVUdIBuwFBVV95cUxPTFpvOEN4aUw0dWRza21ELVBlRkdGT3BONmFZRzZSeFNFLVRwZ2h3OXdPMTRtTzQ1R1VZUnVMTzZLQlljaUp4NV81MjFSb2lCVDVVS0w3UXZraHRORkxralBaVlhodjI2Wmx6M1ZKMzZxLTREVTY5RlFtdWp6dmIzcmR5MGlub2lQWVFPbVowMjFQTy1IQndjTEtUakRJbUN1WGFxMURYc0hJOUJ6R3l2Wlpfc01BTnB2SUJB?oc=5",
+   "tags": [
+    "INFLATION",
+    "OIL"
+   ]
+  },
+  {
+   "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+   "source": "MarketWatch",
+   "time": "2026-12-10T12:27:00Z",
+   "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
    "source": "CNBC",
    "time": "2026-12-10T12:23:25Z",
    "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
    "tags": [
     "RATES"
+   ]
+  },
+  {
+   "title": "Forbes Daily: Federal Reserve Hikes Rates, And More Could Be Coming",
+   "source": "Forbes",
+   "time": "2026-12-10T12:22:50Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnh3dzEyZTdheG9aUUxfUGJYbzdFQjFreDVVaFdMYU9naUtjUC1aSF80QmZyNG1YQm5vcnNYTWRGMDhyLXlQMkQzODJMRUFrckozaGYyMklGdHo5QS1qM1ZCdU9qNGhGb0R0SnROdFdsZU9wSWlyd0xTT3BVRW9jV29LWG9HNHQxeE9lbUtuRVFKdXpPS2VHT21YZUdodmFzRU5PUE0yQzhXVEJCZkVzc1ZwSGt1RG96Nk1aNEtpQQ?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -152,6 +228,15 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3d2cWJFV1VxNllnLWFDLVJnYURYMkNtc0xHcmNtVmN0Z1Biajc4TWdXV2Mwb0k2S0VQMkJDSEhvRUlXMW5sSUhJaHV5dm9SVWlUMWkwMGIyd2R6bkp3V0Jwc2RvdVJIOGZyamNLS0I3SndXUHJxWDg3Tlh1TTRkZ3pSOWVKTlR4ZkFDWTdKbHNxRXpRbE9lellQTFhQMV95NWEwZWlkMA?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
+   "source": "Reuters",
+   "time": "2026-12-10T12:07:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -214,6 +299,15 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2d5RFB6UmNzMXpEdWJQT3FxQ1hGYnpuTVE4Q0JaVzNfQXZxMUlnSkJuYVhITktyWEF4dldRejNzcEhvX0R6aE9lLV9pVVZBbXd5RlNrNnNRUUo2a0dVWGNwdnZRNDBha3JCeFZXWGIyTHpmdDRzUHQ3Mk9NUEZYcWw4TjA4WjBGU2FSVGRLbF8xRVZfeGZFYVdB?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "I look at the changes in my face and I wonder: has time done this, or four winters of war? | Diana Berg",
+   "source": "The Guardian",
+   "time": "2026-12-10T11:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjAxTHZ3ZFBJdGNUaDNENWdGT0R6d2QxRjNfTUpjalNjdXVSYXU2X0ptZXlfSmJTT0tJZXplNE9PT3NZZXBkc29wak5HRERxMW9DZlU2QTRWcHF0d2Qyc01rWVdQQ2tldUhPcUNXRXBNeUFSSTJISUFLYnMtRlNBNmhiRzBoVGRVc0pqT3l2aEdCaVZTUFFHOW5aM1JTWjg2VTdYUzBRLUo4T2p1UXJ3TmV6SE9FN25FcXV1X01SSHNGMGRiNkFRZm9SR29mZURoV3I4R1kxY24?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -313,15 +407,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
-   "source": "Reuters",
-   "time": "2026-12-10T11:18:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -456,6 +541,15 @@
    ]
   },
   {
+   "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-10T10:18:45Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUx3d0d1VGlPUXlOYzZORmVNOEc3aXdCZHFoNmFaMUVVTXRNTGdEM0p2R25uSUt1aGNXclNhMXEzU2N5akUxZnpyQk92aXl5WXljaS1xMmhuUmtrM1NtbWhiQUZuRUN2VkQ2SGRqSjdIVkl3ZWxIN2hKZVg1cXF1anhPdjl1RUtZSDFiVkhleFFRVllURF9tSGZtT0pOejhXbTh5NkxIWGFhUTRhYWtTaVExT2zSAboBQVVfeXFMTl9pbVh6TEp4U3Z6S3RTSEg2NUVoNXVWRExIWXF1UGcxY2hEYjJGODNtV1Vfckd3bFlRajVjcmxvd1dHS1UxR0wwS1hBaFM4eEFHUjdqNmFrVEhPeXZiYV8xODA1ZUd4WlFTd3pjZ05zby1qakdubC14QXVCeW5iY3luYVpsM1dsNS1HNWlHc2Qyc2QzNmp4TUtuUjlGQjNCS0hTZmhZb3NWam1RdGRQTUlFNktYLVctTGZR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI",
    "source": "FXEmpire",
    "time": "2026-12-10T10:16:55Z",
@@ -587,103 +681,6 @@
    "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "SNB chair rules out pre-emptive rate hikes to create room to cut",
-   "source": "Investing.com",
-   "time": "2026-12-10T09:48:19Z",
-   "link": "https://www.investing.com/news/economic-indicators/snb-chair-rules-out-preemptive-rate-hikes-to-create-room-to-cut-93CH-5078599",
-   "tags": [
-    "RATES",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "How the Fed's interest rate hike could affect consumer prices",
-   "source": "NPR",
-   "time": "2026-12-10T09:45:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWJYN2kyZlZ3Rjl2TEZjT0Fmcmk2eVdnNzNjMG91ZmJVdjRidFIxNUhfLV9NTGQ0UzB6U3pDZVVjclluMUhHeEtmQWl1OE9JTHNCT0FNN2s2OXZMNXgyVVRWY1ZKOV9KdDNYZTVLYm5TeVRxbGl2UlBENGFLMVlYNHZRVmNEWUtuUE5EWE5mdXV2RkVlS0VPRmtfN2Rsckg2WkR0Y3JpRmU?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Oil Remains in Tight Range as Growing Supply Outweighs Escalating Mideast Attacks",
-   "source": "WSJ",
-   "time": "2026-12-10T09:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdXA3TUpZVXdDRl9NN0FXNWJKaElrcFRJR2dIeF9OVEVTaXlwMUZ1akFvMlNnNXM4RHRBa1hXU0phNHZYeHBEaVB2bVFKMVRuSFF0NWctbjZfUTBNLUFvMFlLcXd4aVlOb1FNSTB0UmMtMktid21XN2NEMENHcFl4WXNFbGhOUkw5Z2Z0RDllVlp1dWd0M240XzVTMURsdEJIaVdtVUJVeVJNQWxVSmZIRE92RmVpR3NXUFhyUHJJTWVJZG9yMEZ1WTVn?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed's Hawkish Shift -- Update",
-   "source": "marketscreener.com",
-   "time": "2026-12-10T09:29:24Z",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZmdNS19NZF9hN181MXBrRllZTFJEampLMGhkZjZudHZnQkFEVkg1VXZ0akQ2TlBCRXhmdmVDYi1WTlNKTzV6TDZiNXBlclpVam11aU9JYkw4RDh2VXd2WTRCTnFubGlSQUpXZkZmdFNWQzZqWkdtY00xRF9zY1hZcklIc0x2V3RQZ05vMWc2NU5laVZZcVdoM0c4Z2xzdjZtVWxkcjVpeXIxRGQwZVBNU1d4eVh0emJLcV9LSmJXc2E4QldncFhRSTdmalF3YmpEdE9HaTFYaTd2dEk?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Treasury yields are little changed after Fed hike as traders await inflation data",
-   "source": "CNBC",
-   "time": "2026-12-10T09:21:26Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "North Korea spends second day launching ballistic missiles",
-   "source": "Al Jazeera",
-   "time": "2026-12-10T09:20:20Z",
-   "link": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "How Putin’s war is wrecking Russia",
-   "source": "The Economist",
-   "time": "2026-12-10T09:16:51Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakxYUlZRUnQwZnJmWFhtQWt6N2VLNkdHVU8wZ0FVc2JDSE1CR3JySjBLNEZ2dkdnQ1ExcXlkRTh5aE1DSEdlMGVlTnQ3T29kOTJEb3I5WWYzSzVQSFo3Q3pwclpIY0M0N3JicUlOcnFLUTdpZ25WY2Zrb1NHLS02cUxqTVY?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "EU-India trade deal: Member states give green light to signature",
-   "source": "Yahoo Finance Singapore",
-   "time": "2026-12-10T09:16:43Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjdNd3FPQVVwTk84OWhEWnZucmtZTWQ0VEZEcHRpcTdLQzYxQ3pOblNHMWpvZy12cWZaSy14dEF4bVUxZ1FjSmdJM3p5bHRrSG10em5CLUM0RHctS0hvMTFKQURmX2lRU05ldFV1WjdmQ2dZVkktelNfMGZ2ZnplVA?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-   "source": "CNBC",
-   "time": "2026-12-10T09:16:23Z",
-   "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-10T09:14:03Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUx3d0d1VGlPUXlOYzZORmVNOEc3aXdCZHFoNmFaMUVVTXRNTGdEM0p2R25uSUt1aGNXclNhMXEzU2N5akUxZnpyQk92aXl5WXljaS1xMmhuUmtrM1NtbWhiQUZuRUN2VkQ2SGRqSjdIVkl3ZWxIN2hKZVg1cXF1anhPdjl1RUtZSDFiVkhleFFRVllURF9tSGZtT0pOejhXbTh5NkxIWGFhUTRhYWtTaVExT2zSAboBQVVfeXFMTl9pbVh6TEp4U3Z6S3RTSEg2NUVoNXVWRExIWXF1UGcxY2hEYjJGODNtV1Vfckd3bFlRajVjcmxvd1dHS1UxR0wwS1hBaFM4eEFHUjdqNmFrVEhPeXZiYV8xODA1ZUd4WlFTd3pjZ05zby1qakdubC14QXVCeW5iY3luYVpsM1dsNS1HNWlHc2Qyc2QzNmp4TUtuUjlGQjNCS0hTZmhZb3NWam1RdGRQTUlFNktYLVctTGZR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
