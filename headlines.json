@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-10T12:54:55Z",
+ "generatedAt": "2026-12-10T13:23:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 2
   },
   "fed_monetary": {
    "http": 200,
@@ -63,7 +62,7 @@
   "bbc_business": {
    "http": 200,
    "items": 51,
-   "kept": 10
+   "kept": 9
   },
   "bbc_world": {
    "http": 200,
@@ -82,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 51,
+   "items": 50,
    "kept": 12
   },
   "gn_tariff": {
@@ -102,8 +101,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
    "http": 200,
@@ -112,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 16,
+   "items": 14,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -127,30 +126,50 @@
  },
  "items": [
   {
-   "title": "Covenant raises $500 million to scale long-range missile production",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-10T12:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wbzFxQXZDNURPb3hZcWlNYk9COFpKWG9uNUEySV85RzFndnNpeUthaVZpYWhSckdPbk5BT2l5bG5xSlRoZERsdVlDY0N3bXNVNVBmeEZmWlBCdFZBZmdJRVVfMA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
+   "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
    "source": "CNBC",
-   "time": "2026-12-10T12:46:25Z",
+   "time": "2026-12-10T13:22:44Z",
    "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
+   "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+   "source": "NBC News",
+   "time": "2026-12-10T13:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold falls as Fed signals higher-rate outlook, CPI data in focus",
+   "source": "Reuters",
+   "time": "2026-12-10T13:05:27Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
    "source": "CNBC",
-   "time": "2026-12-10T12:39:53Z",
+   "time": "2026-12-10T12:55:37Z",
    "link": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Covenant raises $500 million to scale long-range missile production",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-10T12:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wbzFxQXZDNURPb3hZcWlNYk9COFpKWG9uNUEySV85RzFndnNpeUthaVZpYWhSckdPbk5BT2l5bG5xSlRoZERsdVlDY0N3bXNVNVBmeEZmWlBCdFZBZmdJRVVfMA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -163,7 +182,7 @@
    ]
   },
   {
-   "title": "Israel live: Eisenkot faces Knesset vote to form new government",
+   "title": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
    "source": "Al Jazeera",
    "time": "2026-12-10T12:30:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
@@ -311,6 +330,15 @@
    ]
   },
   {
+   "title": "COMMENTARY: AI is forcing the Fed to break things",
+   "source": "Reuters",
+   "time": "2026-12-10T11:46:14Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "COMMENTARY: Morning Bid: Fed delivers lump of coal",
    "source": "Reuters",
    "time": "2026-12-10T11:45:29Z",
@@ -325,6 +353,16 @@
    "time": "2026-12-10T11:44:39Z",
    "link": "https://www.investing.com/news/economic-indicators/egypts-headline-inflation-jumps-to-143-in-november-93CH-5078955",
    "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "The Fed hiked — now all eyes are on CPI",
+   "source": "CNBC",
+   "time": "2026-12-10T11:43:44Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzQ5dWs3cUdDekh1YThCZHhFRUd1ZUY5bGRXaFdJRWFMZXdtd21nTTU4UTdLMXlIRUJOZVV4ZklBOVFsV1BmdE4wUUplUF94V3dyMEs3SDkwdGVBTXhLYnZ0VVpGZWdGT0pGN3RjdXRSTXFrUTY2MmF1anJiVjkzUNIBhgFBVV95cUxNdHh1anZycXdzTHEtempGanFaOFIxSThRYWN1NWVsZllIOTEwS3JybkpRTERqOEhaTmNBYVlpQi1tbGhPNDdsQTFObVktMnZLUmVoandvSFhTZ0U0bkVRZDA4T3RaOXVSeXhsWDl2TDZNbkJMWFRPUUFFTFJiTFFtUnRla0d0UQ?oc=5",
+   "tags": [
+    "FED",
     "INFLATION"
    ]
   },
@@ -401,12 +439,30 @@
    ]
   },
   {
+   "title": "How Can Lockheed Martin Benefit From Rising Missile Defense Demand?",
+   "source": "Yahoo Finance",
+   "time": "2026-12-10T11:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmM3TEVMcTF4QkN6anJOQkh4UE03ekc3eWM4VVphb3NHVUNWVVpPT1pEWEFpM2JLaDF2RTJuR05KaDdvX2NuWXNmLS1TLXBjNHRQaWhVUkZSZVFZYmVkUG1XZDQ1bU1jM2M1b1JlTzhmaUpDQXdBRURDa0Fqd2dtT1NXdnN3dXVXQlFFcTM3SElVa3Bzd2tfVjdvenQ0cU00RndiclR3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
    "source": "BBC",
    "time": "2026-12-10T11:20:41Z",
    "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "LionGlobal Singapore Physical Gold ETF (GLS.SI) stock price, news, quote and history",
+   "source": "Yahoo Finance Singapore",
+   "time": "2026-12-10T11:20:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MjdHOXBsR3hvZ1dpQWxzWW1sSzIxdjdoRXpacWlNUHF0ZXRXa0ctMlhLSGtkUkJrN01rRzg3S0g5VjJMeFdRN2pabzg0aFFiLUR4aA?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -438,24 +494,6 @@
    ]
   },
   {
-   "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
-   "source": "Reuters",
-   "time": "2026-12-10T11:02:22Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "COMMENTARY: AI is forcing the Fed to break things",
-   "source": "Reuters",
-   "time": "2026-12-10T11:01:18Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Oil Falls as Market Focuses on Surplus Expectations",
    "source": "Investing.com",
    "time": "2026-12-10T10:49:00Z",
@@ -471,6 +509,15 @@
    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNajh6NnV3M0k2THNJaGRsWFUxN2JwQ2YtNXBMQ213by13MmQ4azhBYzdUVF9peVhPYUtfSEM2OWY3OXh5eERCeV9ONDZVVTlhWUxlVm42ekxuLVd6ZlUweC15UlgzZ0s0VndpRjhyQWx5SmtWMjM2d25yYVFzeW11MkMtdEtEUl9Fc0d4MWsxc1NNSUxXckVjRjFfSVo0UnM2cEt4Mk93ZlBsa1YtUElnX3JXYVdPTUU3bDlNR0pJMGJsa0llUkpLSzh5QVE2a2pldUhOTFYtWWw3WEJxakZtb2FkZzRURzBXdWVjellLNzNKV09YcTM3U1g0cWpVaW9NMk9ZRm5WOWo1bExqZEM4ZHlTaXBYZXlKU0xwNGV6cG5rT0M1dVYtQTdpQlRhN2xFWjdiWTE2aHhpQ083VExZNzBvcHo2b0wyNk9ZRTlaeklNaU92SUNv?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
+   "source": "TradingView",
+   "time": "2026-12-10T10:42:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTXZGVDNMXzktSHRCa1lHOUFzdlFlcC1Cb0hDa2gwdjZpb0hKWjg3U1czWHIwM3RHOV9SVmNPNmpkVXQ3VE1Wdzh0V04wUVBKR09paDRuU1ZHZ1g4UWJWaFlmTEkwUGJ2al9LX1UzRWNfYk40MEY5WlVORWpmanNyQzU0MUhtU2JaMTc0QTNvZDIyc1R6WHZzS1BYaDdyS2pOSlFpejdUeTkxNXhPSFluYkpjZFFaZTZ2cHFUeEZ6bEphUjc2ZHcyX2VHUUhfV09BcDAtdldxQU1BdGNxemZ5TkU1ZmZUTkRVdi1TVXBlNllINTBKRGR4bGR6OWxnUQ?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -636,51 +683,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWdTSGZTWDludVltUnlGVXNYMkFMOUFTUTNranRjYW4waDBNUEswTEp3dkh6dTNiVzlsVHlZUDdqZjdDUVVEcDBzRjZNUjY3LXFReWx4Rjd0SVdIeDg3cThIQ0lmbldXRGdKZ0hJSWpWSmp3YWdwaFdiVzRSUU5ZUzEtbnZzc3AzVlhRYmVvMFZFSDNqanpubGp5ZTNBM093LTlmYXZMcXlGbHJqdU5JRng2WVF6UVk?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Iran Marches Toward Developing Nuclear Missile That Could Hit US",
-   "source": "Newsweek",
-   "time": "2026-12-10T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkhvbmhUNzN5U1pjcG5BNEd5bTE3Y3BvNkUxT2JXdUl2MnhqUEZJSnF3Z3dtUmlXeW9lSE5CUVAxd0FaLWdyc2pRQTk4ZXEza2dJcDdqdnlWRHBsdENUY2VWRnB2X1BlQUl4QUg5aVUzWWFCS283T2JtSFZWSWt2MHNkeUQ2ZExzeW5IbkVSbHRjWmhRWVhBaEdUUVRBREE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
-   "source": "NBC News",
-   "time": "2026-12-10T09:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "As War Weighs on Russians, Putin Holds Marathon Question Session",
-   "source": "The New York Times",
-   "time": "2026-12-10T09:57:41Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
-   "source": "The Times of Israel",
-   "time": "2026-12-10T09:53:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWvSAbABQVVfeXFMTlNONHNBUWJyelFaSnpDd1lUR2xmaHc2X2JzamRQV3g1RzJINjVSNzdvNkFsSmRRWTRGQW4xMmVNaDFQSFg4VlppRTVpdzF0ZTFoS0kzZU5ESkVROUNtaDBnQVJvMERyYmhaN0h6cUdhY1d2dlVsZWV4NDBsMmFZOFVvSlRncnJEa1BpTi1BWE5aOXFLdW5xSmRwYW96UnpKb2xqTkoxZkhObnllcnZ6dDc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "source": "CNBC",
-   "time": "2026-12-10T09:51:53Z",
-   "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
