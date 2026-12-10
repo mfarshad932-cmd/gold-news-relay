@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T17:10:15Z",
+ "generatedAt": "2026-12-10T17:38:38Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 12
+   "kept": 11
   },
   "bbc_business": {
    "http": 200,
@@ -96,23 +96,23 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 48,
+   "items": 49,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 0,
+   "kept": 0
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +126,43 @@
  },
  "items": [
   {
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "source": "CNBC",
+   "time": "2026-12-10T17:31:32Z",
+   "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "How Fed chairman Warsh is viewing financial risk",
+   "source": "Axios",
+   "time": "2026-12-10T17:28:56Z",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UNWtLQnNuY1JUeGs5RG1RZzE0WVdidmgzMDRyZjljbzlMWlQ3OGY0ZzRNMWk4Q0lBbExYcEptZ09BRlNRbzVyaWI5bGRmODZ6d3k0QmdsTTNVOWExZjJ1MzBRVjVzcnV3M2I2UXpPN0ZPTHp2dU1YenBMbw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Morning Business Report: Federal Reserve raises interest rates as FBI warns of accelerating AI cyberattacks",
+   "source": "41NBC News",
+   "time": "2026-12-10T17:18:56Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1RLODRtQlMzcEFpTVpfSlVkM3BocWJKYXkyQ3A2VjZyNllYMkRWQjFpTklzQXhoMHVfTVo5U0k3QlBSSnNtYWtwckVkcjZpcEMtQjUzMENJX3hRamhWd0FMaVNjYkJTRjZRTkY4UGxjU0pjQUVRV2phb3JnTkg0bHdVRQ?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push",
+   "source": "Bloomberg",
+   "time": "2026-12-10T17:18:30Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzZNR0FOLVQ2eGJzdmhLeWd1QmZKeHQza1BZRl9aMjBLYkhob3J6NUdscmxRMVN5N1pES1c0X1pHdzZCS01ubHpHNTdEbWtmNUhHSmZFNmM2aGthV1QtelVfSFFxNXhnUms0NHdUay1iR0hGMG1fRDRldlhGdDhTMzVjSElCVHFxXzgxVTVLLUttRHZDVmFTd2doNGt4bUQyT1JuOWpfXzl4UE1IMmJIdE05NDU?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
    "source": "CNBC",
    "time": "2026-12-10T17:06:47Z",
@@ -135,12 +172,41 @@
    ]
   },
   {
-   "title": "How Fed chairman Warsh is viewing financial risk",
-   "source": "Axios",
-   "time": "2026-12-10T16:57:54Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UNWtLQnNuY1JUeGs5RG1RZzE0WVdidmgzMDRyZjljbzlMWlQ3OGY0ZzRNMWk4Q0lBbExYcEptZ09BRlNRbzVyaWI5bGRmODZ6d3k0QmdsTTNVOWExZjJ1MzBRVjVzcnV3M2I2UXpPN0ZPTHp2dU1YenBMbw?oc=5",
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "source": "Reuters",
+   "time": "2026-12-10T17:05:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Senate to Vote on House Shutdown Stopgap, GOP Leader Thune Says",
+   "source": "Bloomberg.com",
+   "time": "2026-12-10T17:01:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU9Uem10NHFPZ3NPaXI3UzhBQWJTSnpuTi0xZTBFY3RiZkE3bjRuay1WQzk5dU9haDR5QlA5VWZUUmh5Rnh3V196ZTludWZycTE5bzc4SlpCT3pUcUV3SzNVOF91YnVHSkNtRGVmem11UHNObGlVeTJyRm95M0lHR1JycWZzWFY0OFdxSEdzc2FSUUc4bExTQWJKclV5VGszRlVlWU1xbUptb3d5anhrT2wtNA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Shutdown Odds Shrink as Senate Shelves Iran War Funds Dispute",
+   "source": "Bloomberg Government News",
+   "time": "2026-12-10T17:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVVLRWp2aTh2TWtBcTZMdVMtQUdJZTdlUHpqRU5xSDJTRnRfSzFGSjBsNEVIN3BiQUZoaW82WXEtTHhvVEFCNmJuU0dpdGFFdjFrUHAySXAxejlyeXJRNmFFYjNrWlVwd1dpYWZHWmhTUWxEUUZkZUoxY2FMVHAtbFhMalF6YkpMZjJzU0tfNnB5ZFEtVGd4ZklQOUdXSlJPNFJXSmRmcktVbnE2QzZudkRB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "source": "Reuters",
+   "time": "2026-12-10T16:59:10Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "CENTRAL_BANK"
    ]
   },
   {
@@ -150,6 +216,16 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjBsWnNrN0l6T1NWaGZEMEtCYzZFNGhyLVhacGtsLTEzc1JMUnliSEZYalAtckViajZtUlhyc2hCQ0Rrc0NVTC1HMlIxMzFqaS05dFdDME9OZ2FCUnFFXzBycy1JdmJEaUpoeEpINk9EQ09sSVYzaHJWV2c5aEc3VEV1VGt6Y1dzV2lYN3c0WVM0a3dUbVQzTGpLVmY4YWJuMTNkbzAwR1EtOVFPaFp0YUxJSDlXV0Y5Vmx6V09R?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes",
+   "source": "Bloomberg",
+   "time": "2026-12-10T16:53:31Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVWRjTE1waHJIaHZ0eUdmWjVTQ19IZFlvNXVhcW1YV2Z4ZHFXZjU0N21KTDdzRExHOWdUai1oaTZqLUF3bnFzbDlFNF8yWW5ybFFHZklRdWdJZktyNlEyVDducWwySVpoSmFyVHlmNUdGaUpGSVN0V3VEcm5LR2xFQUJJSXhKU3VJYzBzUVYySVdDaDZPLWpWcl9fRXlXcDBFNTJSR0RmY3hENUxfOXRGVGRn?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -226,6 +302,15 @@
    ]
   },
   {
+   "title": "What's Next For Israel And The Gaza War If Netanyahu Is Finally Ousted As Israeli Prime Minister?",
+   "source": "Forbes",
+   "time": "2026-12-10T16:36:30Z",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUFZLelhRSlQwX09UMnFWVFBWUi0yZXJqZTRMaDZQM2g3WEVDZ2VNT0w3M3lNWFRIeUMwSnEtUE5RczBTQlQ1a2U3U2E4eEc4MW5kLU9POTgtSl9YWElTZ1Nia2JUZ2EwVDBGR1M0N05aN0c1QnRGbi0tZ0FIM21ZRmx2RWE0djBKT04wVi1WeUhST0xtckN6WXdxdzJ5akp5TVRERzF5WXNHa29EcEo1cEV3M05CeWM2Si1BLTFpdXRqbjg3YVVqNlJVZ3FoU2ZwcnZGR2NLVmstUmxIRVE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "India and UK discuss closer trade ties and iron out differences over whisky",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-10T16:35:32Z",
@@ -263,7 +348,7 @@
   },
   {
    "title": "Big US Bank Stocks on Track for Bear Market After CPI, Fed Hike",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-10T16:32:20Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczhVTTZpYjQ3d1NrWTJKWll4MlVtVTRvNG1RODM5SjlrQzFGUVNhVFVTbkVObzdxaG9HN2JicUZWM25wUFdPdDkwWFdTWTltZnhEVDA4a1RRM0xpNFdYZnRqRWlDYW1Rd3ZkYzV4ZGFaUXdUSURVWHh5Um1YR0lQQi02bXQzMWppWjhld1A4YVhaZzRfR05uVUd1ajdXckJmaFZHVGJpNWdsY2tLWmdLUFEyNA?oc=5",
    "tags": [
@@ -315,15 +400,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2FoNWJidWZZSUJHNXI2SWVhT1Q5OFlycFR1bkJjdDYxT2lJYzI2SkN6a0NlWks1WVh0Uk9aVUwzTFpGNllYQWhiSHFKOUwyMVlDdFlGNHI3emZOT2FzcHA3b2xZN3hrV3cyRHFNZ0NDSGN6eUZvVGlVWFRLa2JWek1TLXV1azRSem8xZDlBRm1JVGhF?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "source": "CNBC",
-   "time": "2026-12-10T16:11:12Z",
-   "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "tags": [
-    "RATES"
    ]
   },
   {
@@ -581,15 +657,6 @@
    ]
   },
   {
-   "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
-   "source": "Reuters",
-   "time": "2026-12-10T14:40:55Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtaTnB4VFpDR3d1OTZ5emREVWpBc1FPMFlISGRURkwzU0U3RElKZ1F1NU1VNW5sN2stNmRFQUNILVJ1NC1xbGFpTkI0YVE0NTlEV0E5a3hIRXZfaWIzaUFhMlRDLTltaUd6ZWRsN2FXS0hQTk9ab3gxRVpCcnMyMUhlNHdiV1R0TFpHaS11N25ZcXp2eFRaTWVKUmI2WnYzZnZUbFRSS3BRcHFLTTFXeHdxc3pjMm1FQm1J?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Wall Street Split on Fed Restarting Reserve Management Purchases",
    "source": "Bloomberg.com",
    "time": "2026-12-10T14:38:48Z",
@@ -599,77 +666,12 @@
    ]
   },
   {
-   "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions",
-   "source": "Reuters",
-   "time": "2026-12-10T14:38:38Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
    "source": "NBC News",
    "time": "2026-12-10T14:38:00Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1N3NXRvSnd2WTFZMlR2VUlCTWtwMGFoYnNxbTdCNEZWZndjQkJSTUttNXI4bXluR2VRN09iX1JSYXhMU3lnSXFmSnFXeG4ySF9YYnVFallRS3JOZVhBdUh4OTZRODV1YzdlcmxNTk1EZVJZQTJpMVpKS3pJOHAzYy03bTc0SkZSQVdpeUZnSUoybVEteEVGd3FJVEhaWnVFYklKbEV6TU4xVWY0VWc?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US inflation steady at 3.7% - here's what is happening with prices",
-   "source": "BBC",
-   "time": "2026-12-10T14:37:50Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data",
-   "source": "WSJ",
-   "time": "2026-12-10T14:36:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "RH earnings in focus as tariff boost fades and stock nears 52-week low",
-   "source": "Investing.com UK",
-   "time": "2026-12-10T14:36:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcUhIREl5dWxULXUybmxuZnpJZ05MNENsXzVwYjlYS2lKQ2JuOWtLMTdVNjVjdmU5UWtTUDh0dkVVcWVMVkJ6aHdwaFFJVWk4eEluSVdjNlFBSGpNY2pmYUFiQTAtcmlJVkQxOUw5eFAzRVZqMDZkdV9zMWJtT0tVNHdWbHJ3ZlB4ZzE1UTJvRWxjZS10dUNCdFBOcWZFZDNiUlAwUnE2Xy0zQVRMNUJ5SXE2S1YzTEp0OTRDZkZzd2w0VHkydWZMQlRn?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump Says Warsh ‘Doesn’t Want to Take On’ Fed Board Over Rates",
-   "source": "Bloomberg.com",
-   "time": "2026-12-10T14:25:49Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVpRdFVJVTkxR2VfTG5WQXFWUFl3aXlUbjhIUndfRmV4aXV3VkxWRDl0Q3pjQ0tDRHFmUDYzb1o2Nzh4SzUyX0JuMTFGQmZOVkR4RFo2UGdVX29qT0MwdUJhSUE4cHpORkdjNWNqcVhfX0FCVE5VLTNFWk5DTEVaU2RkaXhXMmFTRTRuNXZ4RXltRGxXLTAweXU1YlFVMVFKV0tDX3FMZllzOEVVaWxqbUJ3?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "U.S. consumer prices fall 0.1% on monthly basis in November amid easing gas costs",
-   "source": "Investing.com",
-   "time": "2026-12-10T14:23:51Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-consumer-prices-rise-37-yearonyear-in-november-5079480",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Inflation stays elevated in November as holiday shopping ramps up",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-10T14:22:58Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
-   "tags": [
-    "INFLATION"
    ]
   }
  ],
