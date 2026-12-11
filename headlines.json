@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:14:20Z",
+ "generatedAt": "2026-12-11T09:42:29Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,12 +47,12 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 4
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 12
   },
   "gn_fed": {
@@ -91,22 +91,22 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 21,
+   "items": 20,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 48,
+   "items": 47,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "gn_oil": {
@@ -125,6 +125,25 @@
   }
  },
  "items": [
+  {
+   "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
+   "source": "Yahoo Finance",
+   "time": "2026-12-11T09:25:02Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
+   "source": "Reuters",
+   "time": "2026-12-11T09:20:33Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated",
    "source": "Seeking Alpha",
@@ -173,6 +192,15 @@
    "link": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Supply Outlook Weighs on Oil Prices",
+   "source": "Investing.com",
+   "time": "2026-12-11T08:25:00Z",
+   "link": "https://www.investing.com/analysis/supply-outlook-weighs-on-oil-prices-200693376",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -346,6 +374,15 @@
    ]
   },
   {
+   "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+   "source": "AP News",
+   "time": "2026-12-11T07:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
    "source": "Reuters",
    "time": "2026-12-11T07:10:09Z",
@@ -398,15 +435,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJkejl3Q0hjZTVrcGZHNmNDSGF3aGV6Tnk2ZlRDY1N0cnhCaldlSVhIbnVVQXpLM1E3RjNVUGZrZnowbTZQQm44RW9Cb3BUR05LWlpKUXhGWXBVaVM1YWJaTGNIV3lPYVRaaG5aNXFnNlppWEg2Q05HVEFHM1Y1V2EwdFpyczhmY1Uyb3BuR1Q1RW1JMU52d2JBd3JIQkNrSk5lanZmNEhJLXBZY2dIUjRxNWxBeEJJLXItWWdwVGs4Zw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
-   "source": "Investing.com",
-   "time": "2026-12-11T06:45:00Z",
-   "link": "https://www.investing.com/analysis/oil-prices-slide-as-markets-bet-on-a-middle-east-supply-recovery-200693368",
-   "tags": [
-    "OIL"
    ]
   },
   {
@@ -661,34 +689,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "WTI drops to over two-week low, below $80.50 as ample-supply concerns offset Mideast risks",
-   "source": "FXStreet",
-   "time": "2026-12-11T02:00:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQk5fbWJKWGhRZVc3ZWQxRnl4bDlYUWVINnByRFV2MmRsbUUzOHh4emc5d29pOE5NTFZLUWhIN3pERDgtUkNhX1AxN01XaFgwZC1ub2JscUw2VlV2MTdYdy1mTTdXbWhjcTNoc052aWVqTThBaWJrZ0R2NUlaZzBWWkVPYkRfaG5MMWFacXZpcWRZQjlMZkF4dUFINGh0U05pMkVzMjBQc0VOV1RoVHJ0NnU2VE15aDJ3LXNaTVN5Ym1vV1BUdk1oT19n?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Dives 2.5% As Dollar Tests Yearly Highs",
-   "source": "FXEmpire",
-   "time": "2026-12-11T01:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NKell1Zm5uZTRHUzZIMHJwRW9jbC0tQWp1WjNST3Nnd3pjMnZSNllSN0o3MU1ORFNQeEkyQ2Rkc19NSzJhVkdLMVZlcDMwcGNWOTVueWVMQ1pMengtMFY5TUdwcDdaWXVKQTFFd19qeUxuWUJfdjkwNW1sWElwY0RldWYtdVhwV3V4UVhaTmNOLUluTzZQbV9Tby1ZV3p1LTlzeE1qeTRYbll0ZTczSmJMdlRFVGI2a1Vvcl82QnhCUVF6OEpfV291NW4?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-11 — cnbctv:04d4e7be8094b:0",
-   "source": "TradingView",
-   "time": "2026-12-11T01:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13a0dtem5pZlpGWmlFOTIzbGMtZ2tDZ3FxZk1JRGRPeUhzTWp5SldRMTZzNGROdFNSZ3RNMjk4NE9jc0o2UTFjUkVsVmEzZng3b0N4cUh5bDI4SjBBTGYtNS1QLTRUSFk?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
