@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:17:40Z",
+ "generatedAt": "2026-12-11T08:46:00Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 9
+   "kept": 10
   },
   "bbc_business": {
    "http": 200,
@@ -86,12 +86,12 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 40,
+   "items": 39,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 19,
    "kept": 12
   },
   "gn_war": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +125,54 @@
   }
  },
  "items": [
+  {
+   "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "source": "CNBC",
+   "time": "2026-12-11T08:44:12Z",
+   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+   "source": "Reuters",
+   "time": "2026-12-11T08:43:18Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "US chip controls are alienating allies rather than containing China",
+   "source": "Al Jazeera",
+   "time": "2026-12-11T08:30:44Z",
+   "link": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "source": "The New York Times",
+   "time": "2026-12-11T08:17:35Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3Q0SXJ4NEJDRUVyX3lBNS0zSUQ5MDhjOW53REhxajFoZXhQVjAySEpYMkRMTndQVUVxT29GTnI1TXV1ekpaTV90N01mamNGdnZxcG5Kb0ZBUU1UaG9uQ1M0QXFyeV9CVGZCWmpyZ1dfUXJScUpPV2xPQTBKM1dlMXhsUkdPWDNHMi1JWUdWWQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+   "source": "WSJ",
+   "time": "2026-12-11T08:16:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTlVVTRNTE5hMVlROW50RDBpU0FPaS01SHVGREdFalF3U21vLXZ6US1pMFpQQ3hTYktudjFHVEdQNEx3ZTFFY1pxZkhKeDdxWlBVbjBUdWJWdjRLUGlORUQxMmxKMFlMTHJ2dXVUYnlWMkRmU0gzUlJIXzN3UjlhdnhDTnF4MjBTV2djRW9COUloRHJuZWw3d0RXQ0VjcF8tSmJlbVhTdWhrTDd3a09XMFF3?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
   {
    "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
    "source": "Al Jazeera",
@@ -153,16 +201,6 @@
    ]
   },
   {
-   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-   "source": "Reuters",
-   "time": "2026-12-11T07:51:26Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
    "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
    "source": "Bloomberg.com",
    "time": "2026-12-11T07:51:00Z",
@@ -187,6 +225,17 @@
    "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
    "tags": [
     "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
+   "source": "FXEmpire",
+   "time": "2026-12-11T07:42:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5",
+   "tags": [
+    "USD",
+    "INFLATION",
+    "GOLD"
    ]
   },
   {
@@ -256,6 +305,17 @@
    ]
   },
   {
+   "title": "Gold bounces off weekly low; not out of the woods yet amid Fed bets and bullish USD",
+   "source": "FXStreet",
+   "time": "2026-12-11T07:14:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS0pnbjhNd2N2b1BEX0djSS1SMTlLT2tiLV9na3NOazdwb1U2ZUxUbUZXSmIwa3M5NFRVXzRUZE1jemktQ2RKTmUwdV9tUERmZVNGbDNBUFE3RkN4R2tOLWlaN1NWblpoVWstNW5Vdmd0TTBCRjNHSnR1X2NvWGJ2aTVsTkRHczFTU2FoN0VnVU9tdldSR3dlRHYxYlhLc1lDUHJsUmpnV3ZySU9qeU5Ia1BZdUpVVEJyT3UxMjliZEFxUWd6b2hzQQ?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced",
    "source": "AP News",
    "time": "2026-12-11T07:14:00Z",
@@ -289,6 +349,15 @@
    "time": "2026-12-11T07:01:00Z",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
    "tags": []
+  },
+  {
+   "title": "Rules That Made Companies Richer Are Now Making Them Vulnerable",
+   "source": "Bloomberg.com",
+   "time": "2026-12-11T07:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZlV6SndsWHNnX2pEei1EVWZ1RE9tcnBXc2JuWjNDcFYxb1JfS3NTUS1WMW5hdmFsQ0wyRzhkVTkwWjBLQmFwdjJROXBqcUExWkZuWEE4VHhRUHRCSG93ZmxyclhSbDdoWnJQZnpwNDFaZDVKa0tua090WjlwNzQyaDEyUHROR08xX0oyaTRDaUtFVHRVdTMzWnRtZXF5MUx2Q01Nb2RYNHk3aHIycW93cEV5NnljMG8?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
   },
   {
    "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
@@ -375,17 +444,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold seems vulnerable near $3,650 as Fed hike bets and geopolitical risks support USD",
-   "source": "FXStreet",
-   "time": "2026-12-11T05:50:25Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS0pnbjhNd2N2b1BEX0djSS1SMTlLT2tiLV9na3NOazdwb1U2ZUxUbUZXSmIwa3M5NFRVXzRUZE1jemktQ2RKTmUwdV9tUERmZVNGbDNBUFE3RkN4R2tOLWlaN1NWblpoVWstNW5Vdmd0TTBCRjNHSnR1X2NvWGJ2aTVsTkRHczFTU2FoN0VnVU9tdldSR3dlRHYxYlhLc1lDUHJsUmpnV3ZySU9qeU5Ia1BZdUpVVEJyT3UxMjliZEFxUWd6b2hzQQ?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -503,16 +561,6 @@
    ]
   },
   {
-   "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "source": "CNBC",
-   "time": "2026-12-11T04:27:10Z",
-   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
    "title": "US House votes again to end war on Iran, with support of four Republicans",
    "source": "Al Jazeera",
    "time": "2026-12-11T04:24:19Z",
@@ -538,17 +586,6 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
-   "source": "FXEmpire",
-   "time": "2026-12-11T03:23:57Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5",
-   "tags": [
-    "USD",
-    "INFLATION",
-    "GOLD"
    ]
   },
   {
@@ -651,40 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeVVtcGl4TVlWTjhRdkZ4RjdQMEJRMUYtZWhsYXNhUDNIVnZrNU5EbjE0UTVaR25MNTM1d1pSUlZNX2Q2TVY1RkZ3U0pESG5BS25YcTVwT1FacVBNTll1bXVzQnM2VmVHMzlTZDcxUG1SWG9oMzdETE04aktRQV9zRmhzbGhUbWJ6UDlDbEdodEFJOE5qSzQ2R1h3SmVZZzl0R2FXLXBYMTVXbzZjeTZLb05tMDRpaDlRaG1PaEQ1TDkyX3R1V2lfdkpWVktQU3Y1UlVPRmhrcjE?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "source": "CNBC",
-   "time": "2026-12-11T01:35:49Z",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-   "source": "Al Jazeera",
-   "time": "2026-12-11T01:34:40Z",
-   "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-11 — cnbctv:17c50c2dd094b:0",
-   "source": "TradingView",
-   "time": "2026-12-11T01:25:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VUVBkMUFodDhmOHBzT2JJbDEtcmlmSHRfWFRoRGp4OXdwcEc0OW9zMjBQSVR5eklkbXdQbk9Od09KNXBYTjlnZXJmVy0xZm5MUURmY2dPVGpJOE5DcVVyT1N3V0loUkk?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-   "source": "CNBC",
-   "time": "2026-12-11T01:22:06Z",
-   "link": "https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html",
-   "tags": [
-    "CHINA"
    ]
   }
  ],
