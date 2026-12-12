@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T12:38:32Z",
+ "generatedAt": "2026-12-12T13:06:53Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 6
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 5
   },
   "aljazeera": {
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 37,
+   "items": 35,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 40,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +126,42 @@
  },
  "items": [
   {
+   "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+   "source": "CNBC",
+   "time": "2026-12-12T13:01:01Z",
+   "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
+   "source": "CNBC",
+   "time": "2026-12-12T12:46:42Z",
+   "link": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "source": "BBC",
+   "time": "2026-12-12T12:44:39Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Quincy Institute's Hadi Kahalzadeh on the war's toll on ordinary Iranians",
+   "source": "NPR",
+   "time": "2026-12-12T12:40:36Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbk5DNWRwank3N21wZEhDaERRdWJvdWd1VlNoVGIycllBZHFBblJiRjFtQUl0OHhfa2p2NDN3S2FTODFVekprTkNqRFIzeHd0cUVwcHFjNUJweGpOZTdzSkdoV0s4M0dVV3h3NHNzWTN6OUJEWS1wVi1zV0NkRjdocTYyOGhCQUEyX1NoNnQ2dzQ0ZEwyUnRIQmczSTBLZWVUUklmV19BY285VlpNWkV6OWJLTTBTeGc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
    "source": "Al Jazeera",
    "time": "2026-12-12T12:17:15Z",
@@ -138,7 +174,7 @@
    "title": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
    "source": "Al Jazeera",
    "time": "2026-12-12T12:11:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmdGYzlEeFZSOUMtWFpvWlF2RlJYeDVTRWRJSTcyb1dUaERYMHZMTnRELWVLR1NhTDB3QVRxTFY5R1JHRWxBTWREd3lqTEsyS0JwWWZUWFA2YlMyd05uWnFJM2xWRXg2SVB5akthS20zbzRBRGFSd3ktQ01abFo5RHRzNlF6RXdSazViRUg2ZGNwOUhwSUM4RkZiSWJGS2pKRXV1bndXZXZRQjdzOVRrRUkyRdIBuAFBVV95cUxNTnItVXRwa2NTSWstRHNWRlBsdmlzc3hCdl9JeTJSUy00YkJISXcxZ3cyN296amYxb05UeUpVdEdEOXVoWUpCM1FRV2dMUlM3M1h4N0JaR2F0NnNzSUxkRzBMMmVCOXQzSXdaVHJNaGRtUFFYRW9XSnZWUXYzYk5teEtGQWdyUFdPY1RkRU92X3lSd1VGeUtMRVJRQzZta2lOVldFNHh5RkhqRkM1ZzRoeFFWVm5rRFo0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmdGYzlEeFZSOUMtWFpvWlF2RlJYeDVTRWRJSTcyb1dUaERYMHZMTnRELWVLR1NhTDB3QVRxTFY5R1JHRWxBTWREd3lqTEsyS0JwWWZUWFA2YlMyd05uWnFJM2xWRXg2SVB5akthS20zbzRBRGFSd3ktQ01abFo5RHRzNlF6RXdSazViRUg2ZGNwOUhwSUM4RkZiSWJGS2pKRXV1bndXZXZRQjdzOVRrRUkyRQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -148,15 +184,6 @@
    "source": "The New York Times",
    "time": "2026-12-12T11:34:24Z",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "source": "BBC",
-   "time": "2026-12-12T11:25:39Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -399,6 +426,15 @@
    ]
   },
   {
+   "title": "Ukraine",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-12T05:08:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hbGpUQk9QR0hLUktWVHpaTE9CUkxBbUhkM1UzTHh2MGlWUC04VlcxTmhkQko0U01RZWVWNTFMWG5LVkJpTkc1OWVR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
    "source": "Al Jazeera",
    "time": "2026-12-12T04:48:51Z",
@@ -448,15 +484,6 @@
    "source": "The Economist",
    "time": "2026-12-12T04:10:20Z",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWGxMQWxYbVBsSzJFRnc0ZzJGRUJ3aVhzZkhkdy1SM1l6SWlva1pTWXR1SFJ3cExodUFZdG52WVNLelBNT29SWUhVUXJYcFptUjRNbjh4VnVuelhwcFJKUC02UEVDa2VZUWlGWXdrS2lha0prREJ0WUF1MVAta1J1S0puVThjcU1lRXp5RG0xZ1J0VWhLWlNn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-12T04:07:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hbGpUQk9QR0hLUktWVHpaTE9CUkxBbUhkM1UzTHh2MGlWUC04VlcxTmhkQko0U01RZWVWNTFMWG5LVkJpTkc1OWVR?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -642,33 +669,6 @@
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Are we heading for world war three? No, but maybe for something just as dangerous | Timothy Garton Ash",
-   "source": "The Guardian",
-   "time": "2026-12-11T23:55:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSllHcU5ueThTUGFNVE92XzgxQnFWX1locVpCSnVlM3paUlRIRHltV0s2UGZMaFY1Y2NadTFkQ2s3aEZybGNreHlITnJaVjA5TzhodHRvYXR6anlvS29lVGNhUUhwYzk0MThsYjVpWHhlRzJfUXF0U0xmYlpBdFBycHFLdkNJaFM2SVFaREs2WWgyM0JQNHhKUVhn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "‘I Put $50,000 Into Gold in 2019. It Hit $173,500 in January and Fell to $118,300 This Week,’ Says a 71-Year-Old Retiree Weighing Whether to Sell",
-   "source": "Yahoo Finance",
-   "time": "2026-12-11T23:41:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSTRkMGxaSE14MjRJQ3NGaVBnOUFJVlI0cWlFLWlTcTVmVWNRa25reVZkNVN1WjdOODhUcFZmVXpVR2M3ZFJ6ZXF1NTBubHRlTS1UMlJNVmlnVVNFaFQtVHFXd2syLVRQTlh3SS12YlA0aVNreEQ4TmJKbzBHdlo4bFBpT3lvMGhPS1BOWkdsMGZaNVcy?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "US stocks end mostly higher and bonds gain as oil drops",
-   "source": "Reuters",
-   "time": "2026-12-11T23:32:38Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
