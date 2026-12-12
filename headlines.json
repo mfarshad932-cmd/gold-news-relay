@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-12T03:39:58Z",
+ "generatedAt": "2026-12-12T04:08:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 2
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -72,7 +73,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +82,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 38,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
@@ -96,13 +97,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 49,
+   "items": 50,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
    "http": 200,
@@ -125,6 +126,16 @@
   }
  },
  "items": [
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Bullish Recovery Faces Critical Resistance",
+   "source": "FXEmpire",
+   "time": "2026-12-12T03:47:44Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjQ3ZmlFM0NSM2FpMHJlbTVvTXY5RHRqbDByNmlsRHNmWTN6Mkk2cWZTaE00QnAxd2UtU2t3dXk5Nk1DUll0aU5aR2hJaFl2T2hzSDJ0ZGxxS2F5MGFDaGViTkVZTWN3cUJxTWpPbFR1and4UUFUdmxKNHZlMzlZS29YdWFDYjhHYmxEaUIwV2l2OUptSC1BdUUwVVlIZ1NQbXNFVS1qeGpoZVI2OEo0OURuaDBfcHBmaXhqS2pB?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
   {
    "title": "3 U.S. Manufacturing Stocks Retail Investors Are Screening As Tariffs Return",
    "source": "Yahoo Finance",
@@ -181,6 +192,16 @@
    ]
   },
   {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Oil Dives 5%",
+   "source": "FXEmpire",
+   "time": "2026-12-12T02:29:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDBmZE91RFlyQXI3THdTalpPblVIRnVERjJSdW1FRnp5TDhHVGh6Z1l5ZVRscmF2dHg3S1JIQmlhNjRESkx0SldSWElDWm10clhXR2U0Y2Y3NnJFa0RlTlliTEpOcE5mSldXNE5OUkVhajVhNEhOalBrU3pXS0dRbnowUnlSNWJRa2tkeGN6MlJiakVqNlhTZUVKM2xIbWZXbmhPZ1M1dlI3bklwMld0bXRBUzBSZUhr?oc=5",
+   "tags": [
+    "OIL",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
    "source": "Bloomberg Government News",
    "time": "2026-12-12T01:58:00Z",
@@ -196,16 +217,6 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold (XAU/USD) Price Forecast: Bullish Recovery Faces Critical Resistance",
-   "source": "FXEmpire",
-   "time": "2026-12-12T01:48:24Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjQ3ZmlFM0NSM2FpMHJlbTVvTXY5RHRqbDByNmlsRHNmWTN6Mkk2cWZTaE00QnAxd2UtU2t3dXk5Nk1DUll0aU5aR2hJaFl2T2hzSDJ0ZGxxS2F5MGFDaGViTkVZTWN3cUJxTWpPbFR1and4UUFUdmxKNHZlMzlZS29YdWFDYjhHYmxEaUIwV2l2OUptSC1BdUUwVVlIZ1NQbXNFVS1qeGpoZVI2OEo0OURuaDBfcHBmaXhqS2pB?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -241,16 +252,6 @@
    "time": "2026-12-12T01:16:16Z",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWQzalk2YXBmV1dxcGtnNlNHRkpMOVRBNXBmTDN6QnRaREFSdU03SUgtOUJ4ZGVFV3Q5M2UtM25YTGE3TWZ0aFRHUk81Uko3aVFEQm4yN0dpNmtheHdrWDcwZmc1X0ZBMnVIdU5hSGxtMG45blQ2Um9malNrdnl5TGhpLU9uV1N0aG1WSEdKNHd6WVBocENmc21KaXh3VEtNZkhzTDZCSTY1ZmhLeU83WWRPUUlmTG5zd2t0X2ZrRGxZblRYX3c?oc=5",
    "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As Oil Dives 5%",
-   "source": "FXEmpire",
-   "time": "2026-12-12T00:56:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcDBmZE91RFlyQXI3THdTalpPblVIRnVERjJSdW1FRnp5TDhHVGh6Z1l5ZVRscmF2dHg3S1JIQmlhNjRESkx0SldSWElDWm10clhXR2U0Y2Y3NnJFa0RlTlliTEpOcE5mSldXNE5OUkVhajVhNEhOalBrU3pXS0dRbnowUnlSNWJRa2tkeGN6MlJiakVqNlhTZUVKM2xIbWZXbmhPZ1M1dlI3bklwMld0bXRBUzBSZUhr?oc=5",
-   "tags": [
-    "OIL",
     "GOLD"
    ]
   },
@@ -513,6 +514,17 @@
    ]
   },
   {
+   "title": "Gold price rebounds as oil and US dollar slide",
+   "source": "Mining.com.au",
+   "time": "2026-12-11T22:03:16Z",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vTUcteVhPVWs5eEdJeXNKQTVyTjNfYmRrN2dnLVh0VFRRRjAtajV0bjNXX3YzY29qMVRkcVN5YTcyVWNKaWlkUEQtd2ZtZ2FVZlN2M09uQ1cwNTJUVXZfSU1lLVd2VG1VeHBB?oc=5",
+   "tags": [
+    "USD",
+    "OIL",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report",
    "source": "Kitco",
    "time": "2026-12-11T22:02:29Z",
@@ -540,17 +552,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
    "tags": [
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Gold price rebounds as oil and US dollar slide",
-   "source": "Mining.com.au",
-   "time": "2026-12-11T21:56:15Z",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vTUcteVhPVWs5eEdJeXNKQTVyTjNfYmRrN2dnLVh0VFRRRjAtajV0bjNXX3YzY29qMVRkcVN5YTcyVWNKaWlkUEQtd2ZtZ2FVZlN2M09uQ1cwNTJUVXZfSU1lLVd2VG1VeHBB?oc=5",
-   "tags": [
-    "USD",
-    "OIL",
-    "GOLD"
    ]
   },
   {
