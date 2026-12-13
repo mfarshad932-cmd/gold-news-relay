@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-13T13:40:08Z",
+ "generatedAt": "2026-12-13T14:08:29Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 1
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -52,17 +53,17 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
    "items": 55,
-   "kept": 1
+   "kept": 0
   },
   "bbc_world": {
    "http": 200,
@@ -86,12 +87,12 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
@@ -101,8 +102,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 1,
+   "kept": 1
   },
   "gn_yields": {
    "http": 200,
@@ -111,8 +112,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 1,
-   "kept": 1
+   "items": 0,
+   "kept": 0
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +126,34 @@
   }
  },
  "items": [
+  {
+   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "source": "MarketWatch",
+   "time": "2026-12-13T14:00:00Z",
+   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "source": "CNBC",
+   "time": "2026-12-13T13:40:54Z",
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "source": "Reuters",
+   "time": "2026-12-13T13:37:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
    "source": "Yahoo Finance",
@@ -142,6 +171,24 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGNqbFNMY21ZWXpYU21MVlU4TjIzMkV4UnNpZjNXZzBtTzdCb2c2YmxDOHhUZGpjME12TFk0X1FMTFNXaENGZk9RYUR3Qmp6UjhjQ0Y2OHFLU3RRUG5iM2ZrNlJNUHFidlJKWURVZENoMGFIbFB3TUVqMlc2LWNRVnpMbkFkOGJhSGl3eFJEeHFzVEhLSVpV?oc=5",
    "tags": [
     "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+   "source": "Reuters",
+   "time": "2026-12-13T12:59:49Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "AngloGold Ashanti's Earnings Will Depend On The Price Of Gold Through 2030 (Rating Downgrade)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-13T12:46:02Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0hhSGRDa2JQX2l3Wk1fbzlqOWVpVGU1NEtQck9tVlpHRVpaRWJtbG9DM2IySV9Ia2EyZEZMR0ZsVURsZmZ1Qk5Bek96dlItd09JT2xsS0NFdGt5T0FkUDFELVhNYWotdUtnRk93TWlJLTU2NFV3bWtuRU8xM0kwU2htNEUzTjZEWjZGQ0NzU1dHTGtJcGVRUHpMRG1SWUtmdFlYakthLV9LTmdObkVkM2Y1bGY?oc=5",
+   "tags": [
     "GOLD"
    ]
   },
@@ -166,15 +213,6 @@
    ]
   },
   {
-   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-   "source": "Reuters",
-   "time": "2026-12-13T12:25:21Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Oilers embrace a ‘muddy track’ to outlast Senators in 1-0 war of attrition",
    "source": "The New York Times",
    "time": "2026-12-13T12:00:42Z",
@@ -184,7 +222,7 @@
    ]
   },
   {
-   "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+   "title": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says",
    "source": "Bloomberg.com",
    "time": "2026-12-13T11:50:54Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjhGMUhSaWFJU216YzQtU01EcXNjSGlSS1RjNG9VXzJPamVVSVZlb2NPb0JHRHF1RWZDTDJnSGdqWDFpZHczdW04a3dLRHZtaFRRMXpiRDFsemZPRktVV053RzhXRDdiVHZVVG42LUNhZXpiNVVSRFN5aXJram00RUtwVUp5TXBVRXJOa1Nyc2VDOUdlSWM4SWY4M0RramFUNlBKYlpNckdZVTdrOXJQRlZGdw?oc=5",
@@ -232,8 +270,8 @@
   {
    "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
    "source": "Al Jazeera",
-   "time": "2026-12-13T10:53:09Z",
-   "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+   "time": "2026-12-13T10:57:09Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZDRVRpemJtVy1WM1NqbFdTeHBRU2tUeEhSYkRjWE5lZjdfR1I0WXpIdE9XN21yekN6ZE9QU2RBeUg3dUFrOFQ0SmlyRmtuSXF5ZTZIY1BQRmhGSERuNWJUVF9FTmxRY1dQSjNKeHNwNEt0LWxJOXpxbDByX2EzbzY2QmNqbExES0d0Nm1jOHB5eDd5YVZWdVpOZHJKUEVkR2E0YVkxN05hcHhlWHQzNUF30gG3AUFVX3lxTFBpb1kxTGRxaUdEbjhpNTNEaGZ2eE5YUG44ZTdLMmwzNkEwVk4tb2V6d2UzRE5Zd0ttakF5VkdrSGljUmFDSl8zMWpsbXJjZVl3MHREcWdfM3BsM0RkLWFWUzJQTFFaT2NGQ2xhd2tMeXlRNFdiakw3V3hUQzd2VWI0TzB5VzhLeU8tSUxmX0VzakNDaUdhZlZ2M1J5R1pxTThMM3lPd1QxZElaVTBrOW5UZVpIRUU1QQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -301,15 +339,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFF4Y2d5VXVZWlM2TGxqWUE0NEJMYzFGclVNeVZ3Ukx5TDZSSDl1QS1OQWFVRGtMVW4wY0pwa2NKdC1tbkNiNzFJdDFtMW01TXEwYVBCRVFHWlZGOVF1TXpjX3BBbE9sTWdzUlNTeldDWmNWY3dELVVGck1ydjFaa0RRZXVVd1VHSU5MQTVtVHRmRVdpX0wtT0ZhUEFzSHl3NTRCVTFKZ9IBrAFBVV95cUxQdEtYb3VUeDU2MUx2dDZDUWY3QjRVNXo5WWJtZ3pjanBoT3NxNFRaYkdIUG04Z2FKZVhWc0taellZRlNOSFFTS0cxc0xJcnNvcERFSnpVUTVNSFdfcHA0bVctbDRkb0phcnl0NUZJajE5R2toaWI3MEd2QWhfZlVWR1dwZ09ueFRpQmNfT1pPeXMtZ00ySUtHN1NJWlIzR1lmX1FiSzluNGw3UDVK?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-   "source": "Reuters",
-   "time": "2026-12-13T09:27:27Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -647,33 +676,6 @@
     "FED",
     "RATES",
     "YIELDS"
-   ]
-  },
-  {
-   "title": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
-   "source": "Kitco",
-   "time": "2026-12-13T00:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-   "source": "AP News",
-   "time": "2026-12-12T23:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Canada and India Reach Sweeping Trade Deal",
-   "source": "The New York Times",
-   "time": "2026-12-12T23:22:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdW5Ca3h4c2N1eU4tVjhCaFZqUkpPNmVwZVFGUDdqVldPbnZNa1E5ZHVYQ2dxQ0hHZHBVLTl4cDJqaWpfNHU5b2F0aHFjM1had3pOakI0dFN0UUg0LXZvVTZZdFVkbU95N1dPYXFPM0x5aGNiUWU2UUN0bEF1SWlveldB?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
