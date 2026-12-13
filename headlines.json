@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:10:33Z",
+ "generatedAt": "2026-12-13T22:38:54Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 1
+   "kept": 0
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "gn_fed": {
    "http": 200,
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 25,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,10 +126,38 @@
  },
  "items": [
   {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "source": "CNBC",
+   "time": "2026-12-13T22:27:24Z",
+   "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
    "source": "NPR",
    "time": "2026-12-13T22:01:47Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZEUweGpoM0cxWGphUmthNVhDTk9jemFoTmRaZWpNQ0xnSmY3d1NNNVk1blRYUHVobmY2emlPWnM0Nm9TVU5LUlB0QkdENWdtRjllOEhzc3V5TGtsYUwzUFh5b09lMnJ5dHBoNl9zdDBGcko2ZDdHdnhXYTB6VUNUTmNIak8xVS1Jd3RhNTNhdHVESGVJbFN6SjZkU1gwYmpIUU90RGRJMVcxQjJJWmRkMmNSYTE0ZWJMN25oalVRMmM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027",
+   "source": "Bloomberg",
+   "time": "2026-12-13T22:00:17Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+   "source": "WSJ",
+   "time": "2026-12-13T21:46:09Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -176,6 +204,15 @@
    "source": "Al Jazeera",
    "time": "2026-12-13T20:22:42Z",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXhSdUZGUHNnbFpFTDN5NFBraWRWMjVVU2M5WUhFX2tSdGU3dURlcm5aOW5HU0hJSlhVZUh5MTMzNGFNY19MTmJRR0p0WDl3emVONHlPbm92UE1CSlY5RC1KOEpURGlKVFlDZzBYTWgtZTlFUy1jbzBhQjdZUzVRQ1NUQ0NURW52d3N2cjdtSDB2UWFtd1hGNjZReElOUmdHOHJFTkVISURtZVpOcTB6d25FTEtkWmFlcFHSAb8BQVVfeXFMUE1wdEFMZnN0UllXTkNLLU5nNkVndWlXYVVMVmNCa2xXbWtYeUVuRElyRFJldFdMYUZtQXJtbVdyVGVTa3dmRmt3ajRiVXNRZ2RSWk9YdUx0T3lqQ29zUm51dHliOUlTYnNtaUxPVHRIT3M3RmRsNkVjRmc0bElfM1dZWmtaR3FVNEVKU1QyZTJSWkJhMHNYcTY3enFJcTlYMG0tRmhScDBYdFd0bFNHR2EzR3dsdWRBdDd1NjNwWFU?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israeli strikes in Gaza kill five, including a young girl, reports say",
+   "source": "Haaretz",
+   "time": "2026-12-13T20:15:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNTNOOXJ2VWxVenRKcTQwbDhaMll5akcwemtzSlVkV3gzNUlBY0dsRHFKNWxEWXpId01aak1XRVRrYU52QXp2bmRPV284VmE0eFk0SEE2TjJ1aGRJN3VMM01ZOFdBMDFOdnZQT2l5WXhYQVdDcE9uNHJVcEZlUjBVMUhtUEVzdlEtRkt2MUV3NTMyMkxKZkFHZnRyZzVIaU5ROE1vMFh6ZXVWMmx1V2ZWd00wWkJrYVJtLUZmaW9oMmx5OS1RVWl0cU1DWFlWWHE0SzBROGZSUzZnekxYak9rREhfQlROajByeWdmSjdoMmdMZE9teFlKRA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -346,15 +383,6 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-   "source": "Reuters",
-   "time": "2026-12-13T17:18:34Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -651,35 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVJ0OG1ZdnhEM0V4U1piQ2FiVUQzVnBtamJkNmQ2d2dMcjNkc19GejhfM1VFZ3FZZ21lc203VVNydjhGV0k4V3hfeHlNVG5jSmlEVTFHMVNTYUN1X0I2clRLbDRYd2hJOWZCbS1QSEduaGlDZm1FSWJlalZkWVh3TDhrSElqcEpDRlRBdnFNRVI4VFBsQ2JqMEh1UmU3eWRvOGIxM1g2bkdKZ2p3S0hQLWh6dDM1dk5FVnpZNnNSRE02RWdH?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Tether and sanctions: FT says Russia’s A7 moved $10bn in USDT",
-   "source": "Il Politico Web",
-   "time": "2026-12-13T11:05:04Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUxycDVGOGllNUo0dUI2dnNPdGtHYVoyaEg5b0VfQnh5VmlNMnRzd05pZGhxLUlyc2U2M0Q3ZEI2bTJWTHVfTEc4dkR0OFktS3Nqd2dZTVBSTVpqT21vc0pjSktJbVBfUkZTMjVIR0t0aWRQaDFHeUs4R1FXZFpvZg?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-   "source": "The New York Times",
-   "time": "2026-12-13T11:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3NjbDFXU1FENU9FRDRUaGJGcjNfdDNTNGNvaG5jRVhrbUxleUU5X1RpWHd6WU1GVmdhelpaQ2tjbndFYkN1Zm83SER3U3VaaV8wQy1kX3YxVG5UaDdqUUtuMzdoUWF0c1FGS3N1N3JHVmd2X3ROMnlRYkd0NFRHbmFYdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
-   "source": "Yahoo Finance",
-   "time": "2026-12-13T10:53:51Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmZ1WU10aGpLUV96TWE4RFl4c1c2X1lMYXhkN3Q0NnF5VFlsUkFob0QwOHBWLUJCWWlrbXZXSHQyQUFIc0RoTlZ2dzFzVXJYVFRiYUIwTVRtQzhOOV9QZy1tSjhTUDlnUVF4dEd4YUMwMGJSZHBfRER5TVloVm9rNjlVN24tVzJGSEJkWnFha3JUbmM1UDhNTEowUQ?oc=5",
-   "tags": [
-    "FOMC",
-    "USD"
    ]
   }
  ],
