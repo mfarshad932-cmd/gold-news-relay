@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-13T15:33:32Z",
+ "generatedAt": "2026-12-13T16:01:55Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 0
   },
   "investing_news": {
    "http": 200,
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 13,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 25,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 0,
-   "kept": 0
+   "items": 1,
+   "kept": 1
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +126,43 @@
  },
  "items": [
   {
+   "title": "Tammy Duckworth steps into the spotlight as Dick Durbin retires",
+   "source": "Axios",
+   "time": "2026-12-13T15:58:10Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVRwdngyUVloNTZyNi1yY0pCWHBwODJjNXJKYkZ2bjlkanNDSXg5X0w4WkNrNkt4N3N6YTBCUElpSHFCSHlrSEM4bjlGZkU5anBkRXlXTGFaUzlsWms4NVN3N3E1V2lrSFdQYTlvQ0JvSUJQUUtrOFVkZE9KQkNXTFpTRjZUYjc0UDJMbjNHZE80ako2cUJSVXZiUHVnZTJfeEtzUEJ0c2NoaDFLb1loeUFOc2pKQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "source": "MarketWatch",
+   "time": "2026-12-13T15:56:00Z",
+   "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "source": "Reuters",
+   "time": "2026-12-13T15:43:53Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "source": "Al Jazeera",
+   "time": "2026-12-13T15:35:31Z",
+   "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Vietnam to scrap tariffs on US industrial goods under trade deal",
    "source": "Investing.com",
    "time": "2026-12-13T15:31:37Z",
@@ -135,21 +172,30 @@
    ]
   },
   {
-   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-   "source": "Reuters",
-   "time": "2026-12-13T15:16:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Gold Price Crash 2026: Prices Fall 31% From Record High, But History Reveals Why Gold Could Still Recover in 2027",
    "source": "theopenpress.in",
    "time": "2026-12-13T15:11:00Z",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0cyOW9pM0xQdUc1MWQ0ZnpJR29HM1NxX3dhQWJNX3VXcmJTTzVMZGhVTUxmcGNKOEkyVEp4VEtIMWtSRkxKb1dEY1QzUkpyelVHenhNWjVia0l0NzR6dTRQRWVqNVQwSEF1ZmtZQ3J5SURrZEJzSXVWRGV6VTI2ZlNZbkxLWGtaS1E?oc=5",
    "tags": [
     "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+   "source": "The Washington Post",
+   "time": "2026-12-13T15:02:03Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold price forecast: Is $3,400 the floor? The signal that confirms a bottom [Video]",
+   "source": "FXStreet",
+   "time": "2026-12-13T14:52:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlVCQUREdWY2X2hpSk1fQXpUS25LR3k0UTNXZ2txZFNQVnJfc1ZETkF1VFRJeEU4TlNmRG55UnpkSTU4VHN2ODVrNzVNQ2lKcHp3UXQzR01JbVJKRUpQVHNqbk9QRDFmY2cxS09TY3J0WllHU3FpU3EzeUlMUFNXOGlhX3ROSXRzbU5rMlRKMWFXOVcweklZNDFERGZkcEN1VWJyNUlob1lYcHRSMUJmSTl2a2ZUdlI2aFRUVU00V3FIVkk?oc=5",
+   "tags": [
     "GOLD"
    ]
   },
@@ -461,15 +507,6 @@
    ]
   },
   {
-   "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-   "source": "Al Jazeera",
-   "time": "2026-12-13T08:15:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVXQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Weaker peso, dearer rice: Filipino families scale back Christmas celebrations",
    "source": "South China Morning Post",
    "time": "2026-12-13T08:00:09Z",
@@ -636,44 +673,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
-   "source": "The Guardian",
-   "time": "2026-12-13T03:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "India offers Canada tariff cuts on 84% of goods, protects dairy and auto sectors",
-   "source": "CNBC TV18",
-   "time": "2026-12-13T03:15:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUJKMWZrSzI3VERnbG5DcXFHMnV0TjhyN016NnZWQjM1N1dqWGtJbENONk01S3dIZzdjbTdUTXZJcC0xbnZndEdBVlF5OHJ0bnNVRENxWHF5MTdNS29YM0l6X19ZbWxVSVdiMUpZbVRydVdRb2hwX010SVg5Uzg3bkQ0QmJtNUZKN0VqY2M4Q3lmZDA0UTRVbnpWcXVHMjZHVEhEbU9xUVM1c2VjUWoweDQ0eVNadFJhR280YTFtMGx1Z9IBxwFBVV95cUxPcUxjSWxKcWpmcXRPNTVmTnRkZTVvSElNcUZsUFphb1RxNnpYNVJKY1hJbXhwalpjNkVMbjNOX0tXaFp4THF2WHd2REZ3S3VuTjRrR0pCYkdobEdPQXZwbDlFT0hyVGVjYUNPWC0yZWZmZDFod2tJdk85Xzg5RjByM205RDc3VjZVa1RmMldubGlRaFNNOFFRbGE2TVk5ZHFZY2hVQlI1TWtqcGc5ai03MklvRzlPMldqblpCZTNkYUhUZmhWeHMw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "India to get assured investment under Canada trade deal, remedies to include removal of tariff cuts",
-   "source": "CNBC TV18",
-   "time": "2026-12-13T03:15:35Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVhmOE9iWG9iRmp5ZjZsWXJqRi00VERYWEdJVXhxRElyV1VzekF2YlJqZFBnaWd0QmdDQXZoSk95M1BPX0pkQlM5Ylk0R18zSzBGZTh6TzdGN011OFN4OFdOUWppNWVyalBHOHZjdDJlRzRBRmo1N3g1UnBJQVA2VEcwTVNrMmFma0l5eE5ZZzlpMy1YUXM5eVUwWnMtVHF6OG9HMng4VDhwcVE4eEZicTJnbnlpeEN4dkxJalh1S25KN2FtcFRzUVlYOWJlTEstT1oxeGJ4SUJpUkx20gHiAUFVX3lxTFBmWUlvZTlZelVUN1ROUU1LWjh0cUMyNHVrcEc3TTAwc3hETUNmNUE5Sk9sZWwwNTZlWW9pZHN0b3IybDVuZ1NMVGU4SHcxUHB4NDBBbVZLb2w1TlJtZWlvWkVtUUo5a2g3RE5yR1ZYVjJrd2FEZFd0QVE2eW9qVXV4MUJmN2I5cjNDTk56SGM3Zlo1Vm0wRjFVSlUzX203ZEpXSXlPV3Vqbm8xY21jTmsyaUtXTklGaXNzNWxQc25WeHhIREszOG51QkJNYkh1WVpHNkZlTmk3Z2w2Q0x5ZWRKVlE?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'",
-   "source": "Benzinga",
-   "time": "2026-12-13T03:02:13Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUlfMW1vNlZIcW5BZTUxVG1SU3Q0S3hzUGEtWUtad3NkZXpwYWpUZlRYTWt4c1VPdUtjMDdLZVJPbmNTMkdMR3FKd1RzaWVFckt6V2N5UFlDa0p5RXJJbEs3cTJGYm1PbGZtRjVUREVxZFZiWjl5b1U4aHU2RUYtXy1oSFpqLVJONFNIR0xKcTF6NXRPa0tQN2NnOFBCLVJnOFRQYlhpLTYzTFN4N092Tg?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF",
-    "CHINA"
    ]
   }
  ],
