@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:17:02Z",
+ "generatedAt": "2026-12-13T20:45:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 27,
+   "items": 28,
    "kept": 3
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 12
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_fed": {
-   "http": 200,
-   "items": 14,
-   "kept": 12
-  },
-  "gn_tariff": {
    "http": 200,
    "items": 13,
    "kept": 12
   },
+  "gn_tariff": {
+   "http": 200,
+   "items": 12,
+   "kept": 12
+  },
   "gn_war": {
    "http": 200,
-   "items": 23,
+   "items": 24,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,12 +126,58 @@
  },
  "items": [
   {
+   "title": "GOP rep says he doesn’t care what Vance says on Iran war effect on midterms, backs Trump",
+   "source": "The Hill",
+   "time": "2026-12-13T20:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzdTdDYxRHY3Z1JBeTdGcHc2V1llQ0Rpa0pXa0hLRDRyVUVYUmMxUG84UlNSRlFJdjFIbjA0T2RDOFJtdnVyMXhlaVhTbC1KMVBPS2JPRjdIeXd3czRSYzQ0UWt1RnBfV0VvejdNeUVIRWRjX3RDM0E5MVBsUlVYaU1R0gGHAUFVX3lxTE5SeU16cTZFVlc2c1N0U2IzU0V2Ull1eWZ6Z1pKbGZxYWRJYVU1SHY4VUpmU2JoeTBrYVQyVENxZ3FWbVpWVFg0c1BGSTJ4TmQxRVVFVkd4X2tMaWtrWm9KREQ4eFRLb0lUV2x5TEV6c2dmVFRiVWdTVDFkYjUtZS1SR19SS3VGUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+   "source": "CBS News",
+   "time": "2026-12-13T20:26:52Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NoWkVHakVlVHZBTlUzS1Q5WkhOMUlhV25sNHBpb3VHUVBkTVJibkgyMTBfbksxQmNYbHRXMWVWa3N1Ty1fa0tXakV5UHFITWwtYXcxQmkyY2dVSzhaZ0UwUk9yZVVjLXVhX2tIOGdySnpWc2NJSjNFUXltQThGX3BSbDJHS19VeVNLTGhMd1hOeDQ5T0R3QTVod19kQQ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+   "source": "Al Jazeera",
+   "time": "2026-12-13T20:22:42Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXhSdUZGUHNnbFpFTDN5NFBraWRWMjVVU2M5WUhFX2tSdGU3dURlcm5aOW5HU0hJSlhVZUh5MTMzNGFNY19MTmJRR0p0WDl3emVONHlPbm92UE1CSlY5RC1KOEpURGlKVFlDZzBYTWgtZTlFUy1jbzBhQjdZUzVRQ1NUQ0NURW52d3N2cjdtSDB2UWFtd1hGNjZReElOUmdHOHJFTkVISURtZVpOcTB6d25FTEtkWmFlcFHSAb8BQVVfeXFMUE1wdEFMZnN0UllXTkNLLU5nNkVndWlXYVVMVmNCa2xXbWtYeUVuRElyRFJldFdMYUZtQXJtbVdyVGVTa3dmRmt3ajRiVXNRZ2RSWk9YdUx0T3lqQ29zUm51dHliOUlTYnNtaUxPVHRIT3M3RmRsNkVjRmc0bElfM1dZWmtaR3FVNEVKU1QyZTJSWkJhMHNYcTY3enFJcTlYMG0tRmhScDBYdFd0bFNHR2EzR3dsdWRBdDd1NjNwWFU?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Hamas says Lapid’s remarks on Gaza war are an attempt to ‘whitewash’ conflict",
+   "source": "The Times of Israel",
+   "time": "2026-12-13T20:05:42Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUxFWXJDUFFiLTl3cTVxcE41OWtCTWhNa1duSlBDa1hBYm1UdnNnZWJFdlhNdVlBbkVtUTBVRWdsbEhFelhPWWVFSFRUTTg4Zk9Tb29MZENSbWloZGtHY1NSSHpGNE5LX3dSenpTcmZpOHhVZmdPbzVVM0pFTE12b1NWbDFYcW15bU9veDkyaThYVndLeUprMlhvY0g4eVZnTW5CRkZFRlhZTmVLMXNoQUY4MkFKTXlOanY3MQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Are altered allegiances affecting the Ukraine war?",
    "source": "Al Jazeera",
    "time": "2026-12-13T19:51:06Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1lTSnVfQ0lEUkkyMzNwcDNRZy14UGpBUG1rQ0xCSjJtdTZmSURjZHdmcWFDYnlwRkdPOTJteTJjWnpGRUYzeDZhRGN0ZklXekowLXh0NjMzbzFvbXNzclJKSS1MaGlSU2NrVHk5Q3VuaGdnSkUyb0FILWhnNWYxRWQ1RXZsb3JPd25fWHJ0dFRJRmxrbGJ3UUdzb3FHTGYxV0lhb2ZQazHSAa4BQVVfeXFMUG9BX1FoOThRSGxsMEF1NkZHZ0RPVnlUMTduSUJRdmlDTFRCZ3JFcUJaVlBwR2w5T2d3M05iX0pyWG8waGVzckFrNjZUMkxzcnVoUUI0UWNtTDBhZWNxVjhxM2dXd3JfM19WTHpwa3hPNkFYd1RvZGVrOW5vOVhQakNKdmNySTBjUm1TZ25tX05RVlIxTUEzUWlLWnktYS1EcWFaVjRJN1NxWkxvemhR?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Kashkari Says Fed Is Committed to Addressing ‘Way Too High’ Inflation",
+   "source": "Barron's",
+   "time": "2026-12-13T19:32:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUloa0lYaGY3WW80VXU2YXRseGFNSDBfN3Y2bVAtaFl3QXFManZyTjBEZlBEVTFJTm5UMG5ySkhmamNKWkI5QktmZHM3Ump4SHAzZUxhLVRfbW9PODg0QzRTS3Q0WEZ2djV2eEgyUzN1WndmYTNWZHdoVl9YNnN1SlZTWQ?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -150,16 +196,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rUUNSVzNSX3JYUTlBZEdwQ2pNTWtTNTRPWmV6SUdhY0VsdHJwdXlqV0ZVdkJYcUxpelptYk1IM2tBOXVqVXlnRjhrSGkzWFNidmkyUC1QaUF1ZzFhbE45bGREWjU5WHZDRWlQQlMxakxOd2ZnNEJoOVdCQkU?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Kashkari Says Fed Is Committed to Addressing ‘Way Too High’ Inflation",
-   "source": "Barron's",
-   "time": "2026-12-13T18:59:00Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUloa0lYaGY3WW80VXU2YXRseGFNSDBfN3Y2bVAtaFl3QXFManZyTjBEZlBEVTFJTm5UMG5ySkhmamNKWkI5QktmZHM3Ump4SHAzZUxhLVRfbW9PODg0QzRTS3Q0WEZ2djV2eEgyUzN1WndmYTNWZHdoVl9YNnN1SlZTWQ?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
    ]
   },
   {
@@ -263,15 +299,6 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-   "source": "CBS News",
-   "time": "2026-12-13T17:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NoWkVHakVlVHZBTlUzS1Q5WkhOMUlhV25sNHBpb3VHUVBkTVJibkgyMTBfbksxQmNYbHRXMWVWa3N1Ty1fa0tXakV5UHFITWwtYXcxQmkyY2dVSzhaZ0UwUk9yZVVjLXVhX2tIOGdySnpWc2NJSjNFUXltQThGX3BSbDJHS19VeVNLTGhMd1hOeDQ5T0R3QTVod19kQQ?oc=5",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -380,17 +407,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-   "source": "Al Jazeera",
-   "time": "2026-12-13T15:59:14Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEc5YXFsWkNIdGZzdE1HdUNTMzIxVHkwalN5RTNycFE4eHN6RDJtcmlyU1lPQXNEbUlQQkNWbUxsRHdjQVphR0dXRU5sM0hvZHNERHNzN0ZxYmMwSjRMSmVmWk9zMlN2cGVaZXBJT1hlZVh2M1FwamVVRlFQdnVZdjVYamliUUFnaENkcVhEZDVsMlRpUWIwTGFoNVFlWnJVSjNHYkg1UkxTQnlyQUlJ0gG0AUFVX3lxTE1LREVkeDR0eFlQeGxXczJwakxERmlrVjdoOVJWRDVZT3dWVG1uQnhIbG1aWXEzMWpKdmdnWWN4MU5RZmZUcWNrOEFkd2xiOGlILWEybzRjaUtPS0JsV1h1UXJFbDZ0Ujk0RXVxUFpCa3BaNlAwVGJ4TlpYS2lfSHdzWU00X0NkUEpGd3FWaldXdnRZbUNGZU9WN044bkk2X3dfWjZBYU1oTmdJLVd4aFNQTGY1Ug?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL",
-    "CHINA"
    ]
   },
   {
@@ -664,24 +680,6 @@
    "tags": [
     "FED",
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-   "source": "CNBC",
-   "time": "2026-12-13T09:35:09Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOci1LVy0teTJSNVJOOTFYOURGSF83eHRIZHBxUXRNcGRkYnlka1l4eHE2R01KblZhYTN4MkdYVlNzMWRyMnNJcVRTLXhoSDdaZnY2LTNIbUJYaHczbGQ1Q09mdHVlbGdZc0tZb2Q5dXk0cDdiY1dVTDRxWWFKNWU1XzJuR1BvWXlXZ0E2Y2NEaGVrUVhfelUzaGNsQU1iNnd4UmFjMNIBqgFBVV95cUxOU281QWt4bWNfS2JxRnJIYXppbWNYQ3hidzFMM21wVHVfV1U0MFNUZ0RxalMtR1d5TTFOT0w1U0ZWUlVBNFpWbDFnSTBQUjhGLXF4a2k3NlBSQlZqTDg2c2dDYXlvQVlra3YwOHpRQl8wSjllOTFvNElOTEZJUUUzS0ZRR1lLSUpfMkR2Y0lJWmNnS3pVYWdpV29uR0s3Y3I3NTVrRUVSbWsydw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "META_TITLE_QUOTE",
-   "source": "Yahoo Finance",
-   "time": "2026-12-13T09:24:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRXk3WmZ5Y1MwZVR2TUhJNEJYakk2Z3ZPbHkyWklVNkdJTnB3bjBpb0ctRzhrUzNhUmstaFJfUkJ0SVZ3VmRGTVJGS3F3aG95?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
