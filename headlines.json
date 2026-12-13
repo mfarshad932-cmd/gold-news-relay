@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:03:41Z",
+ "generatedAt": "2026-12-13T07:32:01Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_fed": {
    "http": 200,
@@ -95,14 +95,15 @@
    "kept": 10
   },
   "gn_war": {
-   "http": 200,
-   "items": 23,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_yields": {
    "http": 200,
@@ -339,7 +340,7 @@
    ]
   },
   {
-   "title": "Iran war live: Araghchi arrives in Libya; Houthi downed near Riyadh",
+   "title": "Iran war live: Araghchi arrives in Libya; Houthi drone downed near Riyadh",
    "source": "Al Jazeera",
    "time": "2026-12-13T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
