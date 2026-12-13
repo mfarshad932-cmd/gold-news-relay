@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-13T14:08:29Z",
+ "generatedAt": "2026-12-13T14:36:49Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -87,8 +86,8 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_tariff": {
    "http": 200,
@@ -97,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 28,
+   "items": 26,
    "kept": 12
   },
   "gn_sanctions": {
@@ -112,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 0,
-   "kept": 0
+   "items": 1,
+   "kept": 1
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +125,15 @@
   }
  },
  "items": [
+  {
+   "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "source": "Al Jazeera",
+   "time": "2026-12-13T14:13:37Z",
+   "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
    "source": "MarketWatch",
@@ -223,7 +231,7 @@
   },
   {
    "title": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-13T11:50:54Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjhGMUhSaWFJU216YzQtU01EcXNjSGlSS1RjNG9VXzJPamVVSVZlb2NPb0JHRHF1RWZDTDJnSGdqWDFpZHczdW04a3dLRHZtaFRRMXpiRDFsemZPRktVV053RzhXRDdiVHZVVG42LUNhZXpiNVVSRFN5aXJram00RUtwVUp5TXBVRXJOa1Nyc2VDOUdlSWM4SWY4M0RramFUNlBKYlpNckdZVTdrOXJQRlZGdw?oc=5",
    "tags": [
@@ -241,7 +249,7 @@
   },
   {
    "title": "Houthi Attacks Threaten MBS’s Grand Ambitions for Saudi Arabia",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-13T11:30:00Z",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVJ0OG1ZdnhEM0V4U1piQ2FiVUQzVnBtamJkNmQ2d2dMcjNkc19GejhfM1VFZ3FZZ21lc203VVNydjhGV0k4V3hfeHlNVG5jSmlEVTFHMVNTYUN1X0I2clRLbDRYd2hJOWZCbS1QSEduaGlDZm1FSWJlalZkWVh3TDhrSElqcEpDRlRBdnFNRVI4VFBsQ2JqMEh1UmU3eWRvOGIxM1g2bkdKZ2p3S0hQLWh6dDM1dk5FVnpZNnNSRE02RWdH?oc=5",
    "tags": [
@@ -274,6 +282,16 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDZDRVRpemJtVy1WM1NqbFdTeHBRU2tUeEhSYkRjWE5lZjdfR1I0WXpIdE9XN21yekN6ZE9QU2RBeUg3dUFrOFQ0SmlyRmtuSXF5ZTZIY1BQRmhGSERuNWJUVF9FTmxRY1dQSjNKeHNwNEt0LWxJOXpxbDByX2EzbzY2QmNqbExES0d0Nm1jOHB5eDd5YVZWdVpOZHJKUEVkR2E0YVkxN05hcHhlWHQzNUF30gG3AUFVX3lxTFBpb1kxTGRxaUdEbjhpNTNEaGZ2eE5YUG44ZTdLMmwzNkEwVk4tb2V6d2UzRE5Zd0ttakF5VkdrSGljUmFDSl8zMWpsbXJjZVl3MHREcWdfM3BsM0RkLWFWUzJQTFFaT2NGQ2xhd2tMeXlRNFdiakw3V3hUQzd2VWI0TzB5VzhLeU8tSUxmX0VzakNDaUdhZlZ2M1J5R1pxTThMM3lPd1QxZElaVTBrOW5UZVpIRUU1QQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+   "source": "Yahoo Finance",
+   "time": "2026-12-13T10:53:51Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmZ1WU10aGpLUV96TWE4RFl4c1c2X1lMYXhkN3Q0NnF5VFlsUkFob0QwOHBWLUJCWWlrbXZXSHQyQUFIc0RoTlZ2dzFzVXJYVFRiYUIwTVRtQzhOOV9QZy1tSjhTUDlnUVF4dEd4YUMwMGJSZHBfRER5TVloVm9rNjlVN24tVzJGSEJkWnFha3JUbmM1UDhNTEowUQ?oc=5",
+   "tags": [
+    "FOMC",
+    "USD"
    ]
   },
   {
@@ -622,15 +640,6 @@
    ]
   },
   {
-   "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-   "source": "Al Jazeera",
-   "time": "2026-12-13T02:51:10Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
    "source": "WSJ",
    "time": "2026-12-13T02:31:09Z",
@@ -665,17 +674,6 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fQ3A4OVllVkc2c2pwQ3JTaEc4NmtWc1ZZVUQxdG9YRGlPdGY0S3F5Q2xEQkxlUzhLc3NFenNDVmRmUTc1RlVXWWZkakxfX0RnZzZpZmE5MHRWMlhuYmJuSlZtU3l5RExOZS1PS2pKdHF3R0pI?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-   "source": "WSJ",
-   "time": "2026-12-13T00:02:01Z",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "YIELDS"
    ]
   }
  ],
