@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:32:01Z",
+ "generatedAt": "2026-12-13T08:00:07Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 3
   },
   "investing_commodities": {
    "http": 200,
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 3,
+   "kept": 3
   },
   "gn_fed": {
    "http": 200,
@@ -91,14 +91,13 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 15,
+   "kept": 12
   },
   "gn_war": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 26,
+   "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
@@ -126,6 +125,51 @@
   }
  },
  "items": [
+  {
+   "title": "Canada clinches India trade deal as Carney seeks alternatives to U.S. ties",
+   "source": "NBC News",
+   "time": "2026-12-13T07:51:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+   "source": "CNBC",
+   "time": "2026-12-13T07:50:02Z",
+   "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "The Blogs: A Declaration of War on Democracy",
+   "source": "The Times of Israel",
+   "time": "2026-12-13T07:42:00Z",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wai04SVBoY29lZXBwWkE0R01XbW9tbkZWNlQ2MElod2JhYmdrakhoNWRYZzc0R3VaMF93Y1J6WDhPOEVxVlNPTE04UGozRzBaUENDaW12WmlhQTB4MWtCS2hud0NiQ0ZRLW1yelBHTXFrQVhM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "What Is Lockheed Martin (LMT) Testing In Missile Defense And Space Welding?",
+   "source": "Yahoo Finance",
+   "time": "2026-12-13T07:06:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRElpamJfZE5HSUt6bVZ3eUp6VjVtMVZUWmVRSjE3WWh3RldWUUdjTkdKek1hVkRnMVZmYjRScnZFWklFTGprRFAxaGlIQUw1eGlJaFFYU0twS0FYWEJnM0d2VWVsWWZxUTdyVGtiVTJsSTA1eVJ1T2pGaHdDZDNyOWgweUZWS21DR1pxSk82N3RxRDg3Y19maTZBU1o?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "India-US trade deal could see political announcement in Miami, but experts flag concerns over terms",
+   "source": "CNBC TV18",
+   "time": "2026-12-13T06:53:57Z",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTXRrMkZ1VE1QcnRpU2hfVjFYWFZlZmJGZVBKUU1uUXdZRy1VODUtR1lmcjlLN0lhdS0tOUgxZHBxNnN6Ry1yQmFFWkxTM3Blb1g0SFNkamZpRHhKNENzdUpCZWdtYno4ZlBSR0tGRWNlc1lqblF6LUlwaEZIMEhBbjJ4bExKVHU4NUtUYS0td1RxWnM0aW9VeV9xQ21tdnBNMk5USEJ4d25neHk5UUJEbUxSSXNBUDhaZ0Vsb21LMWVjOWJCZkk3NS1vS2h4RS1L0gHWAUFVX3lxTE9TVzMzTXRqY245LWJrclpBUk5rdW5uRHc5cElwUzQ1TE8ySVpaUWFBUTlLUmFmZy13Z3R2MlMxaXl2Q1Q0ajl4M2F2emd5OTgxeWI0bUtRc3pSOFFnRjV6ZVFvY3dpaW54NzFFWTAwN2xfOG1wcUYxNGlJSm5Wam45WGd0cXdSRkg3Rm8xRlFWZ3lGamxpUmlGRVA2a2pJTnotdUx0SXhVY2JxZUZ3NGNOVm8yV3lKUTFRbTFPTXV0d2NNTk9wdUhRTTRObXVVZVNzSWtBWGc?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
    "source": "The Washington Post",
@@ -163,6 +207,31 @@
    "tags": [
     "GEOPOLITICS"
    ]
+  },
+  {
+   "title": "Israel’s new leadership leaves Palestinians caught between hope and resignation",
+   "source": "The Guardian",
+   "time": "2026-12-13T06:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVcwMGJDblFaY0VUZzdFVEFBS1lHMVJhN2I5enN2aUJSOXVCb043Sl9mQVQwM3VjWHBmOEt3RkpId0d0U0RLWTFLTlNJU0lEQUZENjBsalZoek9MSTBGeTA5N2h3QVBQSTZZaExrbmQ2M20wRnV0T0g2LW5Rcm1ROTN2WWZnQkdGRm9iaGl0Ym1kRDRQOTEycWVpWm14dw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "India-US trade pact: Why tariff advantages and market access matter for New Delhi",
+   "source": "CNBC TV18",
+   "time": "2026-12-13T05:48:38Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1QzMjVmc2RFdnFVMkZ4SWxMZzNvYXJicUg1cVZDdGJLSlRKb1ZBRGRiem9YMmlTSnpZLVBOcTNMeU80TzRtRi1nZTdhSFRIZG8yUUxWRHptcmNVRDl4d0FRMTBaZ1VNUThIOFA5R2p5ZzhlVEZsWG82UUxweTlsWldvUU4yRVM2VHlSazM2T09EV3Rud2hucHBBMmVDdm1oU0hpTWc2cS1hT0kzMGdQWEdzZVIweW1kRWhIeVQ1dVhXS1FzOTJUNENZeGNGd9IB0wFBVV95cUxOZDZBRnJBeUF6OUo1RE9hTHVwOVI5cV9talVzdDFOTjgwbUVoUU04dUhPd2VmenVfMUI0WU5EVGNfNnBRR19ZZDJNRUptemFmS3RpTG11YUZ0TUdaN3g4d2taZ19YNDRyd2ZTNDVuYUE1ZlBfd0l2dEVTZk54Ync3MXN3RGwwVGNlWnhBRENaYnpkaFh5Tm03OEdJOFNQa1p1WjNEeFlsTzFqMVM2X1htVXd3d3hlY20zaGIxakI2RjgzMkMyT3NGbExRb3NFX3dXcVNj?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Treasury Rates Today: December 11, 2026",
+   "source": "Forbes",
+   "time": "2026-12-13T05:48:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+   "tags": []
   },
   {
    "title": "Missile launchers surprise Palm Beach beachgoers ahead of G20 summit",
@@ -244,6 +313,24 @@
    ]
   },
   {
+   "title": "India offers Canada tariff cuts on 84% of goods, protects dairy and auto sectors",
+   "source": "CNBC TV18",
+   "time": "2026-12-13T03:15:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUJKMWZrSzI3VERnbG5DcXFHMnV0TjhyN016NnZWQjM1N1dqWGtJbENONk01S3dIZzdjbTdUTXZJcC0xbnZndEdBVlF5OHJ0bnNVRENxWHF5MTdNS29YM0l6X19ZbWxVSVdiMUpZbVRydVdRb2hwX010SVg5Uzg3bkQ0QmJtNUZKN0VqY2M4Q3lmZDA0UTRVbnpWcXVHMjZHVEhEbU9xUVM1c2VjUWoweDQ0eVNadFJhR280YTFtMGx1Z9IBxwFBVV95cUxPcUxjSWxKcWpmcXRPNTVmTnRkZTVvSElNcUZsUFphb1RxNnpYNVJKY1hJbXhwalpjNkVMbjNOX0tXaFp4THF2WHd2REZ3S3VuTjRrR0pCYkdobEdPQXZwbDlFT0hyVGVjYUNPWC0yZWZmZDFod2tJdk85Xzg5RjByM205RDc3VjZVa1RmMldubGlRaFNNOFFRbGE2TVk5ZHFZY2hVQlI1TWtqcGc5ai03MklvRzlPMldqblpCZTNkYUhUZmhWeHMw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "India to get assured investment under Canada trade deal, remedies to include removal of tariff cuts",
+   "source": "CNBC TV18",
+   "time": "2026-12-13T03:15:35Z",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVhmOE9iWG9iRmp5ZjZsWXJqRi00VERYWEdJVXhxRElyV1VzekF2YlJqZFBnaWd0QmdDQXZoSk95M1BPX0pkQlM5Ylk0R18zSzBGZTh6TzdGN011OFN4OFdOUWppNWVyalBHOHZjdDJlRzRBRmo1N3g1UnBJQVA2VEcwTVNrMmFma0l5eE5ZZzlpMy1YUXM5eVUwWnMtVHF6OG9HMng4VDhwcVE4eEZicTJnbnlpeEN4dkxJalh1S25KN2FtcFRzUVlYOWJlTEstT1oxeGJ4SUJpUkx20gHiAUFVX3lxTFBmWUlvZTlZelVUN1ROUU1LWjh0cUMyNHVrcEc3TTAwc3hETUNmNUE5Sk9sZWwwNTZlWW9pZHN0b3IybDVuZ1NMVGU4SHcxUHB4NDBBbVZLb2w1TlJtZWlvWkVtUUo5a2g3RE5yR1ZYVjJrd2FEZFd0QVE2eW9qVXV4MUJmN2I5cjNDTk56SGM3Zlo1Vm0wRjFVSlUzX203ZEpXSXlPV3Vqbm8xY21jTmsyaUtXTklGaXNzNWxQc25WeHhIREszOG51QkJNYkh1WVpHNkZlTmk3Z2w2Q0x5ZWRKVlE?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'",
    "source": "Benzinga",
    "time": "2026-12-13T03:02:13Z",
@@ -299,15 +386,6 @@
    "tags": [
     "TARIFF",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-   "source": "Reuters",
-   "time": "2026-12-13T01:17:25Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -447,13 +525,6 @@
     "TARIFF",
     "CHINA"
    ]
-  },
-  {
-   "title": "Treasury Rates Today: December 11, 2026",
-   "source": "Forbes",
-   "time": "2026-12-12T20:16:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
   },
   {
    "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
@@ -602,78 +673,6 @@
     "FED",
     "RATES",
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
-   "source": "Al Jazeera",
-   "time": "2026-12-12T17:00:00Z",
-   "link": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",
-   "source": "Fox Business",
-   "time": "2026-12-12T16:13:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzVJVElDRFhuNlJHdmFvTGJEU3kyQWlMaG5kMGIyWWduX0Y0LThNUS1nV0FWRnVEOTdKakhTOVZsVU5rREh1cDRVVDJlOGEwZkhrWm1QNDRIY21nZmlRUlZFa19EMU5pRk05ZmJwUzhFUXZic1YzVFNnMV81dmRReW5CTW1FMUZIR2FlRUxVVjhoSi1TTW5NcEhCS0JMVThWZWpLZ2FRUDlkU0Jj0gGyAUFVX3lxTE5kY0pXQUtqWWpMMTVpcWZ5RERKNVhsaGM3MG1aejdjbW1TNHQzenM4QUtia2V1THhLU0xQUC1yVHVnZVUtZzZXLTJ1aDZDVllwaUVHcTJJWnRJMy1IaGoxUlV1aV8wV1RjRC1uaU4xNXpuQXdjQ3JEb3N5VWIzeGpJZlNMYU90SldzSTVVT2ZvUy1yeHpXa3g1Y2ZtT05FUXotMERfcHZPWDR5ZnhaWnVJWHc?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock",
-   "source": "Yahoo Finance",
-   "time": "2026-12-12T16:12:25Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXk5blg0STlrWFVPTWg1N2NmaWE1RWN4RXpXZmdfMnpHbVBhLTM2MXBJTGxJQlY3UGQ2Nzkxc3BLSU5VNzJDTGxJd1luWXgxNG5PMmRWalg0Rm9IUXBXZjJhalVnUE9LMDNRdHJrNFBFYktDcThPWk9McGxRSFh3VVI2R2txdm1FajFHV1BwRm9nLXVGWWs2Yw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission",
-   "source": "Yahoo Finance",
-   "time": "2026-12-12T16:11:51Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXE5dlN0aVVMcXdJNk9FZVhkXzN6b2t3ZUJ6VTd3RGd4Z0YzMFZsd3hNTHFjWWxNcGJSd3MteGFLMGZaYW1fRTlQRnBqVk1YaVZKSDVzYUg0VDZ6SXVFYzhLMGY2dGthN1BhYVJmSXl6bDFUQW8tOFZhNk44eGZfaE96WkwxZDVQTHN5ZlBOQUNOUE51WWc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-   "source": "The New York Times",
-   "time": "2026-12-12T16:03:04Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVdWYjA4c0xCS1dsUWhYM3pKQmpqQXMzallSQW9jaktLeHZrVlQ1ZU1ZWVZYT0NXYk5sZmk2dmJoQlBrSkl6VXVqQnZNRUdFY1BqR2s5UkQ0MFFnc1lndHRMTGFrbjNqYVNYNjNXcjk5TGxPcDBmNW52dDJudEU1MW1aSm9tNnB1bVM4Y2x0Rk4?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Experts warn of painful economic fallout if Eisenkot doesn’t tackle settler violence",
-   "source": "The Times of Israel",
-   "time": "2026-12-12T15:48:19Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUlBuS3ZBYkJsZkE4cjZyaHVUWEZzM2tuOEtkMHdtS19MWEY3LXJwU1BfQ3phbVpqNFlJbXpSU1UxNHh5OWczdUl4WTFSQkdrZHp4VmpQYkhoY25tckVPdnVmRE1RYi1hNkxySDZtaE0yM1llc0huZ3RwVmlkRlRqamN2Xy15MV9wYzlBYjRnM1pIbkN4bi1jQVk0bmlSUEVUaU5oQ2UwWEdnb01ER201cmxqaDlLaDJmeXfSAboBQVVfeXFMUFJQbkt2QWJCbGZBOHI2cmh1VFhGczNrbjhLZDB3bUtfTFhGNy1ycFNQX0N6YW1aajRZSW16UlNVMTR4eTlnM3VJeFkxUkJHa2R6eFZqUGJIaGNubXJFT3Z1ZkRNUWItYTZMckg2bWhNMjNZZXNIbmd0cFZpZEZUampjdl8teTFfcGM5QWI0ZzNaSG5DeG4tY0FZNG5pUlBFVGlOaENlMFhHZ29NREdtNXJsamg5S2gyZnl3?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
-   "source": "Newsweek",
-   "time": "2026-12-12T15:35:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "source": "CNBC",
-   "time": "2026-12-12T15:33:14Z",
-   "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "tags": [
-    "FED"
    ]
   }
  ],
