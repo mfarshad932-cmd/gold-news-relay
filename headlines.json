@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T08:33:53Z",
+ "generatedAt": "2026-12-14T09:02:13Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 31,
+   "items": 21,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 25,
+   "items": 24,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
@@ -111,13 +111,14 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 7,
-   "kept": 7
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,28 @@
   }
  },
  "items": [
+  {
+   "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
+   "source": "Reuters",
+   "time": "2026-12-14T08:50:32Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T08:46:09Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUp5RWJsMnl6NFpVbzJ1WU5YTHJyc0JBbDlRQlk1bGFjTTFwRmRVZUVXSGZiRXk2U3l6ajRnc2tCemtOYjV1TmNpSkZrcWlGNl9VaWNjaHd6X2RyT1gxQ3hJRFl3VXp2SGU3dnBKMUdiSUhBSVIwX1F2b3loRlJtR3pJU2FIckFacVMyVndKZTNnVHkyaG8ycFRFTm9qQdIBowFBVV95cUxPOGtlMVlhNnh2RzhCaGVGNk1jUk4tbERFbHkxUkJvM2tzdFVUbGtDNndGWHVUTHJSY3dYazNVZ3lnM3hGVjZQSkFvNmk4Z3dScllCcF95bXljN3hYZjQteGtKUE5ONGxKa2I5NWVwVEVtYnF2SURTSkdOcXk4N0hyZERDMlhhTWJZdmtVNUstN2ItMHVpTlhRMm9pcEVzaDZCMDNj?oc=5",
+   "tags": [
+    "USD",
+    "GEOPOLITICS",
+    "OIL",
+    "GOLD"
+   ]
+  },
   {
    "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
    "source": "CNBC",
@@ -156,12 +179,30 @@
    ]
   },
   {
+   "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+   "source": "Investing.com",
+   "time": "2026-12-14T08:18:35Z",
+   "link": "https://www.investing.com/news/economic-indicators/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran-5084197",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold Recovery Falters, 3,700 Support in Focus",
    "source": "Investing.com",
    "time": "2026-12-14T08:10:00Z",
    "link": "https://www.investing.com/analysis/gold-recovery-falters-3700-support-in-focus-200693492",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Houthi Attacks Threaten MBS’s Grand Ambitions for Saudi Arabia",
+   "source": "Bloomberg.com",
+   "time": "2026-12-14T08:05:58Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVJ0OG1ZdnhEM0V4U1piQ2FiVUQzVnBtamJkNmQ2d2dMcjNkc19GejhfM1VFZ3FZZ21lc203VVNydjhGV0k4V3hfeHlNVG5jSmlEVTFHMVNTYUN1X0I2clRLbDRYd2hJOWZCbS1QSEduaGlDZm1FSWJlalZkWVh3TDhrSElqcEpDRlRBdnFNRVI4VFBsQ2JqMEh1UmU3eWRvOGIxM1g2bkdKZ2p3S0hQLWh6dDM1dk5FVnpZNnNSRE02RWdH?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -261,6 +302,15 @@
    ]
   },
   {
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "source": "BBC",
+   "time": "2026-12-14T06:38:01Z",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold Price Forecast: Iran War and Hawkish Fed Outlook Threaten Further Losses",
    "source": "Investing.com",
    "time": "2026-12-14T06:34:00Z",
@@ -281,6 +331,15 @@
     "INFLATION",
     "GEOPOLITICS",
     "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+   "source": "WSJ",
+   "time": "2026-12-14T06:30:59Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -424,15 +483,6 @@
    ]
   },
   {
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "source": "WSJ",
-   "time": "2026-12-14T05:18:47Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Death tolls rises after earthquake hits northwest China",
    "source": "Al Jazeera",
    "time": "2026-12-14T05:17:33Z",
@@ -499,15 +549,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Eyes $3,784 as VC PMI and Square of 9 Levels Converge",
-   "source": "Investing.com",
-   "time": "2026-12-14T05:04:00Z",
-   "link": "https://www.investing.com/analysis/gold-eyes-3784-as-vc-pmi-and-square-of-nine-levels-converge-200693468",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -659,45 +700,6 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Vietnam dong, gold rates - December 14",
-   "source": "marketscreener.com",
-   "time": "2026-12-14T02:28:17Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlhjV2I0S0FQdUdmXzhLUkRFakFEczlsNWQ4Z3NMNU8yOU15VklMcFlKQ3VXRVBNeURBeDJtRjY1MTlZc2xSckdGZnZ1MGQ3bm90ZTBreW5aNVljTVJsem0yaVFPUGRJbEpmUWdfVWloU1lXOWlzcTNKLWFqd0ZWY3FxRElLZnBQUUlRalNubFFGZw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold declines to near $3,700 as hawkish Fed outlook weighs",
-   "source": "FXStreet",
-   "time": "2026-12-14T02:07:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3VfWVpJbWRRQ3c3RlhGd1NlWGRYR0NwbkxRSHg5cVYyZ01ROEdyNzRqYnpGdGZqTW91cnU2QjNpQmI0TUFBSTNmQzd4dnA5dnNNQzBpV21CRWRMVnNLSVFfWkhfMGVkdExLRXNDSE5aZFZJaHJKS3Nra1hGZGJOWWlhT1JhN2ZWaDBRWFhFa3BqMVNDbmM2ZFJ0TUV1R0xCUGc?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Fed Could Pause Or Even Cut Rates In 2027, Says Gary Black As Neel Kashkari Warns Inflation Is ‘Way Too High’",
-   "source": "TradingView",
-   "time": "2026-12-14T01:53:24Z",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPalhfZFgxYVF5Y0JZYlp5OUtMdnlxLWNEZlRTYjk2NjNqbnk0dUJXTmFDdVhhR2VTTnh3NHp5MkF1TDE4aUZQUm51Zm5jT2VqYWJvMEZlLXgtZEtVekZlakhoWkpsUjFSeFg1bGw3aS1uSHRHamtVakpKck0wQVhfSGhYc2Q3SlQ3SVdRZWl6bU5leW51ZlE3S2FLWjdETXJlSDdocHFPR19DalA1YXJrME1xdm4xVjFFSDFLdGN0SUxGaXlCcExSMVhjZnRlWFgxeWZkelR2SktvV09KcDlsSFpiNEhZVUc5emZvU2hDMUpITlFQVHlxOXhB?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-14 — cnbctv:ad267f2d3094b:0",
-   "source": "TradingView",
-   "time": "2026-12-14T01:50:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IOGRaX3JRczBTVGx5bENKNXgySkotSU0tUnZreWhBNkpGOWFKX2xCNTZoOU9mN1hMa0QyRF9zNjdBNFVQTjlFVnVsTy13TUtlakctOE5uenhDX1RFeDVxVnZVZGNoNkk?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
