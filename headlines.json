@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T16:07:36Z",
+ "generatedAt": "2026-12-14T16:35:58Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 23,
-   "kept": 6
+   "items": 22,
+   "kept": 7
   },
   "aljazeera": {
    "http": 200,
@@ -86,22 +86,22 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 27,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 19,
+   "items": 22,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 36,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 19,
+   "items": 22,
    "kept": 12
   },
   "gn_yields": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,38 @@
  },
  "items": [
   {
+   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "source": "BBC",
+   "time": "2026-12-14T16:23:19Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink",
+   "source": "Reuters",
+   "time": "2026-12-14T16:10:45Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
    "source": "BBC",
    "time": "2026-12-14T16:03:02Z",
    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel’s new prime minister announces October 7 investigation",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T16:02:31Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -144,6 +172,15 @@
    ]
   },
   {
+   "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push",
+   "source": "Bloomberg",
+   "time": "2026-12-14T16:00:26Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWl6cFdsa2E0cElLSnB2WDNGOFhHaVdyUVpCNTFGMlBHQlhCOWtRekNuYnhvZUt6bUN4aDZET1VuS2lQc1F0TV91LU5ZYnBTOGtZUzZSYnF6Q3pENTNQWDhpOUVvdzJnd19odkZwd2xmZjdJYVd0OEdEZ2RwY3JVQ2NVQ0dpaGRrSkkxLVZybFBzODdqR0xwM1ROQ3M4bWJWb1h4MFVKZkVNWFNVUzRfUHNJTGE?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "New Israeli government initiates inquiry into Hamas attack that started war",
    "source": "The Washington Post",
    "time": "2026-12-14T15:59:55Z",
@@ -153,12 +190,21 @@
    ]
   },
   {
-   "title": "Eisenkot Government Considers Changing Name Given by Netanyahu for October 7 War",
+   "title": "Eisenkot Government Weighs Changing Netanyahu's Name for October 7 War",
    "source": "Haaretz",
    "time": "2026-12-14T15:56:00Z",
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPT0Z4TFNCNEh5WnJ1NnF6YS0wbVE5MGhfZkl3NEYzY3B4dkNLTGNhRkpWdWJGNkNzc0VFb005V3I1Q3ZyUVJpU3hNdFlEWWlnQ2EtdHNhMDdIZDd0clM5YjVLeEt3bzRQSWZjS2RYeGxReTU5UHpKWl9RdEdnQzNEYzRrWFA0SnNNQTloRlJLZnozM0FkTnZhU0hlOHdKYTRSbUp5cm9LT3lIems4WHhIOWd3alRPOE9qWWM3UWJrUXdjcGJieUlJWUZMZjF1ZTMyMEZVUGZDSDgzTW5sZWFja3B3QnhpUFRKc0pWTTBkc0M1VGJ4eFI0X0dybGZrYW10U2I0TTJ6UFNGQmRqQmx4cFY4aVdJX1hsOC1vWkowM0pWUEtaT1VF?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+   "source": "The New York Times",
+   "time": "2026-12-14T15:54:59Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -288,15 +334,6 @@
    ]
   },
   {
-   "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-   "source": "The New York Times",
-   "time": "2026-12-14T15:06:47Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
    "source": "BBC",
    "time": "2026-12-14T15:03:43Z",
@@ -389,7 +426,7 @@
    "title": "EU sanctions on Russia include ban on athletes",
    "source": "BBC",
    "time": "2026-12-14T14:44:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tUllRMUxfUWVGY3pkM2ZpVU1JT2xwdjRBeUVIS2pmLXZnZzhmMzkxYktZWVBHb0Zyb1hXLUh4MnlDYzZZckV4Z1ZnUHJVaHZuTTlLbEFVNGpxWExxbFJr?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXc19DakJaaWlkZVVUb3hhUVBqLWR5R3BXMWwwMDAyTlZPZWlRZjBJbEJlalZ6aWZvSWRxY3FKTUVzRm9kY3M0a3dLRGx4SGNUWjYxVks3YmRXb1Zn?oc=5",
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
@@ -402,6 +439,15 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+   "source": "The New York Times",
+   "time": "2026-12-14T14:37:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -460,6 +506,24 @@
    ]
   },
   {
+   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+   "source": "WSJ",
+   "time": "2026-12-14T14:23:48Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Explainer: India, Canada clinch trade deal after years of talks: What's in it for both sides?",
+   "source": "Reuters",
+   "time": "2026-12-14T14:15:12Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTgtamw1OEpOUUY1OFNGLVlqUS1UcVRfMWx4YkpwRm1TVDRmcGEzUWw4cU5zcHFCNDJqcTFNd1ppeFhnLU8yTHRicVJZYkx1di1DVFppNUR0dy1NUVRqZEQ3dlJvSFdnWlp0UlgwNmQzMzZMbTJjYXBmM2dPeE9IS1htWGU5RXo2Tmktbk9JbkdCakwzc3IzY1BJSW9YX3lFa3BwZGJ1TU5ldGhaalZJSnhlY1pWdVk?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
    "source": "CBS News",
    "time": "2026-12-14T14:13:00Z",
@@ -514,6 +578,15 @@
    ]
   },
   {
+   "title": "Honda Stock And Asian Exporters That Could Gain From New US Tariffs",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-14T14:07:32Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHVRdV8wWUtFbVgxT20wRXl3Z1hQOWdsWHZhT1FoaE9TdlB2T2pMejVjTjN1SzFEcGFHZEp1eDJQRVJCNWxwUzJjeWhtRjBoQTNBci1leHlnNmNEVUVYN2pwTVFHaUc2YmJwVXhmMFlvMWdSQTMwY2VCbGpxQXpyVDl2R3FJcVBCd0E?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
    "source": "WSJ",
    "time": "2026-12-14T14:06:00Z",
@@ -539,15 +612,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01yRkJVZEwwUHhITmVUMjZ4YXk5ay1LMkhyS1l4UXZHWHVqUU1PaWdGd3NqVC1nNVlzMFN6TGNOVDh5dVlsdF92NE1yb2tQYm8xSER3TXJXSFV0NEgzelg1cDJ3RmpqQjJIUTVrcFQ5d0xEU0ZmdThoQW1BOTVvcl8wV2MyNE5NajF5OFFTM1hBMEN30gGaAUFVX3lxTE5FS044cWJ2dUx5NnE0em5oWU1rQ0tXRXdOR0FsM3M5Vkdzenl2TUJYRXk4dkp6WGpsbEUxNEVpUGtSNGxRSThQTUpLRGtzRW5BSllPZ2FSQzU1MW9YR2JpR09GLVhTQUFrTnZsendOaFRqbzZUSlhWQ0RMZW1hU3Jxc0VES0xrcDZxc29INUp4ZjFQVXR4NDNuMXc?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "source": "WSJ",
-   "time": "2026-12-14T14:01:05Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -613,70 +677,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
    "tags": [
     "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Saudi Airstrike on Yemen Hospital Killed Seven, Houthis Say",
-   "source": "Haaretz",
-   "time": "2026-12-14T13:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN1Z0cjRQR2pZOG1hMDM3a0ZlWlQya3dyMmRDRmk4ZFRrcFc1dm03TUpqaXFtY2pkM0hWOGxyTlBpUkdYc3VoU3kzVmFmbjJpd1JaNWNUZWJNMWRSWXppbVdMVDdheENtazNGV05EczBqUE0yRl9kOEJsWFp0UGljUnNQcUpnOUNKYkQwYzRhd2Jyekp6N29kdVEzVXlCbjltcy16TnVMT0J3MXJzUnNBb0RlbGpPS0tFR2R2cDVRbTZoSmF0WS1PeGNWbjFEMlh0Y25yeU5ja1M4VG1xRUExRlR6cENKbDlnTlc2MXRTdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Dollar General Sustains Earnings Momentum Beyond Tariff Benefits",
-   "source": "Yahoo Finance",
-   "time": "2026-12-14T13:55:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHpyZ3JnemdoOUxaUnlpRkZYc3NMeGEzMTM3d0VRY1lFanBLNGZ6U2J3OVZwSGRmaS1yS3NfZlREVmIxWjRfMGxiQ3dYX1BXSEVOSmVXaFB2SXpZNXpfak1vaXFaVTNld09TS0pYYWotTWN1RTJFRnNsMkZNbFpkNm5pQzRWOXpIY3VNQWZvUDlhZXJBc1VyeVh1cFYybmh0Rm43b3JXREYzdw?oc=5",
-   "tags": [
-    "USD",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Can RKLB's HASTE Mission Expand Its Missile Defense Launch Business?",
-   "source": "Yahoo Finance",
-   "time": "2026-12-14T13:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHZ4dENnTGtlRkp3NFo5ZFBCMUY4R3VLSmhCRVdTUi1pclZuN3ppbTRiUEZQaDdiNlZjUmk4ZmhUdEduVElFVUVqMXJxSWQ4Yy16U05qMkUyNmEtcy1IRTdqZTBwVVlkUHNnbDJWbFd4QmQ4TkZjMXRiUE15eFRjRjI0b3ZpNldpdVhyTW5oY29hUE5oaGFKSG55LVJ0ejZz?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-   "source": "Reuters",
-   "time": "2026-12-14T13:51:42Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-   "source": "The New York Times",
-   "time": "2026-12-14T13:51:08Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-   "source": "The New York Times",
-   "time": "2026-12-14T13:49:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "US 2 and 5 Year Yields Curve Invert: What It Means for Gold and Nasdaq",
-   "source": "Investing.com India",
-   "time": "2026-12-14T13:47:14Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeGVCaDVfY0FtQ3dKY0RFc2tRY2FIV1B2YjhHZ1lWWDhqbjNsZjB1Ti1kTXJ1YmlGbHRUTnFMTDluWFpPWDg3YUhDWDV1WW1aQ3JsNk9ZeU5zY29BTDc4aVF3Skx1M0ROMVZaSkQzclM4M2V5SS0yVlc5SzAzQ0lsVDQtU3ltN3dDTEhRLXZlcFdlTldIZDFDZkVNNVJ6OF9aeFpYUjNnb3pYcnFmZ1NFOVB0QQ?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
