@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T18:29:17Z",
+ "generatedAt": "2026-12-14T18:57:39Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 22,
-   "kept": 6
+   "items": 24,
+   "kept": 7
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -86,28 +86,28 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 29,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 23,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 37,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 25,
+   "items": 26,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
@@ -126,12 +126,95 @@
  },
  "items": [
   {
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T18:51:56Z",
+   "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-14T18:49:27Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkxWcFR6V0wtamkyS2d6cTNtd0FkOXdESFY2MldyWXp3ZmprTTNWUm5sbnZUd3ZSbnFYVnFyLVVfeGRVUW5hZWFucENldlZtMzNISEFSYlMwOVNLVmNESnRMa2NJTjFLc0N5OVBwTUljdUoyQklTX2FlazhnWFoyakxQSnR3QXgzSkR6bFVwVkc3OThuQ0xNbWNsX07SAaIBQVVfeXFMT0t3d0N4SHRjS095UHJjNkVZX25qTE9SZktsQjFVT05jem1kX1lvektNUzZObXNFN2djMEtWem5kUHJDMlVrNExldkJ6Sm5MZEQzUEFwRzJUTjZjVU9TSEtpZFBDVG5BRTc5a18tdFNaOUZramVFR1BXZktKRHdqZlU2MW01RjVJRlpXQndqUUQtUVBGUEJ6S21BbG1iYWZxZ2VB?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "source": "CNBC",
+   "time": "2026-12-14T18:46:10Z",
+   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin calls into G20 to defend his war and criticize everyone else — except Trump",
+   "source": "Politico",
+   "time": "2026-12-14T18:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUtmSEN6azdZOUdrVUtsU05MZnZ6WDdrR2ctRElGcDJMdHdNNFBiaWllR1o0aUdLZEZEYzk4Z2VXbzdfSnhCZFE0Snp6TGxaa05JVzlNTXV2SUJ0a1dfQk9jOS03bzNXVHRqdGczMm9RVU9uUlAwVFFaR1ZrN3V5QlN2N2lWQ19CbEZIWndDbmRVamtUcnV4WE1SdzB6S2J6YkdUSi0zZ0djd21BXzZpN2plUFphTUhVWE1yN1cySHA0SHRYTGc3eg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T18:45:23Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVVaSWZ3eEhyUkhFeVB0bVlrMTc5WldoZ01wcV9fVVVlaGU1aGkxWjJuU1lkZEVxZGlSLWtsTFdYNFBpY2hkT054WXdGM3VGeGJULWt3a2I2amxFWTNQX0lEby1Jb2Nqb0JvRUJ5Z2hZLUJEODRHcVoyQ1FzWWNoYVZmV0xTUHQ1Z1VOT1ZTaDNCLVVrNzlJWEtsY2pQbF9f0gGmAUFVX3lxTE9qd2N5d29NX3NmY29DUDZnc0pDWnlaa3FCVXNISTVRWnRjbG9nZm1qdVBiSWZBMHdZd3pGYWpQSGUta092TnJZUUpVYU5fMHVaRGxEdzI2OXFLTEhpMHZWNHNaYVJoSEplNENGamhxZWpIZHU5Y3paM0JiSm9LSF9tZGVhR2pyRk1CVEdwOFROTVdQcGZXQjdwemU0MmdFV1J1ZnhYY1E?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
+   "source": "Mining.com",
+   "time": "2026-12-14T18:33:45Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUNNZW0yQ3d0M0dVNXUyelZmZWxZcFBFcW9Ib182c1BwWDZqU29wNllnUkxlMUFJZnN4Y3FjSDNVWDZNUmtLQzJCcG10a1hFQnNSUjJfWUVMRHMwT2VhRlM4bHNvZlhOUEtTekJRSFluRVNwNlFwRkxKWnExRGVVLTB0VTYtV1ZTSjVCSEFneHJsQQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Vale screens 5,000 suppliers for potential links to Brazilian gangs: report",
    "source": "Mining.com",
-   "time": "2026-12-14T18:23:46Z",
+   "time": "2026-12-14T18:26:39Z",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWXhFWjhZU21nRENJam1PeXhOTkhLd0g3V3F1OGVydy1NZnQ5T0tjNmZHYXRpVVhGWXE4MGU3LTZhNGdneWxKNEJEUk9CZE9BREI3cnJIbWlpdGRhUndLMHVXM1gtZTdzNTBWLU5yYVJablJHM2RGLVFFVTZBQkJ0REdEcHdkUUdtQ2toeVFXbVJyS05YdnJjN2RCZXNnQQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Opinion | Right and Wrong in the Ukraine War",
+   "source": "The New York Times",
+   "time": "2026-12-14T18:26:37Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkQ5VU5XT180VmFsWkd3ZlE4YTRXaE10SkEteFJVX2hQM3hzeWtmREh6TVg1MW1nRGVkUUNpWEhZZkRTa1ZaY0ZVX1FlUXVoeUwxdTVsZi05U3lDcEpGTWZ6YTRLMTViamRqSTI4SFA4Vk8tRnlUbkJrdTRKeldNdVVJRHZBaVdJa2c?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU Parliament Sanctions French MEP Over Israeli Flag Removal",
+   "source": "Haaretz",
+   "time": "2026-12-14T18:26:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdUJxLXpIMHVWMjg4R2lpZUlOeEVaeWt1Z3JWa0c1bUNiWlRiUFJlUjJ1d1k0NVVhSVFyZUZiWFA5a0djUkpYODhsbEUtV1VTTUcyMUNXZ3c3NDdoMTRUS3J1dmlZMkJBQmNpeUFOSmJLQ2xoTkFfS1NiOTlHNmtxMFRkRUg0S1BRU1Z0ZVZWZktBX0x0eVRFR0lOOVJISWhjM1NaUkdKTG0xSUt0SENDS3o2VUlLUGpoZmNHOENvNnh4VzVONkZna2lSNkx2RW5TbzVMWGpFU0pZU2gxeGt6MG55Nk5GNF9CbGJKN0lUdXpRQlI3MEE?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+   "source": "The Guardian",
+   "time": "2026-12-14T18:25:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUhUb2pMMFRMM0MwWEx6WlA4d0lSZE0tajh1TlZoby1jT21RcFFaRlg2UE5yWTFaajlXRGY1TklQZnlPT1g4Q093WjE5dEhMcFR6TzM5OGxoS19XZ1FvdGliWlN2WXBpTFlVbER4VENRbjE3d21kT19KaEU2dkFfZ2pjTUJYbWFIOWV0UmlR?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -145,12 +228,48 @@
    ]
   },
   {
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "source": "BBC",
+   "time": "2026-12-14T18:17:42Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Tensions over Ukraine war dominate opening of Trump's G20 summit",
+   "source": "Reuters",
+   "time": "2026-12-14T18:13:03Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Opinion | Iraq Surge Has Lessons for Iran War",
    "source": "WSJ",
    "time": "2026-12-14T18:12:00Z",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VdzJZNGtPeUgyb3MteThBcUNrU1dWcF9MYXpQalNuSEd0Sm1Tc3h6RGhYYjlKZVpNRlp4SlFONGhBYnN3TC1zSkVUWWtaSUdTUWwxVE44Q0syWFlvMENnRG5DWWpvdzJUakFYOXlsMl9JQ1NlUS04YkVSelY?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Vietnam dropping tariffs on US industrial goods",
+   "source": "The Hill",
+   "time": "2026-12-14T18:10:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHJyTnA1Sk5jclhmZ0NacVRtMHV3dHh3RmNpRWxZcEppaExKYmpLQ3dZSGpPMWVyQzhPOEdHS1FvUFNTcm82VlZsdW1wemtCNUVram52YzJHX2ZUc3JScWduY0xsNXFramhra2hxUGxyWFZOT2JsMENIU0RYdEtpUEVMMnlMYjlERWNJQ3lFLU95YjQwTHh6clVR0gGfAUFVX3lxTE1VcDFub0lNamYtRjNzdTZsNHo2eDRZZTI1V21jeVNxek1BNk05cEgzYTZId3NlQ0o2TU9vOE1XV2lRSEthUHZIOFpTa0JUdlpnYi11RnNMQ01McG91d3pwcTN2eTNGMlNQRlA1SWJBbUpfbGpPZ1FLTXlSZGZYS1lNMm5sWkpOQy1DVm4yN3JMeEFoMlQ4WExvSlZJRndQWQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "EU targets Russian sports teams with fresh sanctions, clashing with IOC: ‘We cannot give them this glory’",
+   "source": "The New York Times",
+   "time": "2026-12-14T18:08:50Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnRYNUtMVWxnWmx5M0hGYmNRanhWbE1Td1Q4SHMxUFhSenZ1MjZXZUlfS3FISmZCS0kzQ3hMTGpyUDZwN0c2NnZrdEloVElYSlNaX090X0lYVHBlNDY5eTZUWFBaZHhSQkJUZVBHYkhNRVVkYk5kVmJFVl9lR1AzWUNodTJXd29ndTk0WQ?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -198,6 +317,15 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSWxfbnNxcEhScVpQVVoxNU03RlRXNVM4WUZvNXNheTBYRGM3cWNkRklES3R5eFdiX0RoZ0c4Y3p0NzdKMDRrQlg2OXBnd1RDaUljTWNJeHc3dWEyMDdGeW5lWFNIbGp6U0paTTFaLWROZHpYb3BWRUFZNWU0NlhyUjcxUmpDS3RMRTItLVVOY2QyZTAxc082di04Wmx5SlAtRHUzU0dvcGpNVEpoZ2l2eFFSTjlaVWR1Rlg2dWZRQQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed's Cook not under DOJ investigation, White House economic adviser says",
+   "source": "Reuters",
+   "time": "2026-12-14T17:49:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3hWUFN4MTRBS1l1N1ZHdWpMUmJMeG5uNk5SbW04RVZKLXJGZjhhOWR2X3NNM0VScnNadXQxREVOU1gzZ2t5Ym1PLUhMeHB0S19YNVpzck1ReUZoU3ZkNG93OGt0NUpSOTMwNUlNemIzbmlQUTJ4ZHc0WEJlZWxxMjRpbUJjR2RiVDZ2NjVSRGpHNjVsRDdTQkhuNjRXdHk0d0x1c0hDZWxlXzhsaHhOYVVBOWZQS055YkVrbTZicFJYOVJHN1FMQlU2RQ?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -284,15 +412,6 @@
    ]
   },
   {
-   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "source": "The Guardian",
-   "time": "2026-12-14T17:24:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUhUb2pMMFRMM0MwWEx6WlA4d0lSZE0tajh1TlZoby1jT21RcFFaRlg2UE5yWTFaajlXRGY1TklQZnlPT1g4Q093WjE5dEhMcFR6TzM5OGxoS19XZ1FvdGliWlN2WXBpTFlVbER4VENRbjE3d21kT19KaEU2dkFfZ2pjTUJYbWFIOWV0UmlR?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "EU states agree new sanctions against Russia, target Moscow's answer to Starlink",
    "source": "Reuters",
    "time": "2026-12-14T17:17:15Z",
@@ -327,6 +446,16 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajR3bUVmVzN6M1BaOGJYalFLTm9Xc0d1MnFVd0FicE9temxONi1fSTV2UXhjZFJ4a2s0MHN2bDY1RUJOTWtYRUNKaElYeDhhTjlDTVV4UkRnaDFYOURmeWR5OXpWdGRacXdNZHN5NW5YUF8tZjUxR3E0dkJ4VThqaTFFWi1mZVkzUUV1dHd4SmZxUEJGU1NmTGtmN2FzdVFyRjlSY002OVR5Wnc1djZuNUNxRGM4UDU4NDdXS0huLVQ?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "White House kicks off probe of Fed's Cook in move that could reshape central bank",
+   "source": "Politico",
+   "time": "2026-12-14T17:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3RuYW5YSzhESWlmelBTX01vVHJJeHR5ZmhGUGFtdThjR1FwVzE1VWRRYzF3ekx4VE9KSERiQWxLWndXbjFPU0c0NlB4OE5GMko4VmRweGZhMmFjaGxsQ2FEeURwOHFMWmhrWGJ1eWNURUE4NXo1QVZYcEFqdzFXbzU0LUJGUTBYamtveldSNlphUHpfV19J?oc=5",
+   "tags": [
+    "FED",
+    "CENTRAL_BANK"
    ]
   },
   {
@@ -544,137 +673,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Eisenkot Government Weighs Changing Netanyahu's Name for October 7 War",
-   "source": "Haaretz",
-   "time": "2026-12-14T15:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPT0Z4TFNCNEh5WnJ1NnF6YS0wbVE5MGhfZkl3NEYzY3B4dkNLTGNhRkpWdWJGNkNzc0VFb005V3I1Q3ZyUVJpU3hNdFlEWWlnQ2EtdHNhMDdIZDd0clM5YjVLeEt3bzRQSWZjS2RYeGxReTU5UHpKWl9RdEdnQzNEYzRrWFA0SnNNQTloRlJLZnozM0FkTnZhU0hlOHdKYTRSbUp5cm9LT3lIems4WHhIOWd3alRPOE9qWWM3UWJrUXdjcGJieUlJWUZMZjF1ZTMyMEZVUGZDSDgzTW5sZWFja3B3QnhpUFRKc0pWTTBkc0M1VGJ4eFI0X0dybGZrYW10U2I0TTJ6UFNGQmRqQmx4cFY4aVdJX1hsOC1vWkowM0pWUEtaT1VF?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-   "source": "The New York Times",
-   "time": "2026-12-14T15:54:59Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "IDF launches five-day review of three-year war in Gaza, Lebanon, and Iran",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-14T15:54:33Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWkNWbTQ1bjlISFhxb1E0bUlnRVEweHdxTmZYVENOaDhUbC0xY3VOaDN1QktBYkRjUVRhTUhaMjB2MUNILVFPTWg0Wk1fbXVoT2s3UVB5ekpfc1NNaWtzZW9rWkY1VVBfOHJkWjRB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump-created committee says there is no active criminal investigation into Fed's Lisa Cook",
-   "source": "CBS News",
-   "time": "2026-12-14T15:51:19Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3dOd3VQT3ZTUUJFblgzdXBFdFBDRVFsSGdLZTdsUVVUMWQyb0dZeEI3emtBeHZkUU5JaXZ1dXd0WDg3VmUwUHpoYm1oOWQwbXhOaThYOHJXRks5V3hKVi1jRFNmaTBaTzh3dzctd0RMeENDdktEOVc0Wm1seUR6cy1UX3NaVFdCb2RWelJON1B6WjkwWkdtQm1ya21LM280MXFSVzNqNzlNT0M3S3Jkckhn?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Russia says it is on board with Trump's Christmas ceasefire plan",
-   "source": "Politico",
-   "time": "2026-12-14T15:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd2anZTZWtMVkZXejVjc3lDNllaQ2o5a2p0OHpQU3dGNUZUNmRxaUJoQjQwUVdiazZVX1YzckZQZXV6cUxPN1Nya1h0ZWhNYlUtUTdWZXdWdzgzS2x6UnJXTk1pY1VfUU4wZ3Y2aU1kNEN0TC1KeWhIR0FTYmdyemVIeDdOMkFGNDM1SDlyWERHQmVPc0xLc3Bn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump’s Case Against Lisa Cook Moves From the Courts to the White House",
-   "source": "WSJ",
-   "time": "2026-12-14T15:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU9PUFpIYlFmamV6V21sdWtzOThndFF2RG4zSjZwTVhJcE5uQmdRY1dFdFF1bmZsMjB2c3FPVno2NXV6akN2RW5PcnhraFh0bFlLT2dxc1ZTLWtXalk4NWc5QVplTXFtSHVQTnpLaXdIZ1hfX01uS2FjcUtET3JJZ01fSll4QTlGc29LVw?oc=5",
-   "tags": []
-  },
-  {
-   "title": "FIFA Antitrust Suit Tossed Over AI Citations, Related Sanctions",
-   "source": "Bloomberg Law News",
-   "time": "2026-12-14T15:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTRvX3lTVU5rRVoyTDF5UHNhYTBoUUNEekhyV2psQ1AxdXAwYjJTQUY4ZUhqblJ4NHBhWXd5ZWEzS2xvTDlVZVRuQW5tdnZyVXFLQ1ZOSDdUdFAzMERRck5LVTFCd2lpWGdocmtnUGRIZFBRTE93M0MwYUpCSjVxY0pnakZwbGNnQlFNendBZUJLNWotUHM5bzdka2xIU3Rpdm92dDVR?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-   "source": "CNBC",
-   "time": "2026-12-14T15:45:32Z",
-   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trade wars, real wars and the economics of the G20",
-   "source": "BBC",
-   "time": "2026-12-14T15:44:55Z",
-   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Weekly Forecast: Central Bank Buying Meets Fed Hike Pressure",
-   "source": "FXEmpire",
-   "time": "2026-12-14T15:40:19Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajFqdWVpa3U1TzJ5d1BONFNRM1JKYjEtQVF1NkMxMTdlUjNCWUVtZVlwT2pUUnRFaUZ5aldIUGViTTN2eHJlMTZfa0J6cGRZUnc1cWU5ZDBVTmdhVXY3Mi0tQkxPMzZOUi1IZnJldXU4RU9YQTZyRGdhR1VnN2o4ZGpBVnk4bFpKcjJIVlNIcjd3WFhwMmxMaVJuVml6R3FnbnNxQldpaXRnZ214czNaU05CSDVSQQ?oc=5",
-   "tags": [
-    "FED",
-    "CENTRAL_BANK_GOLD",
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "source": "The Guardian",
-   "time": "2026-12-14T15:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEVwVkFxalRMUmx0cUcxdFpRcFhtSzdYQXJ6eVAxMWRCdUJBeE1TamtPLU9RbWFabmRSemRkM0wxSGVTNjNqODlQbUlVR2dHTmZqbjhlWGk2UTFmbF9qMENFeHJOMy13OGYwcmczeklIby00c1g1M21PYWZWTUhqM3ZqYklTR3JGQ0l0T09mNnBvMjh3bC1kR01JSzNXYlU0UHRkSHdmZ0dHMzJyb3U3cW5MSQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Buying gold or silver as 2026 nears end? Motilal Oswal explains what investors should keep in mind",
-   "source": "CNBC TV18",
-   "time": "2026-12-14T15:36:17Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT3QyblJ5YUR2ZnlBQjYtU0pWRzRyQ29jSmtpVFAtUG4wak9ia2hucEhPcU12cGR0U0VXdmFmWTdRM3p1WGJZcnNHZmRHaGtTVm5NcHM2alNSZFBCcjBQdHo0YTRjaGRXT0RybmRYRXJqb0tTVFpkWjB2RFo3WXdiSW5hVWJSeUFTRFhFb2YwTkxWM0hISXRyX1NWQlVfNFFkR1QxNUxER05EX2Fud3N4LWJzYXh0WGY1VWJsdGV4U3dTV0M2OHFOc0xRb0ZDTEZnUkFzZHJFQTZKcjVDRTV1dnI0U3E4QUHSAewBQVVfeXFMT3FDSU9rN0xaN09mRFMtX2N5Nl9GR2dhYV9CUjg3OEd2UFNMZ05tUGlCQWFjelJUeFhaYU1vSEozN19KaHRMUi1FUVN2eUZxY1RtZXZ5eVp2bTVxeEh4bE5BeVAwampNRmhUaE5VbGlyVW92TUlZQ1FMcG12R1VnNVFuNV9ONUU5c0NXLWhxd0ZmdjBHU2psWFY0dTQxOE5XNUxuY3Bid1pMeEUwbFVrV1pMQ3pkSFhSSXpLaE1xMVFGOW0xaDFSX3Y1NVJiNEhtSnNUcG9IWmNBYTgwdU90bHZFdUFYZHBnN05jd18?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Fed’s Musalem Sees ‘A Few More Rate Increases’ — Aims To Bring Inflation To 2% By Second Half Of 2028",
-   "source": "TradingView",
-   "time": "2026-12-14T15:35:15Z",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1JGS0JrNVRqRlNmTDE0d1ZUal8wVldtdHZIVFd3SlVpVnVwOWFad1kyZFN2cXhtallod1lERHJaMGtUOW5fV2hjeFhqWlJ3REF0bFA1V0NNSzRXbXlpRjJlV0M2UUhnQjFqVTdocXNrMzlTYmZ3NXRlSFBYU002dHVMS1Q4SkNsVjZ1V2tSelhndlo0d1ZKdWJLelpzblBheGlISjhidF9WOF9FWExPN2pDSlUxUGZIenI4NEszNDZsS2tzRURpNWMxY3ktZEtmUW9VUlFEeVg5UHowV0NEeG1ZWGw3U2pyc3FWWlgxZk9TS3VJMXNJMHpUMmpZVTlnZnEzcEsybw?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-   "source": "Al Jazeera",
-   "time": "2026-12-14T15:33:45Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDhtRGRCdHAzT3NnWm1hQmp0OGU2VGlTSUFOM1BGcmpyQzRaRGRzZ05YTXBYV2UtZWJXWUdBOFhyOTZEd3pZX0ZwTXNzWE5LMVduMThRUmFHSWVTOFdpLVo2ZE1YOWRON3hxNFhUeXJJUktMb2UwYTFVdXY4QzNnR0syMUVEbmZRUjhOYW5VQlpGZDBPNUJ3eGtaTWpZVWtyT0NnOUlKS0ZkNXF0YmF4ONIBtgFBVV95cUxPZm9RNm96UFptY09UYTJYM0V3RWc4VGREUXBOOHlhekNjTkMtR1dtXzZZa2ZWWWV4UXlkbTRuWENtX0trLWVZQkRBYTVpcE1XaTlnY3owcWlaRTZkal9XY0Y4Q1dVQWVEczZHZlo4S2RENWpMQjROUFpHWUdzWGRIWmxJT21aV0V6X1FXMzl3VUVXc0lOb2dTV25NanpKTW1ZdkVvMVVnQzVyb2syWmdPNTRhMDU1dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
