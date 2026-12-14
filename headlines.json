@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-14T10:27:23Z",
+ "generatedAt": "2026-12-14T10:55:44Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -48,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -58,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -82,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 18,
    "kept": 12
   },
   "gn_fed": {
@@ -92,23 +91,23 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 17,
+   "items": 19,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +125,71 @@
   }
  },
  "items": [
+  {
+   "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
+   "source": "WSJ",
+   "time": "2026-12-14T10:51:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTBHX2U2dXBPOWJReThuZjBpN29mS25RTXltb1FnZTNoNmFHc2FZSElKUm1zVjlndVFtOGgzMnp3MHlHbVhLRWZsV0UzZWhQZWxWYjU2dWxqTEE2U2U2amRlUEZXV1ZZVUJrQ0d2U0FXdWZRc3R1c3IwaW9FcmY3cE1lYllmaEFrRE56XzZKelB6MlhnMWpfbHJjQ09ReDlkc0x4UQ?oc=5",
+   "tags": [
+    "INFLATION",
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why has Iran struck Kuwait’s airbase again?",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T10:41:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmNvVzNCUzZTV0gtUkVlNUxBakxESVJfUXBEeU0xM1dMb1JDSFRCcmVRcjVnQ21EWnVJR3dGeFUtWWlkaEMweWRoQ1ZGTnMtUllsX21WMEVCYlFlMUhxU3VwenlyVHZfVXM2LVZRNjFyMGYwTXlRME9xLTlTTHJhYVVwS2MyZUFoRndB0gGQAUFVX3lxTE1xSXNGY0dOWk41bllVYWNCNUlraklvSjNFbDJRSGJiRWxFblVjWmhEbFZadS15bkg2aUJxNTFQTHFFaUd0WDRyRFlqNldUMjRLNFFpLThmTWRMTWZGdjRtRHk3a01IYmFYOGlDdGhJTXFaRTdzTExyNmd0NlZhZ1djdXJMYnloRWkyczBlaVNBdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "source": "BBC",
+   "time": "2026-12-14T10:30:41Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+   "source": "marketscreener.com",
+   "time": "2026-12-14T10:30:31Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUdQZm1GVnJSM3F5dWVneWwtdGRlMGVXODBLOUNPMXJjdjJRQmwtcUZHZFRpS1VqLU92d3Q0TEpxd05VXzQwSDYwVU9uX2pSTzk5N2c3dGJCYk5yRlMyaDBnSGY1ak15VTBPVWQxYUdVWG5melg4cVhwMEU3czZ6T2Z3UDI4c0ZXWDVtWXM5cUZhSk0zVlBTc1pZRk5fOHI2YU1jY1BlWkFoZlQ4OThzdjVUM2l3MVYxblFlbGdn?oc=5",
+   "tags": [
+    "SANCTIONS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Canada, India finalize landmark trade deal with tariff cuts and market access",
+   "source": "Seeking Alpha",
+   "time": "2026-12-14T10:27:06Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0VHaHpaeHFhNW9RdjZzbkNYY3YwN2hXdzRSdXZRU04xenIyZzduNTlvOEg0TUgySHRjc1JudmdVdDZsVGI2X2gxOF9WWkhnLUY1ZV9iYmYzSE1ud1JmdjFfV2RMRDd5U2twdmlnd0U0MHJIYlg0VDVBSHJ3T0d5aVVnTVdIMkFSZFBQN0x2LUk2anBTazk1LU5samt4eDlRY3h1YU1KbHJYUWlHVGZrUVU3VVg?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Middle East War: Houthi Attacks on Saudi Arabia Lay Bare Contrast With Abu Dhabi",
+   "source": "Bloomberg.com",
+   "time": "2026-12-14T10:25:56Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnBWUFV3a0ludmJwbXMzUlI1Z0s5a3pLVWRMbHR6T2ZzWkttWE9iWkNMS0xNeEM1aElIVkpReGhPNExfTzNRakhjUzVjMlNabHZJMUR3ZkJnbUJNMGpBSFh6aVJLb3pscVNibUZET2Z4OUpYcEhkaE8wbnVnZjFhRjF6NGRSVktZZERIYVRrU0xNWGVRd2Z0THlKWG9mbUU3OHp6Wkx1YnBlNTY1WUNMelM0SUxkX2pRZmxmbjBESkkxUmpPYVhSNHRVOEtWZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "UK statistics office to release adjusted inflation data from Wednesday",
+   "source": "Investing.com",
+   "time": "2026-12-14T10:23:21Z",
+   "link": "https://www.investing.com/news/economic-indicators/uk-statistics-office-to-release-adjusted-inflation-data-from-wednesday-93CH-5084772",
+   "tags": [
+    "INFLATION"
+   ]
+  },
   {
    "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
    "source": "Bloomberg.com",
@@ -193,12 +257,34 @@
    ]
   },
   {
+   "title": "Gold Extends Losses as Dollar Nears 21-Month High and Further Monetary Tightening Remains in Focus",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-14T10:03:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1JLVzFlUS1kcjJPM2FIWTRYRjd4emk5XzJ4b25oX0U3S3RYSkxkT0tmNERlc2hYVTZSLVlYem9TamQ3Z0tMbG02SzhNQkwxanl0ZG5OOEdORTFweGFyb2xpVnRYcXpRWDRnOTlsZlZ2dlNKbXFua3E4UkNNR2NFbnpHS1FQX1Vo?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Video: Born Into Yemen’s War",
    "source": "The New York Times",
    "time": "2026-12-14T10:01:42Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3pmMDZHRFl3b1N1UmtSa0YxMWRsQUJ2anJKOTFSOVdJQzBKVmRBaXc4cUs0SGNQbGdfSTB6UEFFV3puMUtmV21VdHl4V2ZsUEZMRWJfQlJ6SEpWald2WVpkTHo1VkpGVEkwelVoSy1UbmRjY2s2Qkxoc3JZekJsWHlOT1ZKdVd3bGlUbnFCa2d1S2Mwd3Ita2ZTeWdUT2hrejBGZjd1aEN5MGNKN25F?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Prices Decline as Stronger US Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand",
+   "source": "Yahoo Finance",
+   "time": "2026-12-14T10:01:33Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjlhMlU0SlhHWTY0LXFOZlAybjhoQ3UwOHZtZjNWWXphbVg2SWFzTmZfYUFtVE9GaHItVUozTTloUFhjeWtsZHJSQzJzY1ljZ3BaUVktbVMtTjV4TFA4UXZDVVVDREZaM0NvWi15d1RqVE5fUmhRY0VraENQOEttWmdnMzcyT21UZS13MGRMalg3YzR2MWEzcjNCdUNLNURvSWEw?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "USD",
+    "GOLD"
    ]
   },
   {
@@ -220,14 +306,14 @@
    ]
   },
   {
-   "title": "Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "source": "CNBC",
    "time": "2026-12-14T10:00:01Z",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkRvNXpoUWFxRmpvcDJSRmpsQnBXNll1UlI4Q3pYcjdab0lBMEN5b2dZNWxsNUowcnRaMV9CTUE2MUhuSWFCQ3dPRzBKc0JGRThVenBLU1gzTjV4WUt6cDNTVG5hU0JWQUU3MmVMaDBSd2p2NEZaOW9tZWdwd0pKUWJXREp0c2c0TGfSAY8BQVVfeXFMT3g4Q2VrZGFJRDdybHhfWnFrTGRCbG9DWnFOZVo4ZnBWcjIxdzFRUVBOQVdETHZjblVFaGF6NHpXaURVcjRialprOG01MmM5ekFuSGZTLWd3SkhMRXBoWTRBYlJROThSQ1hNZ0RTOFk0cU1UeUpwQk56MTZwMlJ3UUdBaEZ6enBCQms1OE9iWnM?oc=5",
    "tags": []
   },
   {
-   "title": "UK accuses Russia of cyberattack on energy sector",
+   "title": "UK accuses Russia of cyberattack on energy sector this summer",
    "source": "Al Jazeera",
    "time": "2026-12-14T09:54:45Z",
    "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
@@ -242,15 +328,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "source": "BBC",
-   "time": "2026-12-14T09:52:37Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -288,6 +365,15 @@
    "link": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "EU sanctions Rwanda mining chief over Congo minerals trade",
+   "source": "Mining.com.au",
+   "time": "2026-12-14T09:36:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTG1CRXVRdDVUNDBVM3NzalE2QXpGMEhCRkR1WWpsRWlDMG0wNFFlaUp5X0hxelNzMkhaQnhQRHNtSE5fSnUzN0FYOUtvREdYMWZtX3h0Y19FOXJNSlZWYjRqal9sVWRSUVlhYnlEMWNzV0xGeTRqbUVKUmF3eFk1S3NGdlkzVlFK?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -392,6 +478,17 @@
    ]
   },
   {
+   "title": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
+   "source": "FXEmpire",
+   "time": "2026-12-14T09:09:07Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk8wcXB3Rk4zczJWbVlFVno3WlRfR2EtSW10VDVSclZRR094U0tvV25NbHlES3NSZkZFYndzdnl3TU5WZTV1VGZEWG1wTFppcUZRQmVPLTM4LXp6Z0NFTkRmWmxPWk13aXJyUkk1dm5EcF9UeHRoNFYyVmtoVzBuS3ZmdG55WnJJeHBHenBIYU1IX0lEcnlmM1JOZUlSRi1USG5YcWJUNFRHTGZuM21haElxYnNRTTRI?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "EU nations agree on 22nd Russia sanctions package By Investing.com",
    "source": "Investing.com India",
    "time": "2026-12-14T09:08:35Z",
@@ -429,6 +526,16 @@
    ]
   },
   {
+   "title": "EU nations agree on 22nd Russia sanctions package",
+   "source": "Investing.com",
+   "time": "2026-12-14T09:04:47Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYW5XS18wVXI2NXhQeUdkSWZlOXc3ZWM5MWw0SFYwOVNxS1REVzI2bTBSa1FHTnlLUHFxNUNvRlJ0blFNMnhqdGg3Nk9KUEp2Q01iUDhlVWlRN0l6ZXZ3MXZoeTl4b3BVRUFmRzlCamM5WFBNYVhFMlpCUWFsTkpMcTBwdEpZRXZ2bnJwS2JWYzdtdVBMZGI3eXFGY1RORWdrejFhNDNYVQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "IDF launches 5-day debriefing into entire war, from after Oct. 7 onslaught",
    "source": "The Times of Israel",
    "time": "2026-12-14T09:00:41Z",
@@ -441,7 +548,7 @@
    "title": "BOK purchases 350 kg of domestically produced gold for 1st time",
    "source": "Yonhap News Agency",
    "time": "2026-12-14T09:00:11Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmp0bzE5X3IwUFd2aGZXUTkzb0ZoV082aTJtcGlwdlZxMklQSWZTdjFDU3piQXZianZhNzdJQjdjUTBtbEdLZkFPUTU4VmdIU3lJdGc5aHp5N2oxSFZzRlpCNWY0ZUhoNlA4LVpkQlROd1gwS1NVYmJEU3d5MnhLWGc3Rkg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9id2Q3MW16cDBTSHhEQUxKTzg4UDVxT3I1eVhnVXB1V2t3dXk0ZkVUU2hDTnVOSWtwdEt1RTEyZUdQLUlCV0pkTUhSck50TTYxTDd6Zm9Mb0hPdw?oc=5",
    "tags": [
     "CENTRAL_BANK_GOLD",
     "GOLD"
@@ -455,18 +562,6 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-   "source": "Al Jazeera",
-   "time": "2026-12-14T08:46:09Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUp5RWJsMnl6NFpVbzJ1WU5YTHJyc0JBbDlRQlk1bGFjTTFwRmRVZUVXSGZiRXk2U3l6ajRnc2tCemtOYjV1TmNpSkZrcWlGNl9VaWNjaHd6X2RyT1gxQ3hJRFl3VXp2SGU3dnBKMUdiSUhBSVIwX1F2b3loRlJtR3pJU2FIckFacVMyVndKZTNnVHkyaG8ycFRFTm9qQdIBowFBVV95cUxPOGtlMVlhNnh2RzhCaGVGNk1jUk4tbERFbHkxUkJvM2tzdFVUbGtDNndGWHVUTHJSY3dYazNVZ3lnM3hGVjZQSkFvNmk4Z3dScllCcF95bXljN3hYZjQteGtKUE5ONGxKa2I5NWVwVEVtYnF2SURTSkdOcXk4N0hyZERDMlhhTWJZdmtVNUstN2ItMHVpTlhRMm9pcEVzaDZCMDNj?oc=5",
-   "tags": [
-    "USD",
-    "GEOPOLITICS",
-    "OIL",
-    "GOLD"
    ]
   },
   {
@@ -506,15 +601,6 @@
    "link": "https://www.investing.com/news/economic-indicators/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran-5084197",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Recovery Falters, 3,700 Support in Focus",
-   "source": "Investing.com",
-   "time": "2026-12-14T08:10:00Z",
-   "link": "https://www.investing.com/analysis/gold-recovery-falters-3700-support-in-focus-200693492",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -574,15 +660,6 @@
    ]
   },
   {
-   "title": "Romania’s annual inflation drops to 6.74% in November",
-   "source": "Investing.com",
-   "time": "2026-12-14T07:13:37Z",
-   "link": "https://www.investing.com/news/economic-indicators/romanias-annual-inflation-drops-to-674-in-november-93CH-5084452",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "EU's Kallas: will honour Spain's request to postpone lifting sanctions on Venezuela's Rodriguez",
    "source": "www.marketscreener.com",
    "time": "2026-12-14T07:13:33Z",
@@ -607,84 +684,6 @@
    "source": "The Jerusalem Post",
    "time": "2026-12-14T06:39:07Z",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pZlFWT0k3WU5xU200V2w2WVhwS3VTTkhaRUtMcnVQMmNPSzFZMEdvd0UyM2ZPSkpWbEpYYTd5WjNKbWQ5bTFXY0QwVWVXWl9WUmZjQlpYaDNZbGxpNno5dUVKMlBRaEFoejN5SWJKcWhTc2c5dkhRV212bw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Bank of England set to raise rates again to tackle Iran war inflation risks",
-   "source": "Yahoo Finance",
-   "time": "2026-12-14T06:34:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWJqUVBHUG1raEFqYnljVE5MOTlJV0FqN0YzYlZKMGp2UVIzUlZPbWZ5dHgySkttd29xeWM5YzFYeFNUUFF6OXRDZG90dUZ6a0tWWHRTZUJQb1F4ZHNNVDFJUlZ4ZS0xZkVYWTdDaUdKM3BCeUQ2dDJOXzdGUTZCVUxNRlJaM1pxNU5oUlZQYmN3akdaaEZNdA?oc=5",
-   "tags": [
-    "RATES",
-    "INFLATION",
-    "GEOPOLITICS",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "source": "WSJ",
-   "time": "2026-12-14T06:30:59Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "WTI recovers above $77.00 amid fear of more Houthi attacks",
-   "source": "FXStreet",
-   "time": "2026-12-14T06:24:31Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEd6MW9zeUo0UjRyaUEtV2JkN2pxdWlsQkk3WGxDeGNtajRxdEJHLTY4bk9VdW1PQ0JGdkZnbEZnR2g3VU56dVdvWnJEVlF0dE43YllvYmxYek91UmlXbG5yeDkyVkJNV3ZhcVBhNXVtMTdXd0tqSUhFZE1lU3ZqaWVrMFJqNy1VbklsTGExb2pVMnhGVVBYSXJJcUUyb1Js?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Hemel Hempstead post-war mural awarded Grade II listed status",
-   "source": "BBC",
-   "time": "2026-12-14T06:10:13Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Qm1zbHRTc3p2eHZIeHdaeG1xTnI2Qm5HdXBtdjJFN2NEd04yYlpHOVdUUVhGV05wQjdvbVdVNFdHWE9ibGZpVF9FOWV2V1FENktXRTNjMzJkclU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "3 Thai Electronics Stocks That Could Benefit From New US Tariffs On Malaysia",
-   "source": "Yahoo Finance",
-   "time": "2026-12-14T06:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFhmaDdPQmwwWFNFeW5oRnlOS2pFZUtDNkVNTGpMZ1N4aF91TVI3WHBkaEIxVXdzSkVibE1SNWcyZ2pVZEZZem0zaU1INlJzZjMzNmlxQWUwcWJ0Y2VfUmE2UHhtV0xvRzNnVnh1NC1oLXVzTm5fWHM2TUxpRXJiZ0luNmxkSnV1TXJIekdpRDZoWjh4Q1FIay01SVU?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold prices steady as US Fed projects further rate hikes",
-   "source": "Mining.com.au",
-   "time": "2026-12-14T06:02:56Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmRhQUZNSExSRldMWVhpY3YtM0ZsV2lVTlBTMVRQMzc3LUtFZWR1M2VHQThUNFZfb3F3VVc3QlZmSkFnamRQWk0xanpuSFJ0SmtnN1RWQWRfUzJOaDl0MnAwSzd4YWVpbDdjMVR3S2FBVHJmN3MycFEyakpXNXphTnRGc2R4UQ?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "'Something Will Break:' Moody's Mark Zandi Warns Fed Against More Rate Hikes Amid Housing Stress",
-   "source": "Benzinga",
-   "time": "2026-12-14T06:01:55Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNUo2ejJsT0Y1Vk5OTjhrQ3JZcUJ4R29JSXlGbHN1c1IxNGIxdWlUYVRVUTVpTHVuNi1wenUtdTBQd2s5WE1vTmVXcTBiYVJCd2g3ZndDYnlSWmFseVRvYUZOTEh1SVowQ0ozMGxnUU80UDFVRjFfZVZvaEhzSDA5REFRZmM2QTlCMFUyVGRDeGRUc2xvZW9VaHNQc3NEU2lJN1A1M1BhVWJ2MUZhVnZ2NFJlWGZTdHhhMWpuOWxSSmt5cF9wOWZFVVlBbkd2eDhmN1ZmanJ5dWpyOTVG?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Global conflict is increasing, driven by a surge in cheap and mass produced drones, new report says",
-   "source": "CNN",
-   "time": "2026-12-14T06:00:28Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnJJWWhQazdyd0ltc0ZFUmx1UVRiRy1vX1QzZUZYOU1xN3QzZDFvRVZYOER5OGoyODNXbVJ4STZ4RE93VmFRTmNyWXdBNEhTYmpfOUlnaEdMUGh0MTEza1FSMnlYckozR2RzR1I4MkZWS2VmaXYwWncyaFA0Zjl5UTFOVDNsUGhGZVZjYkV3aVNidw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
