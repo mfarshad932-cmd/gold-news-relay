@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T03:22:07Z",
+ "generatedAt": "2026-12-14T03:50:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 9
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 17,
+   "items": 20,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 14,
+   "items": 12,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +125,24 @@
   }
  },
  "items": [
+  {
+   "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+   "source": "Al Jazeera",
+   "time": "2026-12-14T03:41:08Z",
+   "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China’s Xi says EU’s trade diversification push should not mean excluding China",
+   "source": "Investing.com",
+   "time": "2026-12-14T03:30:34Z",
+   "link": "https://www.investing.com/news/economic-indicators/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china-5084244",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
    "source": "CNBC",
@@ -348,7 +366,7 @@
    ]
   },
   {
-   "title": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+   "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
    "source": "Al Jazeera",
    "time": "2026-12-14T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
@@ -439,6 +457,16 @@
     "CENTRAL_BANK_GOLD",
     "CENTRAL_BANK",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Fed's Kashkari says inflation is 'still way too high' after two hikes, more seen in 2027",
+   "source": "investingLive",
+   "time": "2026-12-13T22:37:23Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVJVazY5WlBxYUtaVE1HY0dKa1dpTXBxV0JJazhaLVliTV9Fcm1kRTZJdjAyTXNPMGhBMVBSVG5zaUxRTFVELVBhd1Z6MFpONGJWcGtRWnE3THdVZ251dU55ZGFEcW1sdUk0Y0djV0pXU0N3eGJEdUpWZlJCejZlSXNuWEFlUjc5aWFqRmxRd0hkaVFsUldyc0xxcTVmUzFCb3daNWhOMXZseUExMVVJamg2dVdSQ1h5U0RmQnNFZTdWRWJY?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -651,34 +679,6 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-13T18:22:26Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVU5dlREa3M2TUhuZDZuQzhTWk9QOFFiOFNab0h1LVFGdEFhNGlZMG1lSUJwVXdyQ05yMnE3cjEtdnV0QjhwZDRNUVA3NWlPOXBFdG5ZXzFsU1NOWGhDQURZSTQ5c2F2MzQzYjJBLUpaUHlpb2hIWjc0a3ZrVUdMdzB2eGlXTFF0SXBDQ3RPdU1wcy1ta0NQbldneWZNblFzTXVOUC1GcWhUUUZrWU5QdkFIRThTWGZBakRaNA?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Leaked Files Allege Russian Fintech A7 Moved $10 Billion in USDT to Evade US Sanctions",
-   "source": "Benzinga",
-   "time": "2026-12-13T18:15:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmV3SkE0M1BmSWw0akJkOUFZcWpHT291bEN6RXRUYnpZY0k3T09Yc3NJX29LanV6UEpFblhJNW1samJCR1hfNC14VFdENjRtdzNXdEFIMVhlUDI0OUJyRWZRR0djelVkTGhhMUkxR3MweVpCbTJ0TGNzSVZnZGdsMDc5dFk2Umd1UzdyZWw2R3R3WGhhRkJzYUJrYnNERDNwN05Dd2JZRGl5cXE0MGplOWd6SnRMUGIxZU01cDFBeml3VWI3MkhLWmtR?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-   "source": "The New York Times",
-   "time": "2026-12-13T17:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3Q0SXJ4NEJDRUVyX3lBNS0zSUQ5MDhjOW53REhxajFoZXhQVjAySEpYMkRMTndQVUVxT29GTnI1TXV1ekpaTV90N01mamNGdnZxcG5Kb0ZBUU1UaG9uQ1M0QXFyeV9CVGZCWmpyZ1dfUXJScUpPV2xPQTBKM1dlMXhsUkdPWDNHMi1JWUdWWQ?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
