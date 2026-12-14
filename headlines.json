@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:42:34Z",
+ "generatedAt": "2026-12-14T15:10:56Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   "bea": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 3
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -86,22 +86,22 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 18,
+   "items": 20,
    "kept": 12
   },
   "gn_yields": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 5,
+   "kept": 5
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,12 +126,113 @@
  },
  "items": [
   {
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "source": "BBC",
+   "time": "2026-12-14T15:03:43Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "source": "CNBC",
+   "time": "2026-12-14T15:00:11Z",
+   "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "source": "ECB",
+   "time": "2026-12-14T15:00:00Z",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "title": "Should you add gold to your portfolio in 2027?",
+   "source": "CNBC",
+   "time": "2026-12-14T14:58:23Z",
+   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "U.K. Sanctions Russia’s Hacking Unit",
+   "source": "WSJ",
+   "time": "2026-12-14T14:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RVkdCTmxDNS10dVR1WmdFM2d0TWdJS2RHSXlBMEtjZXJhMWl5WjNnTmdxZjFaNEhGVEFIZXhEXzd3WlVVbFRZQXpyVVJ5YUNJTkUwNEktdjlVbXBRdkdlZWpzd2dXZlFzWEE4MVlMT2xYajZpUFRFV1lkcw?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Putin Says ‘Satan II’ Nuclear Missile Now On Duty Ahead of G20",
+   "source": "Newsweek",
+   "time": "2026-12-14T14:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeVE2MC02aThtZzI5QlgwakYtME5TdzJKMV9ndGdRMHk4RTVsNkY3aGlIYWl2dkphV1JLSEVjNjBrVGNTZ3ZocVdtZm1tbFZUMTVKRFhNM09TdnlEbVVHNXYxa2w5TGNjM2Q5NmlmQ2ZMV25tLTZmWTBjS1luTzNuY2Z4Ym1YbEhRdHYxUjlRS09TMjFkdWQxREVB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump-created committee says there is no active criminal investigation into Fed's Lisa Cook",
+   "source": "CBS News",
+   "time": "2026-12-14T14:45:44Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3dOd3VQT3ZTUUJFblgzdXBFdFBDRVFsSGdLZTdsUVVUMWQyb0dZeEI3emtBeHZkUU5JaXZ1dXd0WDg3VmUwUHpoYm1oOWQwbXhOaThYOHJXRks5V3hKVi1jRFNmaTBaTzh3dzctd0RMeENDdktEOVc0Wm1seUR6cy1UX3NaVFdCb2RWelJON1B6WjkwWkdtQm1ya21LM280MXFSVzNqNzlNT0M3S3Jkckhn?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "EU sanctions on Russia include ban on athletes",
+   "source": "BBC",
+   "time": "2026-12-14T14:44:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tUllRMUxfUWVGY3pkM2ZpVU1JT2xwdjRBeUVIS2pmLXZnZzhmMzkxYktZWVBHb0Zyb1hXLUh4MnlDYzZZckV4Z1ZnUHJVaHZuTTlLbEFVNGpxWExxbFJr?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Has Trump Found His Legacy Tariff?",
+   "source": "Forbes",
+   "time": "2026-12-14T14:44:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
+   "source": "Yahoo Finance",
+   "time": "2026-12-14T14:33:03Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFVfbWFWQlJWZlJJU3BnUzJJXzAtWDRIX2ptcWphQnFVbDdBRl9rMVpudjZZTFE3QkU3VDdCbXNHak1yMXI3alRWaGJNdm1WbGNwZm5qMVZCNFlEa2wzNmo0ODhscHBPaHNNS0dNYmZPYzVUZEVwVUNQRWpic2lTc0RtTV9SSVZEMWpFN2c5LUQ2bkgxbUcwZmhEcFB3RnRsbGxlNw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Supreme Court Skips Patent Lawyer’s Sanctions Appeal in VW Case",
    "source": "Bloomberg Law News",
    "time": "2026-12-14T14:33:00Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1BEVm84Sk5CRzRUbVJTNFlRVHc0N2l0bnhPQ3JPN3VKQnFIXzhILXNEMS1STHprRll5aWhheGI1eVJ0a1BtLVRsNVc3d1ZCS2kxaEZuY3p3Ujl0ZHNpZ2VtVVpWUWdxczVWOVo3RXVaUFY2eWRNOVJCaUJqbFYzMWQ4X2FpZVptV3VMeF9JMDBNdVVVN3ZZeWIxRmIzRVl0?oc=5",
    "tags": [
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+   "source": "CNBC",
+   "time": "2026-12-14T14:32:45Z",
+   "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -172,6 +273,15 @@
    ]
   },
   {
+   "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+   "source": "CBS News",
+   "time": "2026-12-14T14:13:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
    "source": "Al Jazeera",
    "time": "2026-12-14T14:11:49Z",
@@ -187,6 +297,15 @@
    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU sanctions on Russian athletes deepen crisis in international sport",
+   "source": "Reuters",
+   "time": "2026-12-14T14:11:32Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -218,30 +337,21 @@
    ]
   },
   {
-   "title": "White House says there is no criminal investigation of the Fed’s Cook before hearing",
-   "source": "The Hill",
-   "time": "2026-12-14T14:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01yRkJVZEwwUHhITmVUMjZ4YXk5ay1LMkhyS1l4UXZHWHVqUU1PaWdGd3NqVC1nNVlzMFN6TGNOVDh5dVlsdF92NE1yb2tQYm8xSER3TXJXSFV0NEgzelg1cDJ3RmpqQjJIUTVrcFQ5d0xEU0ZmdThoQW1BOTVvcl8wV2MyNE5NajF5OFFTM1hBMEN30gGaAUFVX3lxTE5FS044cWJ2dUx5NnE0em5oWU1rQ0tXRXdOR0FsM3M5Vkdzenl2TUJYRXk4dkp6WGpsbEUxNEVpUGtSNGxRSThQTUpLRGtzRW5BSllPZ2FSQzU1MW9YR2JpR09GLVhTQUFrTnZsendOaFRqbzZUSlhWQ0RMZW1hU3Jxc0VES0xrcDZxc29INUp4ZjFQVXR4NDNuMXc?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Drone attack on Sudan’s capital Khartoum kills one",
    "source": "Al Jazeera",
-   "time": "2026-12-14T14:03:45Z",
+   "time": "2026-12-14T14:05:54Z",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
-   "title": "Should you add gold to your portfolio in 2027?",
-   "source": "CNBC",
-   "time": "2026-12-14T14:01:20Z",
-   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "title": "White House says there is no criminal investigation of the Fed’s Cook before hearing",
+   "source": "The Hill",
+   "time": "2026-12-14T14:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01yRkJVZEwwUHhITmVUMjZ4YXk5ay1LMkhyS1l4UXZHWHVqUU1PaWdGd3NqVC1nNVlzMFN6TGNOVDh5dVlsdF92NE1yb2tQYm8xSER3TXJXSFV0NEgzelg1cDJ3RmpqQjJIUTVrcFQ5d0xEU0ZmdThoQW1BOTVvcl8wV2MyNE5NajF5OFFTM1hBMEN30gGaAUFVX3lxTE5FS044cWJ2dUx5NnE0em5oWU1rQ0tXRXdOR0FsM3M5Vkdzenl2TUJYRXk4dkp6WGpsbEUxNEVpUGtSNGxRSThQTUpLRGtzRW5BSllPZ2FSQzU1MW9YR2JpR09GLVhTQUFrTnZsendOaFRqbzZUSlhWQ0RMZW1hU3Jxc0VES0xrcDZxc29INUp4ZjFQVXR4NDNuMXc?oc=5",
    "tags": [
-    "GOLD"
+    "FED"
    ]
   },
   {
@@ -310,12 +420,40 @@
    ]
   },
   {
+   "title": "Dollar General Sustains Earnings Momentum Beyond Tariff Benefits",
+   "source": "Yahoo Finance",
+   "time": "2026-12-14T13:55:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHpyZ3JnemdoOUxaUnlpRkZYc3NMeGEzMTM3d0VRY1lFanBLNGZ6U2J3OVZwSGRmaS1yS3NfZlREVmIxWjRfMGxiQ3dYX1BXSEVOSmVXaFB2SXpZNXpfak1vaXFaVTNld09TS0pYYWotTWN1RTJFRnNsMkZNbFpkNm5pQzRWOXpIY3VNQWZvUDlhZXJBc1VyeVh1cFYybmh0Rm43b3JXREYzdw?oc=5",
+   "tags": [
+    "USD",
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
    "source": "Reuters",
    "time": "2026-12-14T13:51:42Z",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+   "source": "The New York Times",
+   "time": "2026-12-14T13:51:08Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+   "source": "The New York Times",
+   "time": "2026-12-14T13:49:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -375,6 +513,17 @@
    ]
   },
   {
+   "title": "Gold struggles to attract buyers amid hawkish Fed outlook, strong US Dollar",
+   "source": "FXStreet",
+   "time": "2026-12-14T13:28:47Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1hNZVZtMVRDUVdGZ1A3QmN5LTNTdktMc0dEc2dQQlZ0TUlSb2YtT2RVemxSa3VZVEdzQzBjUmc2dFhiQ0FRR2dlc3BlSE5LTzNhR245UHFwXy0wbldfZVlrV05lOS1HbXZBSHFGZzdERWFrSHFwZW9rUFdURTAxSXdiVGMtS1R2N1NYOWFNUklaSE5oNUUxWUZFRkNvejJlbFdMX1ZCOGZNalp0N0J2S2tWZWFTY2NV?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Saudi Arabia cuts oil production sharply in November",
    "source": "BNN Bloomberg",
    "time": "2026-12-14T13:26:58Z",
@@ -400,6 +549,16 @@
    "tags": []
   },
   {
+   "title": "EU sanctions Iran cyber unit over fridge sabotage",
+   "source": "South China Morning Post",
+   "time": "2026-12-14T13:22:11Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSkJWUXNDUTdnQWpvVDRRX2FQQUNQWUkxZmxXNmZocXJCXzNHYnlXREI3VFJvaHg1ZmZlVkZuclpya2dQdzQ4aHF3czJtbW5yWHdoMmZjXzY3TXc4Yy1CYS1LNVdaY1YxSGxMZjVyOWxuMU52X2ZfQTZ6U2szanM2NmNYN1Bjd01jaDlqVGQ1VUVXT1FUamhPek83Mmc2UkNiX3JpbnkzWXN5ZW5UOV9PatIBsAFBVV95cUxQNnVJMG0zT2pTSlByLWxjb1NXRmtWSzV6QjQ0eXNWN3ZkeURBNWltcmN0dWJEVjNqUUE5d1ZhbWhkUlJ0by1KRU1KMFRkbXhuVC1OWDNWX0YtNExYbTl2aHdsM25JT3VsVTdPU2ljTlZBSTN6c1g3ZENmV1ViT29HemlDendqNXl6cHJWa3J3XzIzVXlacUd6cTR4eHIyY04zdTVnaFFvYVVqdDRWaURRQw?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Israel's new government launches inquiry into October 7 security lapses",
    "source": "Reuters",
    "time": "2026-12-14T13:20:08Z",
@@ -415,6 +574,15 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGEycHZCOGFYX3JxbEg2SGVDZ3VIemI0U1hfVTlZWUJXXzJFTEtTUnhiX0VlTXh3RjFKSm9ZajFvTmtBeFRQYVZ1NHVYOXBNY3JiTEc2N2tveTdfUlN1Y3MwcF9rV2tXOHhXQWVuNFI1Q1ZIVExDNW5nakxIOHNjRHdMMnVIeGpNQVd2UGtFaURtUktmeTY0NnNNdjhadVlqSnNydnRpTmZWR2gyZFVSa0hxcXg?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+   "source": "Bloomberg",
+   "time": "2026-12-14T13:16:11Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVllqVFZFSUFuWFd6a0JGYkxERkJxNTJXTHdKX0lTN2lRcDVPM1VXUGZ5ZUtNYkN3SENrc0c3RFN2MWk5TWpfemtmSlhZNGRJUXVqTThxbmQ0MDRiRkZZWVBKSzVQT1JwR3BoZG5hZmhrMjFLZmRBNlhVRXpsd3VqdnFhTU9IUW52VE5kTUc5OFpFS2JROWZGclZPS0h2bm0zek4tamRrNU1rWGh4Q0lCV2h3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -436,30 +604,12 @@
    ]
   },
   {
-   "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny From White House",
-   "source": "The New York Times",
-   "time": "2026-12-14T13:11:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "EU, UK sanction Russia over hybrid attacks",
    "source": "POLITICO.eu",
    "time": "2026-12-14T13:03:00Z",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54aWlwejktbTR2NG1OSlh1dlZxN2tyczFsM0dLbGtYcHktdGd3bTk1ZXB3dUt5UXdMakVhOFF0Ynl6N1dRQ3FjRUd2YXdjRnY1VjhLcmE1bEJtUDhIS2dmOE9iVHFMRmtCcWE3TXBDbzJSd2Ruc2dDVQ?oc=5",
    "tags": [
     "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "EU sanctions on Russian athletes deepens crisis in international sport",
-   "source": "Reuters",
-   "time": "2026-12-14T13:02:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5",
-   "tags": [
     "SANCTIONS"
    ]
   },
@@ -519,15 +669,6 @@
    ]
   },
   {
-   "title": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
-   "source": "The New York Times",
-   "time": "2026-12-14T12:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHlPS2FSSUtjSGh0OF9keEhqMDVOQTdpT25rR25zNW01VzZfTDIzaURtMlh0SDB3N1M3VDl5Vi00MHFFSDVoWkZRVENHMUZ4Z0R5TXExUzhTX2JNaGZVQVVyQll3Z2RRQ0VNWE9vLThfcTN1eXYzbFNNLVhzUWd1cUQzOEFYQ0N5WkI5RFJMdk55WFVr?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "UK weighs higher Chinese EV tariffs – report",
    "source": "Yahoo Finance",
    "time": "2026-12-14T12:44:47Z",
@@ -535,141 +676,6 @@
    "tags": [
     "TARIFF",
     "CHINA"
-   ]
-  },
-  {
-   "title": "WTI Oil remains near four-month lows below $78.00 despite rising Middle East tensions",
-   "source": "FXStreet",
-   "time": "2026-12-14T12:44:11Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVlUZUVwTTE5NmVfM3F3WnlhcGZsQlBFUlR3SGRueFRPN01WOG43bHhYTmZUa0VidmxFN0UtSF9qNldrcExveFpjbG8wblVnZVY3VDdDdU5jSHdqcFc4OWs1QTlQRjFaSEV3LXJDVVg5VGlDRlJreW5aaU5qVUprby1rRjhuTVVIbElYNFVCaW1MTm9nejdsdi05S19fQ1ZyWnNFVXFoTFpZa2ViQkRHVDN2bUo3V1VQZXdDdndvTFZJOEtD?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "source": "BBC",
-   "time": "2026-12-14T12:36:25Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "investingLive European news wrap: Risk sentiment deteriorates; no clear catalyst except Trump's hawkish Iran remarks",
-   "source": "ForexLive",
-   "time": "2026-12-14T12:31:15Z",
-   "link": "https://investinglive.com/news/investinglive-european-news-wrap-risk-sentiment-deteriorates-no-clear-catalyst-except-trump-s-hawkish-iran-remarks/",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "EU adopts sanctions against Iran over French supermarket cyber attack",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-14T12:29:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec19JZmxRSmtfNXJ5TkZDd2pIajZqM3RMbXMtd0k0SXhnRzhFZkxLdjVMQW1PUEdudHY2a0s0dnlQY0ZnNFVFWTBtX29lakFRZzRwbFB5MFJKU2FXMjA4bFJ2OHdLRTRIUkE?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Gold prices today, Monday, December 14, 2026: Gold prices remain under $3,800 as G20 Leaders' Summit begins this week",
-   "source": "Yahoo Finance",
-   "time": "2026-12-14T12:29:54Z",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1E1M1M4S2R0a0ZCZ1RuU1hFaDQtYjVEcEVPbmpTeF9JblhvZ0tubzcxM09oVnhKRzFCR0VfZGMtWDBkTzlOOWpkem93ODZTRHBBN05BMWxKRTFqYVNLdGlfdHVoemVzZC11SnBtS2RjdU5vN0l4VFZlbGszNEZJcnoxTHhjUUppb3Fma3lJeDMxQWlfNnhxalJyUy0zMXMzYzZLeEZFSW1OQWhjUUYzd19VVFRHTUx0dFJ2ajFsSndQQVhuX1FqRUxVTmZSLWNtc2Exbi1NNXZQaVpYaDU3cDctNGlFd0ZlREFqdWNQN0h0WVNGQUVjVmhNdHVXMDNjRVV6amNKdTdHTWY2dDFCS2pYNTY?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
-   "source": "South China Morning Post",
-   "time": "2026-12-14T12:26:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVNWWmRmcFc2YV9XaFRhV0JFS1otZ1FlMFFOUFJpN0tURV9LZW9MaUllbmpNN3BQMERwSm9WOWJKOTh2bHpUbWdackpQb2VNSXMxV3NOSHRIUElhbGNCLWx3MDZyb25aRmNnNWxQUDlsSEtSSkdwUXR0dFNNNHBCdVFOWXBxaHVtLTBkN0h2Y0o1TkZSYnJvRXhxcTJqX0RsbGdIbjlEMU5LbkNqYk83WDhSUlFMVnly0gG4AUFVX3lxTE8xcHo5X0JIdkNZcGlvME1lOVdDQlhBVEpVN1pxMmREblZhSDlGSVBLbW44TjNfMEFDYlNFTEhDVjd3eXQ1b1hDcVhzRHZNUXNYcWZhSmJZczZTbG8taTQ0UTlsMVdsM1ZzMXdrQkFIWHFzQld2RWhwNzhLN0l5ZXRqN09HQkhTX2dWZjFsNlc3T0xnQVh0OU9GYlM4aWE2SlNFa3BMbzJ3bVdLdWE2aDlrN0xrdU5TWFo?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-   "source": "CNN",
-   "time": "2026-12-14T12:17:14Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin issues nuclear warning to Europe as Trump puts Ukraine war high on G20 agenda",
-   "source": "Fox Business",
-   "time": "2026-12-14T12:14:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mc2xGREJ2dFhuVTJQVC1WUlluaFB4dTFFR1NMcUtyeTU4NXpuaUlBTkhoMldubEdmR2RrOFQ3cVZ1MU9jOGxRQkwybWc3M0xYY2FGeVljc01KQ1U?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Deutsche Bank says market selloff falls short of past crises",
-   "source": "TradingView",
-   "time": "2026-12-14T12:05:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1dsdVB3TVB4WVNwOGtFSFlBVzhuUUdjck1VZXJhVVZTNnZUd1A1MG9UTFdkN3BqRUo1MEhXeFdmR29keGNGb0FWZEJFS1dHV0hXX0NZU2pFWUh4c2dTcVJvbThBQ1VsSGRnNU51ZjlzT2dpZ1pfYzVIZDE3T3I0QTV3NlpUX0ZyeU9HZl9pcEVUV01GYjdyV2prMG9YaHN2WWN1WkZ2T2J0Zjc3OWxlRTdPcVVIZGpVWG56OWVOTDY?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
-   "source": "NBC News",
-   "time": "2026-12-14T11:57:19Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTNFRk80dGd3c3hxMmRRT01zU2RJYzJYTG9YOUFfenpZaUlNbXNWamRmbmViZTQtUVdUUm9iNWN5aVNSNVQzZE80cTNHUTBTaHgwSEVISFNLalByZC1CZERETjBGbXRkWXN4Vm9zU0l6RGZLRGJ1X2hWckRtcFpuNHllaUZYc2JidGdkUjU3NFVuRmFEc01MeGtaLV90M19zSFZEWU9fLW5WeUNseHVzWDBCMGp1QQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Kremlin awaits reaction from US on proposed fund for war-affected regions",
-   "source": "Reuters",
-   "time": "2026-12-14T11:55:54Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX2l3NWZVZXd4alZhS0k1dGxPdW0yS2p4YWd6QnE2cTVCTjhrMnIwVmZXQVZ0RU9Malk0UWVCZVY4bjNBVzZvcXBWeDhIQldxNGlYaHJ3MU1GU0p0bXN3b1haZ3J5ei1COXdPV24tUVdNR3RwYUxOWEJmQkUwVTJLSHo0VHkxY3g3WFUwWTgtV1FubmQ4SUpURjVDWWNvSzVvdzkwVU1NS3MteUloVC1MTw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
-   "source": "AP News",
-   "time": "2026-12-14T11:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Ashtead Technology Says Court Sanctions Scheme Of Arrangement For Ember Deal",
-   "source": "TradingView",
-   "time": "2026-12-14T11:49:14Z",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNY052WDR2V1NHREV5WUVqcm82d3pvWG9TUWZKVURvZjB3YXFzbVM5SXhpSFdaVE5HZXlxbjVwVVVqbmJ3OFBSeEhyUEwwVTFJNjd0T0V0VFd2VWFxVWZfRWxlQmdMWkdBMXhRamY4U3JUbkJRSl9LZFdUcjM2VGFHN2ZYbHNMb0JYNXZSWV85X2RxOC1MMFdnUzVvdF9FOGoxOUdNQUJFWmQtcGozbUdhN0ZSWGROdEVnVmN1NjB1ZTU1NURTNUpGYXV2czFBY1c2WUdVMzQyNDBSMGREQ184?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "EU sanctions Iran Guards cyber unit over October cyberattacks on supermarkets",
-   "source": "The Times of Israel",
-   "time": "2026-12-14T11:47:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVQwWFlaTExqSHo0Sm5ub3ZkcUY3T1NkNklRMFpiSVZCd1JuenJzem4zX2VqVW1DZ3huajg4RVNqZEowaHBOdEFHRm9uaF9BVDZscEx6MGZyNkYzZlZVT3d2SUNuMWlTd2RIVVB3SjNaMFFsZGVoWU5PQmVYSF9VaVJfUVRuZ3VBamNmNVFhODRJcGs3bnJFeXdFdFcweERGUElYZW1yemV6UkRoT3dBNUR30gGyAUFVX3lxTE9VVDBYWVpMTGpIejRKbm5vdmRxRjdPU2Q2SVEwWmJJVkJ3Um56cnN6bjNfZWpVbUNneG5qODhFU2pkSjBocE50QUdGb25oX0FUNmxwTHowZnI2RjNmVlVPd3ZJQ24xaVN3ZEhVUHdKM1owUWxkZWhZTk9CZVhIX1VpUl9RVG5ndUFqY2Y1UWE4NElwazduckV5d0V0VzB4REZQSVhlbXJ6ZXpSRGhPd0E1RHc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "EU sanctions Iranians over France supermarket cyberattack",
-   "source": "Investing.com",
-   "time": "2026-12-14T11:45:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRllKS2hIT3htbzVTdVpoX1ZDNndDbmhWdkIzY1ZTejZXTkNWa0l4dEE2YmRrRXpEZXB3TjlFQUthUGxTVzZmSThMbkZ1dEs2RHhPMnRiSV9KVHppV2p3LUtZVlY2Nl90TDFrUktJa3BfYVdaU3A1dmZVOWZMWGZIU0tVXzFfNTBnanhaLUJiUjJ4Rndva3NKQlkxbUJIMFl3VVZDZER6aDhySzJMTW5qLWlB?oc=5",
-   "tags": [
-    "SANCTIONS"
    ]
   }
  ],
