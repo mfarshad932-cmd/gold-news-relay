@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T07:14:35Z",
+ "generatedAt": "2026-12-15T07:42:57Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 5
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 32,
-   "kept": 8
+   "items": 25,
+   "kept": 7
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 36,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
@@ -91,23 +91,23 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 30,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 29,
+   "items": 27,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
    "http": 200,
@@ -125,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-15T07:38:28Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOU1iOHU4bm42cTVfeDZTR0w1ekVkVzVKbGg3YWs5aEhyX2JielVydWY5MXhUaWE1eFFLR2hNb0kwU3FoR180Ync2bFZsRjBCRGhJWnBoQmxfdmtUSVdBWXZoOXUtN0g1UXBkMzB6XzZqN0d0dVJFMkNjRWo5TnN3MlBVOUtkRXJ3SmRPaVo2LWJfbzFMRDR2bXZxV0lWME9fQnJnTE1LeDhhZ1IwSURrZWxmMXZmbG5tRGFBVg?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-15T07:37:06Z",
+   "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "S. Africa’s Q4 inflation expectations edge up on energy costs",
+   "source": "Investing.com",
+   "time": "2026-12-15T07:32:10Z",
+   "link": "https://www.investing.com/news/economic-indicators/s-africas-q4-inflation-expectations-edge-up-on-energy-costs-93CH-5086597",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Treasury yields steady as traders brace for wholesale inflation data",
+   "source": "CNBC",
+   "time": "2026-12-15T07:26:04Z",
+   "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+   "source": "Reuters",
+   "time": "2026-12-15T07:17:21Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
    "source": "Al Jazeera",
@@ -144,12 +190,40 @@
    ]
   },
   {
+   "title": "Gold prices climb with US inflation data in focus",
+   "source": "Reuters",
+   "time": "2026-12-15T06:44:42Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+   "tags": [
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks",
+   "source": "Investing.com",
+   "time": "2026-12-15T06:29:00Z",
+   "link": "https://www.investing.com/analysis/oil-prices-slide-as-traders-bet-on-a-supply-glut-despite-middle-east-attacks-200693573",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Trump signs trade deal with Vietnam",
    "source": "The Washington Post",
    "time": "2026-12-15T06:23:02Z",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold Holds the Line, but the Real Test Sits Higher",
+   "source": "Investing.com",
+   "time": "2026-12-15T06:18:00Z",
+   "link": "https://www.investing.com/analysis/gold-holds-the-line-but-the-real-test-sits-higher-200693571",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -171,15 +245,6 @@
    ]
   },
   {
-   "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-15T05:50:24Z",
-   "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
    "source": "CNBC",
    "time": "2026-12-15T05:34:32Z",
@@ -195,6 +260,15 @@
    "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Gold Eyes $3,762 Ahead of the December 27 Cycle Date",
+   "source": "Investing.com",
+   "time": "2026-12-15T05:24:00Z",
+   "link": "https://www.investing.com/analysis/gold-eyes-3762-ahead-of-the-december-27-cycle-date-200693562",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -232,6 +306,16 @@
    ]
   },
   {
+   "title": "Gold Shows Strength as the US Dollar Hits a 21-Month High",
+   "source": "Investing.com",
+   "time": "2026-12-15T05:01:00Z",
+   "link": "https://www.investing.com/analysis/gold-shows-strength-as-the-us-dollar-hits-a-21month-high-200693555",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "India and US sign $500bn trade deal",
    "source": "Al Jazeera",
    "time": "2026-12-15T04:58:19Z",
@@ -247,6 +331,17 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI",
+   "source": "FXEmpire",
+   "time": "2026-12-15T04:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
+   "tags": [
+    "USD",
+    "INFLATION",
+    "GOLD"
    ]
   },
   {
@@ -318,15 +413,6 @@
    ]
   },
   {
-   "title": "Trump signs trade deal with India, targets $500 bln trade by 2030",
-   "source": "Reuters",
-   "time": "2026-12-15T04:25:22Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets",
    "source": "Mining.com",
    "time": "2026-12-15T04:23:47Z",
@@ -365,17 +451,6 @@
    ]
   },
   {
-   "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI",
-   "source": "FXEmpire",
-   "time": "2026-12-15T03:57:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
-   "tags": [
-    "USD",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
    "title": "China’s home prices slide again despite big-city gains",
    "source": "Investing.com",
    "time": "2026-12-15T03:54:34Z",
@@ -402,16 +477,6 @@
    "tags": [
     "USD",
     "YIELDS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold drifts higher, US inflation data on radar",
-   "source": "Reuters",
-   "time": "2026-12-15T03:32:53Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-   "tags": [
-    "INFLATION",
     "GOLD"
    ]
   },
@@ -543,30 +608,12 @@
    ]
   },
   {
-   "title": "Chinese industrial production grows less than expected in Nov, retail sales lag",
-   "source": "Investing.com",
-   "time": "2026-12-15T02:13:23Z",
-   "link": "https://www.investing.com/news/economic-indicators/chinese-industrial-production-grows-less-than-expected-in-nov-retail-sales-lag-5086108",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "China's November data misses across the board as property investment slumps 22%",
    "source": "ForexLive",
    "time": "2026-12-15T02:09:29Z",
    "link": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Gold, golf and a grilling for Putin: Takeaways from Trump’s G20 summit in Florida",
-   "source": "Investing.com",
-   "time": "2026-12-15T02:06:52Z",
-   "link": "https://www.investing.com/news/economic-indicators/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida-5085809",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -642,53 +689,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41YVQ1N1lVQy1pVk1rRVBBY1RBZVBuWnRhQjZIMUs0UV92OV9qTzFPcDBQOGtJNzJKeWtLOFdWMnhYQm1MN2NDSUZzNnBPSlFPRk16OV9BVVRCRDROQTBrOXIwOXJ0eS1jcUdCbVFjMzhPYjJrWXdRdGpKLWU?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink",
-   "source": "The Guardian",
-   "time": "2026-12-15T01:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHBIaWE3S2JEdWVtNXBQYXVnaTFOUGtLclV1alRVTDh3bk1aWWFjc2EtaWV3QVJkVXoxcXJhY2ZUalFoSUhsbTlrdHhjVmpBMjVjZFd4YmlJMnI4WGg5Q0dadmxBbnFndUh1aG1ybmpaRmVEVXo3UVdjWWlnU29iaTM5OFBRM1FiMkpnSHhzSG5yaW9CSk8yaUNBMEhHN3ljQVR2a3ZUdV8wdXE2cElVMHB6cUY3UFVP?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T01:00:39Z",
-   "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "source": "BBC",
-   "time": "2026-12-15T00:57:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Saudi-led coalition says it intercepted Houthi missile launched toward Riyadh",
-   "source": "FXStreet",
-   "time": "2026-12-15T00:56:26Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3QzeXczQnJtY1ZhMDBoM2trVFF3N3d6YTNhb1NKWDItRUdvN0sybTBmYW1wYjVOLWZQMnJMeWxfZmhRaUoxcVZHWE42MmtYUzBRV2E1LUZnWnlLWWZxdGlmTG81Vm1pNXdHYW5FNDk1QTRDdnZ4UVNOY3M4TDdpQURSYU0yMXNicG53eG9fUnhITS1ma3hzWHZ3VllXUjFMNjVXcmhGNXh0WGE5QllaZzBaMGxhcVVseVpFZQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "(LEAD) Seoul shares open lower amid concerns over AI trade, Fed rates",
-   "source": "Yonhap News Agency",
-   "time": "2026-12-15T00:25:33Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZGxIQ2VnY3VjRi1XbjJxVEZlOWhac29kTllFUzN6NmdhUmYya05hNFVYcmZmSHRxSFBKSlBlZTBxZFF1ODhtOUliTjJoYTZUNFdNaERicXlwQQ?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
