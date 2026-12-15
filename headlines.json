@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:32:58Z",
+ "generatedAt": "2026-12-15T11:01:17Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -67,7 +67,7 @@
   "bbc_world": {
    "http": 200,
    "items": 24,
-   "kept": 5
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
@@ -81,22 +81,23 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 25,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 31,
+   "items": 30,
    "kept": 12
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 22,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,8 +112,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 2,
+   "kept": 2
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +126,26 @@
   }
  },
  "items": [
+  {
+   "title": "Gold rises as oil eases ahead of U.S. inflation gauge",
+   "source": "Investing.com",
+   "time": "2026-12-15T10:41:15Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5",
+   "tags": [
+    "INFLATION",
+    "OIL",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Oriole Resources eyes potential proceeds from Djibouti gold project sale",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-15T10:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUk1iZ0RWZkZPOGNNSWljVG5oUnVZZVNxaWpWTkxkSEdHMHNhb2RKWFNKelpmRW12SFZfUXZUcERXU3lldmdrdE9lNzYyazFpclFJbUZXeDFueklQdHROSHRRQW1pVzFqOWVjT05lLWhrUDVkWmVKUXVydHhSa05iRWVxSVFTaDdpb1Z0SHBxVDdING8?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
    "source": "BBC",
@@ -184,6 +205,15 @@
    "source": "CNN",
    "time": "2026-12-15T09:58:26Z",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+   "source": "Reuters",
+   "time": "2026-12-15T09:52:51Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -307,7 +337,7 @@
    ]
   },
   {
-   "title": "Russian tennis players can continue to compete without flags after latest EU sanctions",
+   "title": "Russian tennis players can continue to compete without flags after latest EU sanctions - The Athletic",
    "source": "The New York Times",
    "time": "2026-12-15T08:46:57Z",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2hIVW1CUExYTWpIVm1USEIzRXAwS1NBdkR2cDFJVUJmRXRMcThuOHpsNGlBdkt1amVtWU5Sc2lSYVhNc3VDcC1fQTBHWC0tRmZhWXVlNjh2UzBJZWlfdFRfT29IN3V5WUpLelhzNHYwQjl0cXVnWnJzVF9NbFhoaFFIeWdTMjNoam9DRG10X3JOS0p0RlBmeG5FengyczFXem5IdA?oc=5",
@@ -470,15 +500,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Australia Sold 36 Tons of Gold - Is Liquidity Becoming More Valuable?",
-   "source": "Investing.com",
-   "time": "2026-12-15T07:12:00Z",
-   "link": "https://www.investing.com/analysis/australia-sold-36-tons-of-gold--is-liquidity-becoming-more-valuable-200693579",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -651,24 +672,6 @@
    "tags": [
     "USD",
     "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "source": "CNBC",
-   "time": "2026-12-15T04:43:03Z",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Gold price in India: Rates on December 15",
-   "source": "FXStreet",
-   "time": "2026-12-15T04:35:19Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2dXR3BoUjZEd1dleFlFM3VfaElQZ0N1VEZEd0F6RjIyZmx1dFRNNnNHbHhVY2IwVG5mWUs3V3FIVHZYN0NGVEwwRzBMYXRJenNqc2lqR3ZBZllQY0ZTZE92X2p3WWNiZ0x4V1RmNjI4UzdCNVhyTHJ3T0FvTWM4NllmU0ozN3FHd3dlNUZJaUx2S0h4V1A3bGJyZU41N1F0LWRGRnZ3?oc=5",
-   "tags": [
     "GOLD"
    ]
   }
