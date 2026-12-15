@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:51:16Z",
+ "generatedAt": "2026-12-15T14:19:37Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
@@ -67,12 +67,12 @@
   "bbc_world": {
    "http": 200,
    "items": 26,
-   "kept": 3
+   "kept": 2
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 33,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 32,
+   "items": 30,
    "kept": 12
   },
   "gn_tariff": {
@@ -101,7 +101,7 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 17,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
@@ -126,9 +126,38 @@
  },
  "items": [
   {
+   "title": "Every Time You Move Sourcing, A Tariff Follows",
+   "source": "Forbes",
+   "time": "2026-12-15T14:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE9KX1VZS1R1eDhoVXJnRmhpTGppSU1tUG11VVFWY3VCZUFPbG9WcHR1ajBwUEcxWFc0VHFCOUF3eFgxZ1doNG9FazVIalRURmtsT29LQWRxWERMYWVQcDcyQ29KZExSSWxmXzdEd3hLU09RVTVuM19tX3hHakNRY2Z3RlpjQWlGd3RvOVliZ2pnUm55b3ZmclRNQ0Q?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "U.S. producer prices fall by 0.1% month-on-month in November, but remain firm",
+   "source": "Investing.com",
+   "time": "2026-12-15T13:58:22Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-producer-prices-fall-by-01-in-november-5087500",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold Price Forecast: PPI Test Looms as Dollar Caps Rebound",
+   "source": "FXEmpire",
+   "time": "2026-12-15T13:56:26Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkFZM1hURndfbEthN3RnUWZHLW94UW1TM29aRExtOGF1eHd1X2o3UUxaY3ZLMXk5d2Z0VlBHWmtydlV6U29uUlN3TGFQUU9uemZtT1ZEejBHaUo3c1RVdHZWZFBxWlV5STZoLWp0YjRja2U1QXlRaFVUeDlmUlAyXzE5czN1ZFJDalY5alNNa0doNVVaOTFlb2RyY3AxeWd2YldVTW5nSW91cG1j?oc=5",
+   "tags": [
+    "USD",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher",
    "source": "FXEmpire",
-   "time": "2026-12-15T13:43:28Z",
+   "time": "2026-12-15T13:48:13Z",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2M1WW5vcTV6YUtzd0oyZnBzV2pZUlF1UmhNNC1mWGdybE1wM240Uy1FYWtwLURlS3hZY2lFdFlRZHJ4RzdYWVlZdy1jdGwtOElkSmw4dVNjYXBTdUZBQlBHU3pQSlV6cWd4aUxRaFdia1BidXJMYzZRcnJzTTk3ZEp6SzczMWw4WWJFclJaUF8xMWVjdEZJdU1mUWIwYjZrQnBUU3N5Q1ExMWNIenBSWkpUazRQVjZsNnQyNQ?oc=5",
    "tags": [
     "YIELDS",
@@ -137,22 +166,49 @@
    ]
   },
   {
-   "title": "U.S. producer prices fall by 0.1% month-on-month in November",
-   "source": "Investing.com",
-   "time": "2026-12-15T13:40:53Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-producer-prices-fall-by-01-in-november-5087500",
+   "title": "Ukraine, Russia begin largest prisoner swap in Belarus, RT broadcaster says",
+   "source": "Reuters",
+   "time": "2026-12-15T13:48:06Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
    "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+   "source": "CNBC",
+   "time": "2026-12-15T13:43:57Z",
+   "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+   "tags": [
+    "RATES",
     "INFLATION"
    ]
   },
   {
-   "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+   "title": "Silver Price Forecast: 1.9% Rebound Faces $44 Selling Risk",
+   "source": "FXEmpire",
+   "time": "2026-12-15T13:41:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDdGbGVVV3JEZlhBemlLcG9KeGttcGR5NnJqeTNNcmZnTUpOZ2FjdGVpa1gxN3JxZGxPZ1hmVGlWUGtmTFEyNzdEUWhGV0dseEo1TmRYMF85R2pmVVdLdEFoNS1yNDkxQzYwVFFsc0FXX3BMdjF6VlJudWl6TXhNNEhaelpuMGcydUtWZzE0eURrYzF2MVNybkVWa1RDUThLUDRWTmxRVTEtUQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T13:35:13Z",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
    "source": "MarketWatch",
    "time": "2026-12-15T13:35:00Z",
    "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
    "tags": [
-    "INFLATION",
-    "OIL"
+    "INFLATION"
    ]
   },
   {
@@ -165,12 +221,40 @@
    ]
   },
   {
+   "title": "Gold price trying to hold support around $3,700 as PPI highlights stubborn inflation",
+   "source": "Kitco",
+   "time": "2026-12-15T13:30:44Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWQ0amNfQ2UyZFI2N01TRVdpcUI5bERZWmFfSENWOEkwUEpRTG9zTUNxb0NmLWxyNGhXWDRiRUFPdU5wVkNUTWJYLWVOWk9nazdjaTZEREVmRkROZ29qNlVXM3VaeS1NaHpnN3JXTVpGSkF1c1UxSzI5d0I1V2JORDNtdS16R0pQY3BZbkU4Zm5LTUhBVWlZSGcxNnd4T2hESXFmY3BEWUNlczFKY0IteVJn?oc=5",
+   "tags": [
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Spot gold dips below $3,700/oz after New York manufacturing index rises to 15.9",
    "source": "Kitco",
    "time": "2026-12-15T13:30:16Z",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXUwRnRObU5CQ1B5dFZLUFFEVHFBaWluZ19NVE42UFJSd3R2OFRUR0ctV0ZLMlplRUowNkY0bk91NzM4cFlGY2lYTi1TbHRpSmM2NHpZV3RDVmxoQ2pyOGk0blN1Q1EyMy16dmFWZzFXYnVTQVUwS3Y3TzdnZUlZM3AtMmozX0JPUTE0aWRhV0xPdnQxLU11aHlNa0ttMVNBenVvUEZUWXpwNElpWUs5OWcyYkNNQ1c2SEE?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "US November PPI 5.7% vs 5.9% expected",
+   "source": "ForexLive",
+   "time": "2026-12-15T13:30:12Z",
+   "link": "https://investinglive.com/news/us-november-ppi-vs-5-9-expected/",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+   "source": "Reuters",
+   "time": "2026-12-15T13:23:48Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -294,7 +378,7 @@
    ]
   },
   {
-   "title": "Ukraine and Russia to execute largest prisoner swap of the war in U.S.-brokered deal",
+   "title": "Ukraine and Russia begin largest prisoner swap of the war in U.S.-brokered deal",
    "source": "NBC News",
    "time": "2026-12-15T12:32:21Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
@@ -395,6 +479,15 @@
    ]
   },
   {
+   "title": "European leaders criticize Putin at G20 over Ukraine war",
+   "source": "CBS News",
+   "time": "2026-12-15T12:15:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVS1nN1lpelljUnpFbHE2RWtfNmk0RHU2ZnNCMVdMYk84aGZNQnNSdXNLcjZzRDZUbmY3b0NfS2tqWl9xQnotN3RUUnlZMWNxcEQwcUVSdHdzUmo1cXdoNTBRNDFQOFZ2VXVQUWk5RFpvTnFZOHZxM2lwZkJMTmhRZVBadmxabTN4a0Y1c1R0T3U?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-15T12:08:58Z",
@@ -442,7 +535,7 @@
   },
   {
    "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-15T11:46:09Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz?oc=5",
    "tags": [
@@ -590,97 +683,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold: Analyst says \"the price is likely to hold its November low\"",
-   "source": "FXStreet",
-   "time": "2026-12-15T11:02:47Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmhMQjJWdFQ1NW5pVDNLTk5yLVZBYndQMHF0djNFcDRwWkZfWHRUTGN6SVBIMVRtcVlxeVJpRjRraVZqVWtWOVlrNTFCLWN0MHFNQ0RoOFNZN1hXd1NYTDN4U1hOQ3I3X1hqZmRMUVU0YktaRElEQ0hQeTZSanU1OTdQOWswN3dhdndRRE9oNWxIRG5ES09hU3RzMXFKcjdPUXQ0R3dUM1F5ZTZjM3c?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T11:02:09Z",
-   "link": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Elemental Royalty Declares December Quarterly Dividend",
-   "source": "TradingView",
-   "time": "2026-12-15T11:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWFUYmpXN1FGZVNIT0c5V1VRTDVpdWRuQXB1Ykxfb01zMHJDS3FyYlNSbE5YRzJYbGZuWjh0WmZnQ0RieEQzVEdmYjVyVnJOMmZoVm5OTjN1akRXaWxUTGtLeXRZM2hoelhSaHlnRHFiUGpYUFRRRWk1QzRUNXZySVFHenB2eEI0NEFKWWdETXYzZU1pUnNHUjJXcVQ4NEFjZ0JUU2FuNDNmZDdIYy1OWk5hLWJZaGRS?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
-   "source": "Reuters",
-   "time": "2026-12-15T10:55:36Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold rebounds toward $3,700 ahead of US PPI data",
-   "source": "FXStreet",
-   "time": "2026-12-15T10:54:51Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
-   "tags": [
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Global Bond Yields Fall as Investors Await Europe’s Central-Bank Meetings",
-   "source": "WSJ",
-   "time": "2026-12-15T10:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Oriole Resources eyes potential proceeds from Djibouti gold project sale",
-   "source": "Yahoo Finance UK",
-   "time": "2026-12-15T10:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUk1iZ0RWZkZPOGNNSWljVG5oUnVZZVNxaWpWTkxkSEdHMHNhb2RKWFNKelpmRW12SFZfUXZUcERXU3lldmdrdE9lNzYyazFpclFJbUZXeDFueklQdHROSHRRQW1pVzFqOWVjT05lLWhrUDVkWmVKUXVydHhSa05iRWVxSVFTaDdpb1Z0SHBxVDdING8?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "source": "BBC",
-   "time": "2026-12-15T10:24:52Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
-   "source": "NBC News",
-   "time": "2026-12-15T10:18:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
-   "source": "CNBC",
-   "time": "2026-12-15T10:17:58Z",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-   "tags": [
-    "CHINA"
    ]
   }
  ],
