@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T14:19:37Z",
+ "generatedAt": "2026-12-15T14:48:03Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 2
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 28,
    "kept": 12
   },
   "gn_tariff": {
@@ -101,12 +101,12 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 15,
+   "items": 17,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +126,98 @@
  },
  "items": [
   {
+   "title": "EU to begin lifting Horizon sanctions on Israel after Lapid-Kallas meeting",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-15T14:42:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02dUFrNk1hSWhKUkpaRk15THA2QlQ1VjRlWlVWRWVSMk1FQmczaWZVbXR6YnFIaGtZRTVLT1YtSm50bmJPX2hCQW1TTXRfd0F2My1BdUJCczBIOC1OSWln?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T14:37:30Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEloVmgzcXlJWVh4S3pkSTk3YkZnekJqZmF0VnRoNkViYm9hN0NaWXhTWE9ycndXYVVlckZSMzMtTFVJM1BoVmRaWXI2VE5qa1YyLWJhc1hQd0thUlZhNEdqWnVzanZob1JYNG5jWUNEbEJLdmtxMnY0eHUzMVZtWkZneG9HMkpyR0FtZ2ZYWXRMS3NHcVF6cWdB0gGfAUFVX3lxTE1rVEhHVExTNWtWX0hUMzJLNVVQdVJ6MGxrT1dlTGkwSlh5aW9kYmU0MnoxRzZCZndJWjF2NUV3QnAzcDB3QWNNemhac09tSnpMbjgzNnl6eVc0Qmw5YXduY2ctdnNaQWlnNzczQzNNZGxoMkRMaGpKQnlOS01lZ0ZGYTNTU1NpTW9BUlNGcE5NbFdVRDFUcmk1bzNsNDNsOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "source": "CNBC",
+   "time": "2026-12-15T14:28:59Z",
+   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "source": "CNBC",
+   "time": "2026-12-15T14:25:53Z",
+   "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Federal Reserve: Markets see two hikes in first half of 2027 - BNY",
+   "source": "FXStreet",
+   "time": "2026-12-15T14:22:16Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1JMYjBJbnpNZkhUT042SVl2YzB1ZnRQdElDUTBnVzJCRlFOTUlZVVFpUnU2QWxIYTJZOUY3dksxbkZKclhWRklwVThnQXkzTTh4dXBNWjlaeW9DQ1RSblM1OTJ1dzYwNDJ5aWlzMlpFeE5ZYzVHQWxSajdzeExZbHpGZTRRUTZpU3VUM0R3X0taRHdGbG1DMEdkVnZKdE9kRUp2dUwxalRIdw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "From Cold War to Star Wars: Is space the next battlefield?",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T14:20:53Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWI4ZjdwXzgtMFBpRUVoRVVUNHdmYnJkSGYweFMwMHRIa1g3SURmUVJybFdoX0tiNTdCOWtfZnJWU0xVX29iWkRYTGJZSFFES3VFSFh5UHhiS1JFYnhvX2laS2NRUVdrZVk3NEhsQnVtX0xOTmdCZ0s0aklqWXVFSkx4MzctVHA5emQwcHp3WW50Xy0zVmU3NnAxMDQ5MHB4OFBna3hENFlOdGJR0gGyAUFVX3lxTFAzNDEtWUl3UUQ0R294dzhSZml4ZHFscWtQbnFIbFZmbkVEbnd1NlpVWUJNdGJXU2lOdjlLY0VMSnR3UFdLM1N0cm9wZDhxazFLYmFHWDBZZUpMWjFsMGduY1E0aVI4N0Z4TkxKbU5ndi1DWVNDZnhqQTV2UEZsUzFacHdsdnI2SnpaUGpkRFpxUXRXdTNnSktjVDRkMWdZNWtvTGxGZE5DajRULVMwdjhWcVE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
+   "source": "Bloomberg",
+   "time": "2026-12-15T14:14:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHpka1hfeTZ2dC1WU2tXRzBSTjc1RmhWcHhBM0dWYVoxUzd2UEREVnl6NGZaQXFqZ2duSEthd18tZVVURGluV3RENHpzNm5lS2xLZlFYcEluYkJWTzRjLUkwR055QkQ4WHZRMnFUWFhvajhZUFE4RGh4Q08wY2lYb0tVazhvTEluUXc0MUZMaVBHWlFYeWtsQ1p4Tm4zY2VENzJPU2FkR2FiY0lYbUh6cHhvOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T14:07:09Z",
+   "link": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. producer prices fall by 0.1% month-on-month in November, but remain firm",
+   "source": "Investing.com",
+   "time": "2026-12-15T14:05:59Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-producer-prices-fall-by-01-in-november-5087500",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold and silver prices rebound despite hotter-than-expected core PPI – Kitco AM Report",
+   "source": "Kitco",
+   "time": "2026-12-15T14:04:24Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTg4X1JrSl9zejJZOTNJbklNSXEtRURldThDSnNLQS1RMWF2RWN5UzdjWGRzbnJNQk9NYVJtNy1NbE5lcklzNms0R0k5SkZsYkJFcjlMVWVhSldoTUxvODNhcS1haDBGb1Fhek01RVA5ZFExNUhweTYzQjVVbV9xZHJySnNCUjQ2dUV4OGZMZ253RXpQbXlPS0xJa05QLWpCLU9hd1gyR3NtVEhMNVl3OXFJVmhiT0pucGc?oc=5",
+   "tags": [
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Every Time You Move Sourcing, A Tariff Follows",
    "source": "Forbes",
    "time": "2026-12-15T14:00:00Z",
@@ -135,21 +227,32 @@
    ]
   },
   {
-   "title": "U.S. producer prices fall by 0.1% month-on-month in November, but remain firm",
-   "source": "Investing.com",
-   "time": "2026-12-15T13:58:22Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-producer-prices-fall-by-01-in-november-5087500",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "Gold Price Forecast: PPI Test Looms as Dollar Caps Rebound",
    "source": "FXEmpire",
    "time": "2026-12-15T13:56:26Z",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkFZM1hURndfbEthN3RnUWZHLW94UW1TM29aRExtOGF1eHd1X2o3UUxaY3ZLMXk5d2Z0VlBHWmtydlV6U29uUlN3TGFQUU9uemZtT1ZEejBHaUo3c1RVdHZWZFBxWlV5STZoLWp0YjRja2U1QXlRaFVUeDlmUlAyXzE5czN1ZFJDalY5alNNa0doNVVaOTFlb2RyY3AxeWd2YldVTW5nSW91cG1j?oc=5",
    "tags": [
     "USD",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "TUI Shares Surge on Higher Earnings Outlook Despite Rising Fuel Costs",
+   "source": "WSJ",
+   "time": "2026-12-15T13:53:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmJYLU02NVFmR05jRlQwSjIyeC1nNTVKZjE1d1dxeVItZy1xMUVqRUJhcnk3TVU4UkVnNklKc21reGd3azcweUxJY3ltNV9JdTBiVlJLTlp2T0VQV3k5bFdtR3VUM1czTC0zRk5VNzM3djNLcjd3UGthb0VVczdpVE9YNFBJZVJaZnY0dkZycml0VHhiWEt2YWlTTUozd2U1QXR6RWFpTFRSb3dyU013dk1ybFIwZXVoYlc4?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold holds modest gains as US PPI data do little to alter Fed outlook",
+   "source": "FXStreet",
+   "time": "2026-12-15T13:50:18Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHJoaHJpUHU3M25DaWdTWGpPdjNtbF9TdVF5cS1YYUNjQW13eEZNMldScmVKLW5idjdwOTFHbVAyN0p2VFFhamNmOEQ5R1JMY0tZVHdwWFhaSnVfXzBSMXpjbWVKWVlEdWJ4ekVKVzZiVHRHc0gtdVl1TExwQkxjVG54UEVCWV9wQ0NyYkpoVmpGRnZD?oc=5",
+   "tags": [
+    "FED",
     "INFLATION",
     "GOLD"
    ]
@@ -255,6 +358,16 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
+   "source": "Investing.com",
+   "time": "2026-12-15T13:21:04Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSEZGVmlRazAwS2VGNG9TeER2Q1FrenU4OWFWeUMtRk9ONXhlY1JBUlJ1cjIxeVFmaThCWWM0UHF1S2hDb3kwQlJhbnQxUF80R2l0alpEdzM3X1FxQ3F4UUFpM0hWN0o2cWEyTnBRYm9ZcE1FbHozZzFXUnBhTDVWQzJhY3NjdGJEc3VsT0FYdUdJdDhlYjFZLXQ1UmNLUDEyLWNfSHIwMjZZT01UVGRraGtR?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
    ]
   },
   {
@@ -563,15 +676,6 @@
    ]
   },
   {
-   "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T11:37:30Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEloVmgzcXlJWVh4S3pkSTk3YkZnekJqZmF0VnRoNkViYm9hN0NaWXhTWE9ycndXYVVlckZSMzMtTFVJM1BoVmRaWXI2VE5qa1YyLWJhc1hQd0thUlZhNEdqWnVzanZob1JYNG5jWUNEbEJLdmtxMnY0eHUzMVZtWkZneG9HMkpyR0FtZ2ZYWXRMS3NHcVF6cWdB0gGfAUFVX3lxTE1rVEhHVExTNWtWX0hUMzJLNVVQdVJ6MGxrT1dlTGkwSlh5aW9kYmU0MnoxRzZCZndJWjF2NUV3QnAzcDB3QWNNemhac09tSnpMbjgzNnl6eVc0Qmw5YXduY2ctdnNaQWlnNzczQzNNZGxoMkRMaGpKQnlOS01lZ0ZGYTNTU1NpTW9BUlNGcE5NbFdVRDFUcmk1bzNsNDNsOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
    "source": "TradingView",
    "time": "2026-12-15T11:35:28Z",
@@ -579,110 +683,6 @@
    "tags": [
     "YIELDS",
     "OIL"
-   ]
-  },
-  {
-   "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T11:29:10Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEZTM3o2ZVpzLXNMOTVLZHJLZDl0RGk1UGVBUmlEWFR2Q2E3N3NUWGpnR2RncEgyc1dhYXcwX2JsZjlhQTFyWGlnNE1rSy02RGJmQzJ1X2ljbTRBeXdPdFFZNDM5UGlNWXNWN2hRX2E1V2NDamZwel91REdCZFVCa21hTHc1Z21nSm81TUJYMWp6WEJBZG1qbjRVUWgtVzdfRDB1dG5ROW5xNUlCMHBZQ3cwNUd5QdIBuwFBVV95cUxOa2pkdEZqQ0JUdHVyWEgyUWJ1QWFGdE51Y2tKUTRseHFORVM4N2FrZG1xN2E5Y2JUZzk5dEtaUi1MeE9oMjZrMW5GU2VtQWhlZ2Z6SWNZWXp5Y2NBeUFyS3E3WU1fV3VTaTlmOUhTYkt1SVhlTlVoQ1B5VEJrZlVQcUF5RWpVLXdUOGQ0QzhWM3c1VzMzdmhnZEtnOHlDZEFiTlJCUWRqa0ZQNlhDYkNrVW9aMllEcnJaTkxz?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Altamira Gold Makes New Discovery at Novo Sonho Target, Cajueiro Gold District, Brazil",
-   "source": "TradingView",
-   "time": "2026-12-15T11:29:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDlZOUNQWmhaa1dUcHV2Y3dMU09HSUJyZ2FwLVhmZGVJdVBWY2F5bjF2a21UMVB4WlFhVy1rR1NYdGcxNTBLcDNqQTV4MzVTTTZrSGhndmZna09FWWpSdDk4N3lKcEtHRFpLV2ZUNzdZOUVZcVg4WUYwMEVkaDFJX253c3RwNlZVeXhlQUx4bXdYUDlSX2EyZ0VJaHFXSTVXN0VSV2x1b3F4Y1ZwNFVRQ1FJckh5RVdjTWxsV2l4Z1pJUXBQd0Z4Yng4S241VUhtcWM4alpVUWpGV3o1ZEtxWA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold rises as oil eases ahead of U.S. inflation gauge",
-   "source": "Investing.com",
-   "time": "2026-12-15T11:25:12Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5",
-   "tags": [
-    "INFLATION",
-    "OIL",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Australia's central bank sells nearly half of its gold reserves",
-   "source": "TradingView",
-   "time": "2026-12-15T11:24:49Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkxDMW1kdXJEVXQ1M0h2cHh1Si1MTjVqd2V3cWFTWVNkVlN1MHVtb2pNNHZPMWZndmFKRDJacWM0b0tmcmFTTUhEbjlCQXFKX0g0a1FHX1N3d1NqTk1yMXRpNXRkR29IY0oyREt3cTRMb1ZVT1FTNnhlQlZXM0U2RWk4VXpZVHN5dzVacmJ6R0dYWVkwTjZPMjY0N3hnYmtnQjZXcnlaUkY1MERrMTBFekY2dkRQSjN2eFo3dl9ENy1tSHJw?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Exclusive: Ursa notches another test of Havoc hypersonic missile",
-   "source": "Axios",
-   "time": "2026-12-15T11:20:19Z",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VQVhYRDVWdzRQMUN2cHljZEs0RmFGMkpjRXhlMlpXWmROZ09kRW9nLUVRTEp2QmFCTnEtNWhLWmdkX0NHekhUU2o4Z2lRSkp1RjA5T3FDbVBtd0N1aHpNeWRiS2xJeEh6QmFrTVhqMUc0ZVFRRE13?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "India beats Vietnam, Bangladesh on US tariffs. But there’s a catch",
-   "source": "Forbes India",
-   "time": "2026-12-15T11:19:03Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFdtVWNIM0dqZ1ViMFpmT2NRUEJ2RGF2VmZSVVJ5eUdSMEFWb1RjVDA4ejNEcFNLQ0JKM1JpamhYOWdyV0hIMFJ2S0RwR2xTOU91RXJQY0ZtSF9SaGZrLU5KNEd2dWxWNnBPa25SaXN1X0R1cThoN0hCcFV5YmJoVXNCcDBiS3dERkg1V1pmdVdrSGhlbElibmVjUGlFN3NpX0dkeHJfN0pEaHFhNS1MMUpPMDhiTkVLWXMzdVFmb0Z3WHdGODh30gHMAUFVX3lxTE16LVpSWmFIMTh5cXppRlpRQkp1eThJdjFOUkttN21xa29aazNfbE9tRllRNlQ3T1FXelAtTkVqdVktMnFaSzdWUnRCSjVMQU5tZmxJNXNQNm9ubU80VE5TTkI0alVLZjljTlBUSTNkQnBnQnFVVGdsS2h1ZTR4aTdqYk9zTEFDSjFTdDdIQnotYjQ5SVBIdXJFblFZLU1iVTNCNWFsVWJNQTY0T2V6TzJQeGtWMlduc3RBMExWVUd2RlFUUlFVcDlWVVFZUw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-15T11:15:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNkVFc0w5U3J5eVJ4VU1FN0FIZTBnVkV0Vm4xSmEtelVsZE1oNWJrUlN4QmFuQXNtMGlIc1JRSWtIRUE5WjhvdUJBU1dkQzctQ2R3S1l5OHVrXzZsQ2ZYRW81MWhYT3dIUzRHNnhoRGNzOFJBTXkwN3dUNUtaODFfUlM3LUxBdlN2YS0w?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "India has tariff edge over China, Vietnam in US market under trade deal: Govt sources",
-   "source": "CNBC TV18",
-   "time": "2026-12-15T11:14:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONFVCSzRLdXdGZG1OWmoyMmxRYkVfUndJYmFFZFIxTUxtdFlMMmx3YXJ3ZGlxWWxtM2JTU24yVXdXQzBwejNfT0d3bmRRZUxPVDhkVEdRMVhvbU84Rmo1R0pIekdJYTcyLTk0UEZlVk5CYVBtMk1Ud3BZM3R0SVJadnMyTDBvbmh1RE5UbmR3UlYwem14LXBOaVlmZHo4Qk0wcE1RbUs1U0tSemRGOXJ0WnJFaHFXTnktQVV0WnRjNG4yWG_SAcgBQVVfeXFMTXhZU1ZBRTRmOXZmMko0VV9KS3V3UThEMlBMU2c1WGxzX3l1UF9ua0dYYWF5X2JyNDg4NldwT3l2NjhsSlFRNDhPbDE5TWVhT3E2NTJMNWpubUxXR3dsUXdDbmNhUTJFamxfZFhzVThRcFhUeml4NGRQalN6NzJ1SzFsdldNelViTVpyQXFocXpsa0MtYjd5cW1fdUxfSkp6Z0FQbmppUzVRRGxEekJlc0h2ZWR4UEcwbzFNVDJuOG55dzVFNjVQSnA?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "The big unknowns in Vietnam’s US trade deal: rates and rules",
-   "source": "South China Morning Post",
-   "time": "2026-12-15T11:08:52Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUIwRGlDZXRSdGhaTmhvR0tLc2hIRTNvcjQzSWRGUVVRMExSVFJLRTJ5NUp5X0J1N0xTUHBfM3lFdGxZbmtMalJNRXlMUTYybjFoRlNhejh2ZXRFRDBpQU1kUjZzWGMtR2FOa3h2TTFCTzU1eDdUOVV6YlNUb3dUMVNDNGo2Njlpa2NzM21ueE5tMTZiWnhxR0JfZmIxMDRXR0xIUHlwZk9QRlk2RjJqVEpremhhRHRuTzFZS9IBvAFBVV95cUxOaHdRX3dKUTljMkZFMGlQZkJzSW5pRnpSdDR1b3ZsWXlVLUlBWHZtM3VQanNkdjlnNWh4MEs3MENwSGZvTTRIR1VaM2NMU3ZhZjdQSnRYbElWZkNKendSRDFkUFFxZlVnZnNCcW9yYk1rWDBkTXJ0UnRYUmtPQWVkU2VNaWtPaUhlT29EajZTR0RSd0cwYURxbm05ZFROUDB1aHpFTUU0X0tnUzZZdFRrSUVhYUxlUXFSY3R3NQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Long US dollar becomes the most crowded trade for the first time since January 2023, according to BofA survey",
-   "source": "ForexLive",
-   "time": "2026-12-15T11:07:21Z",
-   "link": "https://investinglive.com/news/long-us-dollar-becomes-the-most-crowded-trade-for-the-first-time-since-january-2023-according-to-bofa-survey/",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-   "source": "AP News",
-   "time": "2026-12-15T11:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
