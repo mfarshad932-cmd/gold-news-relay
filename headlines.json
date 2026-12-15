@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:07:59Z",
+ "generatedAt": "2026-12-15T09:36:19Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 28,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 31,
+   "items": 30,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,27 +96,27 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 31,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 28,
+   "items": 27,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 3,
+   "kept": 3
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "fed_calendar": {
@@ -125,6 +125,60 @@
   }
  },
  "items": [
+  {
+   "title": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch",
+   "source": "South China Morning Post",
+   "time": "2026-12-15T09:30:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2tHWlBNWnBtbDZUUW9yVFJPY3h2NU1XejFoZVJjaEhaTHlRcjR3WnRnZ215bXdKMHlOM01PczVNUUthLXJLdjVMNl9mQko2cHFkaUZtY09EN0ZnSFhjZlF6cktGcVVYcDNabmlQeFlXeHExaDJRb1RYWjA0VFd2YTN2N3R2Z1pyLVdVNUVUb1J2YXgyT19QVXpaMmZRajJqT0J4LUFScUw0SjFOdDBHQVZtcHQ5TFlVdXkwWmFSSXdHdw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T09:18:09Z",
+   "link": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Federal Reserve: Two more hikes expected despite equity selloff - TD Securities",
+   "source": "FXStreet",
+   "time": "2026-12-15T09:17:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUnkyeTdyVWNhcUhKWUYwQ3pvMjVvUUVab1lEU18tSEhhakE2MTlLcDlNbFpwV3NZbEMxRlhOU3lxU3BCRm1Gckd5amsxNnhUNUc3dXcyNEZYY2xzTExpZlI5OGdJZjdoaGNTM2w4WWtRcUZMaWc4NEF3d096WVNCQm1sVlpsUXVoRC1TSE9pMVNaRi1vTGVaZll3VWtjX0hUaHFUQTdVSWhHR1ZJVkUtakZnSnpWYUhYYWlJ?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T09:14:46Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Oil and Copper Slide While Aluminium Squeeze Persists",
+   "source": "Investing.com",
+   "time": "2026-12-15T09:05:00Z",
+   "link": "https://www.investing.com/analysis/oil-and-copper-slide-while-aluminium-squeeze-persists-200693593",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Saudi Oil Output Falls Over 10%, Yet Brent Struggles: What Is Missing?",
+   "source": "Investing.com",
+   "time": "2026-12-15T09:02:00Z",
+   "link": "https://www.investing.com/analysis/saudi-oil-output-falls-over-10-yet-brent-struggles-what-is-missing-200693592",
+   "tags": [
+    "OIL"
+   ]
+  },
   {
    "title": "Russia Intensifies Its ‘Hybrid War’ on Europe With Cyberattacks and Drones",
    "source": "Bloomberg",
@@ -141,6 +195,24 @@
    "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Russian tennis players can continue to compete without flags after latest EU sanctions",
+   "source": "The New York Times",
+   "time": "2026-12-15T08:46:57Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2hIVW1CUExYTWpIVm1USEIzRXAwS1NBdkR2cDFJVUJmRXRMcThuOHpsNGlBdkt1amVtWU5Sc2lSYVhNc3VDcC1fQTBHWC0tRmZhWXVlNjh2UzBJZWlfdFRfT29IN3V5WUpLelhzNHYwQjl0cXVnWnJzVF9NbFhoaFFIeWdTMjNoam9DRG10X3JOS0p0RlBmeG5FengyczFXem5IdA?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
+   "source": "The New York Times",
+   "time": "2026-12-15T08:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -355,16 +427,6 @@
    ]
   },
   {
-   "title": "Gold: Has the RBA Just Pulled Another Gordon Brown?",
-   "source": "Investing.com",
-   "time": "2026-12-15T06:59:00Z",
-   "link": "https://www.investing.com/analysis/gold-has-the-rba-just-pulled-another-gordon-brown-200693576",
-   "tags": [
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Treasury Rates Today: December 14, 2026",
    "source": "Forbes",
    "time": "2026-12-15T06:50:24Z",
@@ -410,30 +472,12 @@
    ]
   },
   {
-   "title": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks",
-   "source": "Investing.com",
-   "time": "2026-12-15T06:29:00Z",
-   "link": "https://www.investing.com/analysis/oil-prices-slide-as-traders-bet-on-a-supply-glut-despite-middle-east-attacks-200693573",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
    "title": "India says US trade deal will benefit textiles, drugs, farm exports",
    "source": "Reuters",
    "time": "2026-12-15T06:11:42Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T06:06:34Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -630,56 +674,6 @@
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings",
-   "source": "Bloomberg",
-   "time": "2026-12-15T03:11:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz?oc=5",
-   "tags": [
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-   "source": "Reuters",
-   "time": "2026-12-15T03:08:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold steadies after nearly 2% drop as investors await US inflation data",
-   "source": "CNBC",
-   "time": "2026-12-15T03:06:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWV9rTU1KOFV5Wk50SFZjb01DblJxT085OUZxZnN0dXItM1RBeExDZnp5MDUyd2NYMUxIQTlVNkZZYmFyLVJEUnNGTkpaLTZZdEZuQm5aOEJhR1lkZVB5UGhQOHc0Si0zM09tWkdRZGZmbXJScFhhWFhuel9MTEJpU1ZR0gGHAUFVX3lxTFA0M29xT1gtWkNzV1JDNjZ1V0dRZzhVdlRmZ0VOUDlxUXJFdXdhR0Itc3pwRlZUYXcxbGM2eGxPc2dTcnZJTHA4dzhzMEEwdE1yczNkcVBPMDYwWWlTNGV5dUMxYnE4WC1XMTc1aE9udER5ODcxX2VWdUF1ZkdjSDhncWpzM09OTQ?oc=5",
-   "tags": [
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Israel’s new government moves quickly to repair its image abroad",
-   "source": "The Washington Post",
-   "time": "2026-12-15T03:04:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX09JQlgxVjR5ZXUxNVFBR0dWYmR4dUw5OEt1QU9IeFFSeDhPQ2JNb3IxdHRrNWRsZHBWX0UzUVRMRmNPSHZXdmszTklUcDhoRTRaZU96Zk1BNzBncTU3RGUyekpDTXo5RDFOUU9kSGh0cndNVFVTSWRpSFBDaFVhQmJnTXBMNW4wQ1RZbkZKazJGWTd3TE55RzJpa3RmRGVqeFRJQjhXVDlaRnVTSlNPNkRNcTA4Mk9zTVU3OHNST2k2dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "BOK Taps LS Unit For First Homegrown Gold Purchase in Decades",
-   "source": "Bloomberg",
-   "time": "2026-12-15T02:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRG1jWHdmM0dhVUdBU3FpYUtXa1FsaEZJX1dtMkQ5cHVSeHZVaUdxcFVMVzlsSDk5MjNXN2NOR1lTOGpsdnVkMWxlSmVpdUtFSUh3Mk1mcW0weHMwV2FxZ0ZqRjJzVERvNndpY2FIWkdfWFVfRk1fRFItVUhrYjF2Z28zd3I0LVB1QjRVMVZZclRYU2xoN2xFTWpVQjJmeWxYRy1CSTExZllnLUJwd0NRbw?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
    ]
   }
  ],
