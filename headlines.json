@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:04:39Z",
+ "generatedAt": "2026-12-15T10:32:58Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 25,
-   "kept": 7
+   "items": 24,
+   "kept": 5
   },
   "aljazeera": {
    "http": 200,
@@ -86,12 +86,12 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 31,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 21,
+   "items": 22,
    "kept": 12
   },
   "gn_war": {
@@ -101,7 +101,7 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 26,
+   "items": 25,
    "kept": 12
   },
   "gn_yields": {
@@ -116,7 +116,7 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "fed_calendar": {
@@ -126,19 +126,64 @@
  },
  "items": [
   {
-   "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war",
-   "source": "CNN",
-   "time": "2026-12-15T09:58:26Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55T3BVV2FhMHZ0bldJSE9Hbi13eXR1X0UwUHhmVUFJWVpzWTNlNlBKNENWYl9rMHJjTFVuaGpWYlRQTlk4WC1pbnRCOVptUGtnRlY2WFBPNVVkOTJDdU1OdzlFdlkwSXVfUWhmRzdvcFpXY2YzeTc3ekFTT1NuLTA?oc=5",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "source": "BBC",
+   "time": "2026-12-15T10:24:52Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
+   "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
+   "source": "NBC News",
+   "time": "2026-12-15T10:18:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+   "source": "MarketWatch",
+   "time": "2026-12-15T10:16:00Z",
+   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
    "source": "CNBC",
-   "time": "2026-12-15T09:50:26Z",
+   "time": "2026-12-15T10:15:42Z",
    "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "source": "The New York Times",
+   "time": "2026-12-15T10:01:44Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTZoTC0zdll1LTRrc2p1eWJPR0czVmpWZEtsZVQ1clBLZWZUaXVONlFrV2NELVBXSHFWeWtBbXA0QW5xdEtDYmV6SUtkSFpLZE5ldDdFYWdXbm9pM0lfUUtHRWxUM2RJTXlHOTBRNGl1V09RUUx0Y0V6WnBUbzk0SDB4R0lPeVVRMFBZQUVxT05MTG5HWFVB?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "source": "CNBC",
+   "time": "2026-12-15T10:00:01Z",
+   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war",
+   "source": "CNN",
+   "time": "2026-12-15T09:58:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -245,7 +290,7 @@
   },
   {
    "title": "Russia Intensifies Its ‘Hybrid War’ on Europe With Cyberattacks and Drones",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-15T09:00:08Z",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOenhXaml2TDFCNjlKQ29YUjNibEtuc2FtbUh1OWN3LVc0dTZmVkFxUnFNVmI0RkV6d012cHRVQVNSNVRrV1lvTU12dmZqeURaVmUweXcwd0FQcTZxblFtNEhlSC1sbVVDd2Vtd1YtY1REVy03eVBuM1JzczZIUjZveDUwcTdjbml4QjduRC1QcXE5NGpCRnNzR1l4T0wyaFRJU1dXdlFKX0JvRmRzOFlHTmgzZ3pqRjVKdlFvT1Qxamt4Zw?oc=5",
    "tags": [
@@ -322,15 +367,6 @@
    "link": "https://www.investing.com/news/economic-indicators/spains-euharmonised-inflation-drops-to-41-in-november-93CH-5086668",
    "tags": [
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "source": "BBC",
-   "time": "2026-12-15T08:08:27Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -420,9 +456,18 @@
   },
   {
    "title": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-15T07:15:00Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUxnV1lCeGFFbnZSV3JYd1h0OFlZY003X1RDelJkR0ROZ1FlbC03SnZNSmxsUnZGQncyRllQQUtNMWR5cnJCdVBhMklKT3haYTRiOGRLcjdDcjF4dnpHX2NWNHZ3RC1KVkx5YUh5ZDh1YkdlMzNtZ0YzeG1zN3l2Z0xaMkpxcE01d0dNZVFxcERZTTNnOUxKTU5ZYldjQ2R1b2c4eG1JbF9xT3gxOUlqdFVORQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
+   "source": "Reuters",
+   "time": "2026-12-15T07:13:01Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -452,6 +497,16 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWpsS2R5cndyWEc4ZmdHRDFxcmhVam9jaUVJQVhhNVA5N2FMbUZvXzZwR0NSSXFDT0JzX0tWejljTHgxS1ozRl93bmVidjZNeUF1MlVoanRPTXEyNFBoMVQxekVubm9aYU1JVmZPRnF5a2Q4TDFaZzhKY1VZV0NWNTRCRTExTUxfUzFBa041N18?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+   "source": "WSJ",
+   "time": "2026-12-15T07:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb25OczV1UGlsTU9KLTM3MTFqa0gzQ2UteTA5VzRlM1JtanZmSzhDSUFHQ3FzVnduaktTVExHUE5wck9EVkV1R3lKWVBzbTlvbEhkMGIydFN3ekpyXzZ4SE5GN2R0ODlfeWpLUk1pN0VRVkw2Wk5oMEg0RklZTnVrTVZDazJYUUhjeGp2bW5aQ24yS2pPZXNRM05OU05DRjVScWdmR04yNW8zV0lNVmhRM3hnMVdkTDZ6?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
    ]
   },
   {
@@ -537,15 +592,6 @@
    ]
   },
   {
-   "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
-   "source": "Reuters",
-   "time": "2026-12-15T05:48:34Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "'Burnham challenges Putin' and 'New war plan'",
    "source": "BBC",
    "time": "2026-12-15T05:40:31Z",
@@ -624,53 +670,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2dXR3BoUjZEd1dleFlFM3VfaElQZ0N1VEZEd0F6RjIyZmx1dFRNNnNHbHhVY2IwVG5mWUs3V3FIVHZYN0NGVEwwRzBMYXRJenNqc2lqR3ZBZllQY0ZTZE92X2p3WWNiZ0x4V1RmNjI4UzdCNVhyTHJ3T0FvTWM4NllmU0ozN3FHd3dlNUZJaUx2S0h4V1A3bGJyZU41N1F0LWRGRnZ3?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-   "source": "Reuters",
-   "time": "2026-12-15T04:34:07Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods",
-   "source": "Bloomberg",
-   "time": "2026-12-15T04:33:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "INDIA BONDS-Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
-   "source": "marketscreener.com",
-   "time": "2026-12-15T04:28:41Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHZhQ3RnQzNTaEp6TUVHcUJBNkNYeDZQNUhJdTdwc2dEMWliZnltUHlFazEwR3Y3d29uMThFd3RPSXNhUHpScElvaUxUZmpObXFyUGNReE1xZXY4b2pNYkRFOFpZRURoOFZRbmpab1BFa3Vpa2h0RzRTYU51c2t1eGhJcjN0aW9waWdsUF9HSnlNYWhzcHBlS0hOOTdoX2VZLUpVdnZaRjdaeHlUX293a0VkNC12NDFzdHpaWWd2NjBEOEh4b2s4QTNseWJHY29weUJZV1FqamFxZw?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
-   "source": "TradingView",
-   "time": "2026-12-15T04:26:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYVNSTVhVMVBGUThIcmNpamZUc2RBdThIVWJHd1pKS1ltM2JRUUcwQjdYcFdLdFYtWFlqYTdYejNBb3RRWFVuYTVmQWZwWTllS2l2U3VnNzZSeGRRdlFqeV91VE80VEc5V0xvX3ZBOHBlazY5OUVOenVHNVNuMFgtellXOWNHUEZabUswYnktM3JHUmVHY2xpM2pRYThnQW5fTXVYc1E0a1VDRG9uSWtoR2lnRGRnc2k0TFRIa2JIZFFOaFdodVB2RjdySDc3TXI5UUxDeC10UjFQQ2swTkROQw?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "3 Non US Export Stocks for Investors Watching Tariff Shifts",
-   "source": "Yahoo Finance",
-   "time": "2026-12-15T04:20:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDY2SUFLVWZuS3lFTWMyVkpyUzBZTlhiazN0QW9mSnRiWl9UQnA0TTM2YVVXVXpFdzZienJLWWliQURFOFI1cXhBVkZGN1dMSnJ3a3EtUnlGM0k1aWhtWWQxWUcxU2NQcDZaeUdFeEw2SWNOM3pJc2xoTDRYb3REZks3U2gyeUtwZlZYYmZGY2I?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
