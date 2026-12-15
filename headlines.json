@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T21:25:08Z",
+ "generatedAt": "2026-12-15T21:53:28Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 30,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 24,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 25,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 29,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 11,
-   "kept": 11
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 11,
-   "kept": 11
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 3,
-   "kept": 3
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 20,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +134,28 @@
  },
  "items": [
   {
+   "title": "Who’s in control of the Strait of Hormuz?",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T21:36:53Z",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
    "source": "BBC",
-   "time": "2026-12-15T21:20:37Z",
+   "time": "2026-12-15T21:32:38Z",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T21:24:55Z",
+   "link": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -654,24 +680,6 @@
    "source": "CNBC",
    "time": "2026-12-15T16:35:01Z",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1BRdWRtdjhLTVZGUlJIRWx6eUJoYzlDUWpNN2VJMEt2RjR4S1pLWFpKS2FBbzUwNnZmWjRLYldieThsc3l1MXV3ZnktMk16X2xlN3RranN5RkRtMmhwT2dBSTROSHNld2hyelFoNE1mbFZTQ0tkSXBKdmlIMzE1cFZlWko1TGZuRlEtREtiMXBkd9IBlwFBVV95cUxQYnNEZTZMSEEtbnlMRndWVzJnZTZIRVg1SlJaT2U1Yk0xWkRmelZuVnBhbHk3NTY3Ukd5cE9rOW0zekVlVElVNDkyWTBBOWdVWE5ST000VHM5RU93ZEd2dlBMY0ZLelJlOURodkY1cG5ERnd1SzkwSGNUQW1Zb2pUQTdTUm83NUNCYm9lXzBHUHlBMFRSV3o4?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine and Russia swap 1,000 POWs in first day of U.S.-brokered exchange",
-   "source": "NBC News",
-   "time": "2026-12-15T16:33:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGxwZWRqODluV1ZrbktUckVNNXJlM2FBSjlDWGVyVXFrOUVSczlkTDdzVnRqZVN3dE0zU1BjSEZIRmtBWlpPa3o2ODMwV0trem9qWGh3NXJ6akZlUmRwNW9UU0U3LXpRUEhHYzNIS1FDbF95Wk9JWVB3TjdPcnpWSVIyOWN0U2tsWms3Y0xCYWFqZnoxLWxqRUF6aGh4Rl96WTVDTzN1TWt6M005MVhfUGh3TQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine conduct largest prisoner swap of war",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T16:33:17Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGVxcnZ2U2VoZzVrYWlLRW1GdnpNZ2RNTmhRU3lsMTI4TDdxLWxteE8xakQxNU1oZzRYaElOWFdoRkdFR1lIeFROeHJpOGRhenJ4MDV1cWFPS3FMeGFOZndtSzdjWFNPc2xra2d0aUl5aEE3d3R3NUNMSW9vY2lPZ3JLNXZmZFNqamUzLXpQVXJVd25hTU01OTdRdXhod9IBowFBVV95cUxNUzBHQWEzQXlLZG9TNThnbDRWUFNMOTNjbG5NX3JadXVzWE9vLXZDdUVQRE1yalNuVmdCczFfakVlc2tqcUtxRkUxSFlQTE9MVS1JR3hfVzB2ZnlNUTk3SXVhU3JYWDl0elBoUEdoSUJiMGlGd3BmVWVBTEJSOVhLaEpVaFBjUDRMbDNkb2hvWmU5cHVFT0NmRmRqWXFPcmVhYk04?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
