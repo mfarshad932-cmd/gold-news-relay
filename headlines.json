@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T05:21:11Z",
+ "generatedAt": "2026-12-15T05:49:35Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 35,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
@@ -91,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 23,
    "kept": 12
   },
   "gn_war": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
@@ -125,6 +125,24 @@
   }
  },
  "items": [
+  {
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "source": "CNBC",
+   "time": "2026-12-15T05:34:32Z",
+   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+   "source": "CNBC",
+   "time": "2026-12-15T05:26:24Z",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
    "source": "CNBC",
@@ -159,6 +177,15 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine",
+   "source": "The New York Times",
+   "time": "2026-12-15T04:55:00Z",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -664,33 +691,6 @@
    "tags": [
     "CENTRAL_BANK_GOLD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "ISA Energía Brasil: R&I acceleration and the 2028 tariff review underpin the next growth phase",
-   "source": "TradingView",
-   "time": "2026-12-14T23:54:28Z",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYlpYOTZyUnFpSHlzV2Z2M1Vlc19aa0xDWkppc2ROZjMwUVk5QU5tUFZKcTFaNjUyRXRFTEhYUElrQkE0S3Z6Smp1TEQ3UjJfdGtrOG1tSkhOYi1xN2p1SHkycjlINlpTdkthLVEtMGY4RUdoTUNTTXpiMVQzTnNfVE95TjNYUnR4ZnpRVVdlRXNSTDB4RHZkS1FYZGR2bjJuM0ZIc3ZBTnlLMzlfNURidU92Uk1ITzRQblpxbXRCNWYtMERLQVJ0NDRfY1E2OWc2SjhjSG9GTlZjX3FRZXdKTDByZEJ6NTAyMUlnd0ZwQkR2NzNPek4yeWstNW9jdWFncDUtaU1UQmpUUHot?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
-   "source": "The New York Times",
-   "time": "2026-12-14T23:50:01Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "source": "NPR",
-   "time": "2026-12-14T23:47:09Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkkxTFBqLWJ4SHFwSlI4bEN2X1JfNzE4TzdUandUaUxqMVYtZDc5VEZXaXFzUWtZRG5LZjNLU3JGVHVRMUNZNnRtejNWaDVINzBFanloUjNkOGxEenVqeXl1RGpfanRIMXFEaU5FWGFoMm0wU0l1a0xkODBPMks3UkRkRlFra3A2YzZidldIVWg2MmdPMHpfN2pKdVo3Q0lVa3BUbUU4T2V1RWtiaFBYZ3BZZk1oYkFtZXFYM0sxOV93ZlpOWS1sMkI2cGw?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
