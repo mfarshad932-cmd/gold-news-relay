@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:44:44Z",
+ "generatedAt": "2026-12-15T16:13:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -24,9 +24,10 @@
    "kept": 2
   },
   "bea": {
-   "http": 200,
-   "items": 51,
-   "kept": 0
+   "http": 403,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 403"
   },
   "fxstreet": {
    "http": 403,
@@ -61,7 +62,7 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 54,
+   "items": 53,
    "kept": 3
   },
   "bbc_world": {
@@ -72,7 +73,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +82,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 12
   },
   "gn_fed": {
@@ -91,17 +92,17 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 25,
+   "items": 23,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "gn_yields": {
@@ -125,6 +126,25 @@
   }
  },
  "items": [
+  {
+   "title": "Trump: I will make a decision regarding Iran after the meeting with Eisenkot",
+   "source": "ForexLive",
+   "time": "2026-12-15T15:57:40Z",
+   "link": "https://investinglive.com/news/trump-i-will-make-a-decision-regarding-iran-after-the-meeting-with-eisenkot/",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China Gold Market Update: Strong Wholesale Demand In November",
+   "source": "Seeking Alpha",
+   "time": "2026-12-15T15:43:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekhFNTJneHgyTFFTYVFfYWpydGk0VEdmUHF2VnI1cGFhN1Z1WTg5OV84dVBFMDc3eEFwdFBPck9vdUlYRk9BTWVpZVMyWENZRVRIUGEya3RlZzVpdFZJaHRaUXVmbElFMzhObENOTjdoOU1WN3RaV0EyQVUzU1R4dFpTS2Nld2JyVlg2OEpCOHotaFhBNkpoMmNMckdUWGc?oc=5",
+   "tags": [
+    "CHINA",
+    "GOLD"
+   ]
+  },
   {
    "title": "Barrick Mining: 3 Reasons I'm Bullish For 2027 Despite Pakistan (NYSE:B)",
    "source": "Seeking Alpha",
@@ -168,6 +188,24 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGlNWnlidXlMLU0tTkI3Nm5FUjh4dmtVVWR6QUJaWXVyUHFjU09DWjZBVVhLMkZYTF9yWURjeXlnbmRDd0QzR1AySVdWR1d1QTRKc0pFRDdlVU5vQjB2cldwTUFxdF9BOXVsdlNHeUtSQW13Y1c1MUVHSE9wR2JHOW1rSG03OGJIbDVOc3JfZ0U4aWtEc3dzU3BqMG16Q3lsTS0wYk9kZHJEZw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Greer to Meet Canada Negotiators Over Auto, Metals Trade Dispute",
+   "source": "Bloomberg",
+   "time": "2026-12-15T15:10:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGlMaWJuNVEtc1o5bHRVWjJ4V0stYi0zM2d4VUVaZDRKYkZhLTgyY1NhWUNCVW14OEw3ZlNIRzNCT0RmYmQwYWdUQ3hNd2dVZjZCdHprMkJWeU9Jd0I5RTZwelVGOGM1OTJzdXRLWkNJNHRKQmRwMWxZcDREUUNWY3NIbVZsa3E4VWJXcjZkSDVJSWdYZE1DRktHb0tQNThPNTVTTW5nM2stZGRKTlRfeEkxU1VhblZCRHc?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+   "source": "The New York Times",
+   "time": "2026-12-15T15:09:41Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTZoTC0zdll1LTRrc2p1eWJPR0czVmpWZEtsZVQ1clBLZWZUaXVONlFrV2NELVBXSHFWeWtBbXA0QW5xdEtDYmV6SUtkSFpLZE5ldDdFYWdXbm9pM0lfUUtHRWxUM2RJTXlHOTBRNGl1V09RUUx0Y0V6WnBUbzk0SDB4R0lPeVVRMFBZQUVxT05MTG5HWFVB?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -245,6 +283,15 @@
    ]
   },
   {
+   "title": "From Cold War to Star Wars: Is space the next battlefield?",
+   "source": "Al Jazeera",
+   "time": "2026-12-15T14:35:48Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWI4ZjdwXzgtMFBpRUVoRVVUNHdmYnJkSGYweFMwMHRIa1g3SURmUVJybFdoX0tiNTdCOWtfZnJWU0xVX29iWkRYTGJZSFFES3VFSFh5UHhiS1JFYnhvX2laS2NRUVdrZVk3NEhsQnVtX0xOTmdCZ0s0aklqWXVFSkx4MzctVHA5emQwcHp3WW50Xy0zVmU3NnAxMDQ5MHB4OFBna3hENFlOdGJR0gGyAUFVX3lxTFAzNDEtWUl3UUQ0R294dzhSZml4ZHFscWtQbnFIbFZmbkVEbnd1NlpVWUJNdGJXU2lOdjlLY0VMSnR3UFdLM1N0cm9wZDhxazFLYmFHWDBZZUpMWjFsMGduY1E0aVI4N0Z4TkxKbU5ndi1DWVNDZnhqQTV2UEZsUzFacHdsdnI2SnpaUGpkRFpxUXRXdTNnSktjVDRkMWdZNWtvTGxGZE5DajRULVMwdjhWcVE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold pares gains as inflation fears keep Fed hike bets alive",
    "source": "Reuters",
    "time": "2026-12-15T14:29:39Z",
@@ -283,21 +330,21 @@
    ]
   },
   {
-   "title": "From Cold War to Star Wars: Is space the next battlefield?",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T14:20:53Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWI4ZjdwXzgtMFBpRUVoRVVUNHdmYnJkSGYweFMwMHRIa1g3SURmUVJybFdoX0tiNTdCOWtfZnJWU0xVX29iWkRYTGJZSFFES3VFSFh5UHhiS1JFYnhvX2laS2NRUVdrZVk3NEhsQnVtX0xOTmdCZ0s0aklqWXVFSkx4MzctVHA5emQwcHp3WW50Xy0zVmU3NnAxMDQ5MHB4OFBna3hENFlOdGJR0gGyAUFVX3lxTFAzNDEtWUl3UUQ0R294dzhSZml4ZHFscWtQbnFIbFZmbkVEbnd1NlpVWUJNdGJXU2lOdjlLY0VMSnR3UFdLM1N0cm9wZDhxazFLYmFHWDBZZUpMWjFsMGduY1E0aVI4N0Z4TkxKbU5ndi1DWVNDZnhqQTV2UEZsUzFacHdsdnI2SnpaUGpkRFpxUXRXdTNnSktjVDRkMWdZNWtvTGxGZE5DajRULVMwdjhWcVE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "India, US agree to trade deal, targeting $500 billion in trade by 2030",
    "source": "Reuters",
    "time": "2026-12-15T14:19:40Z",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Video Russia, Ukraine agree to holiday ceasefire",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-15T14:16:37Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGxNZ0FCOWpiYklkTnFiUWgwaldRMmJTVENHQ0NkM0FlcEY5Q1VLNWhaU1k5SktQYXA1QVpLWmlhN2pWV2Q3YXUwVF9fRDItR1EyaHdNTkFERUhfSzhUcGktZGFYT0R4U1M1eE5ueW9DWDNOeVUwQUs4YjlLNUU4cGRrdzJPQkNTQmZkbUVGbnFtQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -637,52 +684,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sd1ZGRlJvT0p3cnVYUkMwdkE3VHZzWEVPVThzMFZXZ09FMWxBUUNzekJzZk1vWk80TVdpcDZ2UkhEODhLcnRfMGNra0w1RlREMGlIb3N1T2dUdlFhTTNnQklxZWJLYm50SG9LdmVB?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Reserve Bank offloads 36 tonnes of gold amid price volatility",
-   "source": "Mining.com.au",
-   "time": "2026-12-15T12:22:30Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFdzNDZsNEdMNFlKa21za1B1ellTOU9FNmR0cndUYWM3OUswQkVDXzN0emtCTnlZOWRYVmV0UEE4aGw4Yjc4X0tuaGtTV0NMeWZNQWNNNWVMdXktNGFxdGJfejl6dHVTWHItejNYa2xycTlSQWRUOFBRNmhoc2J6M19EVlNOZ0lUOVhpaw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-   "source": "Al Jazeera",
-   "time": "2026-12-15T12:18:24Z",
-   "link": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-   "source": "BBC",
-   "time": "2026-12-15T12:17:43Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "European leaders criticize Putin at G20 over Ukraine war",
-   "source": "CBS News",
-   "time": "2026-12-15T12:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVS1nN1lpelljUnpFbHE2RWtfNmk0RHU2ZnNCMVdMYk84aGZNQnNSdXNLcjZzRDZUbmY3b0NfS2tqWl9xQnotN3RUUnlZMWNxcEQwcUVSdHdzUmo1cXdoNTBRNDFQOFZ2VXVQUWk5RFpvTnFZOHZxM2lwZkJMTmhRZVBadmxabTN4a0Y1c1R0T3U?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift",
-   "source": "Forbes Middle East",
-   "time": "2026-12-15T12:06:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3hYQVg3eHFJaHoxcGdpWTg5X2lIZHlzY1lyZlVueG9OMGhSSHIzZXRFQWQtcnp6eV84MFN0ZmM4cnhGMU1kU0haRHRGRUtBNnZWMTlHejJmZXlEYlp3N01wTk1YS0ktbi1CQ3lMX0RDekF4SEk1eGN2VFotWlZqXzJvR3M2ZHlNaTZBdGVMWkNGanh3c20tcVNhMXVOMmhIenNzZWlkdURCanhCaGhXaXZTUUtlMU9DbGNfY3pIM1h1ckpDSndScw?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
    ]
   }
  ],
