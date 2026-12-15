@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:22:54Z",
+ "generatedAt": "2026-12-15T13:51:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 25,
-   "kept": 2
+   "items": 26,
+   "kept": 3
   },
   "aljazeera": {
    "http": 200,
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 32,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_war": {
@@ -101,13 +101,13 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 19,
+   "items": 17,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -126,8 +126,74 @@
  },
  "items": [
   {
+   "title": "Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher",
+   "source": "FXEmpire",
+   "time": "2026-12-15T13:43:28Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2M1WW5vcTV6YUtzd0oyZnBzV2pZUlF1UmhNNC1mWGdybE1wM240Uy1FYWtwLURlS3hZY2lFdFlRZHJ4RzdYWVlZdy1jdGwtOElkSmw4dVNjYXBTdUZBQlBHU3pQSlV6cWd4aUxRaFdia1BidXJMYzZRcnJzTTk3ZEp6SzczMWw4WWJFclJaUF8xMWVjdEZJdU1mUWIwYjZrQnBUU3N5Q1ExMWNIenBSWkpUazRQVjZsNnQyNQ?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "U.S. producer prices fall by 0.1% month-on-month in November",
+   "source": "Investing.com",
+   "time": "2026-12-15T13:40:53Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-producer-prices-fall-by-01-in-november-5087500",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+   "source": "MarketWatch",
+   "time": "2026-12-15T13:35:00Z",
+   "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "tags": [
+    "INFLATION",
+    "OIL"
+   ]
+  },
+  {
+   "title": "PPI Matches Forecast, Signals Stable Producer Prices",
+   "source": "Investing.com",
+   "time": "2026-12-15T13:32:06Z",
+   "link": "https://www.investing.com/news/economic-indicators/ppi-matches-forecast-signals-stable-producer-prices-93CH-5087475",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Spot gold dips below $3,700/oz after New York manufacturing index rises to 15.9",
+   "source": "Kitco",
+   "time": "2026-12-15T13:30:16Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXUwRnRObU5CQ1B5dFZLUFFEVHFBaWluZ19NVE42UFJSd3R2OFRUR0ctV0ZLMlplRUowNkY0bk91NzM4cFlGY2lYTi1TbHRpSmM2NHpZV3RDVmxoQ2pyOGk0blN1Q1EyMy16dmFWZzFXYnVTQVUwS3Y3TzdnZUlZM3AtMmozX0JPUTE0aWRhV0xPdnQxLU11aHlNa0ttMVNBenVvUEZUWXpwNElpWUs5OWcyYkNNQ1c2SEE?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+   "source": "BBC",
+   "time": "2026-12-15T13:18:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "TARIFF RELIEF",
+   "source": "The Manila Times",
+   "time": "2026-12-15T13:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MU1FyeERTSGxTRjBERFFWc0I4M3ZJbWhBblU3czkxcWkyeVkxLWluZ25taDREZkNWcFYtR2gwVVI4M1FqQmlDOWxHODZkMTdVczRnRlJXZ1hkRXJTaW5GdTN0dlROMWhiY0ZmdDZEWWxDOXFLcnfSAXtBVV95cUxONnZFblQ4a0NDMEthV3BjV1VZdWxzNlpOSG1taWtDMEVER2JTUkdIUEhUYVJ0UFB6ZVVlVTNWM0s2TEdxVWc0QkJqMGRzQVlhbXFrS1MtQ21aVzFQN0FaQjlVN2YzV1haMloyYXEwRC1OME5mcEQ2WWFtTm8?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "time": "2026-12-15T13:03:05Z",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhtS25TVEtUR012N3ZWQWxDZFpyZlhJN2x0MnFTb2F0eXh2azdCU2d2WnVsTHo0d3lSLXVBOU5oM0FtMVpjNGs5dGFxX3liU1dneU95Ukx3azZZMDJBdUI1RFltZTIteTM0SHNRQk8tVTNjN0RGNk5TQW9xaUhBSmtGTDg5RThfRDcwaUIyZ2h3RlZtZnU0Y1FtWmdybmdjanpwa2lHNzhScGhSZ1g3UmRqTnM5NW8?oc=5",
    "tags": [
@@ -164,7 +230,7 @@
   {
    "title": "Endeavour Mining lifts gold resources 50% at Burkina Faso mine",
    "source": "Mining.com",
-   "time": "2026-12-15T12:56:15Z",
+   "time": "2026-12-15T12:58:56Z",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzcydURaRGdXc01XTFlwLWRGV3lnZFppa0pObnBvRC12SUVzT0lfb3llWVdIOVphZ25VQklzZnNSRkgzMFo4T2NvbmhxNEVYcHlIVkM2eVRodDNIdXpvdks4Ymw5aWZSNGVlZEFhdHVtQTNZbDhad0czTktlWEZpQlF2YUY5cTdiTFJ1N3hn?oc=5",
    "tags": [
     "GOLD"
@@ -284,6 +350,15 @@
    ]
   },
   {
+   "title": "IDF reveals next Hezbollah war will be flooded with drones, robots in warfare",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-15T12:22:41Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sd1ZGRlJvT0p3cnVYUkMwdkE3VHZzWEVPVThzMFZXZ09FMWxBUUNzekJzZk1vWk80TVdpcDZ2UkhEODhLcnRfMGNra0w1RlREMGlIb3N1T2dUdlFhTTNnQklxZWJLYm50SG9LdmVB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Reserve Bank offloads 36 tonnes of gold amid price volatility",
    "source": "Mining.com.au",
    "time": "2026-12-15T12:22:30Z",
@@ -315,15 +390,6 @@
    "source": "BBC",
    "time": "2026-12-15T12:17:43Z",
    "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "IDF says next war with Hezbollah will be flooded with robots, drones",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-15T12:13:41Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Sd1ZGRlJvT0p3cnVYUkMwdkE3VHZzWEVPVThzMFZXZ09FMWxBUUNzekJzZk1vWk80TVdpcDZ2UkhEODhLcnRfMGNra0w1RlREMGlIb3N1T2dUdlFhTTNnQklxZWJLYm50SG9LdmVB?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -615,69 +681,6 @@
    "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-   "source": "MarketWatch",
-   "time": "2026-12-15T10:16:00Z",
-   "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-   "source": "CNBC",
-   "time": "2026-12-15T10:15:42Z",
-   "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
-   "source": "Reuters",
-   "time": "2026-12-15T10:01:51Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-   "source": "The New York Times",
-   "time": "2026-12-15T10:01:44Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTZoTC0zdll1LTRrc2p1eWJPR0czVmpWZEtsZVQ1clBLZWZUaXVONlFrV2NELVBXSHFWeWtBbXA0QW5xdEtDYmV6SUtkSFpLZE5ldDdFYWdXbm9pM0lfUUtHRWxUM2RJTXlHOTBRNGl1V09RUUx0Y0V6WnBUbzk0SDB4R0lPeVVRMFBZQUVxT05MTG5HWFVB?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-   "source": "CNBC",
-   "time": "2026-12-15T10:00:01Z",
-   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Bill Gates Doubles Down on Parasite War Following USAID Cuts",
-   "source": "Bloomberg Law News",
-   "time": "2026-12-15T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmkzeHR5T2U2Tm0zaHhicEdWc2FaS2UzYWljaHJzcHVPbmxhSkh0US1mOWtaSXRkM01uTXUyU2g2cVlrQlA5ODJDakhtWEdDQjg2Nk9jMkV2enZPZjdzdjcwOTdld0JwZHhsWFNJeEIxbEFvdU12Tkw5ay1BYjhrNjNDcFdhX1Y3NVVKOUxLc1BWYWMtQjJ1QS1GYlVIYnlkcGY4bHJadUJNTzRCd21nelJsVlA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war",
-   "source": "CNN",
-   "time": "2026-12-15T09:58:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
