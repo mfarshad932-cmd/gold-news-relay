@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:21:46Z",
+ "generatedAt": "2026-12-16T15:50:08Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,12 +47,12 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -62,7 +62,7 @@
   "bbc_business": {
    "http": 200,
    "items": 51,
-   "kept": 4
+   "kept": 3
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 25,
+   "items": 23,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 32,
+   "items": 31,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 40,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,17 +106,17 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 22,
+   "items": 21,
    "kept": 12
   },
   "fed_calendar": {
@@ -126,10 +126,83 @@
  },
  "items": [
   {
+   "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+   "source": "MarketWatch",
+   "time": "2026-12-16T15:41:00Z",
+   "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+   "tags": [
+    "RATES",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Trump is worse than just a war hawk. He is a ‘phantom dove’",
+   "source": "The Guardian",
+   "time": "2026-12-16T15:37:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFR2STRQN0xjcFo4djVYUDhBcHZWXy15cUxZNjlXcHpQdEVIWFQxMVhVWWpTUW5mdGcxcHR6Z1poejFhb0NSS1BoMkxZR1hkNWJsZXRBTHFkRXR5N0JKV3VQbDItZks5SkhsaTZtRi1iZ1pZREx4WTllcDZqa2trTTB5ZUk5UQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Crude oil inventories drop sharply, defying forecasts",
+   "source": "Investing.com",
+   "time": "2026-12-16T15:32:11Z",
+   "link": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-drop-sharply-defying-forecasts-93CH-5090510",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
+   "source": "Reuters",
+   "time": "2026-12-16T15:29:55Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T15:29:24Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace",
+   "source": "Bloomberg.com",
+   "time": "2026-12-16T15:10:45Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
    "title": "Opinion | Trump’s treatment of the military reveals his warped priorities",
    "source": "The Washington Post",
    "time": "2026-12-16T15:10:38Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0lZaFJfWHVWNUlPQzlTOFctRkM1SjZuTXg0VWh2aWNrWlY2QWsyM21kNVFEcTB0NzdmNTBiWFU4N0ZjMGppZnczSHFraUxZX3RMelA3UWFQbGh4d1VLZmVVSWl2OFVTcVA3aHA4TEdFcld4eW92cFlCUHpkWWt5R3hhVUhOSG51N1dKbHI3cWUyMTVMQ0xKY1NEUG9COHc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Belgium, Canada join multinational missile shield project",
+   "source": "POLITICO.eu",
+   "time": "2026-12-16T15:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjJ0TnZLYVVxdU0yRGs0UWdEVXl1RVVwSGFTdDk4aFJaVlRmSjd2dy1Fa3FJQkh0NEZiTFhlN0RJVUlVd2JzWE51TDZTdDNLQjJpU1kzakM2VGhQbkhVdEVSMmliQnhKQ3BDNEpKV3lBcXo4WXRwem85aHFVSzU4V3NJM01zOXByajRndzlEUk51Mkk?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel ‘inadvertently’ fires on UN post in Syria, UN sources say 2 killed",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T14:53:16Z",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -148,6 +221,15 @@
    "source": "CNBC",
    "time": "2026-12-16T14:45:46Z",
    "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "source": "The Guardian",
+   "time": "2026-12-16T14:40:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlA3X1FGRDRwUV93SjFNUU1HZ3pmQ1Qwd2FJVEZhS1pJbFU4Zl9iTEpERmgwaHA5WUIzZU5yYUdyZW9YdE9Hd1FFRTJoRW5yek84Uy1zaFlhTDBUMElTZFpkVklfLWZDS1pJTzhfY3M5ODlLSjlmc3ItSTNaajZ5cjBaLXNmODBUN0thdUVNWjg0eExiQ2JSMzc0QjMtZXpsMEE?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -277,12 +359,12 @@
    ]
   },
   {
-   "title": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
-   "source": "Reuters",
-   "time": "2026-12-16T14:07:15Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+   "title": "How Edible Arrangements is dealing with the cost of tariffs",
+   "source": "NBC News",
+   "time": "2026-12-16T14:05:41Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHlBRVhULVFlczRERHBIeEJ6aFRMaGZTTWpPeU5DbmRfSC1hR2tNQ0FXdHlxTzJfWkpwTGVJSUdWYzRVaUR1M0pBME9vcmZmWjRGYy0xUUs2Y0JseWJJUG9JenhaMl9xbWRBOVlUR19BNGExZUx2eDYxREtxb2R1VndsSWVxZmtSOTNZdEVpNmdvQklCYVBla3pYN1Fsd2hR?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "TARIFF"
    ]
   },
   {
@@ -596,86 +678,6 @@
    "tags": [
     "FED",
     "JOBS"
-   ]
-  },
-  {
-   "title": "US Treasury Yields: What the 10Y & 20Y Are Telling Traders for TVC:US10Y by EmpressBTC",
-   "source": "TradingView",
-   "time": "2026-12-16T11:29:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUgxbTZaejR0bWpMMDdmUkpLa2ExTDFfQVlSck9FaXlqYjZFNnZEaHRobzgxby1kaER1RjB0RVZKckphcXhYc3dwOVg4WGpEM0pUT2k3ZlIyUlItaE9lYUlIVXV2UlZWTTktUENXRTloSkUwdFV5c1g2MURtTE8wcUlxaDJ2eW5TbXBBTnlpVjluYTNGa1FtaXZRdGtRV1IyZjd4VkRwRC0?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-   "source": "BBC",
-   "time": "2026-12-16T11:21:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Treasury Rates Today: December 15, 2026",
-   "source": "Forbes",
-   "time": "2026-12-16T11:10:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Even Robot Dinosaurs Are Swept Up in Lawsuits Over Tariff Refunds",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T11:00:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9BTHNLSEFCdk9UU0RqLVdrZGZIX2tFaFdnSVk0U3JKU25uTWxyNF9aQy1xaGtZTU9udXdNdmJZaTdZMnFOQWtha1J2UzBGQ1FudW9wamZaazNKbC11Q0dpSmJvVXNKLUFILWlWOVNSUHd4d0szYUw5MHhIWTNob0FFSzdPQ0JxVmxrcnBBQmxZNGNPcmZJc0luTC04Ym9ReG9uWnlOQkt5YXRsMi1CSmYzTWc5cDM1LXZocnYwOWYzdWM3cWdHWA?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T10:55:22Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Indonesia’s US trade fix buys relief, yet a bigger China-linked test awaits",
-   "source": "South China Morning Post",
-   "time": "2026-12-16T10:50:17Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlBYRElDMnYwT2hCc2YtSENnS2VmNTBKZnpYdi1TRGdQdHVWZV9kV2xZaERlWGVySUh0Vjh2cXpvWXBsUExwbEpmUGdSR0ZpeHpWS1J6dkNGNEtWaWFPN3hZbk1Za3ZpTVo2SnBuRG81VHoxZno1ZFdiWkFxRjNLcVhOS0kxRlFjdFNqTlM4M0VqMWpvV2EtNkVoUS1iUTkzblZlV0xtV2QzRHcwZnZQM1lPNzhkSll3YXZXbTk3NEhhekpCNGfSAcYBQVVfeXFMUHIzSXpZZzJkekpLb25MRW5wRDBPWFI5dFE0ZkJaM21HdkZFdnJLSlctUDhjUWNlcFR1VDBaNmstUkE1X041WWlFSG5RQ0gyb3dDUHRCT3pETWpnN2YwZEJ4Yno1TkQwT3JJd2VHMDROYVdUMGVoSWxyN25KczlkaUJKY1V2MmpWRnFJNFQ0T09JOEpmcGFOZlctbXdxY04wVTNwelpLYXAyWmdyN0l5Z1ZaTHI3alZMbHVrLXNxVFBtX1hqV0V3?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Higher Interest Rates Would Tighten Financial Conditions. The Economy Can Handle It.",
-   "source": "Barron's",
-   "time": "2026-12-16T10:45:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0J4R2U5SW1IRjVsaGx5RVJNZWgtek1ESTU1b3YxNGhoRXl6cExBY2V4cXkyN2dHQ1YyUDd1T2gxTDkxRUZsdUpJaEdFZVljMm5USzRSNEgwTFNJUGVpQnloLS1fUzFmaVhfSXVhdTVuV3JRVVN1QXdaZ0dPb1F2a0ZQQVZzbE5vQkVfTWVWVnpSdjM3c3NZVldDTG9fQWxlSWc?oc=5",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
-   "title": "Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm",
-   "source": "TradingView",
-   "time": "2026-12-16T10:37:44Z",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcU8tWF9GMXpWTjdlN19nTzhlRS1nVnZXYW9KeXhIY3pWQ2VCV2F3aXdPdnhnakpUdE1WMGR0eWxBcnNhQkRwazhXOFc0QWlORGk0aFF0S2ZPLTJaa3ZsN3M0bGhmUVZuMlV1MkF0ZEdZRThmdHNjSUx5d3l4Mldvc09pa2ZQcTVtVUEyMmJYb0owS2dqYzJlSndMZ0tfeVFSTHRKZ2UtVmdIbVlBZTRocWp5QXdFWlo0Vnh6MmZMRVVfdWdkZlluREZNUWZjcnZuQ01EYnVueTRURDlmWVRQQXRmSkpaVXFDaFFsa1N5U2xtazN6ME5mUQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
-   "source": "AP News",
-   "time": "2026-12-16T10:35:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXkzajAzVG5oWGxTSzJNMkRQTUhCanB0UXNKQWJuOFpNWW1YR3dNbGxKczhSU1kyOWh3WUJJVW9zc1FiOTJxeXZTcVp4NWx2eWJYbGxXQWFOckJSYlB6OXhSZHppMmFHazBGRTVsU1JTNDFCMDJ0SG5VUmIweXJQNEVxU2IteHFRbzA0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
