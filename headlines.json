@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:51:35Z",
+ "generatedAt": "2026-12-16T07:19:56Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -57,12 +57,12 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
    "items": 52,
-   "kept": 3
+   "kept": 4
   },
   "bbc_world": {
    "http": 200,
@@ -91,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 20,
+   "items": 21,
    "kept": 12
   },
   "gn_war": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
@@ -125,6 +125,53 @@
   }
  },
  "items": [
+  {
+   "title": "UK inflation rate remains at 3.6%",
+   "source": "BBC",
+   "time": "2026-12-16T07:11:53Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "source": "CNBC",
+   "time": "2026-12-16T07:10:07Z",
+   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Why China’s 10-year bond yield has fallen to a record low",
+   "source": "South China Morning Post",
+   "time": "2026-12-16T07:02:50Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEtyRGRvOU5ZOXQ0blZfOGwzczBVbG44eVVPblk5aHE4LWRMR25QdEtxcXlpbHAyb1ZvbmFReUg5UTFYZ3F5Z3ZORG42RDBpUVF4RmRxckNVRVJQNmotbXRxSG5TeW5pWXJDMWJybURETWQwUG9pU2lJM3d6QVNMczJUUzFCSGZKZkhZOVVhNzlieWZjZFFvaXoybDh5NFRNTG01RW1RTlYxQ3B1OU1Rczhsd9IBswFBVV95cUxOd3d4eW1YWmZsaWJWb1lLYXliRWpJWnJvMGRGNlBLWDdIMS1KWlNQNGZueGZHdzU5T0xwVENHUzhVemFWUXp5Y1lWSVdPZGFvdXZJb3c4Q29oZWxwd0ZscWNZMW5LSDZsSTFLUGRKbG10YzVlWGhSUGFXXzFqVE5BbFdhR2xKSWlIRnlhOFoyZWQ1M2xCWm5JTHdIcmFtVkNVcktvQUxubjBiNG1vNGgtbzFUWQ?oc=5",
+   "tags": [
+    "YIELDS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
+   "source": "Reuters",
+   "time": "2026-12-16T06:48:43Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Uzbekistan holds key rate at 14% as inflation sits at 7%",
+   "source": "Investing.com",
+   "time": "2026-12-16T06:45:14Z",
+   "link": "https://www.investing.com/news/economic-indicators/uzbekistan-holds-key-rate-at-14-as-inflation-sits-at-7-93CH-5089013",
+   "tags": [
+    "INFLATION"
+   ]
+  },
   {
    "title": "Analysis-China enters 2027 with upper hand as US trade tensions rumble on",
    "source": "Investing.com",
@@ -151,6 +198,22 @@
    "tags": [
     "TARIFF",
     "CHINA"
+   ]
+  },
+  {
+   "title": "Treasury curve flattens, but economic message remains unclear By Reuters",
+   "source": "Investing.com",
+   "time": "2026-12-16T06:09:49Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeWgxVFhkTDBUcmhTMmJqR01LRm5YQUxabW5CdTFZTHQ3c3BkdWtpWlBFQ0xyZWZLZk9jUU9acXBrQks4R0U3RnhONGZUbWd2cTJDWVdVRlhsVl9YektxOUFHaExIanR5TFlWbDA3NHRxUGRncWFQVURGWElCNGpVWFBEMGIzT1pma2cyNHhyRlYyTjZJTDJFM18tY3J5eEd4TlI4cGZxVzZFLVQxZ1FCdDhR?oc=5",
+   "tags": []
+  },
+  {
+   "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
+   "source": "Bloomberg",
+   "time": "2026-12-16T06:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -457,21 +520,21 @@
    ]
   },
   {
-   "title": "Asian Stocks Fall on AI Jitters, Inflation Worries",
-   "source": "WSJ",
-   "time": "2026-12-16T02:31:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
    "title": "Fed Is Regaining Credibility As An ‘Inflation Fighter,’ Says Charlie Bilello – But Critics Flag Overcorrection Concerns",
    "source": "TradingView",
    "time": "2026-12-16T02:31:00Z",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPejJTY0NBTXpVam8yXzQydHV3VnZDZVZtRnhQd000OEhXTDVzb085SEhVU0xrQVRNalYzWTNQcmRFT1hjV0x4cEs2R2NhamM4ZnRVY0NvSXlnVGRYY2hhOVpRdUZQMzN5M2dtZVRJbWVvMWNOQmNfZm14OVFWRHl4NE0wWlNIa1VWNlBsaHo2ZXFDOFVRVVNIbVlxQk9RblY0eDZyNnZfc1JZeFc0aW83bGl1WktpcDBpZkR5RkRyLU11ZlZFUzJxTkpsYk0wdFNTdjd5blpkaE9FSGh0Z3RWS2dJTmxxOGZoaTlFUzBwUGc4cjI5VWVmbXhsYjZnQ2FHOC1jNW1B?oc=5",
    "tags": [
     "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Asian Stocks Fall on AI Jitters, Inflation Worries",
+   "source": "WSJ",
+   "time": "2026-12-16T02:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
+   "tags": [
     "INFLATION"
    ]
   },
@@ -491,15 +554,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wa0h4UlRDZ1Fxa2NnOW1haFB2YTUwZ3l2Q24wcUJ2NWhtYVZWWEtjS1BaOGl6NGNTSUI4WDFJM2ZjTVQxSlo4ekt6TG54bFdIa3BNdW1BSXVvbUQxZ1c5OWd3YXBRVGM?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Indonesia Amends US Trade Deal to Ensure Tariffs Don’t Go Higher",
-   "source": "Bloomberg",
-   "time": "2026-12-16T02:17:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -630,59 +684,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmdUc1dzVjdKNHBDOFlfRDRDVjdqYk4yMVNaUEFZX2ljSFJJcEctcmthNVFLRHd5MlN5LVk5X0QzYUE5Q3pUblZLSXlWS1ZzbE9QR3ZVdFRibUZzekFOUlJjMHA0b1Z3YlFnZXRlZXR4QXJWUU4zRy05OE9hb3drcjhpZ28yWnNzSGl2bFdEWkZ1a0xDMFpxU3hjY0FtUVowdjFKaWZac3dUTGFkY0FQRDNiazVpc0MtSDJtXw?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Treasury Rates Today: December 15, 2026",
-   "source": "Forbes",
-   "time": "2026-12-16T01:11:30Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Gas prices dip below $3 per gallon in Philadelphia region for 1st time since start of Iran war",
-   "source": "CBS News",
-   "time": "2026-12-16T01:10:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVllsTFNGSUlpZXJsajFKUDNJeWh1R0UwTERKRmJoTUd1SXJoNWR0Zzl6V0pKNlBwYTB2OUFMUV9SWlBjT1pYQTdLQnhSeDVjSnZkR0pZZ3JoRmpWV09oWktTdjBjT3cybW14Vk8zOHFXZHNCamJvelFORHZuMU52dEFabVM0N2E1Y0R0eEpVYWlpRnV4M2stNVhIQTV3RHNpYm1RcWt2bTE0NE9mQ3NkNnVCUmNfejJpdng3SEFJS3RvVE5YTlhzU0xacEgzbHVzQ3A0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
-   "source": "The Guardian",
-   "time": "2026-12-16T01:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
-   "source": "The Hill",
-   "time": "2026-12-16T00:49:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0dBcHd0UEpyUlRGSXN1Vk1lM0NjeFBPRnhwa2VaaHpkMHJBZmY0V0V3Q1J1WEZOMVBLWWJWZkdNWGFQZ3hvSFhYS2lQV0g3UHdMX3ljSFB2dkZkakRzRDdKdW1ZeFBpMmZ1c25Ia0JoMnU3TF9KbXRWUVhSQmJFNnFyQjBpWlU4WGU1QjhvbWZieFJCMmlyQmkzVkJtdlk1WGtIcWtUVVDSAa4BQVVfeXFMTThyM05yTmdsSWl2NWkySVhtbXJUNlp6bkU4YmV1OHpZTlFFdlFxQVhyM1ZmOGFLYXBiVndOX0R1S3FWcUFrY3NVR2VleWRnZnByNWMzYmFTWlFxdnVTRldYVk9DMWFTc2JieXRwSnZTZVF2WHNFMmhXc1pwU00xTkdraGZRSVpxU0NYTmhHRENiWHJsb1Zlb0t1azhzamNBd09UTlVzNmctRGhuaDdn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "India-US trade deal: What do Delhi and Washington gain from the $500bn pact?",
-   "source": "BBC",
-   "time": "2026-12-16T00:42:39Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzLXJjS0ZpTjZRaGUwcmNBMG9XQzFsOTFWaUwxTkx2Mm5uRlZjRkRSUk9iQWhQUTVHVUtxblJEQnhyNHJJOFljVjlHN2tVV0lIYkEwOWYwN29kWUk?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Falls as Data Firms Fed Rate-Hike Case",
-   "source": "WSJ",
-   "time": "2026-12-16T00:40:03Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   }
  ],
