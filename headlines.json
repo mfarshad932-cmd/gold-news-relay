@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:09:58Z",
+ "generatedAt": "2026-12-16T10:38:19Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -91,18 +91,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 35,
+   "items": 36,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
    "http": 200,
@@ -111,12 +111,12 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 22,
+   "items": 21,
    "kept": 12
   },
   "fed_calendar": {
@@ -125,6 +125,51 @@
   }
  },
  "items": [
+  {
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "source": "CNBC",
+   "time": "2026-12-16T10:21:11Z",
+   "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+   "source": "MarketWatch",
+   "time": "2026-12-16T10:11:00Z",
+   "link": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+   "source": "The Guardian",
+   "time": "2026-12-16T10:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data",
+   "source": "WSJ",
+   "time": "2026-12-16T10:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "source": "BBC",
+   "time": "2026-12-16T10:02:36Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
    "source": "Al Jazeera",
@@ -161,6 +206,15 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Tests 100% Arc, Awaiting Directional Confirmation",
+   "source": "Investing.com",
+   "time": "2026-12-16T09:36:00Z",
+   "link": "https://www.investing.com/analysis/gold-tests-100-arc-awaiting-directional-confirmation-200693673",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -316,6 +370,18 @@
    ]
   },
   {
+   "title": "Gold seems vulnerable as USD rally remains uninterrupted amid Fed bets, Iran risks",
+   "source": "FXStreet",
+   "time": "2026-12-16T08:48:09Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGIxaWZZLUZwYWtmVk5ocDZyT05lNFduYmx2LXZqSUczeV9nbmJoWmo2UUFGamdfTmFfb19lSWphcmxTWU51RU5jbmtLRHYyZmQzTVkxeEJFWjJta2xrZktCZlBJaU5KNFktci1GQVVDZGRnNU1rSi0yUDJiQ1NMYnpRYWs5Y2pMbmx1OFY0dHNRVnFuWVB0VWdMWVZFaDBCSncxUWFTMC02U3hydUlLREVUVmo1c2Radnc?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GEOPOLITICS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Georgia’s central bank raises key rate to 8.5%",
    "source": "Investing.com",
    "time": "2026-12-16T08:44:18Z",
@@ -356,15 +422,6 @@
    "source": "CNBC TV18",
    "time": "2026-12-16T08:29:25Z",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQndpYWdzWElxZThwMXhuMkstRDE3V1ZOMlJoZWZMc29sSkJhaUh4UUY4bUR5NEQ4alV3YzRLQnpSVkhzWldrRDd3TE5nLXdaUWppaEo3TmVwTzhKZU50S3VjbUpQNnZVV3N1RWNnUTlIMXJQMlVMT0NBdnpyODJMOXdIN3ZFTlJhWFlRa2lvNUc1dnVWUHB5VmxBeGN6eWo0X1pTRHVucWQ1LVZZRWxfSkphSS1NTEg3M1ZCY1ZOLTVCZ9IBxwFBVV95cUxQVlRVZVZiTXdFb1hSMmFNV3poUEVPRmRxa1U3bm5MTDlOa1IxYkg5bmdLSEZMektTWURLTjcyZnQwSm9kV3hUSFpGZFRpcTY2cThPSG16elc4NUt5WE91U1dwYUcwSHNzbzhwS0d6MFBsS3BON0ZpYlB6NDAwRjY5NkF5ekdobTFpTVN3WHM5SC16SGRVc1JKWEVpY08zRGVla3I4bms0cGx1WVMtd0xoQTAxNWFVSmk2Tm9TLVlSOG82bDR0eUln?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Oil Under Pressure as Persian Gulf Supply Recovers",
-   "source": "Investing.com",
-   "time": "2026-12-16T08:12:00Z",
-   "link": "https://www.investing.com/analysis/oil-under-pressure-as-persian-gulf-supply-recovers-200693661",
    "tags": [
     "OIL"
    ]
@@ -460,6 +517,16 @@
    ]
   },
   {
+   "title": "U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail",
+   "source": "marketscreener.com",
+   "time": "2026-12-16T07:42:26Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV191Y0hVaUFoR2tkLWZmZnZSVUdDdEJncFpsSVlUQnRFME5PLXYwbWw2TVV2dkNSNVBNY2dlMFVJbnpEQk1jcjZyZjZVWEFQZVVOUzI2bU9zSkF6d2VIdndZZkNLc3VuU2FGVFhja2xyQndZT2k3ZjEwaTZyMktIdEthNVEtX2pWQk5lVFcwejU4b2pTZzllT2FwQ2RXOWpramZNOHJVWXJENVcyTHpqejItNUt4YmVESkxGVERhMzZfN3BrREg0?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Rwanda appoints EU-sanctioned official to lead new minerals ministry despite mounting US and European pressure",
    "source": "Business Insider Africa",
    "time": "2026-12-16T07:40:51Z",
@@ -469,10 +536,19 @@
    ]
   },
   {
+   "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+   "source": "BBC",
+   "time": "2026-12-16T07:38:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
    "source": "CNBC",
    "time": "2026-12-16T07:34:44Z",
-   "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
    "tags": [
     "YIELDS"
    ]
@@ -484,25 +560,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUZwNEtRSVZ2b3BYeFNpUl9nM2ZnYllNUExkcUU1ZGhjNUhZSEFXNTVXeTczeFlDMERCTnRPUjJmU0MyeW9yM3JpSlgtVEgzNkttWHQ0T2xTdWdXSkV3Nkh3enRqSHRqV1RtdGMyeFVEci11ZmdZUk9sMmlGdGl1X1Jab3Q0c1BZVFAwSHkybGJ5eFNLSm9mdUd1b0VoTnhGTVNEOElITFhFTERLaUtVbHNrZDBsUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail",
-   "source": "WSJ",
-   "time": "2026-12-16T07:32:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
-   "tags": [
-    "YIELDS",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Gold struggles to lure buyers; seems vulnerable below $3,700",
-   "source": "FXStreet",
-   "time": "2026-12-16T07:20:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGIxaWZZLUZwYWtmVk5ocDZyT05lNFduYmx2LXZqSUczeV9nbmJoWmo2UUFGamdfTmFfb19lSWphcmxTWU51RU5jbmtLRHYyZmQzTVkxeEJFWjJta2xrZktCZlBJaU5KNFktci1GQVVDZGRnNU1rSi0yUDJiQ1NMYnpRYWs5Y2pMbmx1OFY0dHNRVnFuWVB0VWdMWVZFaDBCSncxUWFTMC02U3hydUlLREVUVmo1c2Radnc?oc=5",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -542,15 +599,6 @@
    "tags": [
     "GEOPOLITICS",
     "CHINA"
-   ]
-  },
-  {
-   "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
-   "source": "BBC",
-   "time": "2026-12-16T06:45:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CdkU1Sy02eDFQZEdtQ0RESDNMZEMwUFJNZUJnRUlNbjVpaXBjbnBLWERWSnBfc3czcFpsLU9NOU5YVnVMRThwRDRYbDltSmttWGE0QmFCQ19SRUEtZ2c?oc=5",
-   "tags": [
-    "SANCTIONS"
    ]
   },
   {
@@ -616,15 +664,6 @@
    ]
   },
   {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "source": "BBC",
-   "time": "2026-12-16T05:53:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Oil prices recover after US crude inventory draw surprises analysts",
    "source": "TradingView",
    "time": "2026-12-16T05:46:00Z",
@@ -640,42 +679,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjJvc0l2cUxLS0RHalpHbm9RVm5BbThQSDBlZUtVbGd1N2tEMWNFUWg1UTJEZnJsbV9CeVFWNVJnNll4aEZvYXNyNkM2Ri1Yd29WcHhfSndEOUNWcG1RS1gxbE1CckkxVFZOTFkzbHZpdXdNV0xybmJKZzdSQjVBZVBVbTV3a2pfX29FYzZJZXczMmY4R210Rm5RWVJlZ1RmTl9vd0dTcUMwLS1jWVl3dkxNONIBuAFBVV95cUxQRGRUWUl5ekJISkxRU0xHZVl0TkJPa1ByUkd0Ukc2UXZPUUFJZlFldU11YmRtUm45QUNqV18wSUUwLUZXdnN3ekpGRXAyNnVNX1ZBUFRJMW1zVGNGX1hQdVN5ZUhhNXRjZE9QOTd6U2VYNkJsQWI1Y0FkZHhOS1B3RWVTMW03bk40akhSa1hNOWVjX3NjdlpOVWV2ejR5MTVwdjlQUEtJR1hfR1NMVTVfT0JCcE5yN2VW?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Why Modern Wars Last So Long",
-   "source": "The New York Times",
-   "time": "2026-12-16T05:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrWDFnTEJ5WkFEU0dtU2ZTeTdfMDNZNGhHbWRVSHNpY01BeW50WUVLWEstcldVc1ZvcXkxSUFPOS1KX0FLN0JvTDZnVW9Fc0ZuQWVOVHk4QlZkUGo2VWt1ajB4Z3dyMzJCR0lpNGZjZ1hRbkZJMjVDSFRheFQ3Tnc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Brussels trade commissioner says EU, UK close to steel tariff deal, FT reports",
-   "source": "marketscreener.com",
-   "time": "2026-12-16T05:32:14Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa2dKZ0NsdkppTEpnUWU0ZkxYaTdkZmRKMmJJdTk0aWZfM29laEZBOWR4QWwySWprMi16SmVWc0FDSXRPd1Y1YWFFWm5KcXRCbkEzTFRtaTlnSzUwQm9yZ1ctaFdMdDFXUG1CLTNoaGlENnBQYVZqU0xIekktTUY3YjRVMDVvMTgyMTlBb0hueHFRY1F3TkNCcmRibnVuTmFCWGlZRnlESzhBVDg0NlBvTmlxZGxsalBIWFFScG1aRUlJNWdvQS1haQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Crude oil market outlook: Rising supplies from non-OPEC producers may pressure prices in 2027",
-   "source": "CNBC TV18",
-   "time": "2026-12-16T05:19:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTk9NaVB0c1RhZ3JQcFRHNExxakkzSEliektZVWhlbl9OQTdINXFNNGtnVjlYMWpLSm0ydkxONXR6OGZaQ3l6V0FFaFJraWlpRmJOWkxKQjVIZDNNUlppU2pqc3BXc3k4YmRCREFvb2dpYnRHQkpwY18teHRzbDQzRVNWTjBBejN5UWhuWTVWYmcybTBwWTN3YmtTbzBDTFhENElkdENPUnZUM2ZyUWRpVjBIX3lUTVB3MkFHUjB6ak_SAcYBQVVfeXFMTkxjUzUycThna19yVjFFODRZWUM0MHgyblVMbkxPUjlJMTB3d0M3Q2dXUUZPQVpOZFNmVUF0ampjS3BYcllqdVdoNDhCN2g4NVZ4dkVaSjZ4NkJTZHBlOTUwY1dWOENXeVZmRFNDUV9UUG1zUkVCOEkySUZoNFBYSHE3c0hDLVZSLUdwdENjR1ZGNmdtN0Nkc253czRnd19CNjBCUXpkMm1lZ1BQQ2tnb1ZtSjRkd1Q0UXhtQ1lhcUhTdzk0RGl3?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
-   "source": "AP News",
-   "time": "2026-12-16T05:10:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb2pQMHo1VjliN2VXREdKb1JsMjVGaUViWnRPeWdNRjNwR0JiX2tpV0lVQmswb1ZWRUxNUUlLU2FQa01OVkpxVkJObVR6U3NjRVhjN1Z5NDNTalQzM2pUZ1F2bXpPUVQ5emt1a1lHZVhLdjJmN0R6RUpqS3NEelNfeHVFbTFwS1F2cWZIZDJIcG9IeU1ScXZMUG1BWkFIRmpYSktDMTV0VXpoc24xTHpWNmZxelhHRnlWbnlsRzdUTzVyRTFoRnk4cFh1dlh1RUhXUmtCb1pR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
