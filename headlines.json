@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:18:21Z",
+ "generatedAt": "2026-12-16T16:46:41Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   "bea": {
    "http": 200,
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 21,
+   "items": 22,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 32,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,27 +96,27 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 16,
+   "items": 18,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 21,
+   "items": 20,
    "kept": 12
   },
   "fed_calendar": {
@@ -125,6 +125,82 @@
   }
  },
  "items": [
+  {
+   "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+   "source": "MarketWatch",
+   "time": "2026-12-16T16:42:00Z",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "The Ukraine war is in the hands of private tech",
+   "source": "The Washington Post",
+   "time": "2026-12-16T16:34:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN05pa2doNnhUcUx3c3R6RXBYaTR5U0Rvdno5UExkbU1pR2xwd0V5VTNHS3U4WFZ6cUZaYTY2akxRZzFPNUV5cjNTNjNxMHBHeVZONWdpLW80OVNwNzNyNm5lZVZuZXNqX2tzUGx1ZEhrM0FQREg1Q2N3dU5kRHJ2TUFIMG1FbzBKV0xLUmhtQ0xDVzFranh1SWcwdGUzMWNhZkpWUnpNZGV0eGpRWE5HRnRHaFFoQ1VERmowcERBWVNwZEZrT2RBN2hLUFQtWjRQZ092QlVISVF4cG83RlNnYkxac3BWdGs?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "How to deescalate the Ukraine war",
+   "source": "The Washington Post",
+   "time": "2026-12-16T16:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeXpxdXBhN2t3ZDJlZFhQU0FZTDJqeGE5M1QxVmN6WFhybGpyR2k4VFJ0cUFIdy16REV6cUt4YTAtbkJQN0hrTmZ1OUJ3RHpoWlNNS3o5Wi1fWC1lSmlaZnVHdldhdEhCNXlYUXQxVi03emZLVG5EUDFrM2x0REdWa1FTQlFVQlBRRURMaloySnRSeFhvMk9UcUg1UjFDSWh4eG9BWjhKeG15b1RXOFFFS0dlSXhfVTEtQVVubU84LThSRjJYamxhUWVoVUVfcWV0MTBhbg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Make It Make Sense: Gold Prices",
+   "source": "CNN",
+   "time": "2026-12-16T16:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGQ0WWs3aU1kRmtDX2QtRlN0UVZSNkNoOUVhWl9nWDQ4c3N1bEkyVXRFQWgtSVhPSXFaSzRNc0JQSGJiakF0Xzgtdlo1aGlSbndWQzZxaXRQbzZQUzl4aVAzc0x1UkV4X0tXdDg0UnJkQ3ZHZVhpZ2Nkd2Fubm5XQjNZLVVHelFpbGJoVk5fTlV2czc5R1JtRWpzYi00anZLTkRtUGNjYw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall",
+   "source": "WSJ",
+   "time": "2026-12-16T16:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+   "source": "Bloomberg.com",
+   "time": "2026-12-16T16:25:56Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
+   "tags": [
+    "INFLATION",
+    "OIL",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T16:15:23Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold at a Crossroads: Can the $3,700 Recovery Take Shape?",
+   "source": "Investing.com",
+   "time": "2026-12-16T16:10:00Z",
+   "link": "https://www.investing.com/analysis/gold-at-a-crossroads-can-the-3700-recovery-take-shape-200693703",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Opinion | Trump’s treatment of the military reveals his warped priorities",
    "source": "The Washington Post",
@@ -190,6 +266,15 @@
    ]
   },
   {
+   "title": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-16T15:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRGRGeHhWMVY2amNZY2Y3OXFRVlJQS0x0Y1haaU51TjlMY3hnZF9SU2E3NjV3MkVFdE9XTFhUMkZmMUM1aGg3Z3VJVmpLNVFZVE9mTWx1ZzQyX2hxVER5bEVzaEE1X0J0cENMRkVuYlR5Wi1lYUF6SFhrM1ZvUDN1aElIU3luRzhpc2Rnb3JtZFNHNzJyLUtNM2dMNE90Q3NtZ3FIak9HdDJvZVVO?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Erdogan says Turkey in talks with Indonesia, Russia over defences that it aims to offload",
    "source": "Reuters",
    "time": "2026-12-16T15:29:55Z",
@@ -214,6 +299,16 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlA3X1FGRDRwUV93SjFNUU1HZ3pmQ1Qwd2FJVEZhS1pJbFU4Zl9iTEpERmgwaHA5WUIzZU5yYUdyZW9YdE9Hd1FFRTJoRW5yek84Uy1zaFlhTDBUMElTZFpkVklfLWZDS1pJTzhfY3M5ODlLSjlmc3ItSTNaajZ5cjBaLXNmODBUN0thdUVNWjg0eExiQ2JSMzc0QjMtZXpsMEE?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why has Australia sold half of its gold reserves?",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T15:12:52Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
    ]
   },
   {
@@ -272,16 +367,6 @@
    ]
   },
   {
-   "title": "Why has Australia sold half of its gold reserves?",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T14:39:17Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
    "source": "Reuters",
    "time": "2026-12-16T14:36:17Z",
@@ -294,12 +379,30 @@
    ]
   },
   {
+   "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
+   "source": "WSJ",
+   "time": "2026-12-16T14:35:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5aYlJCZzJoWDhVQ2lhQmUxOWEyOUZiSHRObTZpUG1Mb0pmMm9mTWZZbjhpUGl6M0ljNS1LeDN2SDQ2anNZLXFaNm1ITzBZa1owUlJUS0hXdUN0NVB4UU9hUlVObXcwcVJlUmtlTVRPb2NPMjdYd0Jibnkyd2FmYlRBNnQ1SDRkRHJTd0kyR09vYzVfOEkzczRsWQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "U.S. Envoys Oversee Largest Ukraine-Russia Prisoner Swap",
    "source": "WSJ",
    "time": "2026-12-16T14:35:00Z",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3cwaUUwYnZWbDBQVGZEcmJvYlNLbXItNHdoRDc4eFZYWG1XWUc5dU9ySm95R3hhZ2xMaEotTXZVYjFVRGRTTGgtZDY1SlZrTThmSXVzN09oMnFCVlBaS1VzS3VjSjRsRzBmOWE0Sjk0b29YMHpxNjZ0WGwyeDQ0OWw4THdjOE16TkZ5cXFBeWlqdw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Europe's Gas Price Drops Below 70 for First Time Since September",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-16T14:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDBoMFNnSFZveVp5dEFsTnpIRHp6eURpWExqMnF2RWdfSEhKUnluSllQbHRkQ2ZPTHBUUUNud2lTdm5CUG9MQ1pETkVhWjdubnZrcmdaSW5KS3l1cjdLd1ZQS2FZMEFKTGpuSHdkaFdtMDRhMVdKWGZqZk1lNHdCTVdxOWRSS2Q2NExSQU9nZlhlTHdmcHlwbnBuVW1Xdno1NXlDczZLaVM5dkVHcmJIcUltekZtWm9YM1gw0gHAAUFVX3lxTE0tZnVWNURtbGtPbnI3QXVvWUw5UFJpMHZobmpoRDZkVUpQVWpWeGNXRGtVVzU3VjB1LTJibmFKQXZxQUZyZ2VNbG93TEl2aVI3V1lERHJLNk44bGNsdjN0eWRGendjeTJaWkFfXzlXcl83ZW1zXzFOVnljWGVKM2s5Z2VkN196OFFpVzhrc1VINHh0LUlSZ2lkc0x3QTJrS2ZLcFM2QkRuTjNNYnNTZW5MSUxVVHY4MTFrWlFJS0s1dg?oc=5",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -560,6 +663,15 @@
    ]
   },
   {
+   "title": "Dollar scales new highs before economic data, Swedish crown slides",
+   "source": "Yahoo Finance",
+   "time": "2026-12-16T12:41:28Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmctVVFOcHNYcFJuT2F2a2M1ZjVHU192WlF3eFBoZlZhUmdGZklNMlBwYU5OcUJDNERoODFkNVhucS1Va1ZkcW8xY3VqcFh6VlNzd015enA1VmpVZTBYdVZtWnI5eUl0WjZkdGl3bm5lbFdYa3JDWUVDTXZ2TjdHSFNuOHRBZnk3NDAxRDB1Z0h6QnNqbTRIU0RHRWVkbnFVODJXdA?oc=5",
+   "tags": [
+    "USD"
+   ]
+  },
+  {
    "title": "Gold’s Decline May Accelerate as PPI Data Increases Expectations for Fed Rate Hike",
    "source": "Investing.com",
    "time": "2026-12-16T12:41:00Z",
@@ -569,114 +681,6 @@
     "RATES",
     "INFLATION",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T12:36:37Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXdoUUdPNTE4c2FPakZwMWQ1c0lhdWthaENDMzVtUmRwdEFwVU0yd3Zfd3RBc1hwSGVNOTFpZmxIZFFnUV9jSW1ua0VEbHQyQk81RTVsSm1WeDRFVEliTFFSVThHczBiVzVsZ1Bjb2VSay1qT3c0M1FFMlZGdTZVcmZvRGExTnJsRkdxVGtQSU9vb1R2RnpLdE96d0xKNFM2ZDIyTkZla2puVm1rMGl5emdvaVpQaVXSAbwBQVVfeXFMTUFPR2F2S3N0di1reklVZ0pFOEpIcVQyMldOaE1NRG5oelRvVEpBa0lDWV9vSTRqQkRTcTZnOTJ3dElLUGlWNGVZUWRzUjVHUEc5a05zWUxEQktNWWFSVjR4RXhWQzdUZUliZEw0bDVaRWdEMG9xVUtiT2NESnpmSTNBV2taMEJLRy1INmswXy1va3lkZUgtZVpyYnlSQ29RQkhXOXF6LWZrbDVsQXNvOW50Q29URzI4SExYaGw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "TSX futures inch lower amid gold price drop By Investing.com",
-   "source": "Investing.com India",
-   "time": "2026-12-16T12:25:47Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVNfbGxRM3Y0b1c2UVJjdVlBVXFDdWp3NU1XejdzbG00UHlGTndSbGpMUGUxemdEV0F3MmFTUVphTUt3bnp6NDBESUYxMTVmcDYyY0dvcEZiYjNLQm4wMVdJd2hiQzB5UVpaVUZzWDBvZGZyZ3VKLUxmNGtpS2hjdnA2dWFfcWYyaWhpeTg2d0hyclBDaWcwYWExeUtOb3dY?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "TSX futures inch lower amid gold price drop",
-   "source": "Investing.com",
-   "time": "2026-12-16T12:24:39Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Saudi Firm Backed by Peter Thiel Fund Draws New Money During War",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T12:24:17Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUZwNEtRSVZ2b3BYeFNpUl9nM2ZnYllNUExkcUU1ZGhjNUhZSEFXNTVXeTczeFlDMERCTnRPUjJmU0MyeW9yM3JpSlgtVEgzNkttWHQ0T2xTdWdXSkV3Nkh3enRqSHRqV1RtdGMyeFVEci11ZmdZUk9sMmlGdGl1X1Jab3Q0c1BZVFAwSHkybGJ5eFNLSm9mdUd1b0VoTnhGTVNEOElITFhFTERLaUtVbHNrZDBsUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold price today, Wednesday, December 16, 2026: Will gold prices have their worst year since 2013?",
-   "source": "Yahoo Finance",
-   "time": "2026-12-16T12:22:31Z",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcjFZSnZ0cTBYTDl2aGVmbjJZNHpJVDd6SkdPYlBhODFxdnc2c1pyOThWMnMzWjNGWEIzNHkxV0VrR1VLVXJ4T1IzcFBnX25PNTRTTkpMM3dzVzZBaUF2Y3V3TmZ6T0d0QmtKRXJvcWUxcGlhXzdjd210X3F4Qkxkd2NYYjl5bGVyNUJPbmxuRU90MDAxbTlmNXprZjdJUkhTWEZ0NGtNS1JZLVh0LTF2RzhhSVYtSDE4OU9kUmFSYjV1cXVfMG15UjF2RllwRzlzVVFGekJBbk1OdEZ3QzlUUzBnQndDZmZrZENtYjZjX3dpNDZRNjZGeUdoN2VvZw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
-   "source": "ForexLive",
-   "time": "2026-12-16T12:16:27Z",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-   "source": "The New York Times",
-   "time": "2026-12-16T12:14:46Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbTNpYmNJSEpKRUpDY3VLV2VZbE04cXc2VkgxS1R4d3pmZUk2RUY1SnVTX0dYMEFKaHpuMmZCdWxGOE5oaXZBUlhBeDFpaE5zVXdmOXp1eHpWMU1sRjUzMGtjXzkwMnBsZzViVWFWSzluRVBBZEQ1UGlZNTdnYVdCT0lJNi13bzJkTjVrUWJjMS1uTUcwbmRtak5OUzBpUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-   "source": "AP News",
-   "time": "2026-12-16T12:12:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNNMWR5aHY1MDFfb0Z4NXQ3Z3hhbzFnYjBuSkVQNmxrYWZKQ2FGOUpqeTVvMGswek03d0M2bTVTci05MHFFWmJVOW1temotOURNREZVMEdwYWdKV0hob2dNNm5ub0hfc2JGQ2gtN1J5Q3NUY3VYbFpHVDU5WFFFakhaVFBEcEh3TmZTZkMyeHZoM3ozVWdLOG1OOElqMDBQbmlKS2NCOEZETU0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T12:01:11Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Amid rising interest rates, here are 3 reasons I use the Wealthfront Cash Account for everyday banking",
-   "source": "CNBC",
-   "time": "2026-12-16T12:00:01Z",
-   "link": "https://www.cnbc.com/select/why-i-love-my-wealthfront-cash-account/",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
-   "title": "WTI Oil ticks up amid lower US stocks but remains capped below $77.00",
-   "source": "FXStreet",
-   "time": "2026-12-16T11:53:56Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0piM2IyT2VjcjZjVjU1dkZ6ZkM3VTZpNFY5S0hwVkJDM05ZRDBwU2R3N0FRU3JFUFhVWjNISTJ1WXBMYlUwejVSU2MyUGJYOXhkM3gtQzYyQTUtaDFEVUU4M3A0azg1MjJ2S0xwdk9YNmloa0x2THlMcDdkZ3ZkRjhtRnVFaWQ2YlE0a0ZLTUZqNmtyWS1Scll0MmhJaDdONzVKMXVPN0VaRFg2NTEw?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "VW Board Backs Audi’s $4 Billion US Factory to Sidestep Tariffs",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T11:32:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnIyTXRDWEl6aEIzVjBkbmZWc2luak1tVGZQdHNNMGR0ak1EempZb1BTa256WFZISDR2cUdZSTVBcXZKV0hHM1B5eXBZYnNqWXhFX3A0amstYXBYSjFTb3dqdjFiYld5WDcxbS0zTHp3UzZuSkhnNGctbVlSaTJIWm02WEtRSHd3cXBDTlhSQUZEeldiM0VxMlFQV3dMYUVoRTVyUzBFa1JsUkF3RUxvQW83bw?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
