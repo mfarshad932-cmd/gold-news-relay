@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:56:45Z",
+ "generatedAt": "2026-12-16T14:25:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -16,7 +16,7 @@
   "fed_speeches": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 2
   },
   "ecb_press": {
    "http": 200,
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 30,
+   "items": 31,
    "kept": 12
   },
   "gn_tariff": {
@@ -101,8 +101,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
@@ -111,7 +111,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 13,
+   "items": 14,
    "kept": 12
   },
   "gn_cbgold": {
@@ -125,6 +125,90 @@
   }
  },
  "items": [
+  {
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "source": "BBC",
+   "time": "2026-12-16T14:22:58Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+   "source": "WSJ",
+   "time": "2026-12-16T14:20:28Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX041TkdpSHlpdExTWVVBM3BYN3k4Qlh4SEVkTUJuLW5aLUQ0TDFmdm9WZFZsclFoaW81Q3RxbkhVQzU5dkJ6Y3IxeGxMLWI5N05fZVpMRlBrWXl3cURGS0VJWmthWUFBaUQ4cUlhN2RtUmlUYVBWd2tKemk0U2tMR0hpSHJLT29HNkhDSHJBeDJKd3NETnZYVGlSZDBEMkJKdHkwUGpISGI4UQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "EU ambassadors agree to temporarily extend Venezuela sanctions",
+   "source": "Reuters",
+   "time": "2026-12-16T14:15:43Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
+   "source": "Reuters",
+   "time": "2026-12-16T14:12:49Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T14:09:07Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmlKTlUxVk5TY1VxY29kcnZrdDhocnc1NTFZcU90MVZxU3VPSVdiMXJxQ3FnU0hNTTJJcHV2ZzdKU1BGUk1FOF9HNWVYaW81dGMxeWxNN3NoblJZckNGTUZZV01HWGlqeE9OMlptTHNva25KOHUyUFN4QjRkOC0yd2poTUVuRVZfMTRDcHhqVVdUYUdFWUJQVUhjSFRjRHZJRWtEVWgwNUdCbkJKa3RFSjEzRXN2QdIBuwFBVV95cUxPVS1CSXYzUGpVbkhfZFhDU2M3WEJ4ZlNLLVVqVEp2eFV1a1ZweUwyRURDcUJrUWlUemJpSjRhZ0dRdVZWdkQ5NkZiVzNmR2dfLWNhSGNwR1EtcGNrVW1PNlh1U0l1V0lPaEQ5dGU1VTFHUHZ3dlUzY25IazZ0X3N0S1lScGQyRW1rN29qa3JWaWszZjU3d0JUU1packpjT1h4WnVnck03cVZ2VDhDemFvY1R0MjNiWlNnanA4?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
+   "source": "Reuters",
+   "time": "2026-12-16T14:07:15Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed's Bowman says closely watching inflation for clues for next rate move",
+   "source": "Reuters",
+   "time": "2026-12-16T14:04:47Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "source": "Federal Reserve",
+   "time": "2026-12-16T14:00:00Z",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "Global Remittances Buck US Migrant Curbs, War to Top $1 Trillion",
+   "source": "Bloomberg.com",
+   "time": "2026-12-16T14:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVEwMDl2UTNPT1V5WmNjMWNxT3ZDV1o3NGNJZGtWbklhM0taMFVQWk1XUi1oTGFFaU4xRkZyc2xqMHFPVFpXVnBxdkJrZkE1Sl83OFphRVVVb2wzaVJpNjdIM1ZxclFMQmpuX1ZfcEVXNjBEcGR2NldWd0xGVVA3Z21naGhiTndzV2lPelRyZjZRRW8yTklmNlZILUlseXVtc2pQZklmUzFUNzBSNFUyUnpNaw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "U.S. Sanctions Southeast Asian Entities Tied to Scam Compounds",
    "source": "WSJ",
@@ -150,6 +234,15 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Rupee trips on dollar rally; extends gains against euro, pound",
+   "source": "Reuters",
+   "time": "2026-12-16T13:38:49Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5",
+   "tags": [
+    "USD"
    ]
   },
   {
@@ -198,19 +291,19 @@
    ]
   },
   {
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "source": "BBC",
-   "time": "2026-12-16T13:16:43Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "source": "Al Jazeera",
+   "time": "2026-12-16T13:09:47Z",
+   "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
-   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T13:09:47Z",
-   "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
+   "source": "AP News",
+   "time": "2026-12-16T13:06:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -252,12 +345,36 @@
    ]
   },
   {
+   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
+   "source": "Reuters",
+   "time": "2026-12-16T12:49:26Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+   "tags": [
+    "RATES",
+    "USD",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
    "source": "WSJ",
    "time": "2026-12-16T12:47:00Z",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3cwaUUwYnZWbDBQVGZEcmJvYlNLbXItNHdoRDc4eFZYWG1XWUc5dU9ySm95R3hhZ2xMaEotTXZVYjFVRGRTTGgtZDY1SlZrTThmSXVzN09oMnFCVlBaS1VzS3VjSjRsRzBmOWE0Sjk0b29YMHpxNjZ0WGwyeDQ0OWw4THdjOE16TkZ5cXFBeWlqdw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold’s Decline May Accelerate as PPI Data Increases Expectations for Fed Rate Hike",
+   "source": "Investing.com",
+   "time": "2026-12-16T12:41:00Z",
+   "link": "https://www.investing.com/analysis/golds-decline-may-accelerate-as-ppi-data-increases-expectations-for-fed-rate-hike-200693685",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION",
+    "GOLD"
    ]
   },
   {
@@ -334,15 +451,6 @@
    ]
   },
   {
-   "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
-   "source": "Reuters",
-   "time": "2026-12-16T12:15:23Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
    "source": "The New York Times",
    "time": "2026-12-16T12:14:46Z",
@@ -416,15 +524,6 @@
    ]
   },
   {
-   "title": "Saudi Arabia intercepts cruise missile fired by Houthis, and other Mideast news",
-   "source": "AP News",
-   "time": "2026-12-16T11:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklyZ2R6NzEtcVNITzJBMzdjdUtTcGxqd0lJdFN1Vl9oelR1NnFqaUxmVS1hZXdRZzZoa3Q0WUNPanpRdkpmVWtSTXZkQ1FTNi1pUWpfOEtleUQ4TE0xR3gwQjhQSVlzcDlUQVRKQnl4YnFXQUhwdFhoY29ZZW93Z09sLWJVU0xycU9xbjNmUUhwdGg3TlZManlEUEtjdFRCa3FB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
    "source": "WSJ",
    "time": "2026-12-16T11:24:31Z",
@@ -432,6 +531,15 @@
    "tags": [
     "INFLATION",
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+   "source": "BBC",
+   "time": "2026-12-16T11:21:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -479,15 +587,6 @@
    ]
   },
   {
-   "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-   "source": "BBC",
-   "time": "2026-12-16T10:38:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xaURlSG51MnJrYm5UVUdWUGlWenpmQVhCQ1A5c25VREgyWWVXLUVxSDRfLW03bzlRM1BiYkJrWVJ2N0ZmOTRlUDlRak1lM00tSEZoU2xWdDJvQzQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "Metaplanet appoints Forvis Mazars Japan as temporary auditor after regulator sanctions previous firm",
    "source": "TradingView",
    "time": "2026-12-16T10:37:44Z",
@@ -513,18 +612,6 @@
    "tags": [
     "INFLATION",
     "OIL",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
-   "source": "Reuters",
-   "time": "2026-12-16T10:23:13Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-   "tags": [
-    "RATES",
-    "USD",
-    "INFLATION",
     "GOLD"
    ]
   },
@@ -594,90 +681,6 @@
     "RATES",
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Rupee trips on dollar rally; extends gains against euro, pound",
-   "source": "Reuters",
-   "time": "2026-12-16T10:05:32Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "source": "BBC",
-   "time": "2026-12-16T10:02:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T09:48:44Z",
-   "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T09:47:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQy1aN29wYVJ0Z3Fvd0NNejhUU2o2YkNaZVREcjVfd3FhXzlVMnVWVzdaSjVwZEJpZ1drUzBYdGhMQ3dnSV9sVmJyazAwVWJuRkpES0E5RWdGTTExa2VocFc2TEZsbE56VzA5NlRKZjBSbmt4Z1BPemFZQm9Ra1JCT0k5ajRrR0ZnZG9MNDhxWGxuZUVqMmlJcm9SdUxBeHNMbnpUWGJETzk?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Why have sanctions failed to make Iran and Russia back down?",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T09:43:27Z",
-   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T09:37:04Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEFHOElqNHR4ZVN3YmhuMUtRWkVCdjUtaUtoSXJiYS01MHh0WmRlamloQ1E3NFA0UjNvTVRtU1htdzMyMmdJREJQMHBVZjlOQU1LYmVLbU1Bd2xKaGhMeVRnMGRyWlhDOURIU2dQRkNWUE5SVS1taHlsWUt4Vl9VSUlLaUtGWFM2LUlnZHRoMXZfTk1zejhTdEpjLUhOai01RFdyRFFWc19NT19YY05TMg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Tests 100% Arc, Awaiting Directional Confirmation",
-   "source": "Investing.com",
-   "time": "2026-12-16T09:36:00Z",
-   "link": "https://www.investing.com/analysis/gold-tests-100-arc-awaiting-directional-confirmation-200693673",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "US Expects China Tariff Truce Extension as G20 Trade Talks Continue",
-   "source": "Bloomberg.com",
-   "time": "2026-12-16T09:33:02Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPblJMS3M0MFoyUzFjVlpaeUd3UlRUbG54Sy15TF9CYTY0QnB1SjhGbUxWTXc2d0J6QUFnQUMtRFhUY0lZa1hGdldVd053d0tOUUJUOXFodVhUazh4YXBxYTdFaklJTlVKZk80NHZwZnh0aVEzMFlzNGd1bzJHY1RwSXdqNzVSVU93NnFhU3VkcmQwT1VVbENRVVdQNXlHVmI2czctbU1BZVdldkJJU2l5YW5pdkY4aUhKTzE4MUNn?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T09:26:09Z",
-   "link": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
