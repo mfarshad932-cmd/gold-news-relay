@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:19:56Z",
+ "generatedAt": "2026-12-16T07:48:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 3
   },
   "whitehouse": {
    "http": 200,
@@ -86,23 +86,23 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 25,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 21,
+   "items": 20,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 34,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_yields": {
    "http": 200,
@@ -126,12 +126,50 @@
  },
  "items": [
   {
+   "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "source": "CNBC",
+   "time": "2026-12-16T07:34:44Z",
+   "link": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Saudi Firm Backed by Peter Thiel Fund Draws New Money During War",
+   "source": "Bloomberg",
+   "time": "2026-12-16T07:32:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUZwNEtRSVZ2b3BYeFNpUl9nM2ZnYllNUExkcUU1ZGhjNUhZSEFXNTVXeTczeFlDMERCTnRPUjJmU0MyeW9yM3JpSlgtVEgzNkttWHQ0T2xTdWdXSkV3Nkh3enRqSHRqV1RtdGMyeFVEci11ZmdZUk9sMmlGdGl1X1Jab3Q0c1BZVFAwSHkybGJ5eFNLSm9mdUd1b0VoTnhGTVNEOElITFhFTERLaUtVbHNrZDBsUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail",
+   "source": "WSJ",
+   "time": "2026-12-16T07:32:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
    "title": "UK inflation rate remains at 3.6%",
    "source": "BBC",
    "time": "2026-12-16T07:11:53Z",
    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "INFLATION"
+   ]
+  },
+  {
+   "title": "UK inflation holds at 3.6% ahead of Bank of England decision",
+   "source": "Investing.com",
+   "time": "2026-12-16T07:10:10Z",
+   "link": "https://www.investing.com/news/economic-indicators/uk-inflation-holds-at-36-ahead-of-bank-of-england-decision-5089074",
+   "tags": [
+    "INFLATION",
+    "CENTRAL_BANK"
    ]
   },
   {
@@ -147,7 +185,7 @@
    "title": "Why China’s 10-year bond yield has fallen to a record low",
    "source": "South China Morning Post",
    "time": "2026-12-16T07:02:50Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEtyRGRvOU5ZOXQ0blZfOGwzczBVbG44eVVPblk5aHE4LWRMR25QdEtxcXlpbHAyb1ZvbmFReUg5UTFYZ3F5Z3ZORG42RDBpUVF4RmRxckNVRVJQNmotbXRxSG5TeW5pWXJDMWJybURETWQwUG9pU2lJM3d6QVNMczJUUzFCSGZKZkhZOVVhNzlieWZjZFFvaXoybDh5NFRNTG01RW1RTlYxQ3B1OU1Rczhsd9IBswFBVV95cUxOd3d4eW1YWmZsaWJWb1lLYXliRWpJWnJvMGRGNlBLWDdIMS1KWlNQNGZueGZHdzU5T0xwVENHUzhVemFWUXp5Y1lWSVdPZGFvdXZJb3c4Q29oZWxwd0ZscWNZMW5LSDZsSTFLUGRKbG10YzVlWGhSUGFXXzFqVE5BbFdhR2xKSWlIRnlhOFoyZWQ1M2xCWm5JTHdIcmFtVkNVcktvQUxubjBiNG1vNGgtbzFUWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEtyRGRvOU5ZOXQ0blZfOGwzczBVbG44eVVPblk5aHE4LWRMR25QdEtxcXlpbHAyb1ZvbmFReUg5UTFYZ3F5Z3ZORG42RDBpUVF4RmRxckNVRVJQNmotbXRxSG5TeW5pWXJDMWJybURETWQwUG9pU2lJM3d6QVNMczJUUzFCSGZKZkhZOVVhNzlieWZjZFFvaXoybDh5NFRNTG01RW1RTlYxQ3B1OU1Rczhsdw?oc=5",
    "tags": [
     "YIELDS",
     "CHINA"
@@ -161,6 +199,15 @@
    "tags": [
     "GEOPOLITICS",
     "CHINA"
+   ]
+  },
+  {
+   "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+   "source": "BBC",
+   "time": "2026-12-16T06:45:36Z",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CdkU1Sy02eDFQZEdtQ0RESDNMZEMwUFJNZUJnRUlNbjVpaXBjbnBLWERWSnBfc3czcFpsLU9NOU5YVnVMRThwRDRYbDltSmttWGE0QmFCQ19SRUEtZ2c?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -198,6 +245,33 @@
    "tags": [
     "TARIFF",
     "CHINA"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+   "source": "AP News",
+   "time": "2026-12-16T06:33:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Crude Oil Inventories Drop Despite Expected Build",
+   "source": "Investing.com",
+   "time": "2026-12-16T06:18:00Z",
+   "link": "https://www.investing.com/analysis/us-crude-oil-inventories-drop-despite-expected-build-200693647",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Oil Prices Recover After Surprise US Crude Inventory Draw",
+   "source": "Investing.com",
+   "time": "2026-12-16T06:15:00Z",
+   "link": "https://www.investing.com/analysis/oil-prices-recover-after-surprise-us-crude-inventory-draw-200693646",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -285,9 +359,18 @@
    "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
    "source": "CNBC",
    "time": "2026-12-16T05:00:22Z",
-   "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GaTktVWZUVzFYdlpsWEdad01TWjFsOWxJdlJEcjV3YU1HZ201LTNTeU1OUVRqdTQzU2Ytd0ltZXRDYXJ1OVMtbll2dDFSa3ZCM3BIMWVjcVhsYzdsamNOakJ0QWc0NkRUUTRiOWlMWVZUMTZxdWthadIBfkFVX3lxTE1YZnplVkQ4T1Izb0xOajlFQmh6d2dUb1ViY3lTdjY2QlhMQUtUYTlrbjAxTi1NSlk0ZGNqbDVMcVFJUnd3TGVSVm9wMWJSeWJJbHNjZkdNQzRrdHQtSEktQ0FZLVdnNm9RU1RWQ0JEWFNPOV9hUzNQNllNZE9hUQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold VC PMI Outlook — Why $3,720 Is the First Test for a Rebound",
+   "source": "Investing.com",
+   "time": "2026-12-16T04:57:00Z",
+   "link": "https://www.investing.com/analysis/gold-vc-pmi-outlook--why-3720-is-the-first-test-for-a-rebound-200693638",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -603,87 +686,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "G20 exposes rifts between Trump and allies on Russia",
-   "source": "BBC",
-   "time": "2026-12-16T01:44:27Z",
-   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
-   "source": "TradingView",
-   "time": "2026-12-16T01:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajhfUG5MZFZrUEttQ0ZIY2xwdGxDZjQwWllWTzFaY25lemRnaGt3Sk4zWXVEWnh1MXVJb2M1a0JKTWRCdmd4MW5EdjFfSllhd2w5cVAwVF9BZ2lxaDNHRy1QVFdDa1BESkFBMVF1UURoQ0dkMV9maWhvZ2M5YmlwMlh3ZUppN0dCeHh6djh3N3Jnc2hoei01QnQ3Z3ZSYVBtME1IbUhfRmlTUExvVjNLNzVDckZlNjJFZDBybUNsd1dTTE5paVBldms5V2loSDUwbDJOYlJIUzlGQ0k?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-   "source": "Al Jazeera",
-   "time": "2026-12-16T01:35:40Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "China’s holdings of US Treasuries hit 18-year low amid debt concerns",
-   "source": "South China Morning Post",
-   "time": "2026-12-16T01:30:46Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2NScm9KVWt2bkZWa1IyNER0eEcwUWU4TmZybDFaR2NpZktQYkM5VzVlUUxqZXBVY3hvOWNuaWk5bTBRTnUzdnJacnd2RnAwOFdCbWNvWlZwanh5S0p3SVhIdVFWd1NJaHF0NTFiYmxZTHV6QS1hSGZWdFNXMDdRNTQ4bkhWRTZlbzJJZmhzMDd0dHk0akR6UHliUXlYUE5RVVZBbUltQjlXZXdGaDlRTVUyYjJ5b292MmJjUnNpdk5CZzZidEx2SFFrVURkbHpkZEtYddIB1AFBVV95cUxOMHJvcnFsSlJZb2NLX2t0cFQ5amsxejNDUVE3eW84NWZFdVQ0YW5pZWZIdjB3NGJvZTB3LUwzT044U0QyaTBpWnA4LU9GTFR6RkpKbVZ1d1lxQ2pLZUtfZjkyMDBJY3Q4SzBwS3EwZUdnUUtzOGZzQmY5bDIySFJmLTRKcWI2RXpkd3M4VzBCaTk0QTZCaFJ6cDNTQ051eE1XYWdNVWxGeVIxeF9PbHJ4TUhEQ2o3bks2REQwQ3pWaERpREVJaWVKQzZsb19GZjFVS3ltTw?oc=5",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Opinion | Trump tariffs merely rerouted US dependence on China",
-   "source": "South China Morning Post",
-   "time": "2026-12-16T01:30:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVpKcVk5TGJjZkFqZXIzREs1NHRQNkU2Sm56XzBLSTlLVHJzNlBCSm4yUmpvaXFjVXRmdmUtc0FfVkdNUTJWZ1pRS3FCRkMxdjlfODlqc3BkTkp1dFZWM0JxM3E1bkE1bUV4LVYxYnRJTHZmc3laVnNOMktSb05Tb1pVMWFlXzEtUmtSMHhaMHpxd0lMWS1yVTBsb3l1Nm51cFVFTUFsM0JWMW_SAasBQVVfeXFMT0VJNFJsTTZZTWhsbE1jOTBqUE1lS2wydDVlbnZiMms1RWIxMjhnc1hvNTdqMW9UOVB4NzU3NTlRbFl1RXhUamRYdnJpZ1p2SVd6ZVU5Vlc1Rk5iaFhGSDR3SjlRbTBTSTNsQ1V5ZUdhZ05SZTR5MkhGWmlETkJpS0wwWFU3MzZYNENWNjZUWk8yNFFBWGt4WDFTQkJaeHZTQmxJWENYVndidVE4?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "What Followed When Gold Ignored the Dollar’s New Highs",
-   "source": "FXEmpire",
-   "time": "2026-12-16T01:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWU3QUpjRDJudmJiYnpRQ3UyUGczdHUxaUxaTy1hZ2hoYVpibGhiVzFodUlVVjEtR1NwNEphTUdBTkdKOFZ3dy11aVB5UGMtOVR2N3RCOUxicFdQUkFhRHZjSFI3OHJQQVhMTnpuWHJZYjNYT21xU2ltakR2UFFOMEpEX3J3SkQ5VU1SQTZTUmdXc2xZVld5MWxCb1FzRTFNdmV2NkdLbw?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Watch: G20 exposes rifts between Trump and allies on Russia",
-   "source": "BBC",
-   "time": "2026-12-16T01:20:23Z",
-   "link": "https://www.bbc.co.uk/programmes/p0ptglcr?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts",
-   "source": "NBC News",
-   "time": "2026-12-16T01:20:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNUhPV08xWGo2TlFQaVpsZ0FmcjdKeHkwRzZRSmV5VTg0Z1BTUUhiekQ1YkNrWGVvZG9yZUlTWHRmenlwSkxZNzJyVWlLM2JZV3dSOEZlZlJzZWNmZW5UalB1emE4X1dkSXpyZEhLLU5yMjg5OGdYcHlBWmlwZFB5bmNkMG5zNk5Fbko0N2M2d0U1ZWFtUHpBWVdHYTFQdGphd0hHTVRlend6RkFuNWQ3eGVwVVNPcnFVRXc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "WTI consolidates around $75.50, over four-month low amid supply surplus concerns",
-   "source": "FXStreet",
-   "time": "2026-12-16T01:13:14Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmdUc1dzVjdKNHBDOFlfRDRDVjdqYk4yMVNaUEFZX2ljSFJJcEctcmthNVFLRHd5MlN5LVk5X0QzYUE5Q3pUblZLSXlWS1ZzbE9QR3ZVdFRibUZzekFOUlJjMHA0b1Z3YlFnZXRlZXR4QXJWUU4zRy05OE9hb3drcjhpZ28yWnNzSGl2bFdEWkZ1a0xDMFpxU3hjY0FtUVowdjFKaWZac3dUTGFkY0FQRDNiazVpc0MtSDJtXw?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
