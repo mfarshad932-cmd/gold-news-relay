@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:34:19Z",
+ "generatedAt": "2026-12-17T14:02:40Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 2
   },
   "bea": {
    "http": 200,
@@ -37,17 +37,17 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 10
   },
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 10
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   "marketwatch": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 24,
+   "items": 26,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 31,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
@@ -126,15 +126,117 @@
  },
  "items": [
   {
-   "title": "European Central Bank follows Fed with interest rate hike",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "source": "ECB",
+   "time": "2026-12-17T14:00:00Z",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "tags": [
+    "RATES",
+    "ECB"
+   ]
+  },
+  {
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "source": "CNBC",
-   "time": "2026-12-17T13:27:49Z",
+   "time": "2026-12-17T13:56:54Z",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
    "tags": [
     "FED",
     "RATES",
     "ECB",
     "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "source": "CNBC",
+   "time": "2026-12-17T13:53:21Z",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "source": "BBC",
+   "time": "2026-12-17T13:43:08Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "US weekly jobless claims lowest in more than 57 years",
+   "source": "Investing.com",
+   "time": "2026-12-17T13:42:30Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "U.S. Initial Jobless Claims Fall, Beating Forecasts",
+   "source": "Investing.com",
+   "time": "2026-12-17T13:34:06Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-initial-jobless-claims-fall-beating-forecasts-93CH-5092666",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Philadelphia Fed Manufacturing Index Falls Short as Conditions Worsen",
+   "source": "Investing.com",
+   "time": "2026-12-17T13:32:06Z",
+   "link": "https://www.investing.com/news/economic-indicators/philadelphia-fed-manufacturing-index-falls-short-as-conditions-worsen-93CH-5092651",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
+   "source": "ForexLive",
+   "time": "2026-12-17T13:31:01Z",
+   "link": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Canada November PPI -2.9% vs -0.1% expected",
+   "source": "ForexLive",
+   "time": "2026-12-17T13:30:35Z",
+   "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold price nears $3,700/oz after U.S. weekly jobless claims fall to 181k",
+   "source": "Kitco",
+   "time": "2026-12-17T13:30:30Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmdaTkxxVVhab3JfSWdZRWhHdU5QRFBfNDJLZDB3cUFJd1JuYWFpbXpFckpRbXh5dElTc3VsemlHYVlNVlNIR056bjVkTE5oVVl5b213S0xtMWYyWENUMmh4Y0xlQ29CY1gyQjZZSElxeHpVOThockdiNGlaVm5xYUlZdkVqNTVhdFRmRTR1ak0yQ1VCUE90SVJIWUUwRmFmYnh0bjFwRm55OVByZUdj?oc=5",
+   "tags": [
+    "JOBS",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "US November import price index +0.8% m/m vs -0.4% expected",
+   "source": "ForexLive",
+   "time": "2026-12-17T13:30:15Z",
+   "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Why Bessent warned the Fed against over-tightening – and what it means for China",
+   "source": "South China Morning Post",
+   "time": "2026-12-17T13:30:08Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHNORzZ5R08wRU84S0dxcDJ6MTNiX1NEUjVVcHA5RWZlcmRkNnlTNGRMckxiSW5uVVJtRWx0ZTgtM01Ob3I3bDd4V3JxdEZBVnU4ZUVFOG83dTBfNDNaNHZ2MkIwRThDZHdDNEcyaWVScmlxNFBHMjF3ZWRpVlBwaUNvTjcyWG1mRTJ2V0c4ZDhYS2Z3V1pIOEpWbV9UY2NHQ2VQSDc4eWRvSGhpaHg1d1RuMENSVHg2RjlMWTUtb0NaSTJEd1ZIMER3?oc=5",
+   "tags": [
+    "FED",
+    "CHINA"
    ]
   },
   {
@@ -278,15 +380,6 @@
    ]
   },
   {
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "source": "BBC",
-   "time": "2026-12-17T12:20:07Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "source": "BBC",
    "time": "2026-12-17T12:18:37Z",
@@ -337,7 +430,7 @@
    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
    "source": "CNBC",
    "time": "2026-12-17T12:00:01Z",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
    "tags": [
     "FED"
    ]
@@ -593,101 +686,6 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
-   "source": "Bloomberg.com",
-   "time": "2026-12-17T10:39:15Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-17T10:32:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-   "source": "Al Jazeera",
-   "time": "2026-12-17T10:22:54Z",
-   "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains",
-   "source": "Yahoo Finance",
-   "time": "2026-12-17T10:22:50Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "source": "Al Jazeera",
-   "time": "2026-12-17T10:20:38Z",
-   "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Euro zone inflation eases to 3.7% in November, energy leads drop",
-   "source": "Investing.com",
-   "time": "2026-12-17T10:15:25Z",
-   "link": "https://www.investing.com/news/economic-indicators/euro-zone-inflation-eases-to-37-in-november-energy-leads-drop-93CH-5092028",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "‘Canada Is Our Ally’: Sen. Patty Murray Takes Aim at Trump Tariffs, Pledges Democratic Reversal",
-   "source": "Benzinga",
-   "time": "2026-12-17T10:13:37Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmJPQ25PcTAtQnhHcW9PZmxwU2ZmU0VvLU81RUIzY2daUEZzcWZFdlhIMkZicmYwNXRUOVV6eUgtOFo0eW0zbEZncjN6NUw2SWpFd05iQUFzVjVRODN6X1p4VzhtN1RoWnc0QTZ4M25oMDZEUGhnOUctaDBEdjZIX3p1ZHhNcUlVakw5SkNDVGRRVmJ1V1NRSjVCZnZDbkFVNUdNZEg2OG0zYjN1Z0V6Mlk4SDhUM21QQzJ6b1pDSzdlWXNfZnF2bXVrRkl2dnZJcm42V1Z3bUV1dHRH?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-   "source": "Bloomberg.com",
-   "time": "2026-12-17T10:09:51Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Moldova central bank holds rate steady at 11%",
-   "source": "Investing.com",
-   "time": "2026-12-17T10:08:41Z",
-   "link": "https://www.investing.com/news/economic-indicators/moldova-central-bank-holds-rate-steady-at-11-93CH-5092010",
-   "tags": [
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Pentagon identifies all 6 American troops killed in Kuwait amid Iran war",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-17T10:07:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
