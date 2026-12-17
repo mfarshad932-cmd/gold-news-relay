@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-17T15:56:06Z",
+ "generatedAt": "2026-12-17T16:24:31Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 0
+   "kept": 2
   },
   "fed_monetary": {
    "http": 200,
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 5
   },
   "aljazeera": {
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 35,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 27,
+   "items": 25,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 34,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_yields": {
    "http": 200,
@@ -126,12 +126,95 @@
  },
  "items": [
   {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "source": "CNBC",
+   "time": "2026-12-17T16:18:27Z",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "source": "CNBC",
+   "time": "2026-12-17T16:14:29Z",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "source": "CNBC",
+   "time": "2026-12-17T16:04:38Z",
+   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "source": "CNBC",
+   "time": "2026-12-17T16:02:48Z",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "source": "Federal Reserve",
+   "time": "2026-12-17T16:00:00Z",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "source": "Federal Reserve",
+   "time": "2026-12-17T16:00:00Z",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "source": "BBC",
+   "time": "2026-12-17T15:55:52Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T15:43:36Z",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "source": "BBC",
    "time": "2026-12-17T15:34:08Z",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "RATES"
+   ]
+  },
+  {
+   "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "source": "The Guardian",
+   "time": "2026-12-17T15:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVDZUbFo2WGhNSzU2eGFOTWpRSm91ME51dkFhMVVvTmluRUNnNk9fQWVGUkw3SjZnMTJoal9laFdDMElmMno4Nmd3b3Q1b1FOWVQ1NUtZc2VxTDFlZU45U0Z2amduejRwTmYzRTdtR0otQzFHRDhsWU0yM2pDZFBSLXRLTVJuTmlNRzV0c01UclZhaHBmbktOV1JLbWo2RThjc1AwME1qaExFcWN4MHJMUHo3QTZxNU5uUV9OZDNrU3A0MnZFakE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -258,6 +341,16 @@
    ]
   },
   {
+   "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
+   "source": "Bloomberg",
+   "time": "2026-12-17T14:45:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
    "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
    "source": "MarketWatch",
    "time": "2026-12-17T14:45:00Z",
@@ -278,18 +371,9 @@
    ]
   },
   {
-   "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-   "source": "Bloomberg",
-   "time": "2026-12-17T14:34:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3lGTHU1U2ZiQ0ZkbG9IaEo3ajEwOUxDaHZSQ3FQYmhzY2ZqWlBrSTVTS3VsLS1xNVFZalpWOGNtODdUaktWTHY0MjNRbE9pVkwyUWhhWnF4a3FBTk5vYWp5alhTbG9YMm5FaE9nYVdDZExhZGpuZXRtUmJYS3Qzb3VxSWFpX1dISHNTSWFEaVFQcVF2REc4RlM1WXdtdmxXY2JlbFVqa1hFZGJSYW9WU2NR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
    "source": "WSJ",
-   "time": "2026-12-17T14:34:00Z",
+   "time": "2026-12-17T14:39:45Z",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
    "tags": [
     "FOMC",
@@ -299,13 +383,12 @@
    ]
   },
   {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "source": "CNBC",
-   "time": "2026-12-17T14:32:08Z",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
+   "source": "Bloomberg",
+   "time": "2026-12-17T14:34:56Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3lGTHU1U2ZiQ0ZkbG9IaEo3ajEwOUxDaHZSQ3FQYmhzY2ZqWlBrSTVTS3VsLS1xNVFZalpWOGNtODdUaktWTHY0MjNRbE9pVkwyUWhhWnF4a3FBTk5vYWp5alhTbG9YMm5FaE9nYVdDZExhZGpuZXRtUmJYS3Qzb3VxSWFpX1dISHNTSWFEaVFQcVF2REc4RlM1WXdtdmxXY2JlbFVqa1hFZGJSYW9WU2NR?oc=5",
    "tags": [
-    "FED",
-    "INFLATION"
+    "GEOPOLITICS"
    ]
   },
   {
@@ -336,16 +419,6 @@
    "tags": [
     "SANCTIONS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
-   "source": "Bloomberg",
-   "time": "2026-12-17T14:15:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
    ]
   },
   {
@@ -404,15 +477,6 @@
    "tags": [
     "RATES",
     "ECB"
-   ]
-  },
-  {
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "source": "CNBC",
-   "time": "2026-12-17T13:53:21Z",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -505,15 +569,6 @@
    "tags": [
     "FED",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "source": "BBC",
-   "time": "2026-12-17T13:27:38Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -636,62 +691,6 @@
    "source": "Al Jazeera",
    "time": "2026-12-17T12:33:53Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdlY2RNRS0zcUFWT29XR0h4eFRuOHNFNDkwbTJKQTJlaktONFJ6b29nU3lZT0l1NXRhekF6Nms1OWxKWTA2bDlBTW5yV0d4b3FpdTlyYjV1VDlrMFZpbVdnRnp2dUdPX0xIV095LXBkS2NuODg3S2dteXFud2V0anZwVWI5ZXE3SFlfVVRiN0pSU3ZtRzVFRTlubmNLdHl3VWM5czR4SlJEWGk4OEHSAbMBQVVfeXFMTzZoQmhucEJVbXkzZ0lmZDBrRnkxaUs1Y3ZkWVYxR0lsRU00OGc2Y3l6SjlaaDZUV1RvWHExY0R1bzBKWkVaZTRxbjJ5SkY1ejR2S2pac1ZONHFpUFk3M1dmNEhPUTc2THVlX2xKUTNDQzhkaW1Na1h6NDZBTW8tem9RNm9hYnVHaU5JN2ZpZHg1LWoxZ2Nra001NEZ2emhqa2FwY0t1NDVJWnVCeFJLSFExcG8?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-   "source": "Al Jazeera",
-   "time": "2026-12-17T12:28:43Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3c1UjFROFEtRExsTk92dVc5MGZYbEgxbTE1V2RJQk5rZ2xNLTZSSm5nX0J1ZF9wNmo0RjhXYjVkZ2xfQnpFYkZXdnZGVHhWWWQxX0lZdFh4R1BGeUd5LUVtLW5IcXdOVmJxN1F6MXE4QzR6OWJYM0JlNnByZURXRHp2RHU4cEhwSkZEUl9GTkdobGJVblBERVdMNHlZT2NWN3pnVkVoejByZ9IBrwFBVV95cUxNU05Yb09GdHdLTDdDMEktV3BJc25aenJNWnUzRDlEVzh2T2I2eFFDNEZyWUhsOEFDMmlFblVSMUlqYUtSbXA5aHZnbDdmSVNNRTZIZGVqdGQ3cDlYU2JvWTBFRlMzcEZBZWVLSVgtdFl2QWtrOXpVcnZCTGljeGEtNGpsVDFNV1JiUFlfbmJ0Y0t0VWticHotQVlCUVRsNFpScUFEMmdickt6ZktueEE4?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "‘Streets on fire’: Political violence grips Israel for another night",
-   "source": "Al Jazeera",
-   "time": "2026-12-17T12:27:16Z",
-   "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Australia Sells 36 Tonnes of Gold After 29 Years: Could the Move Trigger a Bigger Price Correction?",
-   "source": "theopenpress.in",
-   "time": "2026-12-17T12:14:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3pRWmVNU0wzb0d2ZU5SZEF2OHVxRTlyYzZRaUFpLVVNTTVwVm9KSlhhTGpVZGwxQ2FaUzJGd2RuUDNHN3A4blVpUl8zYjMtTGI1Zl9ycUNZdGRFc3VWSlhTbW5GMmlqdzJ3Wkg3YjJLSk9kajZqc0NrM0dXUExBR2tOVzEyVmc?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "A controversial recession indicator is flashing",
-   "source": "Axios",
-   "time": "2026-12-17T12:10:35Z",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
-   "tags": []
-  },
-  {
-   "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-   "source": "The New York Times",
-   "time": "2026-12-17T12:09:36Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion",
-   "source": "TradingView",
-   "time": "2026-12-17T12:07:53Z",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3ZWTmNTcnVMNWJRaGF3S2tlM2dBbW5YelpsZ1ZtT2UzaC1kTmRTb19vOFVUdHNmTTd5U1FEeGIzS2ZadDNXRE9NV0ViQmhDXzY1TWdVcnhYYjlqaWtnNDJzT1JydWxzNUtUZU5QRU1XTTV0bi1RWmhhRkFWdzAwT0hBdE8wTE94VjhMTjZHMUFYWnFsSllsY05Ta0E0WVhPLTJjUzg0dDVjZWtNYjVCaFdVelRpLXdHNnp6ZkNHbHZaYXhuUjBsS2lZeldST1BQak1LM0xZYkxUUi1lbXpF?oc=5",
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
