@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:14:32Z",
+ "generatedAt": "2026-12-17T19:42:52Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,11 +57,11 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
-   "items": 50,
+   "items": 51,
    "kept": 6
   },
   "bbc_world": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 34,
+   "items": 37,
    "kept": 12
   },
   "gn_fed": {
@@ -91,18 +91,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 14,
+   "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 9,
+   "kept": 9
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,93 @@
   }
  },
  "items": [
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "source": "CNBC",
+   "time": "2026-12-17T19:40:59Z",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold price rebounds on weaker dollar, short-covering",
+   "source": "Mining.com.au",
+   "time": "2026-12-17T19:40:14Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NcEJkU2l2aWhENGJrM1Y0YmZHNklEU0hKWGxyYVItYzd1QnJOaml1aWV4eWVrVDJiM2gtTkVIRmJ4WV9xLS1lU1pNT013R2xuQmJVb0lxRXdja196dmtKQlRDRy1mQThzTzJKM3k4SHNZLVJqUmZMTjN6RGVraE0?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "source": "CNBC",
+   "time": "2026-12-17T19:27:45Z",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs",
+   "source": "Forbes Middle East",
+   "time": "2026-12-17T19:25:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmlIMk43LUVyQ1hrVFRGeV9jWU55SDVkTlhNTjZNelM2NDMyM3VPUzdSc0I0d3QyODRBRkdadjE2SlJPQUVDMVFteldNMkpvelhmYXpTYkEtNVNDVnV2LTJ2MGE1Mkd4emxfVEpCT3BxbEhuNHp5S3hCZXpKUUJzV1FEcmdGRjNCRTdWbGlMeGRVTTdDQTFnOGlXTzNISWxldG9zOUhkVGZwMU1ram96R0Y5Q1oxYlNtY1VVc0dEcFh4MU9HbTBGbVBXOA?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+   "source": "Investing.com",
+   "time": "2026-12-17T19:24:21Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-5093190",
+   "tags": [
+    "JOBS"
+   ]
+  },
+  {
+   "title": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
+   "source": "CNBC",
+   "time": "2026-12-17T19:22:31Z",
+   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "US House votes to approve Chinese car ban, sends to Trump",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T19:16:08Z",
+   "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "IDF pushes back against UN war crimes report, cites years of restraint",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-17T19:14:00Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yb213WWhyWFk3WVVpYmFJSzM2d3RsZ2syRGxvQmxuY1RCU2NlLVZOZGMwdUtZVjlEcWREYXczWURYUlJ0WGV4cEVoYUFGcUpyenAwVEtnbGZGNHIwdmdodzhNNHI0MmR1TzdPWUp3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+   "source": "Reuters",
+   "time": "2026-12-17T19:08:37Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
   {
    "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
    "source": "FXEmpire",
@@ -146,6 +233,15 @@
    ]
   },
   {
+   "title": "The Energy Report: We Need a Little Oil Right This Very Minute",
+   "source": "Investing.com",
+   "time": "2026-12-17T19:04:00Z",
+   "link": "https://www.investing.com/analysis/the-energy-report-we-need-a-little-oil-right-this-very-minute-200693799",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Silver’s next surge could come from China, says Peter Krauth",
    "source": "Mining.com",
    "time": "2026-12-17T18:55:02Z",
@@ -156,21 +252,31 @@
    ]
   },
   {
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "source": "CNBC",
-   "time": "2026-12-17T18:51:56Z",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
    "title": "Copper price surges back above $12,000 as short sellers retreat",
    "source": "Mining.com",
    "time": "2026-12-17T18:48:57Z",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
+   "source": "Bloomberg.com",
+   "time": "2026-12-17T18:46:35Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
+   "source": "WSJ",
+   "time": "2026-12-17T18:44:09Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -189,6 +295,15 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOek9HbjZacjN1MkcyZHdvTkFSamtLVFp0anZTX2V0QjRKTEZrMWFqOFQ3blZyWVJybEoyQnU1b1FQNkZSVFUxLTU1Ry1xRWdwT1pmR2x4WE1Md0xNQkRaQWZhZ05zeTk5Zng4YVczcnBjUzlNQ2s1a0lYYmNURFdSVzZGbDdna3BJRWs1QjJoYmIwY3ZORDk4NlpLNkRnUUxLaGhRdUM3aDBuXzROLXQ1SVhBWQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-17T18:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXNyR1A4SDRibjdkTXMxMVlyWnBNdllfdGRyS004ZllBR3RjNHBtT28wb1pMWTYwYldVOF9NLXp1YUdtc0taRC1MWGktTk9qUFB5YVdERjdLUVpQdDFCUTB2dXh1UDc1ZkxrMHZWU1JURHlFV0pRbzl0V0RWVW51WUV1Y2JLX3pHUUZLX1BSWVJ1UWVpa21hT1pHV3lNbno2QnE4eDBXRXhvOHhYbWpobW5iYlZVSnljeGl0bGxxVFo0SGd2anAxX9IBzgFBVV95cUxNRHQtcDNUaGJiOEdRMktSTFZnUHdtMWpwcnkwdmZRSVMycm9ENmlPYl9iV0pxcGllaDR3RGZtQVBwLUxseE11RmNRdTNyT28wOTU1YkFnUVQwRXpZN2RlVHVWZXMwNWV6N1N0amM2MEZNTG0yMUtzNVdqNF9hRm9kZkRzX1NZRTVZdGt0alhQeXNlWTRzLXlGa3pqLV9zYTdSOHotem90ek84b0VueXoxVFVnUTZMZFo1V2Vjem1aWnBUSXBvdS1HdTVfTkpndw?oc=5",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -239,6 +354,16 @@
    ]
   },
   {
+   "title": "Rupee slips as investors maintain expectations of Federal Reserve rate hikes.",
+   "source": "Investing.com India",
+   "time": "2026-12-17T17:48:03Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmhkRjRyWkFqSXNDSFZqcWZqZWpjNlRCOWxpenkzRTFxTmkyUXJoN2lObFVCMkZQOVlFZG9vblpEcmRvRmdXZ2Vhb0RnMmJNc0U5N0stUV81alJscERORERYQWhZUXBQZVRsVnR6LXA1QjBFd01PczBpOXp2Tzl4eGw0ZlZsSWk0dmhCckNqOV82bF94VzRNaXptZTRmSFdoOVZTN09KZS0zWV9CTjJoTVpfTFVQM29VLU8tVw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
    "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains",
    "source": "Mining.com",
    "time": "2026-12-17T17:41:16Z",
@@ -256,15 +381,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHVVZjRQcktRX01GZC12b21qLTBKMUpqSGpScVdJVEZxWUVaN0FRR29Gem00anR3cTlKdUtzcHhXc3VicExYVmplTjlTTjAxZ1BuYmdEOFhyYnRxVnVYMjlycUVCLUhRc1RnTE1ZR082clktclBWWVVLbU51LUo0SXNiemxxZw?oc=5",
    "tags": [
     "FED",
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "source": "WSJ",
-   "time": "2026-12-17T17:31:17Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-   "tags": [
     "GEOPOLITICS"
    ]
   },
@@ -335,15 +451,6 @@
    ]
   },
   {
-   "title": "US weekly jobless claims back at more than 57-year lows",
-   "source": "Investing.com",
-   "time": "2026-12-17T17:14:10Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-5093190",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
    "title": "The 2027 inflation reacceleration risk",
    "source": "Axios",
    "time": "2026-12-17T17:10:32Z",
@@ -409,32 +516,12 @@
    ]
   },
   {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "source": "CNBC",
-   "time": "2026-12-17T16:27:31Z",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
    "title": "MBX: Q4 growth and CAD 7M cash support recovery, while Kinlytic and tariff timing remain uncertain",
    "source": "TradingView",
    "time": "2026-12-17T16:25:08Z",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVXFKZXpBWUhlSE9hTXc5eE43eU82YkhUSVU3NjZobUVoc2FXRkthMHN1dU1aZ0ZPUGp4TXc0T0M2M1lEa0hEZHR6cDVOVUJWWmd2eXl5eGpZcThqcTlOTWJ2OWgxS0VNN0tHdGhILVFubmppc1BEdDlfZVNBOXVKemh6UzhON1FpMGV4eVZLUDlFWkl6ZXBBdVJjWWgwWnNidGNJekJISDJKSnpyMzl0RWV1eGotaWFtWW13a2xlZHotUDltRjNQODR6MHctcUtqYnJtbWZQR0hfSGdYU1pqS25KTnV6eHNrWWZpNncyNjFTSEItMktOVzd3bktpQnVjNk9kSndqb2lQajdPd0pPaA?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "source": "CNBC",
-   "time": "2026-12-17T16:04:38Z",
-   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
    ]
   },
   {
@@ -559,6 +646,15 @@
    ]
   },
   {
+   "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+   "source": "The New York Times",
+   "time": "2026-12-17T15:00:04Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MVktNWlHaWhQWksxSndJSEE1N1YzanZoSzlOVkhGeTdraXRLSFNUMzF5TDlQaHp4LUVOTUZTQklMUklSYW1adHZxa3otTHpSdXA3QUNXZFFxZEc2NXlrejJZNEhHZjJuM2VNdzhEVmpZWWpZdWtxczd3QTlzak0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-17T15:00:00Z",
@@ -592,107 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yenVnZVpocTRZMTc3c0MySzFPcHZhSGd1cWVmUDY3eDNBSHhkNXBDazhKTXk3a3pISldJMWtHZ18yRi1pTGtMeDdRNWxJZVJ4cjZGUmF5bUJ4S0t0SVU0ODNkaGF4bGRZ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "MKS PAMP executive chairs Hong Kong’s new precious metals association",
-   "source": "Mining.com",
-   "time": "2026-12-17T14:49:23Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3FBMmd2NVZxNm83b01aUnFZcy1wNVA0TzJ6VWJZMG9lZXpmLURBV0hOOWw0djZQM2NuV0lBQXN5aVU3ZDdaR0RKQ0w4d0RJQlpZSlc2MjhxRkVEdHZSeC1zMjUyVjNYMHJsTm9YZ0F5YUZnMXVsTVdQV09seGpneFNrV0lWeFlGOEJIbEVNdkZyYWppOC0wal9uWW4?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "ECB Hikes for Third Time as Iran War’s Inflation Boost Lingers",
-   "source": "Bloomberg",
-   "time": "2026-12-17T14:46:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5",
-   "tags": [
-    "INFLATION",
-    "GEOPOLITICS",
-    "ECB"
-   ]
-  },
-  {
-   "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
-   "source": "Bloomberg.com",
-   "time": "2026-12-17T14:45:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHFpc1pXRWxYZ3BOcFFfWU5qM2p6U3dyalpILVd5VU1hbjZLR0drVXJIdWVfQ2l0Q19xVGU4OVVwdHItXzdVWjM2MkFiS3UwOFR6Sjh3S3FMclBVZ1VJVmZLME1lQmRrVlBoYzBRWVB2am12Z3RxZFV0T1NlZnlZOWotMmVlU2NlT3JLTk9zQjc1TWkwTkNnd0tBeGxOVWNBOEpzNVlBQnFTZw?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-   "source": "MarketWatch",
-   "time": "2026-12-17T14:45:00Z",
-   "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
-   "tags": [
-    "FED",
-    "ECB",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-   "source": "WSJ",
-   "time": "2026-12-17T14:39:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
-   "tags": [
-    "FOMC",
-    "YIELDS",
-    "ECB",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Silver Price Today In The UK: 17 December, 2026",
-   "source": "Forbes",
-   "time": "2026-12-17T14:38:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GY2NSNTc5Y0RCLW9QeXlCNDFpZ21IRFpsbDFWTXZSUTYwNWZPckFSak1ZZzhRaUk2azJ0WFZJWjFuXzc3bGxyVnRLMFNtemdYMktkZFlIUWE0N05HWHZQd05IRHpjR0tY?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-   "source": "Bloomberg",
-   "time": "2026-12-17T14:34:56Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3lGTHU1U2ZiQ0ZkbG9IaEo3ajEwOUxDaHZSQ3FQYmhzY2ZqWlBrSTVTS3VsLS1xNVFZalpWOGNtODdUaktWTHY0MjNRbE9pVkwyUWhhWnF4a3FBTk5vYWp5alhTbG9YMm5FaE9nYVdDZExhZGpuZXRtUmJYS3Qzb3VxSWFpX1dISHNTSWFEaVFQcVF2REc4RlM1WXdtdmxXY2JlbFVqa1hFZGJSYW9WU2NR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-   "source": "Reuters",
-   "time": "2026-12-17T14:30:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
-   "source": "Yahoo Finance",
-   "time": "2026-12-17T14:25:09Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3B3bG1LSDR6ZWJkVFlUT3dVN0ttekRJVXNWMVF5Zjd2ZkRJUlZfMDhqOUFHeXNnaWptUGVzcmlvVm95NTEwZU5Qb085RjQzb19EdE11dm12a1JrdVoxSlZCX2dXWFJ4NmZuX3dRRDJPTEw2MjVtT2Y0dkpVdml5WXlVRl9KaEhiYmxVQUpicmRQWEJ1N3cyb1Y4WnNWZjFNSGtGSg?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports",
-   "source": "marketscreener.com",
-   "time": "2026-12-17T14:18:28Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0R5QW5CRzhXc3JzMmNBTkM3TUxOWmRvVXhyRk0zTDJtcDRUc0hTekNNT3JPYWNpQUxzWFJHRGtrZlVBejFkYnJ3VDdVV2QxUTFZUE1mb3hOczdUUU1mUUxtWjM0S3pTRG9xbWVoSXZUOVY0bHNZTnIzQ2RNYVg1VnRPRkV1TTFBU0xETGJmb3FVdGN3M21YTnJzdFlkVUlkdVY0UWk4UjJJdVNnRzFCLVE3SmRUc0V3enFjV2FydTJxLTIyOTEw?oc=5",
-   "tags": [
-    "SANCTIONS",
-    "OIL"
    ]
   }
  ],
