@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:19:23Z",
+ "generatedAt": "2026-12-17T09:47:42Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -62,11 +62,11 @@
   "bbc_business": {
    "http": 200,
    "items": 51,
-   "kept": 2
+   "kept": 3
   },
   "bbc_world": {
    "http": 200,
-   "items": 33,
+   "items": 32,
    "kept": 7
   },
   "aljazeera": {
@@ -81,17 +81,17 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 29,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_war": {
@@ -101,8 +101,8 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_yields": {
    "http": 200,
@@ -126,10 +126,39 @@
  },
  "items": [
   {
+   "title": "Polish consumer confidence rises in December, inflation outlook eases",
+   "source": "Investing.com",
+   "time": "2026-12-17T09:26:22Z",
+   "link": "https://www.investing.com/news/economic-indicators/polish-consumer-confidence-rises-in-december-inflation-outlook-eases-93CH-5091933",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Gold gains as dollar softens; Fed rate concerns linger",
+   "source": "Reuters",
+   "time": "2026-12-17T09:20:16Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Austrian economy set to grow modestly in 2027 amid Iran war",
    "source": "Investing.com",
    "time": "2026-12-17T09:10:33Z",
    "link": "https://www.investing.com/news/economic-indicators/austrian-economy-set-to-grow-modestly-in-2027-amid-iran-war-93CH-5091916",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T09:07:21Z",
+   "link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -191,11 +220,29 @@
    ]
   },
   {
+   "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
+   "source": "Bloomberg.com",
+   "time": "2026-12-17T08:41:57Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEM3Y3ZkOUxHRTc5ZzJFdFJnYk9FZHJ1VVhVYmRKcnozczk4WDBIRkVUOTlRMlRrazVPc2xsTkxrdXIwbW1wWXJ4VzEyVjNfNjhtRTlxUVRSTzlXdVlkN1JDS1dIR2IwX1ZYR2NNc2ZGQzd6UmlnTnVfS2VETmJJX2YtVWFyRDVNcmFKRUZaOGx5QVByUWpKMmxYSndmc3NjeDRBUEJDR0h4cXhCenl3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "News by CNBC TV18 on TradingView, 2026-12-17 — cnbctv:b32e0c04e094b:0",
    "source": "TradingView",
    "time": "2026-12-17T08:41:08Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZdU5KNmdfRERXemZORGlGTXVkenljVHNZaDFuOElNZXdNMlRPd0xVM09wN1JHZGlZN0ZFbXd5SFVuREl5blVLaWsyeGNVc1Rid3Z0UlhvYkJYa3MzeVBfeWdGU2ZZa1k?oc=5",
    "tags": []
+  },
+  {
+   "title": "Trump and Cassidy clash over war powers vote in meeting with Republican senators",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-17T08:37:03Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQak1Ja0NjSjZQVDdGZVFtUl8tT0s0WGJNMUQtYUN1TjZIblk4QjhtZGtyUHcxUkVVRWZfNVlaeEF5ZkF1bkNucTdZTG1uUmdLSnE5cER0blpaTVVmc2V6cWI3dVkwVVBhQmFzWm5WdWlpblU1Wm9oSlpkX2o4dU1iUWNPQ01QZnhYejZ6SnRQLU4tMHZsNlVxV05vUHp5RXZWcjZqU9IBqgFBVV95cUxOMkRBaVUzeTByQklPMmJZV2lyTVJvR2FodDFHbXRpVW84ZHNWdVgwUGFlVHRwelJBeXphb1hnRzlQM3R1Rk9VcGw3aUpMVlc1WExKWl83T2Vxd1Zjd0p5UzFtZEJ1dkk3ZDVYOW1NYVlYX1NBTHFydHV2NW12eWJtSmptaWJUWFNodmdGbk1OUXJmdzdxeWlMWHZHWmQ4MEtibUZadzVFT0xPdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
   },
   {
    "title": "US House rejects $1.15 trillion defence bill for third time",
@@ -213,6 +260,15 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2U2SEt4cmlBVnJVeTBLaGg3R3VxR0JwVmVuWDFvRzVxcmRtS2RtLTdkMVJfTGhhZUNZb2JlWFRfTjBaaU9jS0tFb2NwVXFZNXlqNkU1NHFIcng2bVIydk04S2gxV21Jc1ZxUWVJNFloMFNDRURpUWtVV3lmaHQ1YVF5YUI0OFZCN28yS3h2Um5TcG52ZFFnbVdKX3NULXEyRHRj?oc=5",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "‘Lifeline’ Review: The Global War on AIDS",
+   "source": "WSJ",
+   "time": "2026-12-17T08:04:17Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQck9RTE05S1R3MXJ5UWlOdGE2VkVXZTR1aHN3Vk8ybkIyMG5CeEpTRmVOVVNJLUxPcm9qQ1NnWkFZYm4wdG05UDE4UDlzZGNZa2NzZ3hMMjAwY0xTbElQaU5uQjZuWkhHbmYxeE1yTWw1eG1hSlZLVUJYbW5rX191cTZSUVQzUkpLWU43VGg1QQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -255,6 +311,15 @@
    ]
   },
   {
+   "title": "L&T Finance's AI push drives productivity gains, loan sanctions in under 2 minutes; Nomura retains 'Buy' with Rs 370 target",
+   "source": "TradingView",
+   "time": "2026-12-17T06:59:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSFZhMzJEbm5qUjZhWWJYb3UyanZWdjRsVDlPWjBEN2VxcVpDdlBydVJpR0dpbGs1MmdvbkM1aUkxdllURHQ1a2dkMjNvSEFIdDFqbXU4emJzQWFudE9DOHByTElCM0dMeTBMLTV3Y1FfSkFaU0NnS1ItbmZvRFZOM2tZNnNLdmZ5QVlpVm5kZ3RlQ0kzNHhGOHowWG5WWkc5TnJuejNwNGY4d3dRLW5sSzRlWDFGbV80WEtHdE96RXdCREVhZTZFQjcyMUxQamRNWWJBVkpxSnZFaFFTY29sVlZFc3d6NHN5UjI3NUJZRjN4U0lKdkpCa05VSEhXV1Q4QWc4Z29QY3Vid0xYRUJr?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "US MARKET CLOSE | Investors Buy the Dip as Dow, S&P 500 and Nasdaq Rebound on December 16",
    "source": "TradingView",
    "time": "2026-12-17T06:53:48Z",
@@ -278,16 +343,6 @@
    "link": "https://www.investing.com/news/economic-indicators/philippine-central-bank-raises-rate-to-575-in-fifth-hike-93CH-5091742",
    "tags": [
     "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-   "source": "Reuters",
-   "time": "2026-12-17T06:40:50Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -318,6 +373,15 @@
    "link": "https://www.investing.com/analysis/oil-prices-rise-as-tanker-attacks-overshadow-glut-fears-200693739",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "India-EU trade deal: What the 'mother of all deals' means",
+   "source": "BBC",
+   "time": "2026-12-17T06:22:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -360,7 +424,7 @@
   },
   {
    "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-17T05:29:57Z",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWRtX3hQUlZxZE40SjlWb3hwanZPNWJXNEtLZ3ZseXVEOGhvYXpfVEc0TGp4RXl0S0Z6S0xDemdOSDEzaV9XVjJDOHN2VGNFR3hRVFY3endGb3hCMGZ6RWNsQkRiU0tCSEs1Qm5yZjRZTHJ3ZFAyQzB3MjRKRWZadFVkNmt4WlpRSXM5TmxVbGUycEJpRFh1SC11dXBmRVVXN1MxMUxn?oc=5",
    "tags": [
@@ -376,6 +440,16 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGNoNlhob1FUY1d6QzdxOHVfSy1BRlBtU2dSYzFNeXVPcmtwcjIzR1RiRWtUR2ptN1A5alpud2JsRkcyZ3MwRGRQNFlOQ2NZc3oyY3BNTEk2RjhVZEZQaDZnb3dZNGZ6bF91dkJZWE54bEp3Q1ZSWUZUNlBUMjVGbG90aDJMU0tubVRhVHZHalhvYXNKQ2RUeVdubHlodmI0?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+   "source": "CNBC",
+   "time": "2026-12-17T05:21:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeFJzN21lZzdiMzk5NExSWVRnMm11OS1vVUM2c2hXZUtjcDV3VER3c3pjWlYtZzE1d2FLWkhGRERlX2s2ejJieDZFcEtQTklsUDlVZGhYcmJORnlDc3lxVU16OHJqRHF0V0ZheVUtVXhYekh2RGozSWJLZ0lJcjFGY3Nn0gGHAUFVX3lxTFBYWUFXbUdJaXlyV3p6WWtvM0xvRkthR3c3a1JEMnVsZXVXN3plbnRqQjlLcmZkbDdIUi0tVzBkeDlqbFJVNTRJTWRFYkhfeE1NZVVYeFA3TVBDV0lCQnhSTVhhTDM5MnN5cGRJb0M5LUdIcDJjRUFZdDdscDIwTFpJUEMtcDVRRQ?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -407,16 +481,6 @@
    ]
   },
   {
-   "title": "Gold Price Forecast: Could Iran Challenge to US Blockade Reshape Global Markets?",
-   "source": "Investing.com",
-   "time": "2026-12-17T05:12:00Z",
-   "link": "https://www.investing.com/analysis/gold-price-forecast-could-iran-challenge-to-us-blockade-reshape-global-markets-200693724",
-   "tags": [
-    "GEOPOLITICS",
-    "GOLD"
-   ]
-  },
-  {
    "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
    "source": "The Guardian",
    "time": "2026-12-17T05:03:00Z",
@@ -427,7 +491,7 @@
   },
   {
    "title": "Watch Former NATO Chief on War, Putin and Trump",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-17T05:02:43Z",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObk1mVmFieGQySU1VWWF6VWZPc0dkT1N0YkhQZW5HUkZjYkQzZGg3OW43eG1udk5IaGE2NkVFeG9MeDNfenpVUmxKamdPckIzMl95T2FtQTdEUF9lMTJVZG9PLWVXZVR5aUhvOWh5aW9nNXI0WXdNTklGTDJQMHhRZEotalREbTFUT0dlRy1qRGlPNnZwbXluYmtJUQ?oc=5",
    "tags": [
@@ -613,72 +677,6 @@
    "time": "2026-12-17T02:13:00Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpLVdGNlF3OS1paElnQlJjcGE1N3RjOElHYTFxVG4wVUFjbWdXQ0ZVcFBVQ29acUZxdmhhQ2kyQzNIRjgwTEhtdTJ5TGxrdmJreEpTNWp0NzZuYjBkWkVlbXNQRExrZ2c?oc=5",
    "tags": []
-  },
-  {
-   "title": "Industry minister urges U.S. to maintain 15 pct tariff rate",
-   "source": "Yonhap News Agency",
-   "time": "2026-12-17T02:12:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ZENwNHRWZG5uSzVreE9UaEt5Y3hNeE80Z1REX2NUQ1BIZXNZcnVxY3ZMQXozd2pfQ0pocjFyWFhqaFBDSjdGWkUxYW1WQjJrTHhLSUdSRUZWdw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "INDIA BONDS-Revival in oil prices, Treasury yields could push Indian bonds to look for direction",
-   "source": "marketscreener.com",
-   "time": "2026-12-17T02:06:39Z",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV0VNdFg1MGFySGgtemxhOE5UNFQxa3VvNEtzcTVnRXlGcExtZVV5aFppTU4xT1B4eE0xQTFWY0d3dFFnLWVkY19MQUUzaEFDcm05TGd6bVpsaGgzR29mRjZXNkY5UUlnTHBhMjNld1g2UzZ0cFI4S1pURVg0VnJyZ1hQM3E2SThESkZzdlVzell2WmtyanQ1eUtxQmx5clAzbFVFcDlIam1US0JZckVPTGlyaHREWFdjTnZSc2pvTnh5SHllWXVQbVd1YlcyWmR1TlpMOFZjTGdES2l0UGdWTXZR?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Revival in oil prices, Treasury yields could push Indian bonds to look for direction",
-   "source": "TradingView",
-   "time": "2026-12-17T02:04:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWmhvMEZrTUVQVTV3RHE0a1BJdy12TTZlRUJSNUNGMGw2Q3AzUy1feDVUY2paQXNPaTlPYU80eEg3ZFNVZHhVSnVkdWNzdl9md0pVdVFMV3NqZ0NFWkt6ZnpsYnhXSDZabmFqNE1fRzBfRWVtdDhjeXFVakVMMGtTRlRLQW9vNWQ0WWZ1Y0wyWUNFRVpPdHM3Wmc1aDY3ekh5LUdDVmJaVHVSa1hRN1gwYnRKdXVSMlRSS1hjVFBCUmxwNmg3TXZGVXNCMjgtVVFya1luZlJMQ3VwM1gwVkRIdW1ycERwQm5W?oc=5",
-   "tags": [
-    "YIELDS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Commodity Corner: Oil extends gains on supply concerns; gold price steadies",
-   "source": "TradingView",
-   "time": "2026-12-17T02:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSk1jd1BEVzJSbFR4eVU0VUNMSzVieXJST2hmX3hzdHhBaTc4emUzUWY1cVp4eHJqeHBRNnNDR1dLTG9rTWJZSGhvZlRPZXJPWm9mSmdwcklWTnd3S2V6YW5BSTBqcXZOWDZvazdjQVE0TEFvc2lBeFVsbkRhMUlSTzEzQm5CSUhhdWg0akJDQTJNX1FhQk9jcHpZaGRab0ZIM2hScFZaRE9iRFRnX2Z0QThwdjNLclN3cjMyZzRyanotWFU1RTFkdzJ4Z3BwTnpERFE?oc=5",
-   "tags": [
-    "OIL",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
-   "source": "The New York Times",
-   "time": "2026-12-17T02:01:00Z",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMHU5SU5CLWpaenZHOVdDY1Z0QmVzc1h2VVp3bTlHRmFEeE5oOXNNZWk5QVRhbHI1a2N5NGNRczFZWmI4MUlaRlpYLXdGSm1qTG5FVXUxOWMyOFh2ajktczA0SGFCWUZhR1Rr?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
-   "source": "The Hill",
-   "time": "2026-12-17T01:57:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold may have a renewed source of support: fear that AI could break encryption",
-   "source": "investingLive",
-   "time": "2026-12-17T01:52:28Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY092YTdXcTljOUdPUERsczVHb1F3Mnk0V2RHUFdDSzhraW94blQwZVdZaUtad3ROVzNFM2FwTjhLUWdvN2RLa2dIXzJIU293R0NBam5WRExNSUIwaHRLQVVQX1ZxR0NXTXBiNEtsbnZoQXB2VDRWVkJjNFA0UExBNkxta0YtSnpsN0RGSXdnTnBuTjdKUTQ3SFFGN3dRdlE4OF9WS3JLZGU0bWJkUDBPdWE0MUhxXzQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
   }
  ],
  "fedCalendar": [
