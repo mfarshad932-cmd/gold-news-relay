@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:09:16Z",
+ "generatedAt": "2026-12-17T12:37:37Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -62,7 +62,7 @@
   "bbc_business": {
    "http": 200,
    "items": 50,
-   "kept": 3
+   "kept": 5
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 21,
+   "items": 23,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 37,
+   "items": 36,
    "kept": 12
   },
   "gn_sanctions": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "fed_calendar": {
    "http": 200,
@@ -126,18 +126,9 @@
  },
  "items": [
   {
-   "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
-   "source": "BBC",
-   "time": "2026-12-17T12:05:06Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
    "title": "Bank of England holds interest rates at 4%, against expectations",
    "source": "CNBC",
-   "time": "2026-12-17T12:03:40Z",
+   "time": "2026-12-17T12:34:42Z",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
    "tags": [
     "RATES",
@@ -145,10 +136,83 @@
    ]
   },
   {
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T12:30:24Z",
+   "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "‘Streets on fire’: Political violence grips Israel for another night",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T12:27:16Z",
+   "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+   "source": "Al Jazeera",
+   "time": "2026-12-17T12:22:30Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3c1UjFROFEtRExsTk92dVc5MGZYbEgxbTE1V2RJQk5rZ2xNLTZSSm5nX0J1ZF9wNmo0RjhXYjVkZ2xfQnpFYkZXdnZGVHhWWWQxX0lZdFh4R1BGeUd5LUVtLW5IcXdOVmJxN1F6MXE4QzR6OWJYM0JlNnByZURXRHp2RHU4cEhwSkZEUl9GTkdobGJVblBERVdMNHlZT2NWN3pnVkVoejByZ9IBrwFBVV95cUxNU05Yb09GdHdLTDdDMEktV3BJc25aenJNWnUzRDlEVzh2T2I2eFFDNEZyWUhsOEFDMmlFblVSMUlqYUtSbXA5aHZnbDdmSVNNRTZIZGVqdGQ3cDlYU2JvWTBFRlMzcEZBZWVLSVgtdFl2QWtrOXpVcnZCTGljeGEtNGpsVDFNV1JiUFlfbmJ0Y0t0VWticHotQVlCUVRsNFpScUFEMmdickt6ZktueEE4?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "source": "BBC",
+   "time": "2026-12-17T12:20:07Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+   "source": "BBC",
+   "time": "2026-12-17T12:18:37Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "Australia Sells 36 Tonnes of Gold After 29 Years: Could the Move Trigger a Bigger Price Correction?",
+   "source": "theopenpress.in",
+   "time": "2026-12-17T12:14:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY3pRWmVNU0wzb0d2ZU5SZEF2OHVxRTlyYzZRaUFpLVVNTTVwVm9KSlhhTGpVZGwxQ2FaUzJGd2RuUDNHN3A4blVpUl8zYjMtTGI1Zl9ycUNZdGRFc3VWSlhTbW5GMmlqdzJ3Wkg3YjJLSk9kajZqc0NrM0dXUExBR2tOVzEyVmc?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "A controversial recession indicator is flashing",
+   "source": "Axios",
+   "time": "2026-12-17T12:10:35Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
+   "tags": []
+  },
+  {
+   "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion",
+   "source": "TradingView",
+   "time": "2026-12-17T12:07:53Z",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3ZWTmNTcnVMNWJRaGF3S2tlM2dBbW5YelpsZ1ZtT2UzaC1kTmRTb19vOFVUdHNmTTd5U1FEeGIzS2ZadDNXRE9NV0ViQmhDXzY1TWdVcnhYYjlqaWtnNDJzT1JydWxzNUtUZU5QRU1XTTV0bi1RWmhhRkFWdzAwT0hBdE8wTE94VjhMTjZHMUFYWnFsSllsY05Ta0E0WVhPLTJjUzg0dDVjZWtNYjVCaFdVelRpLXdHNnp6ZkNHbHZaYXhuUjBsS2lZeldST1BQak1LM0xZYkxUUi1lbXpF?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
    "source": "CNBC",
    "time": "2026-12-17T12:00:01Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
    "tags": [
     "FED"
    ]
@@ -160,6 +224,15 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold X2 Announces US$50 Million Royalty Financing with Wheaton Precious Metals to Advance the Moss Gold Project and Appointment of Executive Director",
+   "source": "TradingView",
+   "time": "2026-12-17T12:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRkd4Mk80UEhuS1RUNlE3Vnh6eTZYWTc3STl5QWlFTURGdDJFRGx3NWxaazhoOThrRkR1S2VpeXphMzBuZDhlX0tCTTZLWkphWXhXaGVQZFZHYXZxalo0V3ZmTTJreEllNzhrdkk4dXBrM2lYMUMxR0oyMlo0enZvejBSREp6NkpKRjZyZVJnQmtjeEExaEpob0pEc0pwMGd0Y09MT3RJZ0lESmV3VzJpcUd4WUFHVmZoVk5HNDhLYTltcENFNUJCRDFfSXdPemFpVHhMWjlFVXhvUkNiYWJOQVl6WjI2WVRuZTE5Z0ZZcThXOW9uaFM0ZzNGNTRpdm5MbmluQnpEUUdBYUpyT25qVzdvQXRaOXhiSy1JamxEQ3E2ZUxFOWxkZlRXS2VNUHVQQXNvWXJxTQ?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -227,13 +300,12 @@
    ]
   },
   {
-   "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion",
-   "source": "marketscreener.com",
-   "time": "2026-12-17T11:17:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWhJdTI0ZEJyU3A5NmlSRkZHOE9uX2ZRcnNiemhMNEFIU1daYjMwMmhFSXdXZlM0MjJxbXNoYmN5OUtqV0VfYk5qVVZCandYZFg0MDFXbGZsUDRjRUVrNmpMUGpyREtKVkdDcDRfc3ljMTU4OHE3RHFkTHA5WHAwX3RNdnozMW5Cd1d4cWdfRWw4YW0xY0lqOEFhRDNvSlBVbTZ1QW5sNEt2aWJRTmc2TUlPMVB5MmR5QUVfNDhaNjN0eEQtemtBVg?oc=5",
+   "title": "Newmont: Price Target Achieved, Risk-Reward Less Attractive (Downgrade To Hold)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-17T11:28:21Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUF3YTVZMm82OEdSZmZoSm1ncHJxM0otRmRNbFZzdDNaUmRYeldGeXM5TlY4bVd3Ri0tVzkyOV96UUNSdTZJQzROY1ZJckRWWmRqZVlfNDFiM1V3Nlk0MWVYNl9zNW1uS0UtUXUteHRkd2loZEg1TFB5a0ZQdVEydVVpN3pfNVlEN2V4YnF1T2g0OGh3MlRFTDB2TUpoem0ycF9GX2c3czVrZXRLeG05bmVyeDlwMkE?oc=5",
    "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
+    "GOLD"
    ]
   },
   {
@@ -262,6 +334,15 @@
    "source": "Newsweek",
    "time": "2026-12-17T11:06:00Z",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODN6SFYwVzdabDc4MlVpYnNic1BoeVBRaHYwZjI3TkIzTHdUUF9CWFBVOVQyNmlWbWRid0cyM1RBUzRLVXhkQXltUW81cEZZM1N2cVhnU29Uc1h6dkNvbG0wTUpBRnh1MW00VGxwbnBCdWdJMGVraFhjcnBfS2VscHpIWHhNVTh2X2xPMkRMRGNQel91Smc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump dismisses prospect of replacing Hegseth amid Iran war fallout, looming Democratic investigations",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-17T11:04:50Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeC1Ed0o3YWVobm5mOURJNTkxSTF5S0N5SmFCdHJOTVM0TndfRHk2QUk0dFNvMHgxRzRpUlM2Qnh1a0FQbVBlTmZuMzFoeGQxOFhac1FhRkZPVTYtOFNLSEZrVE9qeHBPMEtCallIOEFmNjlMVmN2dnloMy0yT0J0STNDb3VhcnZJdU44VTYxOHFPS0RPSzR3WS12RDF1M25kbF9uQUo1NNIBrAFBVV95cUxObmthZVoyUHozSDJPeXd0RzFWMENBRTg5N18yNU9zRWtXVFVWTUEtUUZ6bEo2Uk90LWJ2OHVaWTJnbHZxcGtPZW9XQ2JfQjNKZGhjVUxFRGhKRkMtTGhub1J2RHUwX0dPSU51WEp4RC12QTFNeC0yZy1WbVR0S3puQ0FYNFJaa1g3SU9TeHpfY0ctODZhY1p6V0plOUtqYnQ5MGpCalpWVjFhQU1Y?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -297,7 +378,7 @@
   {
    "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring",
    "source": "Reuters",
-   "time": "2026-12-17T10:42:33Z",
+   "time": "2026-12-17T10:42:38Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
    "tags": [
     "SANCTIONS"
@@ -397,6 +478,15 @@
    "link": "https://www.investing.com/news/economic-indicators/moldova-central-bank-holds-rate-steady-at-11-93CH-5092010",
    "tags": [
     "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Pentagon identifies all 6 American troops killed in Kuwait amid Iran war",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-17T10:07:28Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -597,98 +687,6 @@
    "tags": [
     "GEOPOLITICS",
     "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "source": "CNBC",
-   "time": "2026-12-17T08:56:23Z",
-   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights",
-   "source": "World Gold Council",
-   "time": "2026-12-17T08:53:33Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGNkMDM1Mm9sa005NU5mUS1MUDVWbXJvZzNRSXdYVWJlTnBPTzljZjJXQ2FuNUNoZWNyNkNEcTc2NnFjNWp6enN3Q1RaZEFUcDNlT2h4S18zd2pMai1uZGJDYlhZOFlzd2ZybDE1M3pQbkxmTm1Sd0hMbnB1ZzVRMmJBOUpkTVlSX0s0ZXg4WnFMZlE5Ump4dDJJVQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "West Asia exports, not OPEC quotas, will drive oil prices in 2027: Energy Aspects",
-   "source": "CNBC TV18",
-   "time": "2026-12-17T08:46:47Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTU9ZaHZUSUtxZGZac3JHS2ZvZzlaNUMwN0g3TGtFSTd4dF91YV9NZFBfNnBBdlJTcXNQd3l2aThTQ3dTZjBOYk9MUDdxdk10YWhMajRJRjBEelo2d2FwRjE5S05vVU9BMGNEZjFNeEJrSGs0eTBUQUNzYVVrMHVQOFpzQ1dLUnhvR2IzSzZGNlhibnNOVmtsV1VVX1RZQlBWTTVnYVhqQk5DcUd0Z3UtWExZeXdwQ0FiM1pBUVBpcHJBbTNDVmFMVW1RdWVnMFRMU25BRlBB0gHbAUFVX3lxTE0weWhKbkNzRERsVDlQanhCT2NscTFrSHNjMkRQTFJkNUdWWjVWUkRWQmxsUTZxd1RPZHg2QW0wMG5fQlVtMVdwbFVTZlh4Zjl4OFIwOTZTUUJKT2pwaC01ZUQtSkNTbXIxZTFQTjdKS2c4eTFBNjQxSEtPSVdhb2NXY3J3ZzVUYTBYLTRkWEl0VmJGcWp6Q0k4ZWg3LTVxV3VrRzNudXpHVHZXd29ac3ZJRVFKc1BzbzlsYUo5Z1JETXRTNUpHbUFCaGVxdFN6MW5nc3NmNGdQYjFFbw?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "At China summit, Trump calls Putin 'my friend' amid Ukraine war",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-17T08:46:23Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNoSzcxZmxzUHozZl9pd0I2ZF84bklmMjJHQVo4Vk1CWENZdWlhaXVYcE5ndXdoUmxwc3FWWGJFM1dLN2QwakE5cHN3NXhIeHVoU0RFT0l3Vk94WHhRTDBFV0ZYVlhRc29TLVpkX1BoV1Q4M0JBQ2VaQzhGTWV5WVB6SXZVNkZET1BDeDlUN0NGYWIzNF9QcVk1R2lRUFJ6bDdtQnpn0gGrAUFVX3lxTE9tUzNoaTJpa0tpSmFlQ09wZk13Qng2SlJXX2d2NldEYVdxdm5kQ09FTWRWWG5ycjdSNmxmU1VfUlA0eUZPb1ptanBxaGc1MEV6S3M5amxqRUlhMG95VE9FQmxLdVhja25lcWtsbFQxQXd1Nzlfdm5DOEhQNkpzdHV2R2JiVmtvbkRFSlJNOE9FSXROdHVuSVo1SUZSeXNfSVhsdFJKYkhjcnhtVQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Taiwan's Kinmen islands, a Cold War relic on the frontline with China",
-   "source": "Reuters",
-   "time": "2026-12-17T08:43:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0hVMC1sSFVRZ3dndnBsMjdUa3dvY1JMZkFTaFQxb3VmMXJjQWlYNXd1VkN6UEpnMVhSWDRmTE5waE5YVkw4V1owZVBNUzdVTTJIOVJ0LV9ON2NEbnR3bGRXWlZjeU5JYjA4cGRtcTJ3TlU5S1l4SlR4Z3N4LWFFQlNuaXIxTWl5X014dTZadUZmQ3Brak9BR1liWFNRbkNSLUtZc0c1VjlDZw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Coal Use to Hit New Record on War-Driven Gas Rally, IEA Says",
-   "source": "Bloomberg.com",
-   "time": "2026-12-17T08:41:57Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEM3Y3ZkOUxHRTc5ZzJFdFJnYk9FZHJ1VVhVYmRKcnozczk4WDBIRkVUOTlRMlRrazVPc2xsTkxrdXIwbW1wWXJ4VzEyVjNfNjhtRTlxUVRSTzlXdVlkN1JDS1dIR2IwX1ZYR2NNc2ZGQzd6UmlnTnVfS2VETmJJX2YtVWFyRDVNcmFKRUZaOGx5QVByUWpKMmxYSndmc3NjeDRBUEJDR0h4cXhCenl3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold, silver rebound on MCX after two-week low: Can the recovery sustain",
-   "source": "TradingView",
-   "time": "2026-12-17T08:41:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZdU5KNmdfRERXemZORGlGTXVkenljVHNZaDFuOElNZXdNMlRPd0xVM09wN1JHZGlZN0ZFbXd5SFVuREl5blVLaWsyeGNVc1Rid3Z0UlhvYkJYa3MzeVBfeWdGU2ZZa1k?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Trump and Cassidy clash over war powers vote in meeting with Republican senators",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-17T08:37:03Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQak1Ja0NjSjZQVDdGZVFtUl8tT0s0WGJNMUQtYUN1TjZIblk4QjhtZGtyUHcxUkVVRWZfNVlaeEF5ZkF1bkNucTdZTG1uUmdLSnE5cER0blpaTVVmc2V6cWI3dVkwVVBhQmFzWm5WdWlpblU1Wm9oSlpkX2o4dU1iUWNPQ01QZnhYejZ6SnRQLU4tMHZsNlVxV05vUHp5RXZWcjZqU9IBqgFBVV95cUxOMkRBaVUzeTByQklPMmJZV2lyTVJvR2FodDFHbXRpVW84ZHNWdVgwUGFlVHRwelJBeXphb1hnRzlQM3R1Rk9VcGw3aUpMVlc1WExKWl83T2Vxd1Zjd0p5UzFtZEJ1dkk3ZDVYOW1NYVlYX1NBTHFydHV2NW12eWJtSmptaWJUWFNodmdGbk1OUXJmdzdxeWlMWHZHWmQ4MEtibUZadzVFT0xPdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US House rejects $1.15 trillion defence bill for third time",
-   "source": "Al Jazeera",
-   "time": "2026-12-17T08:33:55Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWNEdURkWE5KSUhjZ0xYSFFaS0pydllwU05UdmNiWDAyQy10TDFtNFo5TERINUxFdkpNMkFwQUhZcTVIMEF2QnpmYnlxRDJERE9BY0Z3QWppUHJ1M1VyNHpUcXhZcU0zR2NBdFBCYmgzR2NLQkpmb2x0MjNQRG5jWWlzT085MjlDbnFUUzhMWVVIcVVMaThIWnA1aXRSMklMMkHSAacBQVVfeXFMT1JRTlFZbzhDNEZjakVIYWRqNVlDRENIU3l2YWZYN1ZnSmd1RE9BZ0RISVhhQU9VZGlFUGRuWlFtdHF4TV9YU2hCRGxFc01HNVFDZlRKeVJfc3RJNTJHNXBPSVctSXJ6R0VKVmhDN0kwSTZSQzF0WWIzOC1MeUUzUHNnSmYxOVl5RVpxd3JOQXo4aVZYRGplRUxZMUowcnN3dWdVTFpfTTA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Pentagon identifies all 6 American troops killed in Kuwait amid Iran war",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-17T08:22:05Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmp2d20zWUowWS1zZzhIR2hIaC1VLVdzYXgwMDFaMzB3ZHI0YzlyUUpTQmtLeGJDVTJuZnBsaVJvdFp5bUZxbXg5RkxpV1B3LU0weGpvU2FnOW90aE9sYW1CTEhZR3RITEtEUXVCZDQwVjlVZXhVc0hhckFnOVZoeV9nOVh4czlXNFg00gGQAUFVX3lxTE4zYk5MNVJ5RTh3OWEzSjUzTlZuLXh1Z1ptMVY2cVgwSVpBRDlYUWZQdzdFNWFvbDdITk5XWTk0WVhYYld3ZUhoWGo2UjBRbk5lTFJKM0NuZXpfVEQ3UkdfWmtmSmdMU2dDRmFYWC1nSGZNYVVOV3ptdzRPY19BaHJubWVvNzcyR1RGcFJkN0pKYg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
