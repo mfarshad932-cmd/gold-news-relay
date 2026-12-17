@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:51:03Z",
+ "generatedAt": "2026-12-17T09:19:23Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 23,
+   "items": 24,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
@@ -110,10 +110,9 @@
    "kept": 12
   },
   "gn_oil": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 8,
+   "kept": 8
   },
   "gn_cbgold": {
    "http": 200,
@@ -127,6 +126,61 @@
  },
  "items": [
   {
+   "title": "Austrian economy set to grow modestly in 2027 amid Iran war",
+   "source": "Investing.com",
+   "time": "2026-12-17T09:10:33Z",
+   "link": "https://www.investing.com/news/economic-indicators/austrian-economy-set-to-grow-modestly-in-2027-amid-iran-war-93CH-5091916",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Brent crude may average $81/barrel in 2027 as low inventories offset supply surplus: Energy Aspects",
+   "source": "CNBC TV18",
+   "time": "2026-12-17T08:59:24Z",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWVRDMDBVSzhZMkFHcnZTQUFFdGZhZ3RXcUdDT3JCOFlTSEhvbjFhOXJTZ2k3akJ3dUlSRUNNRGM1LXNIQWZpcGk1S0ZEUVFuVC1RcG1aX0dweXNueWhqNDZsYVdRNGM5MWNLQ1BaeWl3RXdPTFU1UExWOU5UMXlFT19COWk0VU1lYzZqYmVQVHlwZ3hvVjUxRlhFUHZkNnpjM1VVWWFneF8yX21Ra1JGM3VBWnNpUk5BRE5nTHdWd3lDQ2hua0JPenRVTlZDQ0dYcjdLYTJ5QmpFM2xSbkVDWEgtdGYxX2x2RW9zTmFwWlZWbG56TktiWmRmUzhzdkVMQ3NPSm1jOGl3WF9ocEZfY250YzJkcWdMQzBVUERSQdIBpAJBVV95cUxPZjI3Y3B6czF1SmJzaGxGeUg4U3NZTU5ZNDdQaENFanhEVnlSbVo3LUlMNjJSLVpKMng2REdjY3JkYVNlbnFuSEZvc3pxdzdHS2d6MTYwVnRBMEluVjRLY2EtMEZyUTNMMnpKUy1kWjRUakg1TEllVEx4Wm9XbWJlb3g3SjNvYnZYeER0YjZMTVZFbFFjc2Q3VG5wVVBvbTY3RUllaFgxN2Z1QzRNa1RnMWVGNGxGUmNJRmFkaGJBbm9oNS1WZWVLem1Id1JBekxqYjl2bGhVOGY0dGFFNUNnb19vdzhMLV9iNGJuUWp4SmhqOVA2dkJQYVZhVnhLMXhGbnJkcjYzM1VVa3JMVTlIQzZrLTBjQXdvTzBWMjJJczRvNl9n?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Taiwan central bank raises rates to 2.125% for first time since 2024",
+   "source": "Investing.com",
+   "time": "2026-12-17T08:56:37Z",
+   "link": "https://www.investing.com/news/economic-indicators/taiwan-central-bank-raises-rates-to-2125-for-first-time-since-2024-93CH-5091890",
+   "tags": [
+    "GEOPOLITICS",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "source": "CNBC",
+   "time": "2026-12-17T08:56:23Z",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights",
+   "source": "World Gold Council",
+   "time": "2026-12-17T08:53:33Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGNkMDM1Mm9sa005NU5mUS1MUDVWbXJvZzNRSXdYVWJlTnBPTzljZjJXQ2FuNUNoZWNyNkNEcTc2NnFjNWp6enN3Q1RaZEFUcDNlT2h4S18zd2pMai1uZGJDYlhZOFlzd2ZybDE1M3pQbkxmTm1Sd0hMbnB1ZzVRMmJBOUpkTVlSX0s0ZXg4WnFMZlE5Ump4dDJJVQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "West Asia exports, not OPEC quotas, will drive oil prices in 2027: Energy Aspects",
+   "source": "CNBC TV18",
+   "time": "2026-12-17T08:46:47Z",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTU9ZaHZUSUtxZGZac3JHS2ZvZzlaNUMwN0g3TGtFSTd4dF91YV9NZFBfNnBBdlJTcXNQd3l2aThTQ3dTZjBOYk9MUDdxdk10YWhMajRJRjBEelo2d2FwRjE5S05vVU9BMGNEZjFNeEJrSGs0eTBUQUNzYVVrMHVQOFpzQ1dLUnhvR2IzSzZGNlhibnNOVmtsV1VVX1RZQlBWTTVnYVhqQk5DcUd0Z3UtWExZeXdwQ0FiM1pBUVBpcHJBbTNDVmFMVW1RdWVnMFRMU25BRlBB0gHbAUFVX3lxTE0weWhKbkNzRERsVDlQanhCT2NscTFrSHNjMkRQTFJkNUdWWjVWUkRWQmxsUTZxd1RPZHg2QW0wMG5fQlVtMVdwbFVTZlh4Zjl4OFIwOTZTUUJKT2pwaC01ZUQtSkNTbXIxZTFQTjdKS2c4eTFBNjQxSEtPSVdhb2NXY3J3ZzVUYTBYLTRkWEl0VmJGcWp6Q0k4ZWg3LTVxV3VrRzNudXpHVHZXd29ac3ZJRVFKc1BzbzlsYUo5Z1JETXRTNUpHbUFCaGVxdFN6MW5nc3NmNGdQYjFFbw?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Taiwan's Kinmen islands, a Cold War relic on the frontline with China",
    "source": "Reuters",
    "time": "2026-12-17T08:43:04Z",
@@ -137,18 +191,16 @@
    ]
   },
   {
-   "title": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
-   "source": "CNBC",
-   "time": "2026-12-17T08:42:43Z",
-   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "tags": [
-    "TARIFF"
-   ]
+   "title": "News by CNBC TV18 on TradingView, 2026-12-17 — cnbctv:b32e0c04e094b:0",
+   "source": "TradingView",
+   "time": "2026-12-17T08:41:08Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZdU5KNmdfRERXemZORGlGTXVkenljVHNZaDFuOElNZXdNMlRPd0xVM09wN1JHZGlZN0ZFbXd5SFVuREl5blVLaWsyeGNVc1Rid3Z0UlhvYkJYa3MzeVBfeWdGU2ZZa1k?oc=5",
+   "tags": []
   },
   {
    "title": "US House rejects $1.15 trillion defence bill for third time",
    "source": "Al Jazeera",
-   "time": "2026-12-17T08:28:54Z",
+   "time": "2026-12-17T08:33:55Z",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWNEdURkWE5KSUhjZ0xYSFFaS0pydllwU05UdmNiWDAyQy10TDFtNFo5TERINUxFdkpNMkFwQUhZcTVIMEF2QnpmYnlxRDJERE9BY0Z3QWppUHJ1M1VyNHpUcXhZcU0zR2NBdFBCYmgzR2NLQkpmb2x0MjNQRG5jWWlzT085MjlDbnFUUzhMWVVIcVVMaThIWnA1aXRSMklMMkHSAacBQVVfeXFMT1JRTlFZbzhDNEZjakVIYWRqNVlDRENIU3l2YWZYN1ZnSmd1RE9BZ0RISVhhQU9VZGlFUGRuWlFtdHF4TV9YU2hCRGxFc01HNVFDZlRKeVJfc3RJNTJHNXBPSVctSXJ6R0VKVmhDN0kwSTZSQzF0WWIzOC1MeUUzUHNnSmYxOVl5RVpxd3JOQXo4aVZYRGplRUxZMUowcnN3dWdVTFpfTTA?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -161,6 +213,15 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2U2SEt4cmlBVnJVeTBLaGg3R3VxR0JwVmVuWDFvRzVxcmRtS2RtLTdkMVJfTGhhZUNZb2JlWFRfTjBaaU9jS0tFb2NwVXFZNXlqNkU1NHFIcng2bVIydk04S2gxV21Jc1ZxUWVJNFloMFNDRURpUWtVV3lmaHQ1YVF5YUI0OFZCN28yS3h2Um5TcG52ZFFnbVdKX3NULXEyRHRj?oc=5",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote : The Indicator from Planet Money",
+   "source": "NPR",
+   "time": "2026-12-17T08:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFloaldxeGFtODc2U0trdWVkbzcwZi1abk9UaHl4ZURBbUlmUHQ2WFdqaTluTzBSd0RNZFhRWTROczZoMXF2UmgtMmVOVThSM2pqbGhTU3hKOWN0Ymt6bFNjb3lUQy1adEllUE1pRFNlWVh3YWVSZEFMUldkQ19JOXY1R21YUDhBUlFoZkRSaWlvQmZHU0Y3QU1kQ0NXcEczaTBkQXJzdUZJcWpFR0lIeUVTM0FDdkZpV2c?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -328,7 +389,7 @@
   },
   {
    "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-17T05:16:00Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
    "tags": [
@@ -353,15 +414,6 @@
    "tags": [
     "GEOPOLITICS",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
-   "source": "Investing.com",
-   "time": "2026-12-17T05:09:00Z",
-   "link": "https://www.investing.com/analysis/oil-glut-forecasts-face-a-major-wild-card-in-2027-200693730",
-   "tags": [
-    "OIL"
    ]
   },
   {
@@ -407,15 +459,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWw3ZVE5NkxhM3NoemNfTmRjV2FONkppc1FKd2RzbWg1aXpwdlVBZG1wRnZSUU4xWEgya3ktSDZrTDh5N3ZvREN0SW90d2REZmVLRGtxNDJ6RHBENlF2TUF2LUZQWlFXTnJFQWREQTR2aU4tQUdXOXI0czM3RnR5d2JKajBJSjZTTXhrRUd5cWt4dUdXLVBjNnJqemE4ZURwRHRxT2ZB?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Singapore non-oil exports grow less than expected in Nov",
-   "source": "Investing.com",
-   "time": "2026-12-17T04:24:01Z",
-   "link": "https://www.investing.com/news/economic-indicators/singapore-nonoil-exports-grow-less-than-expected-in-nov-5091585",
-   "tags": [
-    "OIL"
    ]
   },
   {
@@ -635,52 +678,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY092YTdXcTljOUdPUERsczVHb1F3Mnk0V2RHUFdDSzhraW94blQwZVdZaUtad3ROVzNFM2FwTjhLUWdvN2RLa2dIXzJIU293R0NBam5WRExNSUIwaHRLQVVQX1ZxR0NXTXBiNEtsbnZoQXB2VDRWVkJjNFA0UExBNkxta0YtSnpsN0RGSXdnTnBuTjdKUTQ3SFFGN3dRdlE4OF9WS3JLZGU0bWJkUDBPdWE0MUhxXzQ?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Filmmaker Zvyagintsev, On Adapting A French Classic For A Russian War",
-   "source": "Barron's",
-   "time": "2026-12-17T01:47:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUZwNHBsQlJud2JlTzhvY0JteXBiQm5YN2tvUVE5NC02TDl1MXo0b2MwUjFES1JQTGl4Z3ZWUTRmR05WamJaXzNhQnBaLTdLTXpOTXF5YWxXS3E5NG8xWkhTZHV5NVAydFQ5M2FOeVAtTWdmWGNsaVNvbDBCRmZ2OWxWZGU5ay0zM0xaYld0ZHZzMmk4bGZvTDFZamJlQldYTUZ3OUhiVTgwQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "CHARTS: What is left of the 2026 mining rally in 2027",
-   "source": "Mining.com",
-   "time": "2026-12-17T01:45:56Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXNIa2RNbTZPWmtLcG42SEp6dllYdzdOR2xJbmlmUFhrS1MtbEdrZnBDaDdLUlpvVFByZ1VDdjBoMEhyV3hjeUVrQ01RbER5RTEyb1JxTnFRQlJjeE40UHlSd1d0cllZT3gtVGxNWFhsSlhManZKVVdVTHZGX2Nteld3?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Young Africans hired to play video games for Chinese players",
-   "source": "BBC",
-   "time": "2026-12-17T01:28:36Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "EUR/USD Has No Bottom in Sight and Gold May Be Heading to $3,200",
-   "source": "FXEmpire",
-   "time": "2026-12-17T01:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS25tdFJBUEpQNjhrSFJOUEQweTF2cDNLX3Z1OEpNR0JIUTJ1dDloRl8xdWFpdl9TZ09fMFh4bEZnRWlnY2U0Yi1IV1c0V2xYd050VlltdE9WUUdDdjFvMnZNYVFOaGlMTHpUNllWbS1JbVluSV9xaDA0czlUMno1RzM0M01oTmRDTFhyMmRTckJxTzlJS1RVVWpRRFNuYjFsdEt3TGZfdXR3RTlpU1hxU0Zscw?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Brent crude ticks back above $85 as West Asia tensions raise supply risk concerns",
-   "source": "CNBC TV18",
-   "time": "2026-12-17T01:12:18Z",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSTdpaWtWTnl2RHE5c1dTcFJneXBQOVJjUU15d2xLdG02cWtkeGlfU2dlOUp5ODBYOTZrWDlzUTVLSkcyS1RDalRmNVdKUzRfS25BYzNsR2FyZ1dNVXdCRVBpWU1UZEREcklyRFdiMVFLRXdIMDlKMHBEckhsek1UX1M5TUpFdTNKR281YmZndkxwSVh1Vkl1OHp5YzRCb3FCYW15dDdkRFFIWFZhRGtJa1czTzNITkxsYzRJbEpVM1FzanprNk1zZTA2OFV6NG9TRGpzc2ZTT09xUGREaXh4TnlxSGR5VWt5S0ZLTVRvUlBBbEZyLTB6LURR0gH_AUFVX3lxTE5BNF9DUHhWdGV0S041NTFPTlhHTERxcUQ2ejdmZEVPMXBSMUg5cFdoWlNCSlVpWFBBTERJdnVNMHlHdVl1WGhoUThRWVYzVExjTFUxN0tSVmhRVTRoQ3R3bHhFWElzTjZ0dkdid2dGUjdEYmRsSHI4VkVsNFBzdnVrWjl1djNPXzdCZVFFVkNhdTh0NkNyeWttcVdLUWNIZ1JzQ0kycFlxSE5JdjFUUGFDbklMV0JYcWpGUDFqNHBfdVlSRmh4dFBmanFzN01NWlhXSEFSX1FKNEVQWDB0aWx5SWNjaEYwaHE1dnVKaVF1Y0JUNlRPQlpvVl9JY0pNOA?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
