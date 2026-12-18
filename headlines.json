@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:45:01Z",
+ "generatedAt": "2026-12-18T04:13:23Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 33,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 21,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 23,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 12,
+   "kept": 12
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 20,
+   "kept": 12
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "fed_calendar": {
    "http": 200,
@@ -136,10 +128,40 @@
   {
    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "source": "CNBC",
-   "time": "2026-12-18T03:26:30Z",
+   "time": "2026-12-18T03:58:03Z",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "tags": [
     "INFLATION"
+   ]
+  },
+  {
+   "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T03:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1ljVU1sU0xtUUg4Y2dQa0x4XzhMZUhnVERMbkhpWS1WVWtMVHNDVkZ1N0oyZktvS2NxRjRTcFNvb0V1RU80LS1QaUlRbE56YkhTUzlpRFdNTDlHU253YXhtWXo1ZmNBeVlwcDhyRWk3eFcxQ2xyb08yNDRZODA5Wk01RkJOMVJvMnV4NG1COVZVRUpPSFY4NHBld1ZQcFlYdHFFUkppRmZIUdIBrwFBVV95cUxOQlZuUjdmOUdxMWFuWUhJdXdOclQzcHVPeWlndlNwZExvUFhWMmRvdk55TzhESktlYkNhZDI1UGZBWUFTXzMyN3d2QXJlaUxGSHNPVFFCS3ZNZUJ1cnZ0YUxQTEhuWDNFV1FLY2psVENqNzlrUWs3UDJTQTNybFhFYW1xTU1lbTZWN3A2WVllOEJnejY0Rl8yVHBKTDlnbDVya0tBOTNOSE5ZVzRFZjRJ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold struggles to find acceptance above $3,700 as Fed hike bets counter softer USD",
+   "source": "FXStreet",
+   "time": "2026-12-18T03:39:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEJjRzI0NUNtWHpPdVNXalhtUm9FSWUtc2lTSUdMVVIzT2l5Vi04bUUxNnJPZ0ZaSUNyLXdQdWtFVVNCc3AyWThSSnR2X1NIWk9pcmY4VzgyV0pqSWJEekI4Qi1NaHZpTXNhb25WcFNlQVV0ajBDd3RFUmNYZk8tWXltTmlNWndJbHN1VFBsYzZ4Nnd1M2ZpalZNSGYyTkxRMm1MZnRnS0ljb0RrSjV3U3VhekhSV1Z4cTY5NVRWQkpzQQ?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold set for second weekly fall as Fed rate concerns loom",
+   "source": "CNBC",
+   "time": "2026-12-18T03:26:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -147,6 +169,15 @@
    "source": "Yahoo Finance",
    "time": "2026-12-18T02:53:00Z",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXh2YTlRVllSdnlDcXdVV3MwRUFnR1dQSnRPSzdpNDdGaks2YlF5SE5LTlhyMDU2UHRtc3FTRm9lWDg5SVk1bklUUTN4OW1CQTluWUpTdVdyN3hUdXJ4S1UtWTZCWUFNdlpZUllVTTljQjR4OWRrY01hUEkzQm5sblBmbjlQNWdmSWRZNjVRMmJVaE5WU290WmpBbVNHNlpHNTB5UVRVSU10QQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Barrenjoey Markets Adjusts PDI Gold's Price Target to AU$5.95",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-18T02:43:10Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmRueU9NZ2RnRDJUZmdIcVl1ZEdJNDNpelpKNXBDaFFYMl8xdkltcUE4Z19pMklzTzJCaXdCN0JudzEyeV9PR0piX2Nnb3FiUHFVcE5Ub2syRDBqb1EtVDdpbUdlUXJQOWw4aExKX01PUmVpMVBJNXUzZEZ5Xzcyckk3UndjRzZYUExKb3htYVdfVG1zOFVuZnhiamFQZTZ6OUZxdTEtWmNrUVNma0JoVlB2Vlk?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -168,6 +199,24 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0tFaWpjM20td3ZxUnEydXAwMHN0STc2ZWxXUzBWVDZUSHdTRklRXzFpUDhjdnpDVUJ1ZmlabmI4VTVna2xfdXRWclU0LUxoakJlNzVES2E1S2tsU1VSN09xZDdYaXp4S2F2MkctSC0zcDlSNjgzaW1wSl9CT01xRjlFZEtsenJ1M0t1bGxuMXhYREZHZXVfNS1Waw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-18 — cnbctv:a7258e465094b:0",
+   "source": "TradingView",
+   "time": "2026-12-18T02:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bHFvT01LSjBueENqWTR6U2lPWDRJQTMwb2xEMHRqX2Y3ZWRvUUpMZG5tdzdaR2dVc2tsOVB3UC0yVzNmbWdvN0hkTy1yaFg0TG43NUM3WGxkM0hFb3R6MzRPRy1JSHc?oc=5",
+   "tags": []
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
+   "source": "FXEmpire",
+   "time": "2026-12-18T02:03:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandQeFRuQ256d2xRbUY3RjRTYTNVNHdUOE9TeWp0SG14dU5zRXg5cnBTd0s1anJiY3FxVW1NV1dPTjJIbjhoZFdIU3g2MHNvRG5OY2pzYVZ5dWg4Z3RlTVBrT1czMUxKTjJ6MVVKMHI3TjF6OXgzZUFXSS04a3M5OVV0M2MxcHJXOWNRX2dfeDIxeHpPc0JsNTF4RUg4Y05IQTM2cWNzY0JBYTRQR01iRDNBUnZKbzZyUjBsRVJsbnpESEczWmctNERDekpiV2pvTkZjbWJqZw?oc=5",
+   "tags": [
+    "RATES",
+    "CENTRAL_BANK",
+    "GOLD"
    ]
   },
   {
@@ -221,17 +270,6 @@
    ]
   },
   {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
-   "source": "FXEmpire",
-   "time": "2026-12-18T00:33:31Z",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandQeFRuQ256d2xRbUY3RjRTYTNVNHdUOE9TeWp0SG14dU5zRXg5cnBTd0s1anJiY3FxVW1NV1dPTjJIbjhoZFdIU3g2MHNvRG5OY2pzYVZ5dWg4Z3RlTVBrT1czMUxKTjJ6MVVKMHI3TjF6OXgzZUFXSS04a3M5OVV0M2MxcHJXOWNRX2dfeDIxeHpPc0JsNTF4RUg4Y05IQTM2cWNzY0JBYTRQR01iRDNBUnZKbzZyUjBsRVJsbnpESEczWmctNERDekpiV2pvTkZjbWJqZw?oc=5",
-   "tags": [
-    "RATES",
-    "CENTRAL_BANK",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
    "source": "Investing.com",
    "time": "2026-12-18T00:25:17Z",
@@ -263,7 +301,7 @@
   },
   {
    "title": "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-18T00:07:00Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5",
    "tags": []
@@ -433,7 +471,7 @@
   },
   {
    "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-17T21:50:18Z",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5",
    "tags": [
@@ -603,6 +641,15 @@
    ]
   },
   {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "source": "CNBC",
+   "time": "2026-12-17T19:58:18Z",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
    "source": "CNBC",
    "time": "2026-12-17T19:50:13Z",
@@ -647,62 +694,6 @@
    "tags": [
     "FED",
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Gold price rebounds on weaker dollar, short-covering",
-   "source": "Mining.com.au",
-   "time": "2026-12-17T19:40:14Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NcEJkU2l2aWhENGJrM1Y0YmZHNklEU0hKWGxyYVItYzd1QnJOaml1aWV4eWVrVDJiM2gtTkVIRmJ4WV9xLS1lU1pNT013R2xuQmJVb0lxRXdja196dmtKQlRDRy1mQThzTzJKM3k4SHNZLVJqUmZMTjN6RGVraE0?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Sanctions relief for Rwanda is not a bargaining chip — it must be earned",
-   "source": "The Hill",
-   "time": "2026-12-17T19:39:28Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHV0VFRMZWhUUTQwTklDSzV6Qk13TkV1SDh5VTFnSWo0NjE4T1NEUVNERTZiRFRadDNCMGgtQlVDN2NVQUV4cVk3bW56TDRydGFpOFNMZXMxTlNFdHFJUG5UM0RkQUg1VlRaS2Z6SXh4SzNvVTM2bHcxVy1oNGZMVkxhMC1Yb3YySVJWVNIBkgFBVV95cUxNWU0xYWNEQzhxTGphQlBXbm02NzVkMXd4N25EZjFueUd3bGJlQ3cyU2lSMnpqd0xPTzlGSlpwWXhkMEpySHExQ0w4VzUzLUlXYkVDdnlhdjdvQVhMM0xTa2tNN1NTNGJLWnctNXdCM1VnaVlOUEVqSHhIeEdMaVNLYld5ZzluYTEycGQ2XzN3aThtUQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’",
-   "source": "Bloomberg",
-   "time": "2026-12-17T19:37:02Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3lGTHU1U2ZiQ0ZkbG9IaEo3ajEwOUxDaHZSQ3FQYmhzY2ZqWlBrSTVTS3VsLS1xNVFZalpWOGNtODdUaktWTHY0MjNRbE9pVkwyUWhhWnF4a3FBTk5vYWp5alhTbG9YMm5FaE9nYVdDZExhZGpuZXRtUmJYS3Qzb3VxSWFpX1dISHNTSWFEaVFQcVF2REc4RlM1WXdtdmxXY2JlbFVqa1hFZGJSYW9WU2NR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
-   "source": "Kitco",
-   "time": "2026-12-17T19:32:14Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkVJMjF1YTVoeUN0VkRRdUlMYkhjWXlEYXpndEd6NHgyZFQtNzUxSVJsRTdfem1qV1laSTZZTGJxc19xdEowdFY5VjJENVdMdTZkSU9BbEFTMUk4Qm1oNFh5bmRNUzl3dEZ5S1RzenY2UUhYSl9SRG5oSlBtdmJSZTFCRGZTMVRWNm02d21DaUFvS19HUUNaTFBBNFU4NU1tbTM0MHVsY0k0V0d0ekFqbWM3WnVvamQz?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs",
-   "source": "Forbes Middle East",
-   "time": "2026-12-17T19:30:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmlIMk43LUVyQ1hrVFRGeV9jWU55SDVkTlhNTjZNelM2NDMyM3VPUzdSc0I0d3QyODRBRkdadjE2SlJPQUVDMVFteldNMkpvelhmYXpTYkEtNVNDVnV2LTJ2MGE1Mkd4emxfVEpCT3BxbEhuNHp5S3hCZXpKUUJzV1FEcmdGRjNCRTdWbGlMeGRVTTdDQTFnOGlXTzNISWxldG9zOUhkVGZwMU1ram96R0Y5Q1oxYlNtY1VVc0dEcFh4MU9HbTBGbVBXOA?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "source": "CNBC",
-   "time": "2026-12-17T19:27:45Z",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "tags": [
-    "FED"
    ]
   }
  ],
