@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:14:26Z",
+ "generatedAt": "2026-12-18T22:43:03Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 32,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 28,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 14,
+   "kept": 12
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 30,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 13,
+   "kept": 12
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 13,
+   "kept": 12
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -133,6 +125,79 @@
   }
  },
  "items": [
+  {
+   "title": "Gold Near $3,600 as Hawkish Fed Outlook Drives Second Weekly Loss",
+   "source": "FXEmpire",
+   "time": "2026-12-18T22:39:11Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHliRjBKQW9RdnUwYWtYbnBOOE5EUFVEZkloQjJuUENVS09NRzY1OGlfRjAySHZGUDdHUnRSNGRGTGI3emFuUmRSOVZ5cEZMNXVaM1ZONGtwYmZjemI0OVFDeGJEVV9HRXdpaGZNaXY2ZW1KY29ndk1lU0cyM3ZVVnhRZFdYVnFJSFF3cmNpZDdCeEo0eWFYeW1NR041VV9VelN1X0VhRk5oWldvMEkxa0EwZ1Q?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "US government to extend Trump tariff refunds to small importers",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T22:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge",
+   "source": "FXEmpire",
+   "time": "2026-12-18T22:23:35Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTJWNGZTWld1ZlZBZnY5X1h0dkktUV9aU1BRZTVtR0hJWFh0QmYzdXlwNDUzOGx5aGp6bG1JSUZBY1ItazdSQ2dGQ3JzQmlzY3BXRnhBQThsSlpOb0JfakVQb0ZDVHZkeDY3XzV2LVZJaldYa25tWDBReU04VjFRR195Nmg0cE5YUHptMmZoNDQwSjd1cFpfT3JsQm82Wng3d2dZWUUwOVRQbTNYYkRvX3JpZk9JcGNlUllxZXMwV0VWUUlHQ2c?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
+   "source": "WSJ",
+   "time": "2026-12-18T22:13:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
+   "tags": []
+  },
+  {
+   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds",
+   "source": "FXEmpire",
+   "time": "2026-12-18T22:05:40Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "China launches new remote sensing satellite",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T22:02:14Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+   "source": "Bloomberg.com",
+   "time": "2026-12-18T22:02:06Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "RTX taps GM to supply Tomahawk missile components",
+   "source": "Yahoo Finance",
+   "time": "2026-12-18T21:55:18Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemNKbzdNSWtDRlJrRUJVTThNaWMyVl9GSlNMSkEtRlBRWmdteG5Oc2ZzR1k4ejUwZFhPdEthejZiWEYzSnpWaGRWTUp4Yk03V1J0dXlxS25qSEVjb3dXNjlUa1FjQ0t4V1ZkVWhRRVlKM2U0X010eEVKLVI2NU82SkVOXzJpdmJta1hhcjFQTTJQQ3FOVVREV0hUdUY?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "source": "BBC",
@@ -143,23 +208,12 @@
    ]
   },
   {
-   "title": "Gold Near $3,600 as Hawkish Fed Outlook Drives Second Weekly Loss",
-   "source": "FXEmpire",
-   "time": "2026-12-18T21:43:25Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHliRjBKQW9RdnUwYWtYbnBOOE5EUFVEZkloQjJuUENVS09NRzY1OGlfRjAySHZGUDdHUnRSNGRGTGI3emFuUmRSOVZ5cEZMNXVaM1ZONGtwYmZjemI0OVFDeGJEVV9HRXdpaGZNaXY2ZW1KY29ndk1lU0cyM3ZVVnhRZFdYVnFJSFF3cmNpZDdCeEo0eWFYeW1NR041VV9VelN1X0VhRk5oWldvMEkxa0EwZ1Q?oc=5",
+   "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "source": "Reuters",
+   "time": "2026-12-18T21:44:19Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
    "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds",
-   "source": "FXEmpire",
-   "time": "2026-12-18T21:43:25Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
+    "INFLATION"
    ]
   },
   {
@@ -169,6 +223,25 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTi0yTnF2OE5Tekg5OS1tNU9rSDlfNV9JQjh2M3hoNTFJUkhlRC1LaHd2amwwRGF4ZlV1MTBORjd1OGI2bXZ5NkM0NmdWTTdJX3FST3FIVzQ1RE16R2htYmtPazFhLU1FejA5dnZ0SU5RVldTbUZ1N3dmSDVCakJ4bTJEN3RQMmg5N09NbkhVaUZZczZFcW5WRms4Qy1QODd3Tjh4aEVyNUE0VHRPdTNQcGsyNVlacjlWQmx6eXJDRkpfdy0zMUh0UWdjMGlNYzNac3VIdjBGYzhObGxfZWI5WFp0UGg?oc=5",
    "tags": [
     "USD",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+   "source": "The New York Times",
+   "time": "2026-12-18T21:37:43Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYmVvdkROczNYaW45dDJmNkd1Q3dsT3BTTGJQTnNQY3l1MDVudG5JcHMyT1NBVTVxYjh5amNEN2h5bkFXUEtRc1ViMlU2NDcxNks2NG9hRnBQNk01TVFtaDEyM1BTWE5kRnF4QmJ1blROZTRYc1RSTmFheDNvbGluM19pQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+   "source": "WSJ",
+   "time": "2026-12-18T21:34:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+   "tags": [
     "YIELDS"
    ]
   },
@@ -191,9 +264,19 @@
    ]
   },
   {
+   "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+   "source": "The New York Times",
+   "time": "2026-12-18T21:26:27Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+   "tags": [
+    "RATES",
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying",
    "source": "Mining.com",
-   "time": "2026-12-18T21:22:30Z",
+   "time": "2026-12-18T21:24:52Z",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2lUWXd2bzZKeG0tVXdzT05oU3gzY3JlZldBNkxPNlpEV0g4NlZhN083NVk3T3RKSDFRMDJpV05JMFZDazB5X3M0TTliU1BMX3R5NmJTQ0s3RXY0WHFMbEtQenF2N3JCRHBtQ2JPcE9fOXBldVNWRU85RmRUc2dvWGtDNkQ5YWR5ZC1hSUZ1bzF0dmpmMU5PSHFkZUhyb0cxVUE?oc=5",
    "tags": [
     "GOLD"
@@ -202,7 +285,7 @@
   {
    "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
    "source": "Mining.com",
-   "time": "2026-12-18T21:22:30Z",
+   "time": "2026-12-18T21:24:52Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE?oc=5",
    "tags": [
     "GOLD"
@@ -364,15 +447,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "source": "Reuters",
-   "time": "2026-12-18T19:35:57Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-   "tags": [
-    "INFLATION"
    ]
   },
   {
@@ -545,6 +619,15 @@
    ]
   },
   {
+   "title": "Small businesses end 2026 with ‘healthy-looking sales and thin margins’ as tariff bills pile up",
+   "source": "Yahoo Finance Australia",
+   "time": "2026-12-18T17:29:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQW16NE5CcXM4RVo0dEJFUVo0Z0hoaG5Od2dDbnZjLTVpV3BlVlJPRDRXZXJQTFFVR2NqeVd4VWVTajI2Wlp5LURnOURwaks2Q0hLbjY4azZMcFBkeVRYMjFXMXFMVUZMaGt3U0Nkc1BYMmdQUnVael9QU3RmSGNKNG1mSWhmX1BvUUE?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "S. Korean trade minister visits U.S. for talks on non-tariff barriers",
    "source": "Yonhap News Agency",
    "time": "2026-12-18T17:27:19Z",
@@ -599,100 +682,6 @@
    "tags": [
     "INFLATION",
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-   "source": "WSJ",
-   "time": "2026-12-18T17:02:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US issues Iran-related sanctions and general license",
-   "source": "The Times of Israel",
-   "time": "2026-12-18T17:00:55Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEptTjlOQW1hNGloU0JSMmRuaXVSbVU3aS1Xam9jeXdBM013VTNqTDcydE1zYnVvb1NVZ0M4UExYNWlPcTlnQXVfUUJqdF9rQkFWOVZSLU43Yl9MLWxSRHhJd01kbW10SjZ2ZkRyS1lTZS1ORTAzQ1hjSnVvdDJvd25QTkdkX2dBOW54Unp0RHZlRjdRREJsMUxtMjBPZG8?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Atlanta Fed risks losing 2027 vote on Fed as president search hits setback - report",
-   "source": "TradingView",
-   "time": "2026-12-18T16:57:50Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnZnaS1uOVBrWjd5djljb2t1VmtHWlAyd2VhNVZQbWY0T2c5VW5PWTNzOWY1Si1fVDdKbzVlTWZzN2JjY1BZUDVrSkN6c3F4OXlyS295YkpKTkgzWVN0aHQzdTB5Zm9PWG9lc3pCdlZKX1EtWHBfYWR6dFk1bFQyX0Z6c2EtQXYwaWVXVHB4aENMZzB5WjFIZ1F2djR3QnVWVWtfRHFDcFNzTzBHTUR0bVI5ekM2OHlZLThuQ3hSaWJRYjVDMWQxVWh3SmVsYkZfT1ljRmJmbDA4aUV2?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "China’s Norinco takes control of Zimbabwe platinum project",
-   "source": "Mining.com",
-   "time": "2026-12-18T16:53:42Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHRMWmtnOFl5cHNETVBKVzdoS1RMWFVQY3k3TzZ6dHFqeElTdUdRSzlINnZFbk5QdS14MHhiZU5VZW9TbXlvakp6X2lEeFhmMzFUYmtqYjZzdGwxa19vUDBCLTBpMGg1dDFZSmJCM3lKdTJ4bVhNOHZxNHJMbndFOWVoWGFTZjdBeW9DUDlB?oc=5",
-   "tags": [
-    "CHINA",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "The Fed is definitely making a mistake by focusing heavily on backward-looking inflation data – Apollo’s Torsten Sløk",
-   "source": "TradingView",
-   "time": "2026-12-18T16:52:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOHM5aFBPYUNMLVNnQW9tVC1rM2QyNDEyQUNkUWNVN3FKTmw4bzFoOHdMNWE2LTVoeVN2aEQ2dzR1X0hlQ3d4ZUxUdmxlSVZFdndfcUZCWnFJb3F3MGdLcURqczVfbkxmYWdlMVJtYkZQRi0xZ0JGWUZpX2Zkc2ZCendZdmNIcHlVdEtOS3N2dFN6RS0wTDZRYWZSbFdMMWRrb09pUGRIWHkzSDJvcEhzSTUteE00bnQzSHhOLTV4R1I4T21BWDl5UkptUlBVV3NuX21DWTlzckJsQ0ZCQXNUekFZUjJaQ0sxMl85VjJsX0ZtaHY0aHh3R0x2OVBXNkVvbHdxLUJaWkJlUQ?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Crude Oil holds above $80 as tanker attacks feed a recovery",
-   "source": "FXStreet",
-   "time": "2026-12-18T16:51:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXh6UVpLUzFMSGpFWDVJamEtbHpWRXZrM3FvSHpIOF9rR09aZVQyOTlucnpkcmUyWHNOSkRHMTlKQnMtNXlZV3h5NjlLamFta19SRHQ0S2l0SXZLcXJPQl9FTTQ2Y3ZhNHNHRjYtS0hKYnN1SXpIXzUzc3ZwOXlvR1RxdDNjSjk5ODg0VnB3Y3NfQjNNUnZUaktvNW42MUdqQkhZ?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-   "source": "Reuters",
-   "time": "2026-12-18T16:50:29Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "The price of gold today, Dec. 18, 2026 — and the best places to buy",
-   "source": "CNBC",
-   "time": "2026-12-18T16:46:55Z",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUWlPS0NmbW9XTW44Z1oyZ3RoWGVZeU4yRTZmblVha1pfNDZQRUE0QmtOQWh5Z2RLcVhVMGRLcXhhSEZCZXNWNGdjTkZzVENxeTNzMlVkV3F5WkN1a1pnZVhqcEhPa3JMMkdSajItdnV3QdIBd0FVX3lxTFA5RVk5VE8teGtLa19ybzNuZjVkLWh1c204V0szX29BWDVrWDZwQ1laMUNkMXg0S2JuVFU0UjdxNVpaY2piZFliVnhqeGwyVXgtSUZUZGxHSTBpSkRyUjlCVjlZamdkTjBiS293YlF3QkhGbC0wSEM4?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary",
-   "source": "Mining.com",
-   "time": "2026-12-18T16:44:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWg3RHFJOVRlQnVWc1pPM2wyMVhacTZmWUZYWlhvODFxVHN5VzhIV0l5NDg1bE9obHNMa3FhdTFESFlJSW80enM3RGVMZUduelVmanRteVNvREstOUJkOGk4Z19kRVN1UGsyNURzWWVqNlN5Si1aa3hIMWVBbUVQM25QMmdKbnhQZm9DZXo0ZEhYY204OC1SU3JvTEdyMzBWSjFB?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "The Energy Report: Have Yourself a Little Bit of Oil",
-   "source": "Investing.com",
-   "time": "2026-12-18T16:40:00Z",
-   "link": "https://www.investing.com/analysis/the-energy-report-have-yourself-a-little-bit-of-oil-200693882",
-   "tags": [
-    "OIL"
    ]
   }
  ],
