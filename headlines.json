@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:17:05Z",
+ "generatedAt": "2026-12-18T12:45:18Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -67,12 +67,12 @@
   "bbc_world": {
    "http": 200,
    "items": 22,
-   "kept": 4
+   "kept": 2
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -80,9 +80,10 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 28,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_fed": {
    "http": 200,
@@ -96,13 +97,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 28,
+   "items": 30,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -111,7 +112,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 18,
+   "items": 16,
    "kept": 12
   },
   "gn_cbgold": {
@@ -125,6 +126,69 @@
   }
  },
  "items": [
+  {
+   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T12:33:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "source": "The Guardian",
+   "time": "2026-12-18T12:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEJRd19fTTZ3M1JBVmVkOWpOZnNJN1cwNFl2TUM3b2ptd29ocFY4cFZMTUg3YWNWNzUtVGwzS2loVVpNdzBrUnBLeXR5djdNM2dlekw2VDY3S3RVVlNhQ1YwSzVtZ0w3QUxLRVRjV2J4LW1CcHY3RER0d3RzWmZnaHF3TUdGT0NBVmc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T12:17:57Z",
+   "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T12:11:15Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2NibDRSc0JqX28wRXNGMGZMbVpYa3dQZk9RajllMno1cTlhSHNTcTltcUpJT3dwX2REU1JFMTFnTkVVNEtHckpPRDBsaHpBSjJkVWZxN19OSU5TUVZKWGhTWVlNWjRROE4wTTVnRzdOa19xd090XzcxNU43bHU4ckpad3Bzd1N6SFZ2WmdheEk4cE5m0gGaAUFVX3lxTE1WV09ZMmREM0JGdVlpVXgzNHozUDU3cF9tYVNoVW9odnNmUHlxbG0wdW5nR3I0d2VvbHBfaVpqaDB4UHZpSDdYa3NMc3EwQ25LNGdweENJU01vT2hWbENhNjRHXzBqZEJnMUtHOVpPb0VZZnprOVpPVDNTOGwxMTl6dUMzVnZpQTB6dWkzcXZETWdpZm9mWGJCbVE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T12:01:00Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
+   "source": "Bloomberg",
+   "time": "2026-12-18T12:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "EU Updates Tariff Quota Distribution to Safeguard Steel Sector from Global Overcapacity",
+   "source": "www.marketscreener.com",
+   "time": "2026-12-18T11:51:23Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmlBY21Jd1hQem81RUtxTFdQY3BfLU1ETW1aOEVhZ1VWMVRBUk83aEFubENmUVc2QWZDSEp4RUVkV0lLLXRqYlZsTkpaU2k3TkhkbXIzRVU3aURGZHZtWFlPQ1lsMGJST183MjRNRm81Qmk2NlZoakhVUkR0Wnk3WDR0U0VXRVhsX2FwUkJnai11aWpZX2NvM211anl5bUtsOS0tZHlDT3FZZ1lhS0VZdGg4dWRGcjIycS14Y3V4WEpkYVpiaUFrTHRLbzJ4VzNQdlJxbEtFZw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Economic Resilience, Prospective Federal Reserve Easing Seen Supporting Gains in Canadian Dollar, Scotiabank Says",
    "source": "marketscreener.com",
@@ -143,6 +207,16 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
+   ]
+  },
+  {
+   "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-18T11:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdnhOUHlKQkN3NFBDSmlGWUowdHVUN1hmV3FFX2VvWDhieUtDOE80dnRURHJTX05nV0h0bThKRlZWWXhvRGdHNVhVRzNsa1pwMHlST0F2YXBITF91M09FOWxfd3lEM3hScE9BWjVTc3psN0d3MVNoeDJ4Z19FaHJNenk3WFNlTTZ0Z19WM09JajdPWGJnM25McF9oVW5fT2dSa0M3dDhabnc2bkRhTU5vZnRZVllUUnY3M21ZbnVRT0hhb3FNU1VxRTFzTkJVZ9IB0wFBVV95cUxOV0s3bWFoVkNBenRmZlcyeWFCd3QycjJrbFBLZjFQS0phT19pbDhoVGxuTktGS0FQT1lBTEpGaWlMTl9NQTFFZnhjWGgtVlBaR1hxd0NzRnRNaVVRY0ZPR3dlLWU4X0lCUXNNclN2VDlEaExubGdSZFVUQVEyeEFzOVVKeFUzeTVIYVJ4NURQQ3I2eFZpS1I3TUY2aEdjM2FlR1JoaEw1dzlObXZNbm9iT1R5M0k3WW40elFOdEpsbkZTTW1IUTFkbkdtRHJmUE1VenBZ?oc=5",
+   "tags": [
+    "OIL",
+    "CHINA"
    ]
   },
   {
@@ -281,6 +355,16 @@
    ]
   },
   {
+   "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
+   "source": "WSJ",
+   "time": "2026-12-18T10:40:53Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTBHX2U2dXBPOWJReThuZjBpN29mS25RTXltb1FnZTNoNmFHc2FZSElKUm1zVjlndVFtOGgzMnp3MHlHbVhLRWZsV0UzZWhQZWxWYjU2dWxqTEE2U2U2amRlUEZXV1ZZVUJrQ0d2U0FXdWZRc3R1c3IwaW9FcmY3cE1lYllmaEFrRE56XzZKelB6MlhnMWpfbHJjQ09ReDlkc0x4UQ?oc=5",
+   "tags": [
+    "INFLATION",
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
    "source": "Al Jazeera",
    "time": "2026-12-18T10:38:27Z",
@@ -354,6 +438,15 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "'The enemy will not sit idle': Ukraine troops say they're braced for a hard winter",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-18T10:16:47Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0RGcG5qd2NjclVralpSbS1lRzdWU3B0VWE0RVd4YnhqQWFmc3V1TF9BWjdvUUNaWEVMNkxGbUtFazFiWjR6OWRWLUNLZnJKWDRGaG9nSHRRRzR4S1JlaUhWbTF2NnZxLW13OFF2ZGlxU2pLbl9Rd1ZFRkg4ZjNGQ3dEQkJlam5kTWpoQTBENE05Yzl4VEJiOV90S0IwT25HVHFF?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -540,15 +633,6 @@
    ]
   },
   {
-   "title": "Japan hikes interest rates to highest level since 1995",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T08:44:43Z",
-   "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
    "title": "Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm",
    "source": "FXStreet",
    "time": "2026-12-18T08:34:55Z",
@@ -596,93 +680,12 @@
    ]
   },
   {
-   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T08:02:57Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVU51alNMTEM1MUVCQ2doMjZrVFFLeFVXZExzVXpONU0ybW9XQ0ROMXExRnU3bDNUUlNHZFYzZkEyVURGZ1o5aEV4Sl9MVnlfSXFKWmxoT3RRSng3ZS00VGJFekYwTVJpeWcxY19ZUHhRaDNTNk54LXVnVG94S2cwNXpyY182bGVRdmRaOGtRTmFVWlNYbTRQcVphX3paM0MxSHJGakRyWThDNExiSzZCMWlrby14aWPSAbwBQVVfeXFMTXpOUHpRZFJQdmNuN0F6bHZ5T2lIWjctMDdRbnlhVmhjVk1DdTNPNS1hVk5mWmR1dzRMYUJBd0FtYmo0LXpTV01ma0M5UzZIYzN0Z0dNTjNYTXdpdXh4cE5qUE91Mm1Ed280ekxncVhFaWJzM0Rjdl82OGRaNTNXejFidVY4SXRzQkxhU3J5QjNHcG1seHlwWU1abmVkdC1kYmFKZEVnald0VTVnd0NQUDZIblRqTnBLVEppUzk?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Key facts: TE prices $80M deal; extends exclusivity, flags equity risk; seeks tariff relief",
    "source": "TradingView",
    "time": "2026-12-18T08:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeTdra3ZOY2h3WENjci03RWxaa3gtVWpKZzhkV0p3V29KTGNxQ2YzeE1LV3h6cVFFVk51eTRYQ0UyV1BMT2l4QkZ4VWJRQXBHT0hQVlJ3bGpnWDU1SldFUW9aTi1OaHQwVTUwMWZsSnpDTDh0ajBoZnB0NW5FS2gtbWpaT25WVDlFYWRqYms4cjlpZVpuY1ZKMGNIOG5TekNmRzNvYWZKUkd5TUw4V1NFRnZ2aTFGcG93UER0UUJHSjdoTDJ0endyS3d6VUxNbi1ESG1rMVh5LVNYX1VJMkRHRDZ3?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold seems vulnerable below $3,700 as Fed hike bets and geopolitical risks favor USD bulls",
-   "source": "FXStreet",
-   "time": "2026-12-18T07:59:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUEJjRzI0NUNtWHpPdVNXalhtUm9FSWUtc2lTSUdMVVIzT2l5Vi04bUUxNnJPZ0ZaSUNyLXdQdWtFVVNCc3AyWThSSnR2X1NIWk9pcmY4VzgyV0pqSWJEekI4Qi1NaHZpTXNhb25WcFNlQVV0ajBDd3RFUmNYZk8tWXltTmlNWndJbHN1VFBsYzZ4Nnd1M2ZpalZNSGYyTkxRMm1MZnRnS0ljb0RrSjV3U3VhekhSV1Z4cTY5NVRWQkpzQQ?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
-   "source": "Bloomberg",
-   "time": "2026-12-18T07:42:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5",
-   "tags": []
-  },
-  {
-   "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T07:41:40Z",
-   "link": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-18T07:31:30Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T07:30:34Z",
-   "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yields Little Changed as Investors Look Toward 2027",
-   "source": "marketscreener.com",
-   "time": "2026-12-18T07:15:08Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVRyaGkwTHUzVFk2STVGeGpPeVJKZ3hNbkN5THhnRlNmR1ZCQVFudmxod3JHdlB2eUtGd0FmbXdIYV8wWHRaSUszLTRHbjI4LXc5bzNJRFhtS25oQU9ITG1mT2FsM0d2ZzlScmdDcUowWjVOamtHWjJGc2FJcUQteXRJRWVkOFRObG8tb2xzejI3R18yX0toYnNIRHVSZFBuNnhWVXRsYjNUem1pVTU1TExrYUVHbU9q?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Anjali LabTech IPO: What investors should know about its technology and growth plans",
-   "source": "CNBC TV18",
-   "time": "2026-12-18T07:12:02Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTWx4cnNLclZMb3MxM1BNVXpiVV9XT192NUNWWUEzbnB4b094MUJ3TlQzbjhTVW84V3JieWVoU1FLUDY2eWlPNFRfMkxabDFYMm9kOFVpTThveTZHVmtkNFRLTDNWNS0tcHZ5bENUblRvVHR6V0JmbUh5ZUlfZkhHMVJaSFVIekZwbHd2TjZVM3dQSWhrZjlzX1hRNHAtSUZLUFplRTRmTjB3ZlY1cU5LY3JlZUVUb2lpYUhhWkF3akFlc1g5V19jdHQ0UmRQeFJt0gHWAUFVX3lxTE1VeGs1ay1hU2tweGt2aHRaS0p0dDBiMnBpM0RWTFE4bW41TnNKd2xXUTNWd09SZmJNSjQ4aEJFbzhMd3pIOWs5VGVjcjBiNFRnU1VYOTNRY0llRzF3dW5mNTUyZVVLWkNTcjBPR2NBenctQWVHVzVZdFJXMUt6OERNSk45eFppa0hGQzQ0aFFaNEpHRXlwYzdvaDRZdWhtYXFaWEhUVU9hSEdHeWJoUUZ4ZHA2bVRPbVZZYVN5dlY2bjhobDNMT0lHbHRlQjBGRzBvVUo2dlE?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Solar module demand remains strong; Waaree Energies sees 15-20% EBITDA margin range",
-   "source": "CNBC TV18",
-   "time": "2026-12-18T06:53:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXUyWTFnNVR5azRnUUVzWmdUYUJKT1drUXAtU2djeG5YOFpjRDM2V1JYdk1LbWxMUjRIUFhqTWlkaHpUQXRzMF80UmgzN3FSR1k5VlBvSjdxdFlIOVppSWk3ZnJkM1dmbjNxTkdUSmFlaEUwN29fSU42VjgwaUxMYUlZbnVnMVEwdUZlVFVqUGJaV1NKUjJkeGlZS3I2LVhyOXNDc0dFZFpHOFpJSFRkQmxoNE42TmxGV09qYTdicWrSAcYBQVVfeXFMUFpCdWxqUi01OXRNekctYmdlX3NtYndXQ25RZHhVNEZuU0QzQ1pOMzkzSjdfRW5kRDJJdk9wUnR0ZkdDb2RMc2tDYVZyNFNDM2YxaWE5aWVkS0NLbFBObHpyaVd1UXd5elNKSjg3T29icU1NTzVmblJDWG85MHBxdnBHdW05YjZTcS1yeGdDaU9reW5hOFZZdGxUODRzSldNMU1XbnlfUjZrelR2T2ZsaXk2WlFyRFk5VjlVclVtYm9lS0lpNHRR?oc=5",
-   "tags": [
-    "OIL"
    ]
   }
  ],
