@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:45:18Z",
+ "generatedAt": "2026-12-18T13:13:43Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -67,7 +67,7 @@
   "bbc_world": {
    "http": 200,
    "items": 22,
-   "kept": 2
+   "kept": 1
   },
   "aljazeera": {
    "http": 200,
@@ -80,14 +80,13 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 29,
+   "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 23,
+   "items": 21,
    "kept": 12
   },
   "gn_tariff": {
@@ -97,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 28,
    "kept": 12
   },
   "gn_sanctions": {
@@ -112,7 +111,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_cbgold": {
@@ -126,6 +125,64 @@
   }
  },
  "items": [
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "source": "BBC",
+   "time": "2026-12-18T13:12:29Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+   "source": "WSJ",
+   "time": "2026-12-18T13:01:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "source": "CNBC",
+   "time": "2026-12-18T12:56:43Z",
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength",
+   "source": "Reuters",
+   "time": "2026-12-18T12:45:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+   "source": "ForexLive",
+   "time": "2026-12-18T12:39:39Z",
+   "link": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
+   "tags": [
+    "ECB",
+    "CENTRAL_BANK"
+   ]
+  },
+  {
+   "title": "Zimbabwe plans first metals exchange to curb gold smuggling, bring mineral pricing onshore",
+   "source": "Yahoo Finance",
+   "time": "2026-12-18T12:36:19Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTNLVE8tc05UZkhES0dLN1JORFhLU182Yl9fZU02M0F4U1gwcWFaYTFCOVFIQjIxaGFRWXN6VXlVcUJNN0o5aHNyZURmemFqUVFPSVZOczVuUVFDd2EwNkNYV2JOU0xIUUNIcXJxVFpmb2dJcFpFc1VpNkhRaVV2cXFBMUE4Tkd1LTkwVHZTamJBOUtoclFvamtBWFctaDVVQUhZ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
   {
    "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
    "source": "Al Jazeera",
@@ -151,6 +208,17 @@
    "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27",
+   "source": "Yahoo Finance",
+   "time": "2026-12-18T12:15:24Z",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQckx1SExuckdNSnUwOE1qdXRjZ0hUdVdvRk5YVG55dlJqT2ljbFoxcnEwN3VvTlBMUHVkU0tQTzRTd1lCbXJVd0hUSmtGR3RWbXk5MDV0WFBMakh4bkxCbE44ZnBMSlBMXzBRMDVHd0JXVGhqakdBbDh6enF3X0UyQ0VEaHlNTDM1T3d6bEdHMVlzQURVZlZNS0lDa2xTamxqSmVmbGFyWkh5UGZOSFJBQzJqUzlzT0NabmE1bUpucmVzT09yNDNkazlGclRNY09ONzFTX3NyQ1RpYmcwLTU0UlZXLVZTVkxrQnZ6WkRZbjlUcTJldTBGOWstYzBESHI5eDQ0NHJPYlBtV2I1dFlUdTNQaXVabGxLU2xSbEtvdXZlUGNBSjNzUlZybmtxek00UEQ5NnJn?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GOLD"
    ]
   },
   {
@@ -200,13 +268,12 @@
    ]
   },
   {
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "source": "CNBC",
-   "time": "2026-12-18T11:36:18Z",
-   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "title": "Russia Says Ukraine Attacks Crimean Bridge Before Ceasefire",
+   "source": "Bloomberg",
+   "time": "2026-12-18T11:47:08Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmRKb1VERnFkMHJqYzdyV2l6c2hueVlVaUJQd1JoY0psZGhQanhveFFfMEF6aDdzeUlwVFhqbzloUEtPLWg5bDRUc1VsUUFMXzM5R3pJQk1vLUROSGtqTF9mLXFwUHI2ZjhPQjZtVEJZUWpNVzlsQ2Q5Y290b0xRdEZTd2xpWVR2bGVPMi1LS1MtUVlpcEN3MHdmMEpmUTNyY3J1dXppN1hkWldGMHJDYzRnSWg?oc=5",
    "tags": [
-    "GEOPOLITICS",
-    "OIL"
+    "GEOPOLITICS"
    ]
   },
   {
@@ -236,17 +303,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength",
-   "source": "Reuters",
-   "time": "2026-12-18T11:20:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
    ]
   },
   {
@@ -305,15 +361,6 @@
     "RATES",
     "INFLATION",
     "ECB"
-   ]
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "source": "BBC",
-   "time": "2026-12-18T10:55:10Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -502,7 +549,7 @@
   {
    "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
    "source": "WSJ",
-   "time": "2026-12-18T10:00:04Z",
+   "time": "2026-12-18T10:00:58Z",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
    "tags": [
     "YIELDS"
@@ -545,6 +592,15 @@
    "tags": []
   },
   {
+   "title": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
+   "source": "Kitco",
+   "time": "2026-12-18T09:45:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Analysis-Iran’s economy is under siege, but resisting collapse",
    "source": "Investing.com",
    "time": "2026-12-18T09:42:31Z",
@@ -563,20 +619,21 @@
    ]
   },
   {
+   "title": "Iran's economy is under siege, but resisting collapse",
+   "source": "Reuters",
+   "time": "2026-12-18T09:40:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Treasury Rates Today: December 17, 2026",
    "source": "Forbes",
    "time": "2026-12-18T09:34:22Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
    "tags": []
-  },
-  {
-   "title": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
-   "source": "Reuters",
-   "time": "2026-12-18T09:33:15Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnVlN1NqY0E5N1F2ZkpDQ19IYWxMdVFpTmNXRmJwMGpjWkt5c3dOTDRRWUZubGdKUURScmRlMi0zNlI4b3ZfTXk2MjMzQWJEUTJ1WVNNMDRwSlZUanhXVWplT3pvd0ROUnVhSGVzdXMxZ2lmMFJmbGV1Qk1PRVpxYlZlc3JFOVdHUHk2VEh3bHNNMzdNVk5oUExyT3pXZnhtbDNHajBCMlY4UE9ZMy1kQkF6b0NMMXdqSGc4a1Z4Q1JhM0ZK?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
   },
   {
    "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
@@ -630,62 +687,6 @@
    "link": "https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
    "tags": [
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm",
-   "source": "FXStreet",
-   "time": "2026-12-18T08:34:55Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajQ2c1REcjlwY2pCR01zZk5SVVJkRjlpRWVoeHFSQ1hjUWt5N0lUcUx0OWNPc0hfdi1rbEhlcUgzM0wyV3pmLVFwa180OUFYSnJSUDB5Sms4YUxfN1kxWE9ZbV9yX1lfdzNzdXVRRE5Yclpfdld0WjV1eE1MaGxsMmZKUU84Y0puYTlTMTRYSVJqaGNGTVA0ZkRlQTd5SnBXdmJReFdubkNpS1I0WVROWVdOWnluLXhLZ2NxYS1haHA?oc=5",
-   "tags": [
-    "USD",
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-18T08:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZV96ZGt5elotZXJBUmYzekRHX3BwYVRSV0dmbHRWaFBFOTZRNi1sLURUX2MxeG5xVHpSWTZPTjdjcGdPVk4tVzBNeXpEVDdfTGh0YnhCYTRwOHZzdF9BM2d4UkljXzJXZW9KX0FtSmRRcjBUT0t1TzNMdUhvZlpaT3VDNm9iaFJkYjlPVnRzZEZ0a3dUcERrQlRBTzMzLU9pa24yeHFjZERCRXFxWjlz0gG0AUFVX3lxTFBCTVVySE5SZmUzc1pUOFFSVk9MTWpRNThtdzJIRXNaYXIzaEN5M3ZNdHBOTU1kWmU0NGxlRmhLQVZDa3hQaGR4T05wYlFKV0ZHbFJPOV9yNmFmd1lBWmFzT00tMWNoVXdiM3Bubmw2NmhjdXM4XzdLZnFQYUtjNE9UT2FkVzVNdkdrWWVfVXRfdW9QWkw3OHo0aVdvQzJmZ2hUTmxPUlhvMU1VbXc2Vk9peGxaZA?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",
-   "source": "WSJ",
-   "time": "2026-12-18T08:28:21Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
-   "source": "Investing.com",
-   "time": "2026-12-18T08:25:00Z",
-   "link": "https://www.investing.com/analysis/oil-prices-set-for-5-weekly-gain-as-iran-escalates-tanker-attacks-200693843",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "source": "BBC",
-   "time": "2026-12-18T08:12:12Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "RATES"
-   ]
-  },
-  {
-   "title": "Key facts: TE prices $80M deal; extends exclusivity, flags equity risk; seeks tariff relief",
-   "source": "TradingView",
-   "time": "2026-12-18T08:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeTdra3ZOY2h3WENjci03RWxaa3gtVWpKZzhkV0p3V29KTGNxQ2YzeE1LV3h6cVFFVk51eTRYQ0UyV1BMT2l4QkZ4VWJRQXBHT0hQVlJ3bGpnWDU1SldFUW9aTi1OaHQwVTUwMWZsSnpDTDh0ajBoZnB0NW5FS2gtbWpaT25WVDlFYWRqYms4cjlpZVpuY1ZKMGNIOG5TekNmRzNvYWZKUkd5TUw4V1NFRnZ2aTFGcG93UER0UUJHSjdoTDJ0endyS3d6VUxNbi1ESG1rMVh5LVNYX1VJMkRHRDZ3?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
