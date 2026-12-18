@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-18T08:29:18Z",
+ "generatedAt": "2026-12-18T08:57:42Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 3
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -42,7 +43,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
@@ -72,7 +73,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -91,8 +92,8 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_war": {
    "http": 200,
@@ -106,7 +107,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +127,80 @@
  },
  "items": [
   {
+   "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
+   "source": "Investing.com",
+   "time": "2026-12-18T08:48:19Z",
+   "link": "https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Japan hikes interest rates to highest level since 1995",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T08:44:43Z",
+   "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm",
+   "source": "FXStreet",
+   "time": "2026-12-18T08:34:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajQ2c1REcjlwY2pCR01zZk5SVVJkRjlpRWVoeHFSQ1hjUWt5N0lUcUx0OWNPc0hfdi1rbEhlcUgzM0wyV3pmLVFwa180OUFYSnJSUDB5Sms4YUxfN1kxWE9ZbV9yX1lfdzNzdXVRRE5Yclpfdld0WjV1eE1MaGxsMmZKUU84Y0puYTlTMTRYSVJqaGNGTVA0ZkRlQTd5SnBXdmJReFdubkNpS1I0WVROWVdOWnluLXhLZ2NxYS1haHA?oc=5",
+   "tags": [
+    "USD",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-18T08:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZV96ZGt5elotZXJBUmYzekRHX3BwYVRSV0dmbHRWaFBFOTZRNi1sLURUX2MxeG5xVHpSWTZPTjdjcGdPVk4tVzBNeXpEVDdfTGh0YnhCYTRwOHZzdF9BM2d4UkljXzJXZW9KX0FtSmRRcjBUT0t1TzNMdUhvZlpaT3VDNm9iaFJkYjlPVnRzZEZ0a3dUcERrQlRBTzMzLU9pa24yeHFjZERCRXFxWjlz0gG0AUFVX3lxTFBCTVVySE5SZmUzc1pUOFFSVk9MTWpRNThtdzJIRXNaYXIzaEN5M3ZNdHBOTU1kWmU0NGxlRmhLQVZDa3hQaGR4T05wYlFKV0ZHbFJPOV9yNmFmd1lBWmFzT00tMWNoVXdiM3Bubmw2NmhjdXM4XzdLZnFQYUtjNE9UT2FkVzVNdkdrWWVfVXRfdW9QWkw3OHo0aVdvQzJmZ2hUTmxPUlhvMU1VbXc2Vk9peGxaZA?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Exclusive | Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",
+   "source": "WSJ",
+   "time": "2026-12-18T08:28:21Z",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
+   "source": "Investing.com",
+   "time": "2026-12-18T08:27:00Z",
+   "link": "https://www.investing.com/analysis/why-oil-prices-could-remain-stubbornly-high-in-2027-200693844",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+   "source": "Investing.com",
+   "time": "2026-12-18T08:25:00Z",
+   "link": "https://www.investing.com/analysis/oil-prices-set-for-5-weekly-gain-as-iran-escalates-tanker-attacks-200693843",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "source": "BBC",
+   "time": "2026-12-18T08:12:12Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
    "source": "BBC",
    "time": "2026-12-18T08:07:32Z",
@@ -137,7 +212,7 @@
   {
    "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
    "source": "Al Jazeera",
-   "time": "2026-12-18T08:02:10Z",
+   "time": "2026-12-18T08:02:57Z",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVU51alNMTEM1MUVCQ2doMjZrVFFLeFVXZExzVXpONU0ybW9XQ0ROMXExRnU3bDNUUlNHZFYzZkEyVURGZ1o5aEV4Sl9MVnlfSXFKWmxoT3RRSng3ZS00VGJFekYwTVJpeWcxY19ZUHhRaDNTNk54LXVnVG94S2cwNXpyY182bGVRdmRaOGtRTmFVWlNYbTRQcVphX3paM0MxSHJGakRyWThDNExiSzZCMWlrby14aWPSAbwBQVVfeXFMTXpOUHpRZFJQdmNuN0F6bHZ5T2lIWjctMDdRbnlhVmhjVk1DdTNPNS1hVk5mWmR1dzRMYUJBd0FtYmo0LXpTV01ma0M5UzZIYzN0Z0dNTjNYTXdpdXh4cE5qUE91Mm1Ed280ekxncVhFaWJzM0Rjdl82OGRaNTNXejFidVY4SXRzQkxhU3J5QjNHcG1seHlwWU1abmVkdC1kYmFKZEVnald0VTVnd0NQUDZIblRqTnBLVEppUzk?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -177,24 +252,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-18T07:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0JLM2N6NHFNVFA1Yk1DUVpJSkFacV9heW45QVhheGoyOVViOEZHUHZHbm5mV1pVVHE1cU9heUFsc2JWZ0d0X2NmU0tRenREZVdFdnFWYkRad1Q0cHl2SGdpQ3gyZklibDB3NEdVWlBlSEpJZ2dDUW9SeWk5MXVtYzR4NEhjQ0RPQmhiTG15S2dkMHlFX2lfWXYxT1h3dlBYRm5ybk43TUFGUjTSAbABQVVfeXFMT2JqYVMzUVNDZGNKei1rSmt6WG1lNHNoZUhrbE01MTBnRVlJVUh1aDZtWWx6RHlLb2NPeVlXbUVnUUktclJPSmFmazhUWTBaWTZoRGhrcGtpdmF5SXlwU3luRUxuRld6cWg3MXBuNDA4QkpNWjRTN3kzWTJTcTFsazIxX0dTTC0tQVBJMmtaeDJEamxJbEdja1VxYmVzLWVyMF8ydUNjY1hORGc1b0FPLUg?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
-   "source": "Investing.com",
-   "time": "2026-12-18T07:24:58Z",
-   "link": "https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
-   "tags": [
-    "INFLATION"
    ]
   },
   {
@@ -292,7 +349,7 @@
    "title": "PSU banks, manufacturing, solar: Mukul Kochhar shares top themes for 2027",
    "source": "CNBC TV18",
    "time": "2026-12-18T06:36:50Z",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZG0xWER4c1gwb3ZNT1MtakwwMG1MNGZVMUNPZW5YcmNWTzV0RmNMQ2JDczZEWlppVy1RNEhxSDZBUC15bmkzTEQ3Qm5RaU11ZFVCSmRNRTlkdkRTWm9MWWg4MVU0U3JMbWpvM2lWbnd3LU4zNVJWVW9jdjVvQldMVlNRSmdyOVpBQ3N4d19CQU5uSGZLeU5ndEZtcjMwRjdVczVHWFJha0tLWEgta1JpamhETmtiNkxqMEdoSk1HMUVLNEJXZk1EY1dfX0hCVkRSRllCVXhtWi0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZG0xWER4c1gwb3ZNT1MtakwwMG1MNGZVMUNPZW5YcmNWTzV0RmNMQ2JDczZEWlppVy1RNEhxSDZBUC15bmkzTEQ3Qm5RaU11ZFVCSmRNRTlkdkRTWm9MWWg4MVU0U3JMbWpvM2lWbnd3LU4zNVJWVW9jdjVvQldMVlNRSmdyOVpBQ3N4d19CQU5uSGZLeU5ndEZtcjMwRjdVczVHWFJha0tLWEgta1JpamhETmtiNkxqMEdoSk1HMUVLNEJXZk1EY1dfX0hCVkRSRllCVXhtWi3SAd4BQVVfeXFMT0k2RVRRUnk4S0tleXEtVjFGUEtSSC1STUQwa0xkaVZEMW01dHJHWGYwcDNyMjJJTjk2SlYybFJWLVotOHo2RHg5M3E2WmRuZ2VnYmFzYWVXX3R1RHpsRTA3Xzgyc3hBOGx5ODNhOVo5R05WTXU5Qk52QVNaa0hkUjlGbmRyNHJJRjhXeFZ2U3BzTklJeWtwWEVRZTV4TUJzV1M2cXZ6S2pOY3YtLTk5MGdZcF82d1ZDNDJUYl8xZFpwMEJ2ZF9QLVpqdk1BaTNnWEhyUkl0bVhNQ3RSSmF3?oc=5",
    "tags": [
     "OIL"
    ]
@@ -341,16 +398,6 @@
    "time": "2026-12-18T05:58:02Z",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZFBtSWE2OU5MWWU1RWpiejA2R0NqRzRVVENtZ2V6b1pHRmhOTVpHaHltbFRoN2hCb3NLZzk1OUpIN1RMNV9DeGo0QjlsVUQzRTZaSDNQVjlTTnVyZ1Y1RHpINURYZl9JT0NXV04yR1Q2Z3BTbGUxeHZDVDlhYkpYSXk1SThhMkVrbkFKTWxpT2gxRXBXM19MeXZ1WHhTenYwbFhwdTBCVkNtXzk1bllmLW5zNXY5Mm14ZGs3eE1mTdIBxAFBVV95cUxNTjFRaG1nVWhiRmFEdmVya1YxcWFmREJyNC1tU0xnVGs2NjdoQlUtZEhGZS00NHZESFY4WE5GSU1BaFZuVTRkUlI4akc5Z0hOMjJBRDBFNHR0NXBRTjdPYzdlNlh3LUFMRmhDQ3lGakVUY3NmWklvblhTeDlqM0U3OW85SzNiZGFFbkNPVzAzVm1saGJyWWJlYW8ySzd2RXZjRDNCOGxRYmdNRmhwLUJqd1NoNFFFZ055akFoT2VyQU9pb0lZ?oc=5",
    "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-18T05:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYy12U04tRUVxMFFscnRBaEJOTG9JUkx5RC04RzNFVWxBOFRaN2Nta2I5NFBLUzkxX0JJTkxwS2lKXzd0OTQxZlRTRHRsNEZ1X2NIZmtDNDBKY1MtZXhvRzNCQ1BuWnlnWnRseVY4YjA0VUdJMUxHOGF5RG1jYXQ1WjFPTV9UVlYxelJWMWl6ajZFUkM4cHkwVWh4WHBjNHdUdXpZSXVKckhCdkVmUGJENENmN21RUnZVOTcyREl30gHDAUFVX3lxTE9ya3o5dGs3QkIxYURMcUkybVJfMXkxS3Zva1dZQW9kQUZlcy1jMXRQQml5YkJKZ0x4SGJNQzVJam1JdGxSWFFDMVBoVy1fNHNUYVFrWU51Z1dJcWVlbnJ2amFaNmJGX0hqNzJ1c3lzWDlGbThpdXJsY3hXUEhsQ3VHMEx2dzFESHhQRGxycHVzb3MwTnBGMGNYdDZxVWZOdEwyRVNoVy1XVVJsdDlsaXRSbV9Ga0ZnWlNRdnpjYW1wa0JMQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
     "OIL"
    ]
   },
@@ -579,16 +626,6 @@
    ]
   },
   {
-   "title": "Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite",
-   "source": "Investing.com",
-   "time": "2026-12-18T01:41:31Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWllNXBYcUZsbmJmMFJmaGFCd3hQaEVOY1ZlcF9pei1DTEprUjV1Z2Fld1J2bmhFVUxmMlU5U21Rb3R3ZTFyVjlsLTB6UUc3VkNqQU43QTEtMUZsQUNSZXJMbW1DRkVJb3hjYXJLXzFTN2huMzg2VnpIQU9IbHFTTkIwZFctQngtNTJwdXdrMlVBcFYzSF93eUlpYXBNLTlZLVlldUpQNzVOTFZnb2dndjViNmd6RXhESVZ1OWJqX0g2TUxvZkhUNXllMW9xakE?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Canada suggests Iran link to Toronto shootings, offers few details",
    "source": "Al Jazeera",
    "time": "2026-12-18T01:28:51Z",
@@ -626,17 +663,6 @@
    "tags": []
   },
   {
-   "title": "Japan’s core inflation accelerates in Nov, reinforcing BOJ rate hike",
-   "source": "Investing.com",
-   "time": "2026-12-18T00:25:17Z",
-   "link": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939",
-   "tags": [
-    "RATES",
-    "INFLATION",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
    "title": "WTI rises above $80.00 as Iran steps up attacks on shipping, crude oil inventories drop",
    "source": "FXStreet",
    "time": "2026-12-18T00:18:53Z",
@@ -653,31 +679,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
-   "source": "Bloomberg",
-   "time": "2026-12-18T00:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
-   "source": "CNN",
-   "time": "2026-12-18T00:02:32Z",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
-   "source": "Kitco",
-   "time": "2026-12-18T00:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
