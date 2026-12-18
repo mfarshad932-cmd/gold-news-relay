@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:42:07Z",
+ "generatedAt": "2026-12-18T14:10:31Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -16,12 +16,12 @@
   "fed_speeches": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 3
+   "kept": 4
   },
   "bea": {
    "http": 200,
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 3
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 12
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 27,
+   "items": 28,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 20,
+   "items": 21,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
    "http": 200,
-   "items": 29,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,6 +126,108 @@
  },
  "items": [
   {
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "source": "BBC",
+   "time": "2026-12-18T14:08:20Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "source": "CNBC",
+   "time": "2026-12-18T14:05:45Z",
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "source": "ECB",
+   "time": "2026-12-18T14:00:00Z",
+   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "tags": [
+    "RATES",
+    "ECB"
+   ]
+  },
+  {
+   "title": "Folio Society’s ‘War Of The Worlds’ Invades Earth With Art By Spielberg Storyboard Artist (First Look)",
+   "source": "Forbes",
+   "time": "2026-12-18T14:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON1lJQU5fSjNNTTg3X2hwdHVMbE8xcWV6aVI0ZHRoNnRKY25Xa3ZtS0xEUTJvTUU0NzFTU2hUbFp4Ylc2d0t3aU0wSUpuc0FVTmhNeEdqQ3hpQ1RER2RVdnRmdkUwZFdnbFl0b25FWWNsc1JSMGNIQmwwWG5FLUlhanpzZ2hWa29CZEpoajdZcnluOXctODJvcjNkcThVVFdSTTZ5ZWZ0VTI0T0JaSy10SENJY2R0V294Y2dMREdIRDJsTFNrbmFDZWdvRFh3Y19VQU10bnlPVy0wcXJORjhpWTBn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T13:54:52Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "RTX awards subcontract to GM for Tomahawk missile components",
+   "source": "Reuters",
+   "time": "2026-12-18T13:52:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Military Used Airbnb to Hide Troops During Iran War, Report Says",
+   "source": "Newsweek",
+   "time": "2026-12-18T13:52:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1h0aGJ4NWNCZmpaajNISzM2bEI1OHliSy1MWGx2QmV1aEpQTUtSWXA5dFloSWhVUnBiM2NRN1ZMM3BNb2dMa1ZMM2hnU1NIZm5qaEM0cjZ5TjU2N0ZQQkxKaXk2cjhNUHNXLWM2TmFvYzgzc1dVaFpOLUg4QXExU0FhbE5JVjlsX29fNGZ3LUNJWHRJRjhiYzdXY21KRHJTTFE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "NYFED'S WILLIAMS Q&A/CNBC: ENERGY PRICE DECLINES, LESS TARIFF PRESSURE TO HELP COOL INFLATION",
+   "source": "TradingView",
+   "time": "2026-12-18T13:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYWFPUVNiSzdCc0VHckw0dURPLUJtTHJGbDZhc2h1dTRxZHA1M0gwNzV4WGRVc0xZX1BtaEMyZFFRZzBOMnlLMlJIY29PX083SEg1Q2pIMHFEcHJ1VWNKU0o3NnloMnlFdUt3dmVTRklCczdxN2xlVlJaSDlOYjNWdUJlUEd1QjJLM05wNUJCeVJVSkFwTFJJRDJzSGNNaEdXV1NkR2Fnb1c3a09yOFpRSUs5bmRvTUJROEJwSkNDeEZVb0tPMWI5cWJMMWtDNWc5bVd6eDNqTVExWGhxS3F6c0NTYkY?oc=5",
+   "tags": [
+    "INFLATION",
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T13:45:57Z",
+   "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Family offices butt heads as they try to boost headcount",
+   "source": "CNBC",
+   "time": "2026-12-18T13:45:50Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFZDNHhmYkg5c1l0QmVzZDJJT3I5cGRYRUUwalc0RmZBS1dpakRRQU8yc2FJc0NRdFlQdUJWcW5tWnJURG9Ed285NEg1cE9PUE5xVnNrOEFTaXlLZFV2UEdhWHJaT3dfZlBZTXlaNmhDX2k3djc3RXdKeGg1YmtGTmJMY2Z1RURBekVoQjhVck5JeVd2UlhXR1JUSmJFWUNDWnFKLVNjVdIBrAFBVV95cUxPTkpQckdwNkhlb1AyZTZGYTJNTmlSTTdodFRYeU9FQ21RR094RU16NnNUa001ZE1Ockl5NmRWLS1nLUNub3hIY0xSRGFKNHlidVR6eW9GWGp3SXZSQTdKejNjcjRDOHQ3cFRNQ0U1UXgtMmUtbTNVeHVIN204UXZyWnJjMGJIQWdvVUlKTXVFNmREanpKVl9aR2Etdl90a1V1UWE2VnNEZTBnTlp5?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T13:41:15Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
    "source": "WSJ",
    "time": "2026-12-18T13:31:05Z",
@@ -145,19 +247,19 @@
    ]
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "source": "BBC",
-   "time": "2026-12-18T13:12:29Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+   "source": "WSJ",
+   "time": "2026-12-18T13:01:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
   },
   {
-   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-   "source": "WSJ",
-   "time": "2026-12-18T13:01:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+   "source": "Reuters",
+   "time": "2026-12-18T12:59:57Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -169,16 +271,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "source": "CNBC",
-   "time": "2026-12-18T12:56:43Z",
-   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
    ]
   },
   {
@@ -252,7 +344,7 @@
   {
    "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
    "source": "Al Jazeera",
-   "time": "2026-12-18T12:11:15Z",
+   "time": "2026-12-18T12:13:14Z",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2NibDRSc0JqX28wRXNGMGZMbVpYa3dQZk9RajllMno1cTlhSHNTcTltcUpJT3dwX2REU1JFMTFnTkVVNEtHckpPRDBsaHpBSjJkVWZxN19OSU5TUVZKWGhTWVlNWjRROE4wTTVnRzdOa19xd090XzcxNU43bHU4ckpad3Bzd1N6SFZ2WmdheEk4cE5m0gGaAUFVX3lxTE1WV09ZMmREM0JGdVlpVXgzNHozUDU3cF9tYVNoVW9odnNmUHlxbG0wdW5nR3I0d2VvbHBfaVpqaDB4UHZpSDdYa3NMc3EwQ25LNGdweENJU01vT2hWbENhNjRHXzBqZEJnMUtHOVpPb0VZZnprOVpPVDNTOGwxMTl6dUMzVnZpQTB6dWkzcXZETWdpZm9mWGJCbVE?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -269,7 +361,7 @@
   },
   {
    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-18T12:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
    "tags": [
@@ -362,7 +454,7 @@
   },
   {
    "title": "The Fed’s Dot Plot Muddles the Message on Inflation",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "time": "2026-12-18T11:00:12Z",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2hsYWVKSEdGOW9xMjg2Wm9jQWVncEw1X21pcUVkU0NmU3VtZGdPQkRoOHVsWUEwckhpMjFQcWFnbkFvT2dsdU41M2RRZjdjRzF3ZkNoeHpLOGgxWWxXcUNFb1BReS1DTzhTM3F6VHNXNTVRelRhRnJXSnZ1S2trbTQ0Ym5IN3hOUHZMRnBZbjAzR0p1b24wTW1CMFVXX1JyanRSTmJvYVFyNEtDV2ZGcTJSVQ?oc=5",
    "tags": [
@@ -412,39 +504,12 @@
    ]
   },
   {
-   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
-   "source": "Reuters",
-   "time": "2026-12-18T10:43:23Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T10:41:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmZUOG1DbjZOTUZjZU1FVG52NERweUtyV3pWYy1RSkdBdVNlY2dwS1ZtSF9aZVhCV3dzektseTkxMkxlc25tbW1TRWpCbFFUZGVuVTZZc2FjeENmS0tfSVVTN3J6ZE9JUkE2VGNtU29JRnNBZzU3U0l4TDJ5YWE0cktsdkQ3TlhJRk01RUJKSUhubkREMkU3RWQxM3ZqdkRYN0xZ0gGoAUFVX3lxTE92RVdCd2ZMNWtOUHh1eFJUaVF2aE1seGNlQlN5N3lyMWVVMzQ0ZEpCMlc4TEIwTmtwNXhTcnJ6ZE53ZUdLWTNOejRIMk5uUHdtVnMzUUZacXZSbDlJU1N2YzRld1NLMlJWd3NxVEtFWHIyT2tvMzZZdnlWWHpnUVZ5NFdmRE1NTTRxbHg3V1ZfazFBUkdCSVVYV0ctVGJmaVJ4THVxbW5rcw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
    "source": "WSJ",
    "time": "2026-12-18T10:40:53Z",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTBHX2U2dXBPOWJReThuZjBpN29mS25RTXltb1FnZTNoNmFHc2FZSElKUm1zVjlndVFtOGgzMnp3MHlHbVhLRWZsV0UzZWhQZWxWYjU2dWxqTEE2U2U2amRlUEZXV1ZZVUJrQ0d2U0FXdWZRc3R1c3IwaW9FcmY3cE1lYllmaEFrRE56XzZKelB6MlhnMWpfbHJjQ09ReDlkc0x4UQ?oc=5",
    "tags": [
     "INFLATION",
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T10:38:27Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRmlSeDFVUWg1OG9mcTIxQ2NOeTFDS05EdlprdUgybnhX?oc=5",
-   "tags": [
     "GEOPOLITICS"
    ]
   },
@@ -626,68 +691,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Analysis-Iran’s economy is under siege, but resisting collapse",
-   "source": "Investing.com",
-   "time": "2026-12-18T09:42:31Z",
-   "link": "https://www.investing.com/news/economic-indicators/analysisirans-economy-is-under-siege-but-resisting-collapse-5094301",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-   "source": "The New York Times",
-   "time": "2026-12-18T09:41:58Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanRlbWgxRlZqQkctQUZpUFlJQ3l6UWRYYVBieEt5cVJNdnRfV1VfZXR2aTJiRVY3RkViY3hhTnhLcUI0TXZ4T1VEZWF3S0oyRzYtVVM3UWFGTS1VdDNnMVIxby1IREg4ME5oYzBieV9QSjd0UEtVbFRxZFVRcktGbEVFZVFpNXpnS1Y3VlhzZ2kzM04tbGFsWmwzaWVuZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran's economy is under siege, but resisting collapse",
-   "source": "Reuters",
-   "time": "2026-12-18T09:40:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Treasury Rates Today: December 17, 2026",
-   "source": "Forbes",
-   "time": "2026-12-18T09:34:22Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
-   "source": "Yahoo Finance",
-   "time": "2026-12-18T09:24:27Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Gold heads into 2027 nearly 40% below its record high: Is the worst over?",
-   "source": "FXStreet",
-   "time": "2026-12-18T09:14:51Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX24xenFDYkJVUWhoWkljWVpQbVVCT0RkSFJwb2xoTElxd1dDN1ZXdmJPZUtiVlBDTmlRNzVHLWZ4YW9Qajk2SE1hczZOb1RXRWgwdVJJaXEtRWNaNlhQYm5SZnROajdiMUlXRklwNVIzY29WeVUwdGIzTEhUXzB5VDFlc3dCTk1lNUpOM1pzeE9sYklkV2xGc0ZRdWdGSGQyNGZEY1ZKRkJienJLcmVIUjhrTnlWU3I5VVphX3V6UmVFVFBNbTNR?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T09:12:12Z",
-   "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
