@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:32:51Z",
+ "generatedAt": "2026-12-18T17:01:33Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 4
   },
   "marketwatch": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 31,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
@@ -91,28 +91,29 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_war": {
    "http": 200,
-   "items": 35,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 10,
-   "kept": 10
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_yields": {
    "http": 200,
-   "items": 14,
+   "items": 13,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,12 +127,96 @@
  },
  "items": [
   {
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "source": "CNBC",
+   "time": "2026-12-18T16:57:46Z",
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Crude Oil holds above $80 as tanker attacks feed a recovery",
+   "source": "FXStreet",
+   "time": "2026-12-18T16:51:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXh6UVpLUzFMSGpFWDVJamEtbHpWRXZrM3FvSHpIOF9rR09aZVQyOTlucnpkcmUyWHNOSkRHMTlKQnMtNXlZV3h5NjlLamFta19SRHQ0S2l0SXZLcXJPQl9FTTQ2Y3ZhNHNHRjYtS0hKYnN1SXpIXzUzc3ZwOXlvR1RxdDNjSjk5ODg0VnB3Y3NfQjNNUnZUaktvNW42MUdqQkhZ?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary",
+   "source": "Mining.com",
+   "time": "2026-12-18T16:44:10Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWg3RHFJOVRlQnVWc1pPM2wyMVhacTZmWUZYWlhvODFxVHN5VzhIV0l5NDg1bE9obHNMa3FhdTFESFlJSW80enM3RGVMZUduelVmanRteVNvREstOUJkOGk4Z19kRVN1UGsyNURzWWVqNlN5Si1aa3hIMWVBbUVQM25QMmdKbnhQZm9DZXo0ZEhYY204OC1SU3JvTEdyMzBWSjFB?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "The Energy Report: Have Yourself a Little Bit of Oil",
+   "source": "Investing.com",
+   "time": "2026-12-18T16:40:00Z",
+   "link": "https://www.investing.com/analysis/the-energy-report-have-yourself-a-little-bit-of-oil-200693882",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold Near $3,600 as Hawkish Fed Outlook Drives Second Weekly Loss",
+   "source": "FXEmpire",
+   "time": "2026-12-18T16:39:10Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHliRjBKQW9RdnUwYWtYbnBOOE5EUFVEZkloQjJuUENVS09NRzY1OGlfRjAySHZGUDdHUnRSNGRGTGI3emFuUmRSOVZ5cEZMNXVaM1ZONGtwYmZjemI0OVFDeGJEVV9HRXdpaGZNaXY2ZW1KY29ndk1lU0cyM3ZVVnhRZFdYVnFJSFF3cmNpZDdCeEo0eWFYeW1NR041VV9VelN1X0VhRk5oWldvMEkxa0EwZ1Q?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T16:35:11Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
+   "source": "Reuters",
+   "time": "2026-12-18T16:29:44Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFg2VmlmRjAwWERKQk5Eek5wczgtd1ppWG9zRmJzNWZ3WFhsSkU2ZFM4SVphb1JEV1FWbHpHcHJQeTNtU2dRc0plaE9jcWRXRWc2NFZzZzNvR2lCV0ZpR3JRT1NMMzdaQjdrZjV6a3BFZEJoODdlUy11MFFJWVEzdzhPMnhLR3M3cEVTN2NGMVZvTTB0LVNyMklER2FfYjZZX0U3dnpEQm9iLUoyMUIySDcxcjRqMHRFbHlKT1NmMS04bzJ3cWlmVUhCWWNnNUxkc3c?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
    "source": "Mining.com",
    "time": "2026-12-18T16:29:27Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "US consumer sentiment improves in December, but inflation concerns remain",
+   "source": "Investing.com",
+   "time": "2026-12-18T16:24:29Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
+   "source": "AP News",
+   "time": "2026-12-18T16:20:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -197,6 +282,25 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHV4ZEFlT0pyeUxfWG9ERmVvRVY5SjVpalNTLWNTRG5DODFwYVdfS3RiMTVqOGtMWDFRb1EwVUxvSUdTcnVPTUxWOFpFN0txWFd6V1A0UXpLbW5YeWdtWlJmVTdLa242elRZNnV3V1I5a2RtWC1uc3E0cG42VGkxZEdXVmo3bjBSQzU5cmNNU0NtS3VsaVh0RkJnbDd0ZGt6QV9QRHVZUQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+   "source": "Bloomberg.com",
+   "time": "2026-12-18T15:46:18Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+   "source": "Bloomberg",
+   "time": "2026-12-18T15:32:29Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -390,16 +494,6 @@
    ]
   },
   {
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "source": "CNBC",
-   "time": "2026-12-18T14:05:45Z",
-   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "source": "ECB",
    "time": "2026-12-18T14:00:00Z",
@@ -498,8 +592,8 @@
   {
    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
    "source": "Al Jazeera",
-   "time": "2026-12-18T13:41:15Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZw?oc=5",
+   "time": "2026-12-18T13:42:04Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -592,15 +686,6 @@
    ]
   },
   {
-   "title": "Global central banks enter 2027 at different hike speeds",
-   "source": "Reuters",
-   "time": "2026-12-18T12:44:34Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
-   "tags": [
-    "CENTRAL_BANK"
-   ]
-  },
-  {
    "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
    "source": "ForexLive",
    "time": "2026-12-18T12:39:39Z",
@@ -608,89 +693,6 @@
    "tags": [
     "ECB",
     "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Zimbabwe plans first metals exchange to curb gold smuggling, bring mineral pricing onshore",
-   "source": "Yahoo Finance",
-   "time": "2026-12-18T12:36:19Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTNLVE8tc05UZkhES0dLN1JORFhLU182Yl9fZU02M0F4U1gwcWFaYTFCOVFIQjIxaGFRWXN6VXlVcUJNN0o5aHNyZURmemFqUVFPSVZOczVuUVFDd2EwNkNYV2JOU0xIUUNIcXJxVFpmb2dJcFpFc1VpNkhRaVV2cXFBMUE4Tkd1LTkwVHZTamJBOUtoclFvamtBWFctaDVVQUhZ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T12:34:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2QwMU5nMVM3SWVwZVNHamkxcUFYdHR4QTNEcGh5dWxRaUVMQVI0LWxFc25pY3RMRU9JVWNmOGxubnNhSU1Id0Z3WkZVanZZX0Npcld1eVRpdVQ0N3prSEpCOU56bzJMVktZTjc3ZGRaSXdEVkJucEFqZG1jbnlHaVpXZEUtdlY5UHE3ZHdOZjZBSUYtdnR2dFU1aFpqQTFGV2d6SnFWUGFfc0FhdE1WcUVnVdIBuAFBVV95cUxPZzNocjNNV1JXOEJ3RHJIRGhhb002U21uMTBFcHBsRG9ZUXRkOGRPR1lObUhENTZxV21maXJUUXdSVDZQY1F1cm5iRExfRUJSOXQ1eG82TjFwV3JGbEphVmZDTDNHNVlaR1I0dlRveXZFTlZtaHRwVDlVN1RscHNJb0k0OG9vRTVwZ0lsQ0xJWEd0YW9HZFpZb29MR05zN1drV3JNN0JoUXhsUWJPY2NRcUxOeE1LTFV6?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2026-12-18T12:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTFMQ25RMURzeDE0SG00TUp4MmJYRml1MUdVTDUzWU1ReHhadmhDZ3k1bDRERVU1eXFiRm5jQ0pqZnRDbk9EUW5DQkJMdDE0S3REZFV4aFgzcUdKeTdJRTZ5emxSTFdBNEFjclNaYkFWNV9sYklNOG5xNVFXNmVVY0VVQm00Ri02dXJ1LWNoWTlDWVQxMDZjZFpxZWdNaHRKMDNfSmhpTURoVlBVNXFSOEJqWV94VDNmWnfSAb8BQVVfeXFMTTFaNkZuYmZsMmxjTjdRalFxR0JvZ0xGTHRieWJISmVDYlVFandnYll2alVxcG42ZHJlTWJGX281Tmhya0xYZG1STm5PNC00SnZpLV8tRnEyM1dDV01udE5qaDZGV1o5cEl6OFRLV1ZWRGo1LU5hX29xd1hBTklqdUVlYzQ0NmZ1N3lFQVVmSHhZMXhxMzBDbzRkVDBldFp2XzY2RGQ5aVg4OGI0S1pORi1aT0JxYWZBeXg4VG1DUlE?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-   "source": "The Guardian",
-   "time": "2026-12-18T12:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEJRd19fTTZ3M1JBVmVkOWpOZnNJN1cwNFl2TUM3b2ptd29ocFY4cFZMTUg3YWNWNzUtVGwzS2loVVpNdzBrUnBLeXR5djdNM2dlekw2VDY3S3RVVlNhQ1YwSzVtZ0w3QUxLRVRjV2J4LW1CcHY3RER0d3RzWmZnaHF3TUdGT0NBVmc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T12:17:57Z",
-   "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27",
-   "source": "Yahoo Finance",
-   "time": "2026-12-18T12:15:24Z",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQckx1SExuckdNSnUwOE1qdXRjZ0hUdVdvRk5YVG55dlJqT2ljbFoxcnEwN3VvTlBMUHVkU0tQTzRTd1lCbXJVd0hUSmtGR3RWbXk5MDV0WFBMakh4bkxCbE44ZnBMSlBMXzBRMDVHd0JXVGhqakdBbDh6enF3X0UyQ0VEaHlNTDM1T3d6bEdHMVlzQURVZlZNS0lDa2xTamxqSmVmbGFyWkh5UGZOSFJBQzJqUzlzT0NabmE1bUpucmVzT09yNDNkazlGclRNY09ONzFTX3NyQ1RpYmcwLTU0UlZXLVZTVkxrQnZ6WkRZbjlUcTJldTBGOWstYzBESHI5eDQ0NHJPYlBtV2I1dFlUdTNQaXVabGxLU2xSbEtvdXZlUGNBSjNzUlZybmtxek00UEQ5NnJn?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T12:13:14Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2NibDRSc0JqX28wRXNGMGZMbVpYa3dQZk9RajllMno1cTlhSHNTcTltcUpJT3dwX2REU1JFMTFnTkVVNEtHckpPRDBsaHpBSjJkVWZxN19OSU5TUVZKWGhTWVlNWjRROE4wTTVnRzdOa19xd090XzcxNU43bHU4ckpad3Bzd1N6SFZ2WmdheEk4cE5m0gGaAUFVX3lxTE1WV09ZMmREM0JGdVlpVXgzNHozUDU3cF9tYVNoVW9odnNmUHlxbG0wdW5nR3I0d2VvbHBfaVpqaDB4UHZpSDdYa3NMc3EwQ25LNGdweENJU01vT2hWbENhNjRHXzBqZEJnMUtHOVpPb0VZZnprOVpPVDNTOGwxMTl6dUMzVnZpQTB6dWkzcXZETWdpZm9mWGJCbVE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T12:01:00Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
-   "source": "Bloomberg.com",
-   "time": "2026-12-18T12:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
-   "tags": [
-    "FED"
    ]
   }
  ],
