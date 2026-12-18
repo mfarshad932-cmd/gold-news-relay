@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:46:03Z",
+ "generatedAt": "2026-12-18T22:14:26Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -80,48 +80,56 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 35,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 26,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 10,
-   "kept": 10
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 31,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 14,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 16,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
-   "items": 2
+   "items": 1
   }
  },
  "items": [
@@ -171,6 +179,15 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVh3OFktVHFYb0FZS1NsNGkyVDNxR2ZIN292d19mcjdEdlp3bmFTekZ3aGNGS21qNG81Y1FUZWVBU2F2SUZhcGtuNmpRUmU5RHBSU0FJa0x2bjR5emtaQnpLMUV1MnhoN0xtOWlud09zbEtBWjJRWmJkYTVveDN1WUsxcDJpX2dvaEVFMV8ycTJIak5wYzYyMWNSbUY1Zw?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "source": "Al Jazeera",
+   "time": "2026-12-18T21:29:35Z",
+   "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "tags": [
+    "CHINA"
    ]
   },
   {
@@ -677,25 +694,9 @@
    "tags": [
     "OIL"
    ]
-  },
-  {
-   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T16:35:11Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
   }
  ],
  "fedCalendar": [
-  {
-   "title": "Panel Discussion - Vice Chair for Supervision Michelle W. Bowman",
-   "time": "2026-12-18T11:00:00-05:00",
-   "impact": "Medium",
-   "kind": "SPEECH",
-   "src": "fed"
-  },
   {
    "title": "FOMC Minutes",
    "time": "2026-12-30T14:00:00-05:00",
