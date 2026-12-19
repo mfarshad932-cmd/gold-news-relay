@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-19T15:45:25Z",
+ "generatedAt": "2026-12-19T16:13:48Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 3
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 14,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 17,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 13,
+   "kept": 12
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 28,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 13,
+   "kept": 12
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 3,
+   "kept": 3
   },
   "fed_calendar": {
    "http": 200,
@@ -133,6 +125,33 @@
   }
  },
  "items": [
+  {
+   "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-19T16:02:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
+   "source": "The Washington Post",
+   "time": "2026-12-19T15:40:41Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Can Elevated Refining And Base-Oil Margins Last Into 2027?",
+   "source": "Forbes Middle East",
+   "time": "2026-12-19T15:27:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUFPSmdTX1ZKWmRyVFFjSkp1a1NmdTJZbjZETzRoYVNwSmdGbXk5ZHY4eVl4VlZVNzNaS2JaQmMzQXR3SmxPM2l3MlJwMm5ENWZFc3dGRHp2dEV1am10aElhOEk3QUhoYXhDOW5jZDV5cXZnYmZnbWdiYmM4TVdZN3JfekFFRUEyQlA4LUlYYkhTcEQ5Y01nUG1GYjRrMlJnOHIzUldTaFVEai1OaEVmRXlqUzR0RWhaUGZSVWxGaFB6eFk?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
   {
    "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
    "source": "Al Jazeera",
@@ -158,15 +177,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
-   "source": "The Washington Post",
-   "time": "2026-12-19T14:47:52Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -216,7 +226,7 @@
    ]
   },
   {
-   "title": "Sudan’s FA requests automatic 2030 World Cup qualification to give hope to country at war",
+   "title": "Sudan’s FA requests automatic 2030 World Cup qualification to give hope to country at war - The Athletic",
    "source": "The New York Times",
    "time": "2026-12-19T13:46:13Z",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGx6WFBJRHN6YWdkb3BLOV9MdWhxdFJJeGdENFVaTDBieF83UE04NHRsVjdpM3Vja1RDTTV3cFBLUXVzOElpWDF0aDZxMThiUGgyTndXcDJETWVyYU9KZG9XQnNxYURxMWRlcVFjS0ZiaWZXTDZKVFRIYkhTeUROaWR1YndPa2U2ekNiNjc0eTE4TVRaTkE?oc=5",
@@ -303,6 +313,15 @@
    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
+   ]
+  },
+  {
+   "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High?",
+   "source": "FXEmpire",
+   "time": "2026-12-19T12:23:53Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlJJdm9BTHdkU0RlbFpBbExHVlM0WGttdnZJYklsX1ljZ3JqMTZhOXJ6RnlHQVFSU3A5VTNCVHpKbksyaFhHQl93aXlabHR3dmpwMjZuV2lPNDhWOXQ3bHNyWXlwdHJQNl81OTBwLU1xWlpJSVE0dHpiTG40YmZWeW15emxzMWRTNU5BX1B0VHh3emJnZEN4eF9xeHI4VHZzRU9lYXU1MlU3MXpnWTY4TXo4VkI5RU52SG1Xbw?oc=5",
+   "tags": [
+    "USD"
    ]
   },
   {
@@ -553,6 +572,13 @@
    ]
   },
   {
+   "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+   "source": "The Washington Post",
+   "time": "2026-12-19T07:06:28Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUy1NQlZZdjdKc3ZzTThuVHpZbnlBa3p5Yk0wTlhGVVI2T0lYa2VGODZxVlVSVXRMbjZuUHRHdGJzVk91V3pwRlhJZFEwazBLcWdoNEVxckY2UGNORTR3OWRrYS1zY1JIREdRS1Z6X3BYZkl3OXE2RUFGVFpwazFRMEFzclp3NW9FUDBSRGFUQ2V6c0RHUkpNVE1zYWNpUlFBWGZoRGpyd0pOc1BYa3gwZ3pB?oc=5",
+   "tags": []
+  },
+  {
    "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
    "source": "Investing.com",
    "time": "2026-12-19T06:46:34Z",
@@ -645,41 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain",
-   "source": "TradingView",
-   "time": "2026-12-19T02:34:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGMwdWt6dm5reHJ5VTZTdDRGSXB4SFhKaE5RQjViZXRFcERSSGF4Q1dSVnVaakl0T28wcnZSaDdVYUo0c1ZxZmNhRnlWWXY4OF9nVmcydFNXam9uN2d4OWRuMVJYSzVpWjVDQ3JEYXBmUnNSRUhzSEtrV2JsOHltaHYtM0xMa1FIX0JvblJnVzFPQmRkMGpWeGtQd1ZITVJqOHR5a1NHaS1RSkQyRWpNV2FVMzNpUFdJcTRIdXlOZTBSc1JxNmdQOWtOcWQ0M1dzbUJINkpQXzdwWTRxaVE?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "source": "Reuters",
-   "time": "2026-12-19T02:21:46Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds",
-   "source": "FXEmpire",
-   "time": "2026-12-19T02:21:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
-   "source": "Reuters",
-   "time": "2026-12-19T02:15:49Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
