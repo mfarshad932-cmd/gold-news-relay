@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:33:08Z",
+ "generatedAt": "2026-12-19T11:01:30Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -86,22 +86,23 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 27,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
-   "http": 200,
-   "items": 21,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 16,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
@@ -126,21 +127,30 @@
  },
  "items": [
   {
+   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "source": "Al Jazeera",
+   "time": "2026-12-19T10:35:14Z",
+   "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US Treasury lifts sanctions on six companies and nine tankers",
+   "source": "The Times of Israel",
+   "time": "2026-12-19T09:56:15Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU1hSXF2WVhOS3o5ZmJPVmZuNWw0SU9QNXJNVUJBVnVzbWlqQWtaQ1lIZXBMLW9YckdDLUpaTGwtOFViR1YxUV90SGJzeUFJNzYwbTA3RkhPRnBROHVCc0dRRDdKeTU5SURsLVNTN2xFNHMxd0N4NU9oZXkzXzE3X3lpQ0tFbF9meUwxWnotbVZIY0VVcExwUG9JM3FHUXV1NHJRcU1iUlBrd00?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
    "source": "The Jerusalem Post",
    "time": "2026-12-19T09:39:40Z",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SR1A1ejRDNVBaNW5peWtRS3FMd2pzMjBCTXFsNmhMWGxNRWVXTTFqN2hmOTFyeXNWbngydHpjY0xBcVFSU3UzSVVJeFR2OFdENzRydzBGRkZuZ1J6QWZaeXRQNGctQ1pMR2c?oc=5",
    "tags": [
     "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "US Treasury lifts sanctions on six companies and nine tankers",
-   "source": "The Times of Israel",
-   "time": "2026-12-19T09:34:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU1hSXF2WVhOS3o5ZmJPVmZuNWw0SU9QNXJNVUJBVnVzbWlqQWtaQ1lIZXBMLW9YckdDLUpaTGwtOFViR1YxUV90SGJzeUFJNzYwbTA3RkhPRnBROHVCc0dRRDdKeTU5SURsLVNTN2xFNHMxd0N4NU9oZXkzXzE3X3lpQ0tFbF9meUwxWnotbVZIY0VVcExwUG9JM3FHUXV1NHJRcU1iUlBrd00?oc=5",
-   "tags": [
     "SANCTIONS"
    ]
   },
@@ -614,15 +624,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-   "source": "Al Jazeera",
-   "time": "2026-12-18T23:01:57Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
-   "tags": [
-    "SANCTIONS"
    ]
   },
   {
