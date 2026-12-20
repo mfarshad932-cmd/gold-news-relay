@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:44:41Z",
+ "generatedAt": "2026-12-20T19:13:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "investing_news": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -86,23 +86,23 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 34,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_yields": {
    "http": 200,
@@ -126,10 +126,28 @@
  },
  "items": [
   {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "source": "CNBC",
+   "time": "2026-12-20T19:06:43Z",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Opinion | Free trade, not tariffs, made the South Carolina miracle",
    "source": "The Washington Post",
-   "time": "2026-12-20T18:39:45Z",
+   "time": "2026-12-20T19:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVFXLXExRkF2QnEtMXpmaWlqWnQ0azJZVjAzMlluVXlYbHFydS1iV0J1U0xUWmloMFM3cGxSRVYzU1piZ0xjZUowckdEYWlqQ2NTQmtOendOVThTbS1VQlhiazBqX1RuQ3N1YVhaMjgzVjhsclkyX0I1Q29GZWtGRy1leENKbV9ONlU2MnU2ZXlQUHd1YnNibnl4dC1uUmJVTUJxUA?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Summit season ends with thin paper and thick risk",
+   "source": "FXStreet",
+   "time": "2026-12-20T18:30:08Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTZ0Z0RHbkFyZlpabTEyOFNxWFp5RGdOcWFrZ0thUmVVTHFocVRHRnVQQWVpYWdZenduejc3d1JEbXp3NXFMUGtqMmdnMUF3ODgxcHliZC1oQnVLTXoxbkkxejFORzNrZFdCcXhBMm81SHBkYjJiTDg4WExsNlZMUnlla0xVOHllNEVwZVRBcHd3X3ItWHlscXU1Tjc?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -142,6 +160,16 @@
    "tags": [
     "USD",
     "GOLD"
+   ]
+  },
+  {
+   "title": "The Fed is fighting inflation with one hand and fueling it with the other",
+   "source": "FXStreet",
+   "time": "2026-12-20T18:19:40Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMVZWdzMwUGtfQmNFekt3aGc2RHd0eXVUV01ZQ3R2eHh0aHUxSm82X3FtZnFKZkN6NWxROWREb0RhdHh4MTBONVRaQm94QTdjLVI2SE5WVHpkdXhzNk1Za0NjbUlibmpfTDBEaklmYWw5SFNHcEg1dmQ0SjBuMHJyLVRKNUQ2OVlfT2Nzb2xJcVhjdTBtdVZNVTExR1luTGlpaC1HdFNQb3dIZXR4bndLcHdRRDhBZGJ3Tnp1TQ?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -176,15 +204,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-   "source": "CNBC",
-   "time": "2026-12-20T17:39:54Z",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -248,6 +267,15 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkhZZ1BXYXpSYlRQMnRwNndPWWd6MUFtSXZxalJoR3FIQ3NxbGhpd1c4SnBGdGJYS3MzYjZqUFpvamxSZWd1QUhsODB2R2ZyNVF1RnFYMU1CMGlEa0VOOVFGeWctODJRLWlfXzh5eUhERlV0dEYyVnlOZ2FfYUlvT3FSZ2VzV19qZC1DSG41UzFKS29xRzhVckNyLXRra1U4X0d3?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US lifts sanctions on 6 companies, 9 tankers",
+   "source": "The Manila Times",
+   "time": "2026-12-20T16:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalFJTU45TVowbXQycExhUjl6VmdJUEZuUXcxdDZpRzRlQzRQMkRFQzJfYjdLOEVYazhVYUxWUFhIT0luamNnTjhxVmwzOXloc1luRUNxeFp2TVZBU0NYV2NRdEdiTGwwaV95WDdpQnlsNkJ5T3FmMlNHR3NXU0lvOUlsNmYzazhjTjczSWMyWXh1ZWhRMnQtaU1KLXotTEZRM0hqV184NGM0aUFlWTZUcWJqVDlIemvSAbwBQVVfeXFMT3g5anlQdW5Fb2FLa05HR21XQ0U3bFVBRUM5emUxd095Y3pWSS1ibWdDb01KNHc3MXFYcF90MDZvcnlYNERKUk0xYmkwTFBhSFl1X3p6TTR5TnI4ZWc0VExqd0xDWmc2ckkzZzFlZFdqcU5zc3BDbUJzQ0FkdVp3ZlNsQ1I1Q2Y5RXdxRnI4UFR2ZzAzZXFOcHNJcHYxdmZsdTROMkhvSi1vRDh6dGF5QzA1ZVprMHNvUVUxTWw?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -637,33 +665,6 @@
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-20T10:16:49Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTF4ZlFPdTA0ZzRpWmEwVmVhZHpIbUZFRlpqQWpyTkY1WlNmNUxNcFhTV2wxYVA5TnpKVWtFQmU5aVZ2emtKWmFiMlNIN0JXMl9nZ1NaaGc1dFZvNzE3ajJ2MGFVRDkxaEgyS082LVJIdFZwU1VWajJ4bW85cmN0RmhEQmpmQ1U2TTRnWUtJcUZUYnhMWl9VVGp1RjFMUHl40gGmAUFVX3lxTE01RXRQcXhxZ1JwM0poeUlueG1STkNBT1FFSDFlRXN1enM3TE1oWUoxdTNSZHpxdE5YVm9SUkl0T2JzcEtlNWZ3bW5NZ2ZFbjFhSGdBZEc2ODNCS25BeTNKY3dLTHRZV1lubDFZN1gwWElSMzd6N0hnbjdpbmM5TTBBaU14QzNzWFE3R2YyV0d3RGFZZ1dpT253Ry1UMDhhallXQVJQdkE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump set to impose sweeping tariffs on 60 trade partners",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-20T10:09:36Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Avino Silver & Gold Mines Ltd. (ASM) stock price, news, quote and history",
-   "source": "Yahoo Finance Australia",
-   "time": "2026-12-20T10:06:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yWXE2OWFOd3Z3WDNfRVhrQk9wMGtiVDBKZTFfRDZkZ053eHZDSWhDSnBxRjBFYU1RaTl4Wkw2NFZuNmxZcjNWS3lGWHpoNGVk?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "source": "WSJ",
-   "time": "2026-12-20T10:01:24Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
