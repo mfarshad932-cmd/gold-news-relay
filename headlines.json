@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:03:24Z",
+ "generatedAt": "2026-12-20T13:32:05Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -26,7 +26,7 @@
   "bea": {
    "http": 200,
    "items": 51,
-   "kept": 1
+   "kept": 0
   },
   "fxstreet": {
    "http": 403,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 3
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 24,
+   "items": 23,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 3
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 7,
+   "kept": 7
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 26,
+   "items": 27,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 6,
+   "kept": 6
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +126,24 @@
  },
  "items": [
   {
+   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "source": "CNBC",
+   "time": "2026-12-20T13:26:34Z",
+   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "source": "Al Jazeera",
+   "time": "2026-12-20T13:05:44Z",
+   "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets",
    "source": "Bloomberg",
    "time": "2026-12-20T13:00:12Z",
@@ -138,10 +156,19 @@
   {
    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
    "source": "Al Jazeera",
-   "time": "2026-12-20T12:46:51Z",
+   "time": "2026-12-20T12:52:34Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Opinion | Free trade, not tariffs, made the South Carolina miracle",
+   "source": "The Washington Post",
+   "time": "2026-12-20T12:39:45Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVFXLXExRkF2QnEtMXpmaWlqWnQ0azJZVjAzMlluVXlYbHFydS1iV0J1U0xUWmloMFM3cGxSRVYzU1piZ0xjZUowckdEYWlqQ2NTQmtOendOVThTbS1VQlhiazBqX1RuQ3N1YVhaMjgzVjhsclkyX0I1Q29GZWtGRy1leENKbV9ONlU2MnU2ZXlQUHd1YnNibnl4dC1uUmJVTUJxUA?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -201,21 +228,21 @@
    ]
   },
   {
+   "title": "Will shoppers receive any savings from tariff refunds? Experts explain",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-20T11:31:52Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjRZdGJOdnZaZWZTa0hpaUJLQ3RFSkNreG1FaklxWHJMNE9EVEZISlpfZVY4aVlXekdFb3NHcE1LekZUYTdwU2JRX05tTlN4SlVOalBGUnBKZ3BEQXJLVERENGtUYWRJdnNHYVlsbzJiUzVNMVZNRWZMaUt2Tkhrejc3UTBmb0xYdmhLbGtNYUJHNFZiSzBRdF9wSlNXNjJVdk81RFV30gGrAUFVX3lxTE5FbGI2YlM4MHA1NzdjcFRqZ3AwdEpERFQ1bFBNZGFLMTJ5aTVHNzRDTGs2NkNwZXFQTHBDbjhiRUJNZFI2cms3Y3Z3REU2eVEtM2tuMlZWYUxmanE4MTRnWFdNaTExTUV2Y2JjRDZyNGpCeWs0ODl3aUJScGlUTGFWTVVxby1MVXpVWnZFYXpBOEoyc0pIVlFKeVdiTEF2dmVCY3Z0cDZPa1ppNA?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
    "source": "Bloomberg",
    "time": "2026-12-20T11:30:00Z",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Opinion | Free trade, not tariffs, made the South Carolina miracle",
-   "source": "The Washington Post",
-   "time": "2026-12-20T11:15:58Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVFXLXExRkF2QnEtMXpmaWlqWnQ0azJZVjAzMlluVXlYbHFydS1iV0J1U0xUWmloMFM3cGxSRVYzU1piZ0xjZUowckdEYWlqQ2NTQmtOendOVThTbS1VQlhiazBqX1RuQ3N1YVhaMjgzVjhsclkyX0I1Q29GZWtGRy1leENKbV9ONlU2MnU2ZXlQUHd1YnNibnl4dC1uUmJVTUJxUA?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -343,13 +370,6 @@
    "tags": [
     "GEOPOLITICS"
    ]
-  },
-  {
-   "title": "Treasury pushing plans for $250 bill with Trump's portrait and signature, sources say",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-20T09:47:28Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2NmbTVQVUxOTEJtaXI4VlhjM2t4cm9EZVotRDk0elh4MFhPanhXMGNfbGM1cjYzU0I5OERZZXNKUzBJOE43ZmtKRF9rT3VuU0NadzFXcjZGVUVFd1RiQm05Z3psMjJGM0JYLVhoaTRqWWJ4d082OEpuaGFVR0VMRmpxY24yOHpwTU1wZkY5VzdReVNBbHhuVnh4amNSX3NkaFNycWx2SUbSAa4BQVVfeXFMTUFEUFV3dS0wM0c3ZzBFUmJMdFJISUhJWDFidmE3dFl4MExOVmFQQlFtU0tGWkZEUk80U3ZaOENmVWRsUm1sQ29PNlpfdENqc1NGX3FMOFMzczR0NW81UVVZOVJEczhTbk10WTR4QjkzVjdlbUQ0ZDdsUW40Rkk4XzdFSms5eEZqSjVoMldnQndiaUc1WEpHbFlqQ1JqMGxMTFFSdFY1M3ZKV3VZS2dn?oc=5",
-   "tags": []
   },
   {
    "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -526,15 +546,6 @@
    ]
   },
   {
-   "title": "Why are US servicemen leaving the military?",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T01:17:19Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZ5OV9XNk1sTXlKZ1JEdVAxalo3TVB2bHZ1LTNhMTNUXzJCbzl0Q0lLTHhnTklESTBsM1hRdXBRWTdYRm9JelpyaVhYOFgtSzB2Q2pNbkkyYVRhUkthZGtsQXoyLVBYNGtTdVEwakx2NC13UFFjcDR1WEU3bUE1QWFvWHRyVmtLVmhNVjdrQVB0b0UwalQ3TkR30gGfAUFVX3lxTE5KbW9MNjNySTllWk9zRHA3OUJFcHo3X2RTRFJUUFVuVVk0U2ZNc1VUeVRsSTRPOEdBQk5CVkg1TUc3TlZxZFJVM2V0X2JySGxqWkJ2TF8tZlF2aDczbG1QaTVya0FfbER6bEJKd1JXTnNTQTk2V21zOUpTRmY1OUZ5aFJPWFBHN3dqODAtYlJTQlVwSUllUG5TQk53dzB0Yw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Contango ORE Eyes $120 Million in Mine Cash as It Plans Debt Paydown, Project Studies",
    "source": "TradingView",
    "time": "2026-12-20T01:12:00Z",
@@ -644,15 +655,6 @@
    "source": "The New York Times",
    "time": "2026-12-19T20:04:12Z",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Hamas official accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-   "source": "The Times of Israel",
-   "time": "2026-12-19T19:51:41Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUlhN3JWTDg4dk90dGVTdDFBZS16akZoQW44bGRmVU12RWpVTWpXTGJhNTlWbk40Y3pMLVdackJyTkdXZXFUbGFMVTd1Z3l4QVJFMDBrNGEtTmN1cXM2MG5xWUxSVWJRR00tWDNsbHJyeXV4OFRadU16cE9hUFB6bURIUUJnUDdETUs0UWdZaEo4UnJiMGFKc0FIamRTejRyTWpTMtIBqgFBVV95cUxQUU1XeXMwTXVNeWIxTHJEMGdncWhKZ1VNOHd2UUNOQ3B0Z0d4eTNxYUVKWmtvOVhOSzJmUWR4OTVXWndXVkJNRlFHRkI3WjNGd2VzNDlFMUNVMHJJcWxLS1JxYWo5dG9EUF9WNHFETUVMUUZXanRSM3d3QkR2MTVieGRnanVEc19uMDNnX085OFc2UVZmSks3WVkyUHZRZG52V25NaTJCYWt6Zw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
