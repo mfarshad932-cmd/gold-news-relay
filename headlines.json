@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:08:44Z",
+ "generatedAt": "2026-12-21T16:37:22Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 21,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 18,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 16,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 26,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 15,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 8,
-   "kept": 8
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +134,46 @@
  },
  "items": [
   {
+   "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "source": "CNBC",
+   "time": "2026-12-21T16:32:14Z",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "source": "MarketWatch",
+   "time": "2026-12-21T16:10:00Z",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T16:08:03Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
    "source": "CNBC",
    "time": "2026-12-21T16:02:38Z",
    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T16:01:21Z",
+   "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -334,15 +378,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQkQ1TEw3VHc5SkJPdmNYSFVaZzJtSUJYWkwzZ3VJdkRyT2JwWEVYbWdvWmNiMlEydTNYczZHeW14QUlOeGE0MkVlUFRJTWVwaFZWQXFUdHp1ZUsw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasury yields rise as holiday-shortened week begins",
-   "source": "CNBC",
-   "time": "2026-12-21T14:05:11Z",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "tags": [
-    "YIELDS"
    ]
   },
   {
@@ -649,31 +684,6 @@
    "tags": [
     "INFLATION"
    ]
-  },
-  {
-   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T12:14:03Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekVGREE3OTVlMkxFZ1RQNlY4OGEzTlR2M0xTMkdSSDEyNFdPN2NaNTR2dlFrVlk2Unh1WGl4T0dLSnFjc3ZOSzNCcmw1dDVTM0V0Zm9NQU1lT0tRMURqM09hb1lUSnhQQWtIaWNLb2R1cEUteUFSb2RRSUxOanRfS3hHQlNrMHJjZENtcjMySThRV3JrUXVJS19iWTQweV8tMWVZWDN2VWhLcXPSAbABQVVfeXFMTUFxZ2wyUm1kdGtPYjIzNFlFbDdWUzVkTDZsVjNCMDR4UXN1UlJJRW4tVEwwbWtZYkJpcjZGdFlSNVNadmk2Ym9JSzhCemtOc1owME9HbGZObXRIdVJlUUZ6aWJMM3ZqdzFLOElSSVhWdURzV2Vfc3NBS1N5N3ZmVGFNNkk0aDhNemFyN3lqUHVQWndaZWFlX05SNUFoaVFka0RMSlBwSUpTLXliTmdYVm8?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "French FM enters Gaza, calls on Israel to lift blockade",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T12:12:28Z",
-   "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-   "source": "Bloomberg.com",
-   "time": "2026-12-21T12:06:21Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-   "tags": []
   }
  ],
  "fedCalendar": [
