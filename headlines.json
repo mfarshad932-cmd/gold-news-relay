@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:37:22Z",
+ "generatedAt": "2026-12-21T17:05:45Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 4
   },
   "aljazeera": {
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 21,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 18,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 16,
+   "kept": 12
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 26,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 5,
+   "kept": 5
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 15,
+   "kept": 12
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 4,
+   "kept": 4
   },
   "fed_calendar": {
    "http": 200,
@@ -136,10 +128,56 @@
   {
    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
    "source": "CNBC",
-   "time": "2026-12-21T16:32:14Z",
+   "time": "2026-12-21T17:05:01Z",
    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "Crude Oil holds its gains as the SPR falls to another record low",
+   "source": "FXStreet",
+   "time": "2026-12-21T16:53:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZU5kb3E0dWZXeGs1eE5ja2tWRVU4UHdQUlpfWUJVaWcwak1JdXhMejRCRzRTNklqRXJacnpDUy0wU1lLeGh5X2RlS1pTalR0UDZTTXI1OUJ1SDVoWVFQNnFydEVyejlKcTVmSHhRS2tNYVgxM0ZsaDRFX1BOTFZzZ1RPZ1IzazFxcVdZdnVXOWQ2T3FfZHhqbVBfeW1FY0NxN0NSQkF1OFhNd00?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Bond yields rise to start Christmas week",
+   "source": "The Hill",
+   "time": "2026-12-21T16:48:00Z",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fS2luZnpLekJlMXo3S1NsaUlid1N0RTJNcHcteWRrQ1NRYnFLR3E3UEtJOGVhUXd2UW1aMjh1ek0yWkxmNHpWSlIzUlh5N252ZFNxOXN6N3NhVm9FclRvT1pYdU9XVEwyMkptVGYtWkozTTRZYkFZM9IBfkFVX3lxTE5fRFJRemVsZmVhU05MdmV0SEw1MktzaklxN0N2R2VXeDBUcG41RENoYXVzc0VtQlZ1Q1F5QXVfeG1oMzFSZG04eHBhbVkwU2V5NzV5cnhkLU9hV1VVbEc0Nm9SLXZnUDZzYXpyTW9wTzRPYmptVVpDRzE4TlFFZw?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T16:47:27Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+   "source": "Bloomberg.com",
+   "time": "2026-12-21T16:31:31Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "source": "The Guardian",
+   "time": "2026-12-21T16:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFOWGx2bS1zN1hKR1ZlR0h4cUEzM21nNjluSHpUZ1RFakZpenJNYW1GNzNqT3pURjdJa3B6RlVzTVFjZkh5bGVRby1zMHBGWTQzQ2U2Vkx0UG9hV1hZTGhUT3VCTEF6ZFdGWFlQU2FMX0pVOHNzLTVWaFpXQl9Zdms3MjlMNEF6NGNVSU9wc1IyXzNlYUdjRW9LSlBib2FnSXo0?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -170,6 +208,16 @@
    ]
   },
   {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "source": "The New York Times",
+   "time": "2026-12-21T16:02:04Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3E4LTN5eWxTdzZHeVcyOHJwWHVPbkEzMjhOX24tVUpPMDR5M1M3RHdDRnREVElzYVFIZDdyQnhpa0ttX1ZvcTJ2TzBHN1RmdUtPQTR0RW0zcm15X094TjVIdlNlZmlmdk9TeUJ5S19FZEpERGx4NkRQZHlFSV80Y3RUMDlaaXE5czVBYVZn?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
    "title": "At least three killed after Israel shells UNRWA building in Gaza",
    "source": "Al Jazeera",
    "time": "2026-12-21T16:01:21Z",
@@ -182,7 +230,7 @@
    "title": "Who's coming and who's going from the FOMC's voting members in 2027 (TLT)",
    "source": "Seeking Alpha",
    "time": "2026-12-21T16:00:42Z",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdWlWSEVCYXFxa2dFZTZWcGVYY2lEWHVxc2lydzIxVHRJUzN5SHVFb0FTLUlXSkZCNzdlUDZOWkdDMlpxWnlEcjgzVGlQQkFQeUM0NHpJTWRVQWxidFBIczRpOTNlRzM4OFpiOXh0X0tleFRLYmhwY1ZLUzlfaEU3Z3diZmczeGZUOElUUU8taDdFRS1yd3FrYmpMbkx0NkdFT1VPeHNjbUhVZEZqT2U3YUxlbXZReXlIYTRSSy03SW41bGtMRXZJS3hrYW93YTVIa3hBaUN0MWpfdUJnVDNzbW9yOXlZOV9jbEpfSmJuWFhJVmJqcUtLa2ZvRQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeE15Ty1ZSExyRnFqcGxjZnIyQjg3MkxXal9ncWJRb1doZHJRY1A3Z2wzRHJaTDQ3OHBzcTBhOGxZQjItVlA1WG5Fc0lJT3dnRXlabC1UMkJKNFZRRGdQY0ZfQW82cmtxc0RVS09VbHlQaEMyT3VyeFFLS3l4ZWZSaDVHV3FSSS0tbzVjQnJ6ZWFMY1NrZWRwSDhXeFEyYWlUWFRTMg?oc=5",
    "tags": [
     "FOMC"
    ]
@@ -212,6 +260,15 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc3lMY1FUZkVQdkJQbk4tcFJjZnBoVXJBNmxDblFtUkRHYWJObHU4MGdMYWF2a0ZydzVjTHVoVDdRMTFPSWg4OEJKTmpHZy12ZlRIUjhpLXlfczlHVVpwd195TGpJQl9fcDh4MHhpVEFfblByZXFDU2RLMTBWcGEyTklIY1cycnJaT1RmaWoxLXR3VTRnSzRxckhiN08wOXc?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
+   "source": "POLITICO.eu",
+   "time": "2026-12-21T15:40:00Z",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Z0o3c2FnZmtnUXcwMnFhcjlUczMwbGpRUGtxM25MYTZuZ2NkVHgxZ3RhY29ZNHJIWi0zV3NsZEF0OFR6akNvdGszVUdJSk1WVVhhMWU3eTdlWkVXQmVVQzN0OTZVYkJkWVBPSw?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -279,10 +336,10 @@
    ]
   },
   {
-   "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-   "source": "The Guardian",
-   "time": "2026-12-21T15:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFOWGx2bS1zN1hKR1ZlR0h4cUEzM21nNjluSHpUZ1RFakZpenJNYW1GNzNqT3pURjdJa3B6RlVzTVFjZkh5bGVRby1zMHBGWTQzQ2U2Vkx0UG9hV1hZTGhUT3VCTEF6ZFdGWFlQU2FMX0pVOHNzLTVWaFpXQl9Zdms3MjlMNEF6NGNVSU9wc1IyXzNlYUdjRW9LSlBib2FnSXo0?oc=5",
+   "title": "3 Industrial REITs for 2027 as Tariffs Drive US Supply-Chain Shifts",
+   "source": "Yahoo Finance",
+   "time": "2026-12-21T15:12:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1VXa2tTSFlhYnB1V2NGUmoxS3VzUXpDQUR0cnhvN1k4RjJld19JZmU0X1V3U0xJVEo2WTdmNnIwMFIySUh4RzBKRll6N296Y1JtYU9Oa2drMFNrY1lfMk1NVzdMakM0SGNiT0hSakNlcHYtZXhGWl9Ld21aaGRHUlFoc3dRWF9ROVZkVF9wdDhOdXVWbDZHNQ?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -290,7 +347,7 @@
   {
    "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
    "source": "The New York Times",
-   "time": "2026-12-21T15:08:49Z",
+   "time": "2026-12-21T15:08:50Z",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZaHhzdDdEeEMwVDBCVlgyQk9QMEFzNWRlT2Q1NFB2SC1GNjA0Q1NWUkowLWNzTHExSUJ6Y3VhZlRUSkRONFdjTW51al9OT2k4YjZRVEV5Z3Nra1VneHVDQ29YcHhVdktNSUlFVEFReGlVWHBTMjE3Vw?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -304,16 +361,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "source": "Bloomberg.com",
-   "time": "2026-12-21T15:01:31Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
    ]
   },
   {
@@ -356,10 +403,28 @@
    ]
   },
   {
+   "title": "Oil prices advance as Middle East attacks outweigh supply expectations",
+   "source": "Reuters",
+   "time": "2026-12-21T14:31:28Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War",
    "source": "Forbes",
    "time": "2026-12-21T14:30:00Z",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Romania faces ‘full spectrum’ of Russian hybrid warfare as drone attacks intensify",
+   "source": "CNN",
+   "time": "2026-12-21T14:20:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDBLYlRkZU9mc28yVFR3dGFQVWtFRjZqUUp3dWN4RDZ5SlMtN2NIalhlelRsOWJCd3VTWjc5VzNpQUE3ZVlzUndjbzBfTUR4RnRSV05zUVd1U2RPWVM1RmJVT0drcURvX3o1WjVQQXl0eVZaZ1ZrLWFzcEhZd0plcXRaMHlpbnFJQ2hz?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -610,79 +675,6 @@
    "tags": [
     "INFLATION",
     "ECB"
-   ]
-  },
-  {
-   "title": "Gold Options: What 1 Standard Deviation Costs per Contract Next to Margin",
-   "source": "Investing.com",
-   "time": "2026-12-21T12:25:00Z",
-   "link": "https://www.investing.com/analysis/gold-options-what-1-standard-deviation-costs-per-contract-next-to-margin-200693998",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Oil prices stable as caution remains over Middle East backdrop",
-   "source": "Reuters",
-   "time": "2026-12-21T12:22:28Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Is Kinross Gold Facing Margin Risks From Higher Unit Costs?",
-   "source": "TradingView",
-   "time": "2026-12-21T12:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0tQZDVBY2NLdndyUmQtZ2JnWkV3bTFaNmVuNm15YmhmaEVvRTlldjVUU0VGWXA5TUs3LWdDcEE3Z0dVdnVJYk1FZy1sSndfeXprM2czYW5LWkhJOTJNeXBDNEowdk5BUnpnbEs5QVdoNXpSZkU2cW9tQm9Lako3LW5PRlgtWGFNa3RKM2Q5Ykx5MEx3emY0Nk12WXltN0NsQXpRUzY3NDl4b1U1X1gwbmphVnY?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold coins tucked away at home sell for nearly £70,000 at auction",
-   "source": "BBC",
-   "time": "2026-12-21T12:21:30Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IZTJVYTl4dDliUXZjZWJ3M0wyTmNfMUY3eE1ZNURkd0lhWTl4Z2kxQTBybUNTWlhVVURfVGV0WktQU09Lejl3WDlLVE1LTGUwX2NzTlpUWTFZemc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
-   "source": "Investing.com",
-   "time": "2026-12-21T12:21:00Z",
-   "link": "https://www.investing.com/analysis/goldman-sachs-sees-upside-risk-for-oil-after-30-price-crash-200693997",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "WTI Oil holds gains above $80 as Hormuz attacks revive supply fears",
-   "source": "FXStreet",
-   "time": "2026-12-21T12:20:43Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1RGazRfa3VRQ2E5UnhxeHRadWdpUUVEVk9NQnZwX3E0SmNKV0VZTGdWeWZlQTQyUFV1S0hiU3ZjaWQ5NUZBLUpielF2cVl5OHhieFMtSXJ0eHdYWk0tRGdEVTlLZmdsQ25fZUJibW5tb3NCN2ZsTFlVYnFwVlN6M0pkVXl4MWZUQks2M3J2MWdBRG1iVWY1X1ZaYjlwcU9pX2tOSkM2c3J4NDY4d2c?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T12:16:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ0N3AtampMZV9UMzc1UTlJekZYX3o4ZWpmZ09qVVNZVEFvRDg2T3ZQQzFhWmpKaXhoVXZFUFlERV81VVk0WE1ITWRkQURKazJTSHMwT09mcExqQ2ZuZ0xxNHBTLXVvdjNKY2dYc1dfLWNYV2VDSThoQzNETUlqdkpEeWhobzZDVEY5Z3hXcl94aDFGLWhnTmMxQWozRFJpR0040gGoAUFVX3lxTE1GZHYxWG5oSEhXX1hncXNLMk5wZGdzUEY4bjNMQUZJYXFHOEF6aGlnclZwTGZraGtkbXgxU1NtVHZES19RZ013bjRUeURpOTgxdVZiU0djekkzeWo2S2N3RkY4aFN1c3BMQWdQV2ZRNVB6ajBFenFNWjBSQXM3bkZzR2tMMHZCcHRNeG81Qm9UUC1hRWNyM1ZON2RocUxVRkNVRm1PT004QQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Italy’s economy nearly stagnant amid inflation and rate pressures",
-   "source": "Investing.com",
-   "time": "2026-12-21T12:14:14Z",
-   "link": "https://www.investing.com/news/economic-indicators/italys-economy-nearly-stagnant-amid-inflation-and-rate-pressures-93CH-5098073",
-   "tags": [
-    "INFLATION"
    ]
   }
  ],
