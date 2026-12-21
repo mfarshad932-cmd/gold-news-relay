@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:49:49Z",
+ "generatedAt": "2026-12-21T22:18:14Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -62,11 +62,11 @@
   "bbc_business": {
    "http": 200,
    "items": 49,
-   "kept": 2
+   "kept": 1
   },
   "bbc_world": {
    "http": 200,
-   "items": 35,
+   "items": 36,
    "kept": 4
   },
   "aljazeera": {
@@ -81,28 +81,28 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 22,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 19,
+   "items": 17,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 14,
+   "items": 15,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 28,
+   "items": 27,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 6,
+   "kept": 6
   },
   "gn_yields": {
    "http": 200,
@@ -126,9 +126,85 @@
  },
  "items": [
   {
+   "title": "Trump imposes 100% tariff on US anthracite coal imports",
+   "source": "Mining.com",
+   "time": "2026-12-21T22:13:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWkxOUpNSnBIclJ2LUVvclBjRERRLTFSSUxXUW5hbFFQOXgxeTFHUzBXRnZYN0xuY2VHR2o4S2FjNHgxUHJjREJDa0ZEb013WmxfU25zY0Z5MUNwTU5ISjI0LTRodnFwc2xnYkEzLU5OSl82dWMtOTg5bkZVdXVDWE5EZzAzYTZYa1E?oc=5",
+   "tags": [
+    "TARIFF",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "source": "CNBC",
+   "time": "2026-12-21T22:08:11Z",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "source": "MarketWatch",
+   "time": "2026-12-21T22:07:00Z",
+   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Brazil court rulings divide rare earth developers",
+   "source": "Mining.com",
+   "time": "2026-12-21T22:04:34Z",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeFhrWVpyand4MVdLUlF6aFNkQ1p0MktXajA5YU9nY3BfWndMajNoYUcxY29VZ3lfYjF4MVpiazVmcXZqRVJFYWNIcC02clEySXV3NDUzS2JIZVQ4N1hfSlMzMDBLUWpRZGtCdUxDbWlvb09OV2x5WHdBVmh1QQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "In Iran, war and U.S. sanctions lead to medicine shortages",
+   "source": "NPR",
+   "time": "2026-12-21T22:01:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblRBcFVjblZyUDhQZ3VLSEV3Y1czUnlOeDRMYUlzdTdNNXJ6dF9fUF9RTEpQcUdHLVZKWUQxamRydGZwTTQzNWUxWTlFZDBmckFVRDVnZS01aDRZbVZjaWc4cGl2Qk1GMW1Makd2alVIYXVGYlMtcHdlSXlUWWNvdHA2TDBCQjZHcVRYVzF1SWFGNDlWTWNtMU5iSmVWYlFVcXBV?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
+   "source": "The Washington Post",
+   "time": "2026-12-21T21:56:15Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUQ2VDQzMUFKWEZ0TXNzTXlTUGdaNVVMTzgxd0hjWHZhMGhDejNPc19qVjdmbHhKQV9FcEp4NFZmaHZmSXI1NS1OZ1dFMm5GV2Fka3IyMzZCQ1Q1RXEwN01lSVFVTlYwY3pQSE1teHUxY1ZoU2lXWUlOVUhOcVVZUTZHUjdzdFhvQVUwMWM1ZUgzdEtKc1dYSEk1X2M4MkJwNnNCTFRGMXBmUmNyUzR1Mzh6bkZkRDVsejhldXUzdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING",
+   "source": "Kitco",
+   "time": "2026-12-21T21:51:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff",
+   "source": "investingLive",
+   "time": "2026-12-21T21:50:57Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEZiVVRoOVIxa3FZdC0wRFZubzNXN3JHcWN1MjF3dzZsdnFQWDZLRGxnbm5hUEFWTzFlSk96a2M2elBhSGRRWG45Q2dCa2FIdHJ0NmlDSklMWVRLblA5RkdvS29WdG5KbEFjaUpmRHpuQnU5bVU3MHd6REVJZzFzX3QtSV9STU9ZTHJlZUJ1MVBQQS02aHpfcFhyamFjUmY3YjZEYmdGVWN5cFQzTW9MYmQ2WlJ3TDBkVXhZa2I1MGViWURSd1czN3pDVE1EZzBOamc?oc=5",
+   "tags": [
+    "TARIFF",
+    "CHINA"
+   ]
+  },
+  {
    "title": "Trump imposes 100% tariff on US anthracite coal imports By Reuters",
    "source": "Investing.com",
-   "time": "2026-12-21T21:46:42Z",
+   "time": "2026-12-21T21:47:42Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejZQeXdDT3BrSU1yVnNQMUJXeThWOVJnSkVIRS11amlNUmV1Q1lhZTJ0WTk5ZU9FS0E1Y1FZYjZOMmN5bTN4SkRoaHBxZW9UWGN2QXlmel9KOHNGYWZvLUQ2a19xUmxTTGhzT0Z1LTUwNXZUbmZTUm45T0ZHaXh5ZC1xSVIxajNSR2pBZVpBdnhZdVM5VFV3dVZXQjB3azFNTjF1dVpCMWF5Z2tJdVFj?oc=5",
    "tags": [
     "TARIFF"
@@ -139,15 +215,6 @@
    "source": "BBC",
    "time": "2026-12-21T21:43:20Z",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "source": "CNBC",
-   "time": "2026-12-21T21:37:21Z",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
    "tags": [
     "TARIFF"
    ]
@@ -168,6 +235,16 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFOWGx2bS1zN1hKR1ZlR0h4cUEzM21nNjluSHpUZ1RFakZpenJNYW1GNzNqT3pURjdJa3B6RlVzTVFjZkh5bGVRby1zMHBGWTQzQ2U2Vkx0UG9hV1hZTGhUT3VCTEF6ZFdGWFlQU2FMX0pVOHNzLTVWaFpXQl9Zdms3MjlMNEF6NGNVSU9wc1IyXzNlYUdjRW9LSlBib2FnSXo0?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Escalating US threats against Cuba raise fears of surprise attack",
+   "source": "The Guardian",
+   "time": "2026-12-21T21:25:00Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjZ093VE5MWWZsQ3pFa2ZoanlXMUJQcGpZenNwazd2Z0JBY2J3djJpRWZRTHBsN25aNllmbjRCU1FKenptZ2NMYWtJTVVhWENRZ3VfTjhPRVp2WUpZODVOTm1ac1NCR056bm9FRTBwWUcwaWJ4Z1NiWW1tSHZFMms?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
    ]
   },
   {
@@ -254,15 +331,6 @@
    ]
   },
   {
-   "title": "Congress votes to ban prediction market bets on war, terrorism, assassinations",
-   "source": "The Washington Post",
-   "time": "2026-12-21T20:35:49Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUQ2VDQzMUFKWEZ0TXNzTXlTUGdaNVVMTzgxd0hjWHZhMGhDejNPc19qVjdmbHhKQV9FcEp4NFZmaHZmSXI1NS1OZ1dFMm5GV2Fka3IyMzZCQ1Q1RXEwN01lSVFVTlYwY3pQSE1teHUxY1ZoU2lXWUlOVUhOcVVZUTZHUjdzdFhvQVUwMWM1ZUgzdEtKc1dYSEk1X2M4MkJwNnNCTFRGMXBmUmNyUzR1Mzh6bkZkRDVsejhldXUzdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
    "source": "Reuters",
    "time": "2026-12-21T20:35:27Z",
@@ -276,6 +344,15 @@
    "source": "Bloomberg.com",
    "time": "2026-12-21T20:30:48Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUZZV3V6X1hENFRBRzNDc3pHNVYxaTJIN3dUVzRzZnlnSE91Wk40ejQ5Q2c2YUtvRDZrNVRSdHY2Ml9NaHNWandkNGlHMnRla0JtNzljOXZlT1I3d1ctdy1TX1VyZExIQkZOWlNPMGtCVS1zLVFuODZjem1fQkFSMFM0OWNtUXFQVkh0Z2pBT2g3cnhfZ3gzeUpabTJqV21oOWE3cXMyV2VBbVlxaTVJ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Why a defense policy bill stalled over Trump’s Iran war powers | THE HILL EDITOR’S CALL",
+   "source": "The Hill",
+   "time": "2026-12-21T20:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWJDSTdGTlZwTDJPYjgySmVDX0FiRS1XWVZrVjN1Uk1SQlJ5WmFlYWJ2OG5TTmNlaDlaRXVoRS1sZnJZUUFPdFA0Q212WVBQM29VVHo3aUtPb3NlM1VfWDRHTXZVUU5MUm1nUkg5dUY3QzVZS2RHeDdtQlFDTGtaMXZSeTVLVXJtOGNxTW1zLTNxSkx6UW9seVdFckxYYVpzNjg2YUs0ZEJzS3dqRHhHUmtiZVNqdWltX2hRMTkzT3AwZHBNbFFZQ1VMZUZycjA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -318,10 +395,10 @@
    ]
   },
   {
-   "title": "Why a defense policy bill stalled over Trump’s Iran war powers | THE HILL EDITOR’S CALL",
-   "source": "The Hill",
-   "time": "2026-12-21T19:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVM3dG1saE1YWUd4MnV4RjBndzR4SjN6WUJzTklER1o2MDJlV2VTTkFpVlN5RDZZS1ZpQzFEbHM0aEZpVkU0THVIbDhuZ3BYZHllT01Cc3hwSzZkOUZxblN4VzV3S1IwaWg2X3RjVEVlY1RiWW5LaUcteEJ0SDJDUU1nZGluS05kY0tiRmVCM3F1UGJkOFRacUxVa0h3dzdWa0R0VEFHU2tGZXhBbFZ3bzdGZDJJRlU0dFdZ?oc=5",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "source": "BBC",
+   "time": "2026-12-21T19:58:49Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -405,16 +482,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUdobWlRTUlTZUJYNW9LbEJSNlBzcG9rZ3ppYkYxbTV2cWdzTmh3cDdGcngyQXNGQ3VXOENybWhoS2dKYXhiZnhZWDVTZjlUZnVtaWcyU1NBNlF1M3hJME5SR2FPUjh3TWY0NE5PQVV6UUZuVE91NEtmMS13Y3RpMmFQWF9ZaXhEUGdqNm5mUGpXMVUwZzBqRy1uZXV6U2MzMFM1Z0hnemloQmJfN0NOMEhnbDPSAboBQVVfeXFMTmRKR0JqYjh3QmF2SDlhVE5salFQekxvelNOeG1vY2F5R3pUdlVNamI0dUVQVmlueGxQSlRTRHlRZDU2NWpQZ0VWT0dVZW1fR1U0ajM0UEwxczNVT2F1YVB5WlMyT09WblZzc3ZTNk9YeXZwS3ZjRWI5TV9sQW91LUt6NE9mYmNsQ19EcGRvM18tTkFvUnlIZzVXdWQxdzVHUm8yTVpsWkVzTFVQMkxEa0RBOXNsbFhRNjlB?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Escalating US threats against Cuba raise fears of surprise attack",
-   "source": "The Guardian",
-   "time": "2026-12-21T18:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjZ093VE5MWWZsQ3pFa2ZoanlXMUJQcGpZenNwazd2Z0JBY2J3djJpRWZRTHBsN25aNllmbjRCU1FKenptZ2NMYWtJTVVhWENRZ3VfTjhPRVp2WUpZODVOTm1ac1NCR056bm9FRTBwWUcwaWJ4Z1NiWW1tSHZFMms?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
    ]
   },
   {
@@ -604,69 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fS2luZnpLekJlMXo3S1NsaUlid1N0RTJNcHcteWRrQ1NRYnFLR3E3UEtJOGVhUXd2UW1aMjh1ek0yWkxmNHpWSlIzUlh5N252ZFNxOXN6N3NhVm9FclRvT1pYdU9XVEwyMkptVGYtWkozTTRZYkFZM9IBfkFVX3lxTE5fRFJRemVsZmVhU05MdmV0SEw1MktzaklxN0N2R2VXeDBUcG41RENoYXVzc0VtQlZ1Q1F5QXVfeG1oMzFSZG04eHBhbVkwU2V5NzV5cnhkLU9hV1VVbEc0Nm9SLXZnUDZzYXpyTW9wTzRPYmptVVpDRzE4TlFFZw?oc=5",
    "tags": [
     "YIELDS"
-   ]
-  },
-  {
-   "title": "France’s foreign minister briefly visits Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T16:47:53Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T16:47:27Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Chile leader calls for 'exemplary sanctions' over copper mine spill",
-   "source": "Yahoo Finance UK",
-   "time": "2026-12-21T16:21:12Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMlo2Z3pMRVZ1ZmxhZTc5NFBRclhDMUt6blpzRGtWTW9UQktadmlvT2JTX3BxemlFRU4wMWw5bngxd0xtSkN6aF9idXk1RExGcFZuakIyWnR2SExFUldFMlJFRjA1eWJfMXdJalpXdHRMd0VyRUhVMGN0T2twX3Mxekx2NG55UGZOTkw1R09iODM?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "source": "MarketWatch",
-   "time": "2026-12-21T16:10:00Z",
-   "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T16:08:03Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Unrest in Lebanon not likely to turn into all-out civil war, expert says",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-21T16:06:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQkQ1TEw3VHc5SkJPdmNYSFVaZzJtSUJYWkwzZ3VJdkRyT2JwWEVYbWdvWmNiMlEydTNYczZHeW14QUlOeGE0MkVlUFRJTWVwaFZWQXFUdHp1ZUsw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "source": "CNBC",
-   "time": "2026-12-21T16:02:38Z",
-   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
