@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T11:24:25Z",
+ "generatedAt": "2026-12-21T11:52:49Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 2
+   "kept": 3
   },
   "bea": {
    "http": 200,
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "marketwatch": {
    "http": 200,
@@ -62,12 +62,12 @@
   "bbc_business": {
    "http": 200,
    "items": 49,
-   "kept": 1
+   "kept": 2
   },
   "bbc_world": {
    "http": 200,
-   "items": 25,
-   "kept": 3
+   "items": 27,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 18,
+   "items": 19,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 12,
+   "items": 14,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 10,
+   "kept": 10
   },
   "gn_war": {
    "http": 200,
-   "items": 20,
+   "items": 24,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 12,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "Brazil economists trim GDP outlook, lift inflation view for 2027",
+   "source": "Investing.com",
+   "time": "2026-12-21T11:39:49Z",
+   "link": "https://www.investing.com/news/economic-indicators/brazil-economists-trim-gdp-outlook-lift-inflation-view-for-2027-93CH-5097905",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Why tariff increases might not matter much for consumer prices next year",
+   "source": "TradingView",
+   "time": "2026-12-21T11:37:25Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ054b2oydFNTT0JSSDBlTnU0dVd6amJsT3FuQUNNNXc3eVRmbkxTNHRtNXh1RGl2VVlOX29XVmM2OU1GYUlCWmhSbmxYZXNYNW9vemg2UGtFMkpLUEhBT0hzNlNkb1JWcHR5bjVnX2ZJRDcwd2NPOFdTR1dPQU9ITGx5aHVYa0Z1cS1Wb1pEd2VvVU9uRUpmVmZUVV96MXo3dllFZ3d1TV9SY2lLTUItUXZIN0J6U2dGSVRvdHlDdkFJQUtON2p3UGRfczhFNUp4b1NxVUotbWtUUQ?oc=5",
+   "tags": [
+    "INFLATION",
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Mayfair Gold Announces Grant of Stock Options to Certain Directors",
+   "source": "TradingView",
+   "time": "2026-12-21T11:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ2hiNFFtY2piODhoZ0pEMUY4SVdyNlJTYzh1MkxyNF9HaXZDUUFCMUlfWlUyalNZM01sMXNKd1dFWFVUcmFfY1RFZkhyWVJrQkdaLUxwMW5KZC0xazlNNlZLUk5rUTJCdXF0S0h3Q1A3c1lxMG10Mm9wc1M2SktEVlVLamFMWFcteUdQOU1NdHBfTFFfalR2V2VhSlJkaXVTTzJqR2FlcGVkNmVlUzh0UFRWcDhzZnlhRUV3aXBCMWpudW82cFdNYw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "G Mining Ventures Corp. (GMIN) PEA Estimates $2.0B After-Tax NPV",
+   "source": "TradingView",
+   "time": "2026-12-21T11:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUg5RTJFN3NDMkFFdG1xTE9Zci1GOVdjQm4zbm5QeWh4dzBUTE5EdVdxeTd2RkEwR1hadUg4MjkzUklHalpOOXpwSHhteFVTSlU4Mm9mLVlyX2hpeTFFTnZXb2VDNVRCdkZPdVRXUkg0MFJQODYwV2xzQkNlRjhoS3dGSE40SXFObWJGUTM4QWhTdElhajhKMVk3TTVlb05SdFVzME1YbF9rRXp0aWpxRzBSX2lObkVIU0RoYXlKVQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "source": "BBC",
+   "time": "2026-12-21T11:21:05Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
    "source": "Reuters",
@@ -267,6 +313,17 @@
    ]
   },
   {
+   "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+   "source": "Reuters",
+   "time": "2026-12-21T10:14:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
    "source": "The New York Times",
    "time": "2026-12-21T10:10:49Z",
@@ -358,6 +415,15 @@
    ]
   },
   {
+   "title": "Treasury Yields Little Changed as Holiday-Shortened Trading Week Begins",
+   "source": "TradingView",
+   "time": "2026-12-21T09:14:38Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMHJTRVNxS090RDZtM3VXcTJidUNKLW82V21fUG8xVnhXQy1NeVVXOUhEVlY2Vkg3SDBGOTNFUmVZakg0NWJwblpYTExhUzVEU0VpSWxseVhrRzJoVENaRFRaWWk3a1dtUm9idVExTktEeklfZDl0WUJlajRYUGZhLWN2aHc5dlEycVJMSVBRN1hDWEg3SGRBbVBTVzFPTVluNjZRLW5DTEtZTUZhQlVqbDlBWDFGZ040Z3UzZHdXeWItdHBSZzVWelRZd3hlSm8?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
    "title": "Gold slides below $3,650 as Fed hike bets and Iran risks support USD ahead of US PCE data",
    "source": "FXStreet",
    "time": "2026-12-21T09:11:43Z",
@@ -368,6 +434,16 @@
     "INFLATION",
     "GEOPOLITICS",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Investors Bet on a 2027 Bond Rally as Higher Yields Offer Income and Cooling Inflation Could Lift Prices",
+   "source": "TradingView",
+   "time": "2026-12-21T09:09:02Z",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMlhlWDYwQzF5OGtaQzR4UFZvNkdGLTZFek9MTk9yc21UdVZpQmE3em93Qy1vX0Q5NV8tb09zV2Y3NExSTHVOVTdmczRNQkpvdmh0RkQ4V1F4YnJNdXJoZEctblZac1FkdHg3TDhQYVhfZ2hXQ1NsWnBUdkdneTh6b3hxdnJyRlFmNTNBbU9PV2tfaGV1dTd5dlFDRFlfUndmdVpGblF6X2xUcTFZS3NrQlZyZXl0d0s0Q3NOQ3VoYzF1eU5DWXJPQjBBckd5M3lsVnloUVA1R2pVUkZSM0tDaXBlczlEUnRubTh0T2xDcU1yaTNNMTFrTE9pRQ?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
    ]
   },
   {
@@ -591,89 +667,12 @@
    ]
   },
   {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0",
-   "source": "TradingView",
-   "time": "2026-12-21T06:41:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "source": "BBC",
    "time": "2026-12-21T06:32:34Z",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold prices edge higher as investors await Fed policy outlook",
-   "source": "Mining.com.au",
-   "time": "2026-12-21T06:30:20Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTRmVHVxSG54NGZKdm5VRXZrT3pzazlzZzViVWFMcVlOM2hCWGR3aWdtQlhNZEdrYUtSSVR6eHkyb2tHQ2d3Vzc5a1BGbm1SUi1QR3RVaDN2U2I3b0pvbnFvejZ0dGVSMi1IQkdXVWJUZ3U2LVNfb1p6bnIxbzd1b2dyZkZONjdlWUJ1Vg?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Singapore’s labour market grew in Q3 as retrenchments edged up",
-   "source": "Investing.com",
-   "time": "2026-12-21T06:23:16Z",
-   "link": "https://www.investing.com/news/economic-indicators/singapores-labour-market-grew-in-q3-as-retrenchments-edged-up-93CH-5097507",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Gold Outlook: Why the Hormuz Crisis Could Change Bullion’s Downtrend",
-   "source": "Investing.com",
-   "time": "2026-12-21T06:19:00Z",
-   "link": "https://www.investing.com/analysis/2-gold-outlook-why-the-hormuz-crisis-could-change-bullions-downtrend-200693964",
-   "tags": [
-    "GEOPOLITICS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "source": "Reuters",
-   "time": "2026-12-21T06:17:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
-   "source": "Bloomberg.com",
-   "time": "2026-12-21T05:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Tariff Truce Opens The Door To 3 Global Export Stocks Worth A Closer Look",
-   "source": "Yahoo Finance",
-   "time": "2026-12-21T05:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdU5GUUlpRW5odEQxM2E5VlJKTFJPVzFLNlhoY0pNVmZaN2pwSDQzRnZUR1dVLXhoaTJ1S05pQTVSN2ZiWEpDQ096WWZfRDJmR3dQZW5jblg0bk5pQjFHTG1Gc29ibl9ic3FHU1JFSXBRUktGLUJsWkp1bXBHWnlKeHZpRlBNZjVpNXZwRmVwazMxTkxX?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "China detains 60 people in diseased pork scandal",
-   "source": "BBC",
-   "time": "2026-12-21T05:06:46Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "CHINA"
    ]
   }
  ],
