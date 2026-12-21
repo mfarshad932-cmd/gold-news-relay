@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:56:02Z",
+ "generatedAt": "2026-12-21T11:24:25Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -21,7 +21,7 @@
   "ecb_press": {
    "http": 200,
    "items": 15,
-   "kept": 0
+   "kept": 2
   },
   "bea": {
    "http": 200,
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 3
+   "kept": 1
   },
   "marketwatch": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 12,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 12,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 22,
+   "items": 20,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,14 +106,13 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 10,
+   "kept": 10
   },
   "gn_oil": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 5,
+   "kept": 5
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +125,68 @@
   }
  },
  "items": [
+  {
+   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+   "source": "Reuters",
+   "time": "2026-12-21T11:09:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "‘Small Businesses Are Paying for Trump’s Tariffs’: Top Economist Sounds Alarm as Weak Sales Concerns Hit",
+   "source": "Benzinga",
+   "time": "2026-12-21T11:05:57Z",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeksxQ1BOWm5ZczJpdGNKMWU0XzkyUkJtcUVVck9hYXdwVU9rWm01bW9lbGp2eXQwT1dfNHU2T0ZUUHZaMFptenh2ZGZHMGJ0ZUlmd3NEeXhtNnlSM1VQNE40WDhjaFNxcWtUYzlxaUlFZ2V5eFhLM0pMREtkbnZTODZmeGtFVVlaaDk0Q1VBQ0VKeEU3UXFabmpYQWlLdTBYeDdDMVdxbGVGajJqNTJ3eDM5M3Jld0wwb21hVXA0M3djcldwNXlidmFYd3czaVdoU1VDQ2E2XzVfemxUblNVN1lWOVV2c0FlVEhnT01EMkdsSmxXdTB1V1hNX1JxUQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say",
+   "source": "Reuters",
+   "time": "2026-12-21T11:04:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
+   "tags": []
+  },
+  {
+   "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
+   "source": "Reuters",
+   "time": "2026-12-21T11:03:34Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Gold starts Christmas week on the back foot amid hawkish Fed outlook",
+   "source": "FXStreet",
+   "time": "2026-12-21T11:03:15Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3ZiY0x5Y1l6bm9kekpWNXljd2NZM2xLR2FuNWwtclVRSWRoVTNxSWJ3bnZiZDBkVUdsNG1JVTlDQy1RM20yb0VCMk5TR0FYVkZsdmRHNkpEYThpbUtSUkpheERYTzdJX2hXSjY1WWozbjVRUDFhdnB6Z056LWNHaDNHWkJXeGdXMm84NWdlVXA3NTh1NG9EdFVDbm5SaEpMYncyTVZXdmhybERjUDhXQg?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "source": "ECB",
+   "time": "2026-12-21T11:00:00Z",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "tags": [
+    "ECB"
+   ]
+  },
+  {
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "source": "ECB",
+   "time": "2026-12-21T11:00:00Z",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "tags": [
+    "ECB"
+   ]
+  },
   {
    "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
    "source": "Al Jazeera",
@@ -143,6 +204,13 @@
    "tags": [
     "GOLD"
    ]
+  },
+  {
+   "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027?",
+   "source": "investingLive",
+   "time": "2026-12-21T10:35:05Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQklGN29MbENERVp3dWJTRjFwS05lYVo5N0RKdEh1SG9qNktPdWxpdmN4bG9XVzV5andKQU5WS1c0ZDJGNVVNSzZ2dGtqM0FQM1drSWE3NzMtUjF6NWMza1hfU3Z6OXo5eGJsNXZEaFl1N1Zqa2VQYWZoeEptRDJOMEUweWtURE1oV3hfU3ZDbkJDYXRHUnhxUDNsc2JGZUZLTFVReGdHbHg3SzR6cmFXdnVRUlczUjgzWERiU1Rn?oc=5",
+   "tags": []
   },
   {
    "title": "Why Paul Skenes has chosen to stand on the front lines of baseball’s labor war",
@@ -262,6 +330,13 @@
    "tags": [
     "GEOPOLITICS"
    ]
+  },
+  {
+   "title": "Christmas Week Economic Events That Could Move Bitcoin and Stocks",
+   "source": "TradingView",
+   "time": "2026-12-21T09:40:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWNXUXRPLXhXT21Zc2tZS1F1TGhoaFZ4dUU4QVhPbzQ0dXRFeVh4bHdWQjlCanNrRnlSSjE0T29PeUc1elhZcjV1QXFXVnBjdDdsbEoyWkJsUzZ3eUFESXhnQ0xVSWdFLUh6ZWhBaDdQMmN6UGJfT1lxaUFCVzhjbjNmMURROU43LWtuczZubThWY3JwNEpOOUgxX0o0TS1MZ0NOanpXTDFtZkVNbU9lVk9jc3plYnB4VVVZdGxwNnh4RGs?oc=5",
+   "tags": []
   },
   {
    "title": "Oil Futures Hold While Supply Risk Escalates",
@@ -451,15 +526,6 @@
    ]
   },
   {
-   "title": "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
-   "source": "Reuters",
-   "time": "2026-12-21T07:25:51Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
    "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
    "source": "CNBC",
    "time": "2026-12-21T07:22:50Z",
@@ -583,6 +649,16 @@
    ]
   },
   {
+   "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices",
+   "source": "Bloomberg.com",
+   "time": "2026-12-21T05:28:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Tariff Truce Opens The Door To 3 Global Export Stocks Worth A Closer Look",
    "source": "Yahoo Finance",
    "time": "2026-12-21T05:09:00Z",
@@ -598,85 +674,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "source": "CNBC",
-   "time": "2026-12-21T05:04:04Z",
-   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "EU to review free trade agreements to root out hidden barriers",
-   "source": "Financial Times",
-   "time": "2026-12-21T05:00:42Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzM3c2tCLWhkYzhJZElUY0xBaUFXNlp3elpNUnd3VTJqM2tYOGxCWk9FajltMGRuTXF0ZFluS1Y1ODZrNlVjbkV6OHhxUzNfNDEtaGtnSXRydjhmOC1mU0dHS1dUVXNrLWFGZi1EX2R3c1VVaUVBN1AyYks2bjJUTTdkTzY?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
-   "source": "Financial Times",
-   "time": "2026-12-21T05:00:42Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkREWmJYLW44aVYtYlMwLVJ1YmZ0dWI0ZTgxUXRfMGZmZjYyOFpjcUdCWTJ4TEp5V2RwWG9Pc2wtdTd1OWtJRWtfUFA0VE9jUE5JRHlfU0NMcEFFeUVqaFNlTFQtWTlSSUNyZzBsNG1hUC03cTVKMTYtYjQyTWZHVnFVcjU?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
-   "source": "Financial Times",
-   "time": "2026-12-21T05:00:42Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRXbnM3Rllaa1A1ZGhyWmo5ckVhRHNraU5Ma0V4Ui1wakFOTXJRUHJCMmlRVDY3R3g5ckstUWtEYXlIc3N4c2NxbEFBRi0xZ2pQd3RXQ3UtQ0taWlVoTDRZenJ3RXNaQjZDY0lvQS1JUDR0RXpOTlVzMmxLX25UaEVRMWw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Weekly Recap: Diageo faces 162.5% tariff and Argus upgrades to Buy with $120 target",
-   "source": "TradingView",
-   "time": "2026-12-21T05:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd0l5Sy12MDNScnpWaE1ZQWxCY05YSTNueWFYUmV3NkJwN18tOElrMUZJZS1hTGNHNS1qbGlTeHluRFZzVjhuWHp2QzVXaW9QYkZlb1ZCcGt2eGlVTlR4UWhrWEljaGhwSVVYX3k2aVFBcFpod0tlYk1UR2tlSE1IMUVvOFplRmxVQUxGTkkxNGlJaTk5czYxNXBIMzZjOXRsX3NPVUdLVnI1ZFZjOEZNRkdmNkFRelpsNlkwbWpKcXgycnhzMFh1ZWdIemwxdk83UzVLc0Q0MzNOQQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Integra Resources: $1.4 Billion Of Gold Projects For A $300 Million Value",
-   "source": "Seeking Alpha",
-   "time": "2026-12-21T04:46:07Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VBQUNwNWk3VFpYLTdxSUoxOFAxazlSY1ZYMzZyeUtvYnc2RGpfU0RWMURNR2xselhzS0VKbnpfa0lQWWpsOTh4NWV6bV9mOHVRSG0yOVk5RU5Zcks1RTFoRmlfMC1HZUtKd1I5MTN3WW1xM0JTbXAtWjAzZ2UxZWxPdEFBdjFRZURaTW1STnVXaGQwV1dobTVTNHhJbEhYOTNjZEZIVkhfdmZfNmhQWA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Deep Discount Before Bullish Expansion for OANDA:XAUUSD by Gold_Prime_Smc",
-   "source": "TradingView",
-   "time": "2026-12-21T04:38:14Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDROdkxjcTdFSDFLdHFkelNWQlQ1QWFPdExZRlpuVHZXcnhSdkJPVU1YVjRqRWNGaUZ6czlQdzNpZWFSYkV2RmIzNzk3UXEyVVRQS3NnT0I0Ql9sR0VRNXhkQ2I1U05xMjNvc05oN2d4NmFwWWhTbXl5UENDcGxac015aU45ZHl1bjJwb1pIMnJ2a0U?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Gold price in India: Rates on December 21",
-   "source": "FXStreet",
-   "time": "2026-12-21T04:37:05Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0RSMjBzMkJqRWRvWGllWjM4UXR4YzJpZnp5Qy1pUjVGRk1HMWNLejBaN2VoTTVJLWoxRS03blNkSDNWTmFYNUFiZHU4N3E1QmZTS3VWWEE5a0lPZS1UY1FzNC1YQ3lTQ2dBeVB5enVPZGJKN1JNSGVxUnRzRGt1YnlVb0VKRG1NalY1RUp0ajNsT1NGa0tuRnlOeGoxUmNQaUVwSXlR?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Analysis • Netanyahu is trying to manufacture a civil war",
-   "source": "Haaretz",
-   "time": "2026-12-21T04:29:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVm1OZU1Pb2plOFFXLWxmaTNxcmNxY1djTEhTVFpOQ0VJZ1F4REFWeTdZTU90RVh3RFNNLTVUWkNmak9jVnhQX2R1Tk1hZVFjeVR2c080bEQ0dlpleXFfZGo4NHlEZmJuYms4MmRlTnV4Qy1Bc1F2MFhTUWotV0prbG1YbXhjbVRtUTNacWMtTm5aM2hhZTdBaXJ4Z3pEUU80MnNQUnZWaEpIaElRc2w5cFVqVFplQ1hjSWFZakx0dkMtWjYyTWxUdElKVHkxWEtXT3pIalZyMncteUo3TmtvOHhNTlI5emY2NHhYOHVfdFBXdDQza3hUS2ttR3pHOUg5Z1JuREdTVjNQLTZFaFFoMGdobUpLS2tjRWtwaWxELW9YRFVjS2c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
