@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:02:27Z",
+ "generatedAt": "2026-12-21T09:30:51Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -86,8 +86,8 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "gn_tariff": {
    "http": 200,
@@ -101,13 +101,13 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,35 @@
   }
  },
  "items": [
+  {
+   "title": "Sri Lanka inflation rises to 9.8% in November",
+   "source": "Investing.com",
+   "time": "2026-12-21T09:19:20Z",
+   "link": "https://www.investing.com/news/economic-indicators/sri-lanka-inflation-rises-to-98-in-november-93CH-5097678",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-21T09:07:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NRHlwSjVndUd4V2Ryc1d1WHYwZTFndU1FbXRId0lXME1tYkdYa1RaR29TSW81VlJiLVVpSFF4YVVOVFNSVG5ZY1U4THN5NDFUUnpsOElhNzFZYUMt?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank",
+   "source": "FXStreet",
+   "time": "2026-12-21T09:07:01Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUd0bHdXNXB2cHNKLTdyZDVxdm5aUUJjb0g4LTJIUkF6ZEkyOFowb250N19Fb2RLbVhSMHBLcXhyWU9JZ1pYbFRoelVxZFQxRkZ4UkRTNDJsNU5hRXVncGstdGxGSU84b0pTaU41dFpFd1puVEo3TURBZmNmNmZkX1BCTl9LQjEwSV9jOFFhRFV2aURGc0doOE45ZkN0YS1ERER3dUxWUDRWZw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
   {
    "title": "Treasury yields hold steady as holiday-shortened week begins",
    "source": "CNBC",
@@ -226,6 +255,15 @@
    ]
   },
   {
+   "title": "Oil Near $90: Are Saudi Energy Facilities the Market’s Next Supply Risk?",
+   "source": "Investing.com",
+   "time": "2026-12-21T07:51:00Z",
+   "link": "https://www.investing.com/analysis/oil-near-90-are-saudi-energy-facilities-the-markets-next-supply-risk-200693975",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
    "source": "FXEmpire",
    "time": "2026-12-21T07:39:33Z",
@@ -260,6 +298,15 @@
    "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "3 Stocks That Could Benefit If Short Term Treasury Yields Stay Near 5%",
+   "source": "Yahoo Finance",
+   "time": "2026-12-21T07:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3U3R2psTmJWSkhwcG12TEZBLVozRC1CNHlObHd4eUV4ZVYzT1FIX1Z0eDVjczMybHhUc3pkV3RRVW12Tm5acFduNGxvRHUzTGNyc1ZtS2hVampWTWlNM3ctTFRSXy1LZ0MxaEhUZlJqUVNsOE1xNTc3OEFzNk9zY0huaU5rSlR2N1FPQ3VTc2F0bTVqX3diRw?oc=5",
+   "tags": [
+    "YIELDS"
    ]
   },
   {
@@ -419,15 +466,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG5HYmpvT3Rqay1lbDdhWEt5X0xMc2ZndmZMVXVMLWNLdEhDaFZWQVNQa0xxMnRXcy0yQzQ5cmh4TEVaSEVPYlpEUlRCSHp1R2I4bjM5XzZhRFdRSXFPVFo5N3o3SUxvMkhRQUdiOHJUQ3BWUTAxX2l2VURfUW5oNlBHR042VS15anlsbXk2X3ExaUdDWXJESndQX1A1eUZ4eFhNbFMtWllKV05IZ1IyT3pYeDcwM28tOHRoWTVWOE0?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Market Outlook: VC PMI Signals Critical Reversal Window Ahead",
-   "source": "Investing.com",
-   "time": "2026-12-21T05:24:00Z",
-   "link": "https://www.investing.com/analysis/gold-market-outlook-vc-pmi-signals-critical-reversal-window-ahead-200693954",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -626,17 +664,6 @@
    ]
   },
   {
-   "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
-   "source": "Investing.com",
-   "time": "2026-12-21T01:49:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDJFZnZzbGNYd2Fkb2djZ2RrREpQY1VVTVRWUVFwaGlBOHd3UjA3RVhwaTBzN2hMOUlwcW96aHUzdGladGhJUFRKd19hZFhiZDNVZGJCVlc5MTFEMEpuN0ZaNjBvS1hWWTdZWFgzeXRfVWREY1Fqa2hCSXpSSU02MVdnMEozbDhBME5sS3dvVnVpeG8zbXlaLUZWekZxdGFxNlB3dlRmaDFSZWU0QlpFUmZnTHl5dk5BN1M2VDV2UjZBZFhjYjlfcTVnWQ?oc=5",
-   "tags": [
-    "USD",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Gold, silver prices edge higher after weekly losses; key triggers investors should watch",
    "source": "CNBC TV18",
    "time": "2026-12-21T01:41:22Z",
@@ -651,33 +678,6 @@
    "time": "2026-12-21T01:41:00Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85cDFoOVBjWVBwT1BVSlhxeUVvT29BQUJtRDBXSEZVQzFBNjdtY09xVmxwdklXcGtxYjdIcW9GQnFZelRxOXJUdEV4UkpneGFBbk43NmhJQTh4Q2YxaHFvUjFfRE1iRzg?oc=5",
    "tags": []
-  },
-  {
-   "title": "Cettire Confirms More Than A$3 Million Of IEEPA Tariff Refunds Received",
-   "source": "TradingView",
-   "time": "2026-12-21T01:11:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNC1GX0hFWXVlTUpLSHhrY2oxeVc2dGtnazdqN2todzR4VnEzWDFremd0M2kzMVVJR3djVmZqRnN1WFRMR2FYTTZqTThIUTRiN2VPYU82bTlWMVRRTU9LZy1mZ1VuYnZvVVBRaGpEcUEyNG81c2VTRTk2ZWZwWVdjNlBUaklTTnRoZ3dDV243Zk1aLXZMd1pkS25taERhejZqNUhYVWZiN3JqLWk2OFdudko1cjNSSUNLQlJxRDRhX1UzaVQ2Tk5YSTBEMEtBV2NSM2FBZS1SWm8?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold miners have bills to pay: The case for hedging",
-   "source": "Mining.com.au",
-   "time": "2026-12-21T01:09:31Z",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MFRhZURxWGoyVzRDQ1FrRlRSZ3Q4OFVYNWRJY1Y2OVphOEhUOXFSdnRtWTZrN3lZczhGWk1CaUdGcU9OZ3B2My0yRndsY1F4OHNGVlRfQkFuTVlPa1I3ZmwxRGNyY05uRzY5aUl3YkpMV00?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
-   "source": "The Guardian",
-   "time": "2026-12-21T01:08:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
   }
  ],
  "fedCalendar": [
