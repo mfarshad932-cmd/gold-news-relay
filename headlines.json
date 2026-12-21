@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:37:28Z",
+ "generatedAt": "2026-12-21T08:05:50Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 6
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_fed": {
@@ -91,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 12,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
@@ -101,18 +101,18 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "gn_yields": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_oil": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 3,
+   "kept": 3
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "China confirms three MERS cases to WHO",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T07:58:16Z",
+   "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "How Israel turned Jordan’s water scarcity into political dependency",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T07:58:14Z",
+   "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "3 reported killed in Israeli airstrike on Gaza City",
+   "source": "The Times of Israel",
+   "time": "2026-12-21T07:51:43Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX29Wa2RiamE0RXYycEhlSllJeUU0ZjZIVGF0NDNaVFk4b3NOSE9TSDVxSmJ6aW92aXFvMU5CUXB0VlhGWHhiZ1JGQ2h6b0NwUUFxYWdOLXkxeU1NbmJiUzN5NXVkZWhvY3BhS0RoU05oVUZzMllBZUJhcnpzRVQ2LVBoTmkyTmpMY1VNX0RpUlZLRmowd1I2Y3dQNHluUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Treasury yields hold steady as holiday-shortened week begins",
+   "source": "CNBC",
+   "time": "2026-12-21T07:40:59Z",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
+   "source": "FXEmpire",
+   "time": "2026-12-21T07:39:33Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
+   "tags": [
+    "TARIFF",
+    "GOLD"
+   ]
+  },
   {
    "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
    "source": "Crude Oil Prices Today | OilPrice.com",
@@ -190,6 +236,25 @@
    ]
   },
   {
+   "title": "Oil Exports Through Hormuz Have Rebounded, at a Cost",
+   "source": "Investing.com",
+   "time": "2026-12-21T06:49:00Z",
+   "link": "https://www.investing.com/analysis/oil-exports-through-hormuz-have-rebounded-at-a-cost-200693969",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+   "source": "Investing.com",
+   "time": "2026-12-21T06:45:00Z",
+   "link": "https://www.investing.com/analysis/oil-prices-rise-as-houthis-target-saudi-refineries-again-200693968",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0",
    "source": "TradingView",
    "time": "2026-12-21T06:41:00Z",
@@ -227,6 +292,16 @@
    ]
   },
   {
+   "title": "2. Gold Outlook: Why the Hormuz Crisis Could Change Bullion’s Downtrend",
+   "source": "Investing.com",
+   "time": "2026-12-21T06:19:00Z",
+   "link": "https://www.investing.com/analysis/2-gold-outlook-why-the-hormuz-crisis-could-change-bullions-downtrend-200693964",
+   "tags": [
+    "GEOPOLITICS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Gold holds steady as markets await inflation data for Fed rate clues",
    "source": "Reuters",
    "time": "2026-12-21T06:17:49Z",
@@ -247,6 +322,15 @@
    ]
   },
   {
+   "title": "1. Gold Is Compressed, Not Depressed: What Comes Next for Bullion?",
+   "source": "Investing.com",
+   "time": "2026-12-21T06:09:00Z",
+   "link": "https://www.investing.com/analysis/1-gold-is-compressed-not-depressed-what-comes-next-for-bullion-200693963",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
    "source": "The Guardian",
    "time": "2026-12-21T06:00:00Z",
@@ -256,12 +340,30 @@
    ]
   },
   {
+   "title": "Gold Outlook 2027: State Street Sees Path to $4,750, What Could Drive $5,500?",
+   "source": "Investing.com",
+   "time": "2026-12-21T05:51:00Z",
+   "link": "https://www.investing.com/analysis/gold-outlook-2027-state-street-sees-path-to-4750-what-could-drive-5500-200693961",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
    "source": "Al Jazeera",
    "time": "2026-12-21T05:44:24Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG5HYmpvT3Rqay1lbDdhWEt5X0xMc2ZndmZMVXVMLWNLdEhDaFZWQVNQa0xxMnRXcy0yQzQ5cmh4TEVaSEVPYlpEUlRCSHp1R2I4bjM5XzZhRFdRSXFPVFo5N3o3SUxvMkhRQUdiOHJUQ3BWUTAxX2l2VURfUW5oNlBHR042VS15anlsbXk2X3ExaUdDWXJESndQX1A1eUZ4eFhNbFMtWllKV05IZ1IyT3pYeDcwM28tOHRoWTVWOE0?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold Market Outlook: VC PMI Signals Critical Reversal Window Ahead",
+   "source": "Investing.com",
+   "time": "2026-12-21T05:24:00Z",
+   "link": "https://www.investing.com/analysis/gold-market-outlook-vc-pmi-signals-critical-reversal-window-ahead-200693954",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -489,15 +591,6 @@
    "tags": []
   },
   {
-   "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
-   "source": "Investing.com",
-   "time": "2026-12-21T01:20:21Z",
-   "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
    "title": "Cettire Confirms More Than A$3 Million Of IEEPA Tariff Refunds Received",
    "source": "TradingView",
    "time": "2026-12-21T01:11:00Z",
@@ -572,16 +665,6 @@
    ]
   },
   {
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T00:00:00Z",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "Saudi-led coalition says Iran-backed Houthis strike Jeddah gas company",
    "source": "FXStreet",
    "time": "2026-12-20T23:38:40Z",
@@ -598,91 +681,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1EzU2ZDYnh3M2xORko2X0RJR1UzZjNnaVM4ZmJieWtqZGV4bGNWeXh3TmpFOXJXVkdlZHl4b2hhTHFnSDAtM1hrM3kyMU9zR0M1VlBQMHdCTHRVU0VHckRYdml6RjZBREhGVGdrSV9yMFdXV0RVY1lCVnBkOVhWU21sM1RiaEJQTWNEZjZnc2pCZ3o5T0t3?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
-   "source": "investingLive",
-   "time": "2026-12-20T23:02:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0VGQlZrY3dRcnJCQVVLYjlBdnB1MWZrNFpoY2lGV3JZZEU2a0U1WFFKdFVuVG9iUTVUWEdUZXV0YTRaaGExSFFtNVFGZXRfdm5mQW1Hd0pWOUlMWGJDUmk0OEhHdk9HUjNQc290UG1DdkxHaVZhX1BLTEJXOUVPblBxUFZtbzl4Z2J1VWdqQ2VxbE8wODBYRll2aHAxM2ZuY2pCcm5IbUZSdw?oc=5",
-   "tags": [
-    "FED",
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
-   "source": "BBC",
-   "time": "2026-12-20T22:19:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-   "source": "ForexLive",
-   "time": "2026-12-20T22:11:05Z",
-   "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
-   "tags": [
-    "FED",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Opinion | A Federal Reserve for Main Street",
-   "source": "WSJ",
-   "time": "2026-12-20T21:44:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnQ1T1VjUVctMlpKRnRmc2R2d05pVzB2eUFjSEhQNThUbG1hdWhLc1BWZzk1UjJjSmxJMDI5bGZxbmt6akhfV2R2OUdBSW9sN3NUQTJSc0FQN1QyQUtWb0VCcFlEcVpjRDh6VlBYa29rX2ZOMlpPQ2liaGpVSFFLWVhEV2ZkSEFUVFZETg?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
-   "source": "ForexLive",
-   "time": "2026-12-20T21:39:24Z",
-   "link": "https://investinglive.com/news/china-signals-bigger-fiscal-push-for-2027-and-gives-a-nod-to-a-gradually-stronger-yuan/",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
-   "source": "ForexLive",
-   "time": "2026-12-20T21:28:00Z",
-   "link": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T20:47:49Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDVRSzFodGs1MTcwcWdsSU52S29LUEM2Mk1TZ0swLVlFMERPejktUHZsQWVSOGxoVGUzTng0M1JQRENJV05kX3ZrSTVmOHdzbE53N1hJTWd5blZLdDRZVzk0OUtESGNjeDVLTDVxbk85ekdKX250RHZNYjVLOWs3S1pFaVJRWU9jMmw3a0w3TDl6WnUzVlZESVA1TTEyNklZUHZpREtZRzdzaTdSbnUxZEtMNlI0X0xKN01hWtIBwgFBVV95cUxOQ1pkbDBET3ZZNzZSZ2VOckluel8wMFhkZ0lYY0FpR2t5YzFzdDNJTHNQUTRRLXoxUnBVZkJJUElJaHhlZmlIeU14QWRpaUR6LU5SWVRZS2Q5WnZLMWhKYUlmUzVYemMwYlFEaVFmeGttVXRPMmh2NFhyNXBvb2Y0NFBUTXBSWGM4VjhiTzR6VkRrOGtJOUZRNWxFMHYyTXJ0Nmdpbm8yQ2FRWTJNNzZjYzRmRlozTGFvSGk3MlBGWnJ6dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "French FM tells Lapid that Paris will cease pushing for sanctions against Israel",
-   "source": "The Times of Israel",
-   "time": "2026-12-20T20:41:53Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVWdscUhKUEwzUTZ1cVBERWhVNFZjX3Y1VlpaY3FOaS03Mm8ya1JWVHJEbzVTOV85SzJTcE5nZldCQ2QxdWlJMG5xYjF2VlUxeGlDYTFQWWMzVjVGRF9YMUFDY0xBWWg4M2M1MDBuaUlySHc2WmxRZmUyT011QW15bERYTjJSV0phRER5aVRkdVFxUDBaVkJYcl9kdHFKeF9QMnNXTUF4SXFvZHJYdExoOUFSV3NJblVXb2FVODZsdkxVOVhL?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "7 animals that shoot to kill: Discover nature's deadliest, most accurate, missile launchers",
-   "source": "BBC Wildlife Magazine",
-   "time": "2026-12-20T20:35:03Z",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SQmt6bXhaVl9QNHBXTEJ3cUs2RG5QQlhuRmFoZTdKMkg1Mk04U3RzUVJwZldzU3JvYmlMQ05xYVNwbmJOR1dKamhGLVJ5VGFTbFZmODVzZ1lZSGFIQUtNendPbDQwdFdNclRvLVBKNGs?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
