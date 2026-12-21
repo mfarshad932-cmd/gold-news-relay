@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:27:38Z",
+ "generatedAt": "2026-12-21T10:56:02Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -81,13 +81,13 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_tariff": {
    "http": 200,
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 18,
+   "items": 22,
    "kept": 12
   },
   "gn_sanctions": {
@@ -110,9 +110,10 @@
    "kept": 8
   },
   "gn_oil": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,12 +127,75 @@
  },
  "items": [
   {
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T10:52:30Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:d6e116d01094b:0",
+   "source": "TradingView",
+   "time": "2026-12-21T10:36:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcW5rcFNhV29SWkRjYWZ5R3EybDR1ZFZDamJUQTh0Zi1KbHBTX2g1QUpId2lyaW5kMkpBS1VqLVlXeER4ejBRUi1YbXpsdndBbDZnYkdpMzA2NHJGSjVna0RTYktDVFk?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Why Paul Skenes has chosen to stand on the front lines of baseball’s labor war",
+   "source": "The New York Times",
+   "time": "2026-12-21T10:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTVrR1BPSVNEM1JEcUFRZUJlbks4X1M2NlA3WmxuWDUtR1lxc2t2Sjc1U1FtbUk3Znd0REVTbUhFXzFrRjU1QmlpNmdRMzFUa3ZqaFJzT2xLR1F3SVd4X2lXXzZFM0Z5WXQwd29tWjlVV1F1N1Nsb29uZWwwOV9WR1Q5dWZLaGxXQ2c?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+   "source": "CNBC",
+   "time": "2026-12-21T10:29:41Z",
+   "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Gold’s Downtrend Deepens, but 2027 Could Bring a Turnaround",
+   "source": "Investing.com",
+   "time": "2026-12-21T10:28:00Z",
+   "link": "https://www.investing.com/analysis/golds-downtrend-deepens-but-2027-could-bring-a-turnaround-200693991",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
+   "source": "investingLive",
+   "time": "2026-12-21T10:22:51Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFFzekZsa0pUUWMyZzJhQjZmN2NoTWwwLW9lQVNOWkhHTm1EUnpsZzYxazEyVFF6UmxmMzJ2NkFhZ1EyMHhxaWlBbUg3M1ozd0lhN2s1VkpoX2VSMTNJMC1IcUV4Y1d5dVc5NUlmcDdUcGxETHRhNFdVcnEzOEtuWEphOUhESGhGM0pkM1Rwd3hoLVpzV2IxdE8wOXE0aWRRVVlSa0w2R0s0Y0txTVZUZlU0b1N0XzB0eE4xRzJuanVoV0Q5RlF6TVloVDlGTGZjSk9Cd0xYWjQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
    "source": "Business Insider",
    "time": "2026-12-21T10:15:00Z",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjdoQ0tTcFlpZUw1SkJ3NnNlZnEzaHFtMVhBemJQdmFHazQ4Z3Z6MzRRYUUzeS1uNnpZVDNOMndJMGVsWlJsa0ZSTHVtTy1QV3duTVlsSkFJUDh4eVVtM0J0aThuTW1WaFp2UnB6Nmg5TDlXMnVrdWJGbnJ1bGtKS0p6RlRFcjg3N25Qcm1NcE80M2NkMDlZZ0x3UXc3empsZGdj?oc=5",
    "tags": [
     "RATES"
+   ]
+  },
+  {
+   "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T10:14:05Z",
+   "link": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -219,6 +283,19 @@
    ]
   },
   {
+   "title": "Gold slides below $3,650 as Fed hike bets and Iran risks support USD ahead of US PCE data",
+   "source": "FXStreet",
+   "time": "2026-12-21T09:11:43Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "INFLATION",
+    "GEOPOLITICS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran",
    "source": "The Jerusalem Post",
    "time": "2026-12-21T09:07:41Z",
@@ -243,6 +320,15 @@
    "source": "Al Jazeera",
    "time": "2026-12-21T09:02:05Z",
    "link": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T08:48:45Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -273,15 +359,6 @@
    "tags": []
   },
   {
-   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T08:37:50Z",
-   "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Iran War Deepens China's Dependence on U.S. Ethane",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-21T08:30:00Z",
@@ -301,23 +378,21 @@
    ]
   },
   {
+   "title": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
+   "source": "The Guardian",
+   "time": "2026-12-21T08:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9YUWRxd0FlbnAxdHZub2RucGx0RDYyMFc5LTZFcTI0dVJXdVM3MnlXQjF4b2tMVFNHcHk2c1pTc09VRC1ISzczeFduSlp6dEdmeENQeENWcjlTakxZNk1xRUwzM3dQcXI1UFpNYUxUWXFTdFFVRDM0RWVuOHVxZzYxRUNDMG5OX2loRENxTUNvODRVaFNEYklucF9mdy1DaG9tWkZ5X2FaaFJaUXc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Iran’s security establishment is taking over rationing and losing cover",
    "source": "Al Jazeera",
    "time": "2026-12-21T08:03:43Z",
    "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold stabilizes near $3,650 as Fed hike bets cap upside before US PCE",
-   "source": "FXStreet",
-   "time": "2026-12-21T07:59:11Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "GOLD"
    ]
   },
   {
@@ -407,15 +482,6 @@
    "source": "FXEmpire",
    "time": "2026-12-21T07:05:01Z",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0JDMmNIYmtEQ2hDRXY2cEhIUHFKc1BhZWJQMUxTMk0zTFdYWldta2ZZZko4N3F1UjIyNUo0YnRTd0JHbEh3RS02WDJwZ1NOcGtKeVdob2h6WEIwMHI4Q3NCNGF0SHA1RDY5RFlSMURjMjJyUl9FMFl3bHNxeTFOazV5S3NHSUZFZWVQVmRlY2VYWGhIVEYzRDRxS19NelBLVVAtQm5TbjBPdXlwcXpTdmVvYmsxRTh0cnFPQ2k1R0tCOU1mVndyNnlB?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
-   "source": "investingLive",
-   "time": "2026-12-21T07:00:11Z",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFFzekZsa0pUUWMyZzJhQjZmN2NoTWwwLW9lQVNOWkhHTm1EUnpsZzYxazEyVFF6UmxmMzJ2NkFhZ1EyMHhxaWlBbUg3M1ozd0lhN2s1VkpoX2VSMTNJMC1IcUV4Y1d5dVc5NUlmcDdUcGxETHRhNFdVcnEzOEtuWEphOUhESGhGM0pkM1Rwd3hoLVpzV2IxdE8wOXE0aWRRVVlSa0w2R0s0Y0txTVZUZlU0b1N0XzB0eE4xRzJuanVoV0Q5RlF6TVloVDlGTGZjSk9Cd0xYWjQ?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -517,42 +583,6 @@
    ]
   },
   {
-   "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T06:15:49Z",
-   "link": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "1. Gold Is Compressed, Not Depressed: What Comes Next for Bullion?",
-   "source": "Investing.com",
-   "time": "2026-12-21T06:09:00Z",
-   "link": "https://www.investing.com/analysis/1-gold-is-compressed-not-depressed-what-comes-next-for-bullion-200693963",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
-   "source": "The Guardian",
-   "time": "2026-12-21T06:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9YUWRxd0FlbnAxdHZub2RucGx0RDYyMFc5LTZFcTI0dVJXdVM3MnlXQjF4b2tMVFNHcHk2c1pTc09VRC1ISzczeFduSlp6dEdmeENQeENWcjlTakxZNk1xRUwzM3dQcXI1UFpNYUxUWXFTdFFVRDM0RWVuOHVxZzYxRUNDMG5OX2loRENxTUNvODRVaFNEYklucF9mdy1DaG9tWkZ5X2FaaFJaUXc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
-   "source": "Al Jazeera",
-   "time": "2026-12-21T05:44:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG5HYmpvT3Rqay1lbDdhWEt5X0xMc2ZndmZMVXVMLWNLdEhDaFZWQVNQa0xxMnRXcy0yQzQ5cmh4TEVaSEVPYlpEUlRCSHp1R2I4bjM5XzZhRFdRSXFPVFo5N3o3SUxvMkhRQUdiOHJUQ3BWUTAxX2l2VURfUW5oNlBHR042VS15anlsbXk2X3ExaUdDWXJESndQX1A1eUZ4eFhNbFMtWllKV05IZ1IyT3pYeDcwM28tOHRoWTVWOE0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Tariff Truce Opens The Door To 3 Global Export Stocks Worth A Closer Look",
    "source": "Yahoo Finance",
    "time": "2026-12-21T05:09:00Z",
@@ -580,21 +610,21 @@
    ]
   },
   {
-   "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
-   "source": "Financial Times",
-   "time": "2026-12-21T05:00:42Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkREWmJYLW44aVYtYlMwLVJ1YmZ0dWI0ZTgxUXRfMGZmZjYyOFpjcUdCWTJ4TEp5V2RwWG9Pc2wtdTd1OWtJRWtfUFA0VE9jUE5JRHlfU0NMcEFFeUVqaFNlTFQtWTlSSUNyZzBsNG1hUC03cTVKMTYtYjQyTWZHVnFVcjU?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
    "title": "EU to review free trade agreements to root out hidden barriers",
    "source": "Financial Times",
    "time": "2026-12-21T05:00:42Z",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzM3c2tCLWhkYzhJZElUY0xBaUFXNlp3elpNUnd3VTJqM2tYOGxCWk9FajltMGRuTXF0ZFluS1Y1ODZrNlVjbkV6OHhxUzNfNDEtaGtnSXRydjhmOC1mU0dHS1dUVXNrLWFGZi1EX2R3c1VVaUVBN1AyYks2bjJUTTdkTzY?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+   "source": "Financial Times",
+   "time": "2026-12-21T05:00:42Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkREWmJYLW44aVYtYlMwLVJ1YmZ0dWI0ZTgxUXRfMGZmZjYyOFpjcUdCWTJ4TEp5V2RwWG9Pc2wtdTd1OWtJRWtfUFA0VE9jUE5JRHlfU0NMcEFFeUVqaFNlTFQtWTlSSUNyZzBsNG1hUC03cTVKMTYtYjQyTWZHVnFVcjU?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -647,36 +677,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVm1OZU1Pb2plOFFXLWxmaTNxcmNxY1djTEhTVFpOQ0VJZ1F4REFWeTdZTU90RVh3RFNNLTVUWkNmak9jVnhQX2R1Tk1hZVFjeVR2c080bEQ0dlpleXFfZGo4NHlEZmJuYms4MmRlTnV4Qy1Bc1F2MFhTUWotV0prbG1YbXhjbVRtUTNacWMtTm5aM2hhZTdBaXJ4Z3pEUU80MnNQUnZWaEpIaElRc2w5cFVqVFplQ1hjSWFZakx0dkMtWjYyTWxUdElKVHkxWEtXT3pIalZyMncteUo3TmtvOHhNTlI5emY2NHhYOHVfdFBXdDQza3hUS2ttR3pHOUg5Z1JuREdTVjNQLTZFaFFoMGdobUpLS2tjRWtwaWxELW9YRFVjS2c?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD bearish bias prevails whilst below $3,700",
-   "source": "FXStreet",
-   "time": "2026-12-21T04:17:38Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOREQ0SWVGU3hQVzhjaUlWNDMtcE5YMjNXd1ZnNG1ySkhpYTBrWHdyV2lfUnZFbFJkSnJ5TVNjWUxZY3p4ZXFwU2YwbllaU2VzMzZrbkYyZ0JLMWZGRGs2anVieWZZaHJaeUp5MDJWNmo4RGU0NkNhTjRpQ2JUZ0o2UTd1RTlVSGtWZU84OHFDRmE5MnJ5dXBxa3hzRkVOZmlDWUFPUXRpek9Ya1QzUTBiM01ZM3owUQ?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Welspun Living: Is there more upside beyond tariff relief?",
-   "source": "TradingView",
-   "time": "2026-12-21T04:14:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZFpzOWk1ZlBqR1BkVjhTYzNlQ0cxTmVyR2hBc3ZMWHhUbFNVT05LMGZvZDR1aUxBdUU4cURZdHNLR1JVR1JtS2Jyemg4cnlQWUh1bmNPdl9YclQyejBKeVdDV2NZMXh4Wm1xM3FvQWd2MEdldDJ6amdlRUh5SEVGd29Za3p0X3MyY1I1b3dIaFIxWlFSbDNjTS1qbEhlTGZuQ21faWs0bl9zSGdRbXdGSV9hdUFxTXdDWjhj?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
-   "source": "investingLive",
-   "time": "2026-12-21T04:00:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUdUSDJlUmZacmg2TGRHazdhREVqSEw1cExGbHBudzlaTE1ZaGM5MFYyZDhScW9LRTE1Q24zaDBIYnJwYk9waEJ2bHh1QkxKTFJFOUFOcVdxckpfRHJXempkdXFwZFVHZDZwWVQ5SVgyaVpicFdyTUU1Q1pralJNQ0pjRXpWcWQtTXNtdVFyWGNSZklCaGNWQUI4S2l0c1dEa3RPeU9PRkZQZnBhWjJndlRsbmRGcXVGQVJnSWRHNFFKQQ?oc=5",
-   "tags": [
-    "FED",
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
    ]
   }
  ],
