@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T01:27:58Z",
+ "generatedAt": "2026-12-21T01:56:41Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,33 +81,33 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
-  },
-  "gn_fed": {
-   "http": 200,
-   "items": 6,
-   "kept": 6
-  },
-  "gn_tariff": {
-   "http": 200,
    "items": 8,
    "kept": 8
   },
+  "gn_fed": {
+   "http": 200,
+   "items": 9,
+   "kept": 9
+  },
+  "gn_tariff": {
+   "http": 200,
+   "items": 9,
+   "kept": 9
+  },
   "gn_war": {
    "http": 200,
-   "items": 28,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_yields": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 6,
+   "kept": 6
   },
   "gn_oil": {
    "http": 200,
@@ -126,12 +126,66 @@
  },
  "items": [
   {
+   "title": "US Senate passes chip export controls amid Nvidia scandal",
+   "source": "Al Jazeera",
+   "time": "2026-12-21T01:46:28Z",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold, silver prices edge higher after weekly losses; key triggers investors should watch",
+   "source": "CNBC TV18",
+   "time": "2026-12-21T01:41:22Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzYteTZkUHM3NHpBcUFRejJXVUEtcUpqZFA3bzJSNE1vRVFHak5KUEhHTDhpY0tfYXZNekc4TDMzbU5iNmttSlpvN0REWlVtalRzMUhRejB6V2l2Z0Yxb0R4WlliQzZRV3FIMWF1bGlZVjliZVFNZFR0dkgzMHhhbzhEal9EMVdNeERyYjFmVnAyS1Q0a2NrTGRGLXd1Y3NydXdTaDA4dlV3eUlsNUpPX3A2aS1JUThsYzZ5btIBwgFBVV95cUxQZEstallicElMa19YZEV3STdiQmVOQnIwZjNIbVA4b0E4OERyQkpsY0xVaWpORnpXV2tVTnd2NkFvX2RLandXVkFnVlI1R21QdHVwaDJoMjhXdmgtX1d1a1hYMVJZRnBBZDZ1MzFkdWQxNTYtN0w1YTl5bnJXbGQ4SHJoSVdlUUlERTNlRllCS3J5MXY2T1AxUWRUQjBrdXNVTUFQTy1WRGlucEJCa1FZaHdiMEdyN1h6M0NBSmZQYWhhZw?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:4d5c7c211094b:0",
+   "source": "TradingView",
+   "time": "2026-12-21T01:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85cDFoOVBjWVBwT1BVSlhxeUVvT29BQUJtRDBXSEZVQzFBNjdtY09xVmxwdklXcGtxYjdIcW9GQnFZelRxOXJUdEV4UkpneGFBbk43NmhJQTh4Q2YxaHFvUjFfRE1iRzg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+   "source": "Investing.com",
+   "time": "2026-12-21T01:20:21Z",
+   "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Cettire Confirms More Than A$3 Million Of IEEPA Tariff Refunds Received",
+   "source": "TradingView",
+   "time": "2026-12-21T01:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNC1GX0hFWXVlTUpLSHhrY2oxeVc2dGtnazdqN2todzR4VnEzWDFremd0M2kzMVVJR3djVmZqRnN1WFRMR2FYTTZqTThIUTRiN2VPYU82bTlWMVRRTU9LZy1mZ1VuYnZvVVBRaGpEcUEyNG81c2VTRTk2ZWZwWVdjNlBUaklTTnRoZ3dDV243Zk1aLXZMd1pkS25taERhejZqNUhYVWZiN3JqLWk2OFdudko1cjNSSUNLQlJxRDRhX1UzaVQ2Tk5YSTBEMEtBV2NSM2FBZS1SWm8?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Why unhedged gold miners cannot afford to time the market",
    "source": "Mining.com.au",
    "time": "2026-12-21T01:09:31Z",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80MFRhZURxWGoyVzRDQ1FrRlRSZ3Q4OFVYNWRJY1Y2OVphOEhUOXFSdnRtWTZrN3lZczhGWk1CaUdGcU9OZ3B2My0yRndsY1F4OHNGVlRfQkFuTVlPa1I3ZmwxRGNyY05uRzY5aUl3YkpMV00?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+   "source": "The Guardian",
+   "time": "2026-12-21T01:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -143,6 +197,15 @@
     "USD",
     "INFLATION",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Weekly Recap: Adani agrees to $275 million sanctions payment and NCD bids top target",
+   "source": "TradingView",
+   "time": "2026-12-21T01:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdFVSc0pxWTVFamRGUzNTdThYeS1mUHRkeTRLalJPWEpvWmFlVkpHbGpfMkU4c0ZMVjFMN2h3OUk1dkV3dDREWllLbDNOYUoyeWYzcHNQSTIyQ3F4X3NFTlljMjB6WlJqWnhlaWE0Rmszb3ZKQThEMENTSHpMQ3lKa3o5RV9LNkJjMXFNeEhOVk9FbzF2U1Q3Yjh2ZU14dWotTkR1a0RFUzRjcmhna3FrNFl3LWwtc0c4VmRiSjAtQTA0NnFtcjFQeHFhOFlnRVRrOFZQQ2ZjZmtyNWF5?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -513,15 +576,6 @@
    ]
   },
   {
-   "title": "Fourth baby dies from severe cold in Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-20T16:02:09Z",
-   "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
    "source": "Bloomberg.com",
    "time": "2026-12-20T15:57:24Z",
@@ -617,63 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTBCRlhNWXp2MklVQm9rQW5kaVJ4S2ZXOXN0WkhFYlNubGhyMWI1STRhbjdmX1lBSFRlTHMwVWtFWC01UzRaWnZpZ1daUTRQWjRwVkIwbEFDMjg4eE1EZU9qblJCZHpkM1d4ZHJYQkpPbGpHS284X3QwUjNaRzRnek1PNDBTaHhZQ2ItZExzV3V0YzhEMGxMZU5kSWlsYWRvTkZyXzlSRzlFcWxPNkJOaUpydndDSHhDaEpQc0dKYVNwVzlubzlhWlI3ZUlmODNxMEh6dEtoZDNldw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-   "source": "Bloomberg.com",
-   "time": "2026-12-20T13:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
-   "tags": []
-  },
-  {
-   "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "source": "CNBC",
-   "time": "2026-12-20T13:26:34Z",
-   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
-   "source": "TradingView",
-   "time": "2026-12-20T13:25:43Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS29YVE5PZm9ld1FVU2JoUHhOdG1CLXdlc1hDdV9HUDdOUnRnTTQwREc3bmVvU2k0OU5vSjNuQ0ZiRW9uclBsOHlhSjFuMFhPU2tPc0FEUkIwNHJpX24zRFliSjJmLTBnd3hBNHVNVUlPT2tDdC1RZFFBNUt2MXd1d0tJZDFadWIwVWc1WW9TcE9zS1FsdWY2N1NjTXJVZVZhZS1yQ1RSbmNzdlVZUWRha0RJSmVKamtNQk41dTMwQl85RTlJSGFJ?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION",
-    "OIL",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets",
-   "source": "Bloomberg",
-   "time": "2026-12-20T13:00:12Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VwS3FpcnBFZllQZ0ZCQ19sTi0wQm43WDVlSmk5d29lUjQ2dTc5MkxaTzJLMWM3MFR2TXUxSVpUZUpMdWVGdmlhQkY4YTRtNkdfZTBuWU1fZGowRFJnVDRfb0xYODZvQldfRHdpeHhuMHdSSjRDNThYaUN3Wm5DRlk5WUhKSmstcUtWVG9VMGh0TjZyQ2dqZk9pZWRpalhHNWxHUEc0Nk5WSjZudkhSUg?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
-   "source": "Yahoo Finance",
-   "time": "2026-12-20T12:42:44Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXN6dmhBMXhiTVNIdmpaMVZORUhGd2plTmt4M0NrSFh5T3M5OW53S0NZcXdpQWxjSHdSQnBfYk5FV1NEVDdGMjNEdmJVUjBjSV9uYl9JQklzdWMwNldqT3NPTkJnX0wzRXlMcnlmWGVEU2Fnc1RjOUFjYzItcWIxNUlXTHJKRmt0Xzh3aHl5TE9jbkV3b1B3NUQySkRQSzB5WHRpb2ln?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-   "source": "CNBC",
-   "time": "2026-12-20T12:33:47Z",
-   "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
    ]
   }
  ],
