@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:12:10Z",
+ "generatedAt": "2026-12-22T09:40:35Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -62,7 +62,7 @@
   "bbc_business": {
    "http": 200,
    "items": 50,
-   "kept": 2
+   "kept": 1
   },
   "bbc_world": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -81,28 +81,28 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 21,
+   "items": 20,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 13,
+   "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 32,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 7,
+   "kept": 7
   },
   "gn_yields": {
    "http": 200,
@@ -125,6 +125,43 @@
   }
  },
  "items": [
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "time": "2026-12-22T09:26:33Z",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold's trap: Less Fed pain, little Fed gain (GLD)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-22T09:19:53Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Y5MEU2X0JJNzNzS3M1bUJoMUJfckFQdGZleDVxaXZaZDZRS2pucV8tMmVpeHR4NU1DQXR2N1RVckN1OUNqYlFLQjFWWXdXUHhNR1ktTkxyMHZOMkF6dll5RzRCandXVzJKLWZxU2Y1U3hsY3BtQnFiNEY4QkZJamVSem0?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "U.S. Treasury Yields Little Changed, Eurozone Bond Yields Edge Higher",
+   "source": "marketscreener.com",
+   "time": "2026-12-22T09:17:17Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM2VPaVg3MGp1M0JsdndEclBEYkhWa3hvLXpJWmozaTV6VlBSdzJ1Rk9sODBzOXBSSGd2ZVlLUVJTemxzR3A2dHNPZjZXUnVOdnZMTUdhdjNjMjJlM20zcndKYXp2aFg4Tk5Nbk82Vy1VZHR6Ujg0eEVGSGVXUm81N1BkclZ2QXZGSUdTcjNlZFZMUTBBNEpoeDlScm82NnR5VWJwQ0hNWFhDd3FkZ1g1dG5xcWpydjRKQnlzYw?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "WTI Forecast: Climbs to two-week top near $82.00",
+   "source": "FXStreet",
+   "time": "2026-12-22T09:10:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnNaMnZISjBFQ1RDOVRfTUszUXZsZGhXZjVYdmpTSDVqUFJKUmphQ0dpQi1iSkVaLUVqNUtxdnFuajQ5ckxwUDNMYW45bzUxZVhWSDFsRnJFLU0yNXZOWUgtdGlGSk9oYkZTT3hiaHVodVJxNlVPaDVKcVgyWWlnWFJBdTlVYVU2c3l2YXZfRThwb1dsXzNqdURxOUxvLXBqYnRSN0dITVlLOTZidEMwaDVublkxVnF4aVVv?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
   {
    "title": "Oil Prices Could Reach $120 as Middle East Supply Risks Challenge Glut Forecasts",
    "source": "Investing.com",
@@ -154,16 +191,7 @@
    ]
   },
   {
-   "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "time": "2026-12-22T08:39:46Z",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Opinion | Is Europe just collateral damage in the US-China tech war?",
+   "title": "Opinion | Europe is paying the price for America’s tech war with China",
    "source": "South China Morning Post",
    "time": "2026-12-22T08:30:08Z",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTVVEX01NN00waFk2UjNDSWVRaVlqX21ScU40NzUxVjVSUFBlZEVWcEFwYnpac29MdnFTcmpENW1NdnBwR2lYZFkwalZ0TTlhRnllLVpDOWxRY3R1blR4bURXY3JobmI3QXBWSkZOUGdrX19VRFpxbTl6WUV2VGJiNEVoZF9qRTJqUC1QcGJpcHRUNHllOHpIWTZDbTFZVHhGMDhkeGU0WUo4d9IBqgFBVV95cUxPSzMyTzRmMG9sNXdkWE9vMzRwTVFraUlGRTBjNDdVRTUyb1gyYjA2SEtxVDVxOG1fcmJuNGNmUEFxbVRTOHRoUmMtTzlGckNyRUMtRE9Hb0xQTDMxUUMyTDQ0VmdxWGQ0aEZBUC1GRFl5QnBFdDlhUDhyNnpRY1hhUmpjcFlmQ0ZucWpTaDBORUp4SG1sSlhZRlBpUjRxVTFKYVg1V0hITjNidw?oc=5",
@@ -173,9 +201,9 @@
    ]
   },
   {
-   "title": "Iran’s IRGC says it hits US Patriot missile site at Kuwait military base",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
    "source": "Al Jazeera",
-   "time": "2026-12-22T08:26:15Z",
+   "time": "2026-12-22T08:27:17Z",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -204,15 +232,6 @@
    "source": "Investing.com",
    "time": "2026-12-22T08:15:22Z",
    "link": "https://www.investing.com/news/economic-indicators/taiwan-november-export-orders-jump-794-yearonyear-93CH-5099656",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T08:14:20Z",
-   "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -301,6 +320,15 @@
    ]
   },
   {
+   "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+   "source": "The Guardian",
+   "time": "2026-12-22T07:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzh3RDBWNGlSbjlCVFhjb3RMS0FIVDJjaWFYSm80NzhUV3ppczE5S04zd0NGX0JIM0ZETFZZY1ctc1JCMHFVeV93ck04c053cTkzSWpfOWFPdGVXZng5T0JWYi1jbGk0clV4T0g2bmJyLTdkeGVEcFpYZ1k0TGpITF9kOVN2U052RnJjb2drdzMtSURDdkF0VnJn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold seems vulnerable below $3,600, three-week low as Fed bets and Iran risks boost USD",
    "source": "FXStreet",
    "time": "2026-12-22T06:55:58Z",
@@ -323,9 +351,9 @@
   },
   {
    "title": "Why are gold and silver prices falling on MCX? Key factors investors should track",
-   "source": "TradingView",
-   "time": "2026-12-22T06:51:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56RThkcGxfdkFldDhMSEw1aThxR3plMV94anpIWDc3OGFVdVhsVHktQy1qbUpJcnItSXFaY2s4YkF0YUowWDBGc2F6aFljQXFWUjZ1YkJkeF8xMnRqcVk1WUQ3LU1jOWc?oc=5",
+   "source": "CNBC TV18",
+   "time": "2026-12-22T06:51:12Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFA1TVhXRzdhQ0pFQ0IwakVoRFpNc2l2ZkJzVlNMb0tvX2RrMVdNa00xcTVjN3BIOXN2RjFWaVBteHQzSG5VNnF6dEVaSjd0eXN0Y2tFb2FtMGp5SlhPWHlGbS15QjFjWUhVaG1qQmUtMy1FVXctS2pObE0yZ3UtNTI1Nm1LUmpocHdraEhLanc5V1BrMmpMX3c3MldwMGo2a29adFJON2VDeWxXSVo3REJoZFlZTHlyNFAzWkpLNG9zY05jSVHSAcsBQVVfeXFMTW82NVgwVC1HX0UzVTFuTEFvZ3g0WGpia082MFpEN283al84el9UQllKNm4wNEdlUkUtZjlha0pUa0Uwc2Ewd2VEa2FaZFlCQlpWNnN6U2NnOXp0VzBOZVkxa0hldUo5NzN2X0trZGVpUVNFcWpiWUtibWxERTU1dXR5bDM4NTQydmZLb0cyUHR0NWtSX1Y0N0FaUlNjb1VsRm9WdllNVGNLNG5aWjRvaVdab2Z1aVhLb2tQNUtucTdUcnZQRXY0d0tkaU0?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -647,32 +675,6 @@
    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "source": "CNBC",
-   "time": "2026-12-22T02:48:32Z",
-   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "tags": [
-    "YIELDS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:033849c00094b:0",
-   "source": "TradingView",
-   "time": "2026-12-22T02:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4eXNNX2ZZVW5BNk50V1k2TWJqQ3JUM0F4Ymk1Ny1HX3hHUGJXWjdFVENwNHp4aHNDOUNDUUl4UkFHQWt2MmxaanJSTkx1ZTZ2bTFnd0lwQWFMSkR6aUZpSWctdWljemM?oc=5",
-   "tags": []
-  },
-  {
-   "title": "The U.S. Hit Adversaries With 20,000 Sanctions—but They’re Not Working Anymore",
-   "source": "WSJ",
-   "time": "2026-12-22T02:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
-   "tags": [
-    "SANCTIONS"
    ]
   }
  ],
