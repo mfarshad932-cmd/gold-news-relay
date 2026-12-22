@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:30:43Z",
+ "generatedAt": "2026-12-22T21:59:08Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "investing_commodities": {
    "http": 200,
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 8
   },
   "aljazeera": {
@@ -81,32 +81,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 24,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 20,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 14,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +126,53 @@
  },
  "items": [
   {
+   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
+   "source": "FXEmpire",
+   "time": "2026-12-22T21:44:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
+   "tags": [
+    "INFLATION",
+    "OIL",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Canada’s Dealmakers Had a Banner Year Even as Tariff Fears Swirled",
+   "source": "Bloomberg.com",
+   "time": "2026-12-22T21:39:09Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGZsOU81ZFVFRkNST282TXRteHJmSUtWWjItdWdyZkJTX2RJMDdlelVjY3pqTnZ4OVlqbWJjQjFIQTBONmQ0TmZxS2hvdTBSNi1EX1NheXRtakU3b3hPOE03ZlozM1NWdXp1d3dWU1RwVG5MdWJJMmdQbV9sWEFoTGlBWVVFRlAyY2RDdnY2QmJ4bXowZEN4NjVRT1B6eGYyb0N2T25XdDhVUGxteFhHd2RNbF9CN1E?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "source": "BBC",
+   "time": "2026-12-22T21:32:03Z",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T21:31:52Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. Stocks Fall as AI, War Worries Return",
+   "source": "WSJ",
+   "time": "2026-12-22T21:25:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
    "source": "CNBC",
    "time": "2026-12-22T21:22:48Z",
@@ -139,6 +186,15 @@
    "source": "Investing.com",
    "time": "2026-12-22T21:18:22Z",
    "link": "https://www.investing.com/news/economic-indicators/analysiscanada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle-5099957",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
+   "source": "Reuters",
+   "time": "2026-12-22T21:17:32Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -232,12 +288,21 @@
    ]
   },
   {
-   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
    "source": "Al Jazeera",
    "time": "2026-12-22T20:01:27Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+   "source": "The Guardian",
+   "time": "2026-12-22T19:47:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGxjMTJJZWRxM200ZmVGMjNfdXZhWGYwNy1zQmpJbmZNSklZQ3JYR3Nkd185bnZueXppTU1FMW5Kd04xVHBoZVBUaWRFVlVGdUt2ZWZRVDR6aGs3eGh2VnNpYXp1N0ZzcmdRT2tQbW1uR0wzblBUX1BWMGtDTEdZb21BTlAwRWUyZER2YmxQc1Vzb3I3VTRhMnRWX1hZU3F1cmgzY3lKS09xa2ZuekFYSDNFekNncnBuN2VOcjlfRQ?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -330,6 +395,15 @@
    ]
   },
   {
+   "title": "Costco's $489M tariff refund triggers sweeping price cuts",
+   "source": "Yahoo Finance",
+   "time": "2026-12-22T19:17:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOalFFdDNlUW96ZHRCcWZrdHdXcFVZc3ZSWXNuQ2o0aDY0ZG1ISGx3Vk9RdXl1NWZscU5CRW4zWmhnN3M4U1VRd0U3bFkxOVExVDBGQjhxRFZ5dzBJbTZDcEJaOXpXNGlXWDdrRHpvZ3BtOGoyWWdtcDl6QjlPV05naWE0SmxKeVFHZkE?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
    "source": "CNBC",
    "time": "2026-12-22T19:14:27Z",
@@ -364,17 +438,6 @@
    "tags": [
     "FED",
     "RATES"
-   ]
-  },
-  {
-   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
-   "source": "FXEmpire",
-   "time": "2026-12-22T18:48:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "tags": [
-    "INFLATION",
-    "OIL",
-    "GOLD"
    ]
   },
   {
@@ -613,69 +676,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "Dollar on Track for Best Year Since 2015",
-   "source": "WSJ",
-   "time": "2026-12-22T16:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-   "source": "Reuters",
-   "time": "2026-12-22T16:25:44Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
-   "source": "BNN Bloomberg",
-   "time": "2026-12-22T16:16:42Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzJNekt4cEZHQmtZWm1tTjJNWTFZOWNzUnRkMGZVWHI1eTlfLXVCRkcxc19WblNkSFNNcnhkSzc3dFg1bFFWV0E5ZjdMeWwxTW9ONklmdXptUTJQWnAzek1icU9QZzFub2RfOEZXendhWTBod2FjdVhfVFNJdTlZV3BQYWc4Zi11NkR3Mkk4RHZJejFlUFFTTm9TZzNkOTc3bjVrZGhnSHNIb0xFWjZGOW5LbFR3QXMyN1ZhYmNhcS1MZw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Why are Benjamin Netanyahu, Gadi Eisenkot battling it out over possible war with Iran?",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-22T16:06:40Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KYkNDVFF1TmRxUEhWa3E5enBQTWloLU5zQnVPU19uT3dWa3pnSnpxNHlnaG9Qam9leU53QkgwcExfX2J0NU43cnBURzJndnR2RlNfR3Q1UGlIM0JkbDl3a1BpSmZqa1d6RlZGM2JR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-   "source": "South China Morning Post",
-   "time": "2026-12-22T16:03:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNU54ejFqOXIxN1Noc2F0N19XSk5ZbDVUWWlIemhuSDVIN19oaGFLRHNuRTk3M0Y1ZXloWXBEdldDcTQ4dFVBMkdnRy02WkpfeUpNVWFEd25GMnVKZ3haVmtlRjNoUnQzTFV1d0tnazJYMEdaaUpnNjVldndHeTdRdUhKVmFxNENjdWF4anppOGZQVU5sYnplY3djcmdJQndKdVJ3NjJfQWFjWk9BdVhtVjZzQ2pyemtmNVhSMk1obDJEeE81N0NLd3BR0gHKAUFVX3lxTFB0Mjdyc1RwZE9JbUJWRkhYZ0wwZTZGS2VfUHJYV2xVdFdCcDRhb09lcnVmeU84Y3V6ME15dkRRRGMxbWliMFJ2Ri1lNG9yQUYxZ0UzMlpsY3oxdDRIMVA0MUxrOTRxMjZxOWxKbnBIcXpXWXd6Vk5qX0RfcG9OdVBNaEpjWUQ3cnZyNG1EQ1NiTmE4bDkxZVkwYldmOVVEUW5jUXU3MmVWYjNzRjVsdzVzY1lxNWxVTHdwNFc2VzJCUHZfc1VKNk5RLWc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-22T15:59:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOTZ1b05kRDNQOVQyRlRpaWM1ZnBkRjVWN1FidWMzRDVxOF9DTzkyOW90SkpMZTByemVNY3pjajd6SDM0OV9kQnNCRjNCR2JNQ24xb1hpLVJ3NlFiSmpN?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-22T15:59:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CeG9Sa1VrWmlOaHlnT2ZUdEhNVTVzQ1RwRmZONUJtUE1WQllGLWF0T2hOSzlIUzRDdGZWalRPUmtpeDdRMWJDaW1ZVWRobmlzOWtyd2Q4RVoyQ3k3eGIw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
