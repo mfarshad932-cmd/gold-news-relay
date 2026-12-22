@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:33:57Z",
+ "generatedAt": "2026-12-22T03:02:21Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,12 +81,12 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 21,
+   "items": 19,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 19,
+   "items": 20,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,10 +126,47 @@
  },
  "items": [
   {
-   "title": "Gold hits near three-week low; US inflation data in focus",
-   "source": "Reuters",
-   "time": "2026-12-22T02:13:55Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "source": "BBC",
+   "time": "2026-12-22T02:55:57Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "source": "CNBC",
+   "time": "2026-12-22T02:53:49Z",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "source": "CNBC",
+   "time": "2026-12-22T02:52:26Z",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "source": "CNBC",
+   "time": "2026-12-22T02:48:32Z",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "tags": [
+    "YIELDS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold hits near three-week low; U.S. inflation data in focus",
+   "source": "CNBC",
+   "time": "2026-12-22T02:44:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR30gGHAUFVX3lxTE5FTlV6cVNDWm95MkFPSld0ZXZiMHpILXlqX09waEdtZVgxa1A4S3VuUk5hNmduaWlHVS15M1lmalptNUFlM2g1WTJnRldMaVAyTXdpU18yY2s3MlFmN2ZYZWRLZkZnYXo3d2FqOG9LLWk2Wjd0LUtETGVEcjNtY19SSWdRdm5sQQ?oc=5",
    "tags": [
     "INFLATION",
     "GOLD"
@@ -145,21 +182,21 @@
    ]
   },
   {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "source": "BBC",
-   "time": "2026-12-22T01:59:48Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "U.S. official: Airstrike kills multiple Iranians in Iraq",
    "source": "NBC News",
    "time": "2026-12-22T01:57:54Z",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU43ci1yRE1Ma0o2cGx2VEQ0a05UTlNMOUJvUnlJdThpUFJFdkIzQUF1bUFmQTgzZkw5aDRzOWVwdXptWW4ycHdxdy1Zb2NWVjNvTnpQeVR3b2R5Vkd2cEN1aXBNcXpqTDBXaDl3VFVfaHFMNHoxQ0M2X3JleERUSEhpMHBBSW9tR3dPSVBIZ1REenV1UFY2LWZKLUtpa3d6c3REbGE5Yw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds By Reuters",
+   "source": "Investing.com",
+   "time": "2026-12-22T01:51:43Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejZQeXdDT3BrSU1yVnNQMUJXeThWOVJnSkVIRS11amlNUmV1Q1lhZTJ0WTk5ZU9FS0E1Y1FZYjZOMmN5bTN4SkRoaHBxZW9UWGN2QXlmel9KOHNGYWZvLUQ2a19xUmxTTGhzT0Z1LTUwNXZUbmZTUm45T0ZHaXh5ZC1xSVIxajNSR2pBZVpBdnhZdVM5VFV3dVZXQjB3azFNTjF1dVpCMWF5Z2tJdVFj?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -219,15 +256,6 @@
     "INFLATION",
     "OIL",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
-   "source": "Reuters",
-   "time": "2026-12-22T00:30:12Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   },
   {
@@ -345,15 +373,6 @@
    "source": "The Times of Israel",
    "time": "2026-12-21T23:37:30Z",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEhaM0tYSlFHekx5THNJWFMtZmxSX29yMWVqd2pJVy1EYS1vczJUamVrdnNEcFYyZXhhWklXZWNPM2RwSG5pX3I1ZVF2S19RRms0cmhzQVBsZEJsVnEzbmQ4NWdfVVI4NjFxbTY0NzNEdnFIVzd4bU51NjBydFRyR2xieUVELXlQMTRrMEZhUmRHYnI1SldhZTF6ZFdMTExjWFRmRzZldHBpRnRQWHdrcGpGY3ByVnUxS18xNlp0NjB5b3V3U0RWbXJhTVN1cVRKT0pNZ2xtbGY?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "source": "CNBC",
-   "time": "2026-12-21T23:37:11Z",
-   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -600,15 +619,6 @@
    ]
   },
   {
-   "title": "Trump imposes 100% tariff on US anthracite coal imports By Reuters",
-   "source": "Investing.com",
-   "time": "2026-12-21T21:47:42Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejZQeXdDT3BrSU1yVnNQMUJXeThWOVJnSkVIRS11amlNUmV1Q1lhZTJ0WTk5ZU9FS0E1Y1FZYjZOMmN5bTN4SkRoaHBxZW9UWGN2QXlmel9KOHNGYWZvLUQ2a19xUmxTTGhzT0Z1LTUwNXZUbmZTUm45T0ZHaXh5ZC1xSVIxajNSR2pBZVpBdnhZdVM5VFV3dVZXQjB3azFNTjF1dVpCMWF5Z2tJdVFj?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "US Congress passes export control legislation in wake of Nvidia scandal",
    "source": "BBC",
    "time": "2026-12-21T21:43:20Z",
@@ -661,15 +671,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "source": "CNBC",
-   "time": "2026-12-21T21:07:17Z",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "tags": [
-    "YIELDS"
    ]
   },
   {
