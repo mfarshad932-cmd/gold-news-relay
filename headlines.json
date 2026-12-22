@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T22:55:54Z",
+ "generatedAt": "2026-12-22T23:24:31Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "investing_commodities": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 30,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 20,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 17,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_war": {
-   "http": 200,
-   "items": 33,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 13,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 12,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 6,
-   "kept": 6
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +133,16 @@
   }
  },
  "items": [
+  {
+   "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-22T23:23:21Z",
+   "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
   {
    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
    "source": "The New York Times",
@@ -216,6 +234,15 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORU4xZ1dRanFSQmRaV1h6cVlLWndEb25QMlZCRksyMGUzanlFNzVlMDNwbFhoSG92S3lwckI3bjNWODFVSFpVMWl1S3pLQnJhM0NmYUZuN0hwSHJoczg5RWF4RGUxcFNqMk56eThhLTdQd1hqdzFaYVlHekdyVXIxYnlpTWM3RHhKRGhJbWdtSHdYQnRaYVc5QXJjVTJ3SkpRTXpEdFRvSdIBrAFBVV95cUxPU1ZWbHJOVEliNFQ4c1ZMa1JqSks2WXJmLWJrWE8tSWt0cUI5MW9aNzliRDVRRDFYYnlvZURGUFhscVFramF2cUc5ZmI4bm95dWRNWV8wbXY2TThubGk4Q0hDYXJCbmhIVFBLNVJXdVpqRmZ3TlVVSzVfcExOR2dwWjliY3FGOWpLUFFpTWtNak43cFA2aWRQZXdGbjRCcGQ2Zlk4UkNaM1NLRTdV?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
+   "source": "ForexLive",
+   "time": "2026-12-22T22:10:36Z",
+   "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
+   "tags": [
+    "OIL"
    ]
   },
   {
@@ -657,24 +684,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUFXM29kSElxWmVNVUZPZU8zcTVaM3gzVkFWVEJWcHFGektTbTZvbjFGTFFQN05VUm82dHN2d3BiR0E5dDVuRUozeGJKbUhrcGFBSkJxa2JKS0JJSHZKV1FPOG5YejZ6ZmlZQWZyY0pUeU5MVjltd1ZjTEhxdEFZYVV2YVcyblVrQXh0eGhIWlJpbmJkV1dyS1ZpWnZaYk1YT01R?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israeli attacks kill five Palestinians across Gaza",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T17:15:14Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
-   "source": "Mining.com",
-   "time": "2026-12-22T17:14:24Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS280akMzNVlhUHJmelVnX29uWS0xWXBOeGh6eW9vakp4bHZZNDZRZ1kzNk5GV3FwZHJGSHU4SGd0RjZZVUt4U1NzV0R6eGxsS2pzWU9nM0ZlQVlCSkdXcGVHcllGUk1Ma2VPbkQ3VVFjbm5WNVAyUGlnMjBEZDBZT1I4UHk4WHVJMW5Jbl9WMmZkMU0?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
