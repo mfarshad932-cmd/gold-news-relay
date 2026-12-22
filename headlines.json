@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T17:15:09Z",
+ "generatedAt": "2026-12-22T17:43:32Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 27,
+   "items": 28,
    "kept": 7
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 23,
+   "items": 21,
    "kept": 12
   },
   "gn_fed": {
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 31,
+   "items": 33,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 9,
+   "kept": 9
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +125,70 @@
   }
  },
  "items": [
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "time": "2026-12-22T17:41:51Z",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+   "source": "CNBC",
+   "time": "2026-12-22T17:36:23Z",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "tags": [
+    "TARIFF",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds",
+   "source": "The Washington Post",
+   "time": "2026-12-22T17:31:20Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDdPUzJmMnVCdm56Z1NfWGdaQmYwNTcta0NJVUdvVE50ZzZheVczdnBCTjNLUEluR190QW5temc4VmwtNHQ3UzUtbHBJSHJnZkw5enIxNGUxcnhvY3hqN00zeExrNjc5U19OaWNoelFxRzZvdWpJZURDZDlZclFXVEJQamY4WVpIRk5GMHBDdGFYV1Flb3NiOFBsZTZBUzFtSjRGUC1kMkpCSGprUDlHeUgwTVFfdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "source": "MarketWatch",
+   "time": "2026-12-22T17:30:00Z",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Hamas moneyman killed in central Gaza airstrike, says IDF",
+   "source": "The Times of Israel",
+   "time": "2026-12-22T17:20:10Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2N2R09yWXdBWnRLMC1ab3lhQTE4UDhMZUQwdlVBMndTTFNXUnYwM2gtMlhkNnJmYWtWVWdYbDBtbm5RNUZfbFFNRWRvMFBkQUh4SFZpZ1NlR0FMYVQ3QUg0dmZoTVFuVjNEZy0tNndZcWRUelR3WTlUZV9JSnpRV3k2TGJnODFpRHZuVm5HR3ZFa091T2x5NVAtMGltT29NdTh5Uw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israeli attacks kill five Palestinians across Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-22T17:15:14Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Senate committee summons Hegseth to testify on Iran war",
+   "source": "The Washington Post",
+   "time": "2026-12-22T17:15:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUFXM29kSElxWmVNVUZPZU8zcTVaM3gzVkFWVEJWcHFGektTbTZvbjFGTFFQN05VUm82dHN2d3BiR0E5dDVuRUozeGJKbUhrcGFBSkJxa2JKS0JJSHZKV1FPOG5YejZ6ZmlZQWZyY0pUeU5MVjltd1ZjTEhxdEFZYVV2YVcyblVrQXh0eGhIWlJpbmJkV1dyS1ZpWnZaYk1YT01R?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Opinion | A Christmas tradition since 1997 ended this year. Thanks, tariffs.",
    "source": "The Washington Post",
@@ -217,6 +281,15 @@
    ]
   },
   {
+   "title": "Dollar on Track for Best Year Since 2015",
+   "source": "WSJ",
+   "time": "2026-12-22T16:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
+   "tags": [
+    "USD"
+   ]
+  },
+  {
    "title": "Ukraine claims first successful FP-7 ballistic missile strike",
    "source": "Reuters",
    "time": "2026-12-22T16:25:44Z",
@@ -280,15 +353,6 @@
    ]
   },
   {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "time": "2026-12-22T15:58:51Z",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
    "source": "AP News",
    "time": "2026-12-22T15:58:00Z",
@@ -313,15 +377,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2loZHZrMHFGODhpM0hXUGZqUXRMU25hWjFLa1NVcC00NGhVOHdxT0FCQkpLRk9vNlktMFdPRWFaUG92d2FSMVhJaG5ZZkM1WGRuZU1DMVZlVjl6bEl4NWZFX3dUS3BaZllwd3llRXlXMjg5UklTWkpjclY1dHl5UXhyOTEzZ09faEtOVkFSd01QSFNTdVI2azNpVl9OUQ?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Senate committee summons Hegseth to testify on Iran war",
-   "source": "The Washington Post",
-   "time": "2026-12-22T15:51:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUFXM29kSElxWmVNVUZPZU8zcTVaM3gzVkFWVEJWcHFGektTbTZvbjFGTFFQN05VUm82dHN2d3BiR0E5dDVuRUozeGJKbUhrcGFBSkJxa2JKS0JJSHZKV1FPOG5YejZ6ZmlZQWZyY0pUeU5MVjltd1ZjTEhxdEFZYVV2YVcyblVrQXh0eGhIWlJpbmJkV1dyS1ZpWnZaYk1YT01R?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -518,15 +573,6 @@
    ]
   },
   {
-   "title": "Dollar on Track for Best Year Since 2015",
-   "source": "WSJ",
-   "time": "2026-12-22T14:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
    "title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
    "source": "Reuters",
    "time": "2026-12-22T14:10:35Z",
@@ -626,52 +672,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX0tkT2JJN0RoaWtDbXJOY1RFRllrZlA1QTlNX3VudEpNMk1nSy04N0tKSzFibTNYTW5ZNlBObk5wYmxlc3dENnhETEcxU2JXZzg1ZXBDbGZySjh4UmtBS1hrQzBhTllSSXlkMXZ5WnJpU0lCT1hKRGtSWlQ0aE4tQUE2UnlJam8?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "source": "Reuters",
-   "time": "2026-12-22T13:16:23Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "tags": [
-    "INFLATION",
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Gold & Silver Christmas Week Sell-Off: Is a Major Reversal Coming?",
-   "source": "Investing.com",
-   "time": "2026-12-22T13:14:00Z",
-   "link": "https://www.investing.com/analysis/gold--silver-christmas-week-selloff-is-a-major-reversal-coming-200694099",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Under Pressure as November ETF Outflows Hit $1.6 Billion",
-   "source": "FXEmpire",
-   "time": "2026-12-22T13:13:35Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGpaMFg2YklXLTA2bEtZbjA3NkhoSkUyMl9scXU3TVlpUk44WkN6OV9pMXdZNmRSa193RWZTSVJwMEpubG9xOXlBNzhGWlQxWmNrNENkUGgwUjFFeXBSeWtsRGcwRnBTb1ZaNWV3TW0zTG9iUjRUZ29mZ1VIUGpjVVNydHZNS2RxazB1M0JRUTJJRGFTMkl2S3A1cURDNzJrYUh6c3QwNnRHR3EtUXM3Yw?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
-   "source": "The Guardian",
-   "time": "2026-12-22T13:13:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzh3RDBWNGlSbjlCVFhjb3RMS0FIVDJjaWFYSm80NzhUV3ppczE5S04zd0NGX0JIM0ZETFZZY1ctc1JCMHFVeV93ck04c053cTkzSWpfOWFPdGVXZng5T0JWYi1jbGk0clV4T0g2bmJyLTdkeGVEcFpYZ1k0TGpITF9kOVN2U052RnJjb2drdzMtSURDdkF0VnJn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "source": "MarketWatch",
-   "time": "2026-12-22T13:11:00Z",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "tags": [
-    "CHINA"
    ]
   }
  ],
