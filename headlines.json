@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:31:04Z",
+ "generatedAt": "2026-12-22T12:59:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,29 +81,28 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_fed": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 21,
+   "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 14,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 8,
+   "kept": 8
   },
   "gn_yields": {
    "http": 200,
@@ -111,10 +110,9 @@
    "kept": 12
   },
   "gn_oil": {
-   "http": 429,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 429"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
@@ -127,6 +125,24 @@
   }
  },
  "items": [
+  {
+   "title": "Opinion | For decades, toys got cheaper. Then came the tariffs.",
+   "source": "The Washington Post",
+   "time": "2026-12-22T12:42:38Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHRUYWRhRmo0ektwOUZBRGIyalBwTHpzMnpBc096ektxQ3hGZm5hUWk2UkI2Vl91UWZqNTJ3Y1JrTks1a2JvZUY0SlZHZnNJcnVrUXZKcXFqcTBmTUhPbk5iTXRkaEZPQmZtWTA3Q1A2UFBoVVZDUUN0WWVGbDRTdDlpQkJldUJSU2pWTk80Uk0wZjNnbjB5LWR6U09EYTlBcXFwN1VB?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Silver Outlook Darkens as US-China Chip Tensions Threaten $40 Support",
+   "source": "Investing.com",
+   "time": "2026-12-22T12:35:00Z",
+   "link": "https://www.investing.com/analysis/silver-outlook-darkens-as-uschina-chip-tensions-threaten-40-support-200694096",
+   "tags": [
+    "CHINA"
+   ]
+  },
   {
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "source": "CNBC",
@@ -156,6 +172,15 @@
    ]
   },
   {
+   "title": "Gold price correction drives 25% jump in Jos Alukkas jewellery sales in November",
+   "source": "CNBC TV18",
+   "time": "2026-12-22T12:21:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVlLNm1SUm03dnZnYjlBeEhxaDZhRDRhMXpHNkV1d0VOdjc3WXRmZlFRVDZlcHA3M3ZXZ1UwX2lSYS1sbmdCejBQWkxVaTFISnZRT1RRZFpyNVN1endhT3pCdG5oSEpza1BwUmZWTEljWjAxYjdkSExpZzhoYjJ5NkFmdERTbDBoMTNkdDNVYWFHYlRNX3RyZkI1em5SVms4T3M3NlVrRUxMX1M4bXE1ZTVCUS1SZ3hGSkN0b1ljMGhWUjZ6Ulc0djA0cW9aTWZLMGfSAdcBQVVfeXFMTkdDMWNVYlF5cTNFa0NxZmZ1emZIUTN0NG5xU3Q4Q21zZVJTUEJLVGRqeHNUWlhzdFM0eGhLejZvbUNjQk1BOS1weVVGb0dONUtSSjZCMzVUS1EtOUM0OVNXa3RDT21SUHlxa2RMa1JTUG03czY5dHBsNGdBSEJXc2RxVzFxbUFDQWx3Wk1qczRQV19XZ01Yb3hLUVIwTXE5VUstLUdKZDhiWGthYzRXN2REOXFLY1cxYWJoelRzQWw1YWhCd2JXLUhoNkVmZlZYN2pzRG1mZVE?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
    "source": "Al Jazeera",
    "time": "2026-12-22T12:15:56Z",
@@ -169,6 +194,15 @@
    "source": "Al Jazeera",
    "time": "2026-12-22T12:12:33Z",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "source": "BBC",
+   "time": "2026-12-22T12:11:00Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -193,7 +227,7 @@
    ]
   },
   {
-   "title": "IDF drone supplier Ondas executive marks Christmas with Santa riding missile",
+   "title": "Under the missile-toe: IDF drone supplies marks Christmas with Santa riding cruise missile",
    "source": "The Jerusalem Post",
    "time": "2026-12-22T11:49:34Z",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pNGdNOEpzeVFSUVRkcGxpdjhaYnMxVmZVY3JxWXN3SmNkRmxGM1VxcGhIRUgwM3ZmMzBlaVI3R0RBckJDVjVzMDNQV0xNSE5SdUE?oc=5",
@@ -292,15 +326,6 @@
    ]
   },
   {
-   "title": "Opinion | For decades, toys got cheaper. Then came the tariffs.",
-   "source": "The Washington Post",
-   "time": "2026-12-22T11:12:37Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHRUYWRhRmo0ektwOUZBRGIyalBwTHpzMnpBc096ektxQ3hGZm5hUWk2UkI2Vl91UWZqNTJ3Y1JrTks1a2JvZUY0SlZHZnNJcnVrUXZKcXFqcTBmTUhPbk5iTXRkaEZPQmZtWTA3Q1A2UFBoVVZDUUN0WWVGbDRTdDlpQkJldUJSU2pWTk80Uk0wZjNnbjB5LWR6U09EYTlBcXFwN1VB?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Gold extends losses as dollar firms ahead of US inflation data",
    "source": "Reuters",
    "time": "2026-12-22T11:07:50Z",
@@ -325,6 +350,15 @@
    "source": "Haaretz",
    "time": "2026-12-22T11:01:00Z",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNY0RmNmd3VTUzalFHS1pfbHNfUVI2UjlDdFJSdzhXa2xHbUlzQ0ZFZmFLdDN2azBwcXVtSE9SQVRSWVRnRFhEZGVrbzY0QkZvY1V3NkpUejlpWjhRdVRzMlVhYm5udFUzMTRrYkRrQWROWTI2X1c0QVZSV3ZOaEwydjlFbXh3bzdJb2RUSjh4UTFXQUlGZWZaQkxkSnd3R2NhUl9XdnB6RW5lR2N5TkhfdVE0YTAyWFNGUmhkTHdlTHFha3ZBdmh6WmpPdW1IVW5VZG1rLTZBV1ZYcVh2Z3JUTTBUVkg0UGtDdnNla05SY1hNdm5YY1FNNXplSnJqbzM4cDRkSVdVNUstZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Timothée Chalamet and Ben Affleck Take Sides in Hollywood’s AI War",
+   "source": "Newsweek",
+   "time": "2026-12-22T11:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeGlZNDdzenZJQTgxeFFvb2lXdXNQU1Q0Z1BUQ3dyQV9xQkcxNzJ4YlZKTEQzcUhJdmwxT3BySTRWY3V5RXJQRUJqQUxUQlZSaFJOWmRUMFFrVUV1cl9kQ0tqX0p1V3laSDBEN3Y0aFdOYjRWcVlKWmVYY20wbHQ2UDVyZ1RacDE0d2RwZjFNc0d6UDNBSkJKWk1B?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -357,22 +391,12 @@
    ]
   },
   {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:0577753e0094b:0",
+   "title": "Gold price could hit $5,500 by early 2028, backed by softer dollar, lower energy costs: Peter McGuire",
    "source": "TradingView",
    "time": "2026-12-22T10:48:47Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EOHRXTmFDSEU0Q2VBYkhjNjF2N3lGY2p3NE5wM25GX3pMbXZpem5ZT3JoMzQzMEd0V1RveXVsR1JIVk12ZHBiMjdnRDAtS3BUOGxnZkRPaDFiWFI3cTlodDFiUjVNQ2M?oc=5",
    "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold price could hit $5,500 by early 2028, backed by softer dollar, lower energy costs: Peter McGuire",
-   "source": "CNBC TV18",
-   "time": "2026-12-22T10:48:47Z",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR0lwQXplZEZpUXhBYjR2SWxia1hHbVA1a3I3Y0lESElTNEZLUkNRNXlSMGhfV1NRMTN4aWEyLTBUWTh3a0tvM0E0aDVFZ0ZCNFNLRDItcjNJaDBlQnhRQnZJTVZ2a2FXdGNmUW5WQjBWanNDYWFrckpoV3BXU2w0SkQ1NWVFa1VjWVZuVWFkdGJPcWVMWkZPV1BPWlYxV1doT2dDaVNEaDNBNGdIX0F1SXB6cUE1bS0yZFluT3dmb00ybHk0Y3RndE5ZR0dTdWpMSWdvb0VsRWtoZzZsMkF1OFhzV2RLYklXMFlWa2hHWkPSAfYBQVVfeXFMTmJXM2tLQmVSc09pYU8zeGsybVdkNUlRaW5xdU5jejJEWGZwUkNOaVhQaG43d0ZSaU5DTE54SzZnUWgzYXlkLWZzVkZGWkdydE9fcjd5VTZoWHVlRGkxRzVzSFl2S3BIdUlxbGhIZ0pWb2tUWmEwNkQ0MjRQZzdVWVJBVVpGV0MtLTlSVTA2OU9VNjlKZ21GT3V4RGlCemZRUE02Tkp5Z01oUXZhbDU0NGRZbjVUY3puT2ZJWWhqX2dMTVNwbF9nOURNdnRvQUhMYUJpb3NCTzc0dnA3UEIyT3l4cUljSU5oTmZXQl9RU1pvUEFrb25B?oc=5",
-   "tags": [
     "USD",
-    "CENTRAL_BANK_GOLD",
     "GOLD"
    ]
   },
@@ -423,7 +447,7 @@
   {
    "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
    "source": "Al Jazeera",
-   "time": "2026-12-22T10:18:45Z",
+   "time": "2026-12-22T10:19:21Z",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWVoaTZNTXgyRFdtX1Q2ZjY1clE0Wkl2SmthMWpZdkIxTGV2RU1QRFJSOXV4OE5aYzZnbjhvT3JLZmJ1X2U3bmhlRWUwbFp0NU1FQVNHX09tcml6bUhYZUhSMlFRYXZtQzhrSlNYTTlnMHhQTFJ0eDBxSC1QaUtVNmctUWNWZmR3TDJKbnVDQ1JDTVZOT3pVaDdYTm9fZmZuSkNxZEJ0RThhVnlzUWYxOG1maWHSAboBQVVfeXFMUHdWblpiR21hajMtQzlCU2xNeWM5UTRwMnFYUGUyMmlIVGMyNTAyS3dhRXFXZUQzQ0MzZVM0U2xYS0x6bmxlMUNkZkg4bDdYcnREM1ByMDFhZmc1Mm1LdTBrYWY4YnlHT21GMFpYT2RMNi10ZDk2V2RXS1owOGs3YzR4SVdDV2pjTmsxc0Q4X0M5Y2xkNEdfR1NVTUhrOVNJcWRkQTJudVlzVlZ6T0FldmFIaTYyd2dzVjRR?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -646,34 +670,6 @@
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWlh6dUg0NGZtU3FJYXRLRGdsTW1tbnB4LUZGbmNQellfZTVlRFNmS0pQWVlsZWpIZ05MUnpFZDQ1Tm1pVjZ0ZW5IYVBLZmt6cnFZai1tRS1LZTdBNGxXTGs5QzRsWVpMdlFjVXJFVXl6MkhIZnRETE1UNXVyelRTS1YyYlVfQmljVDVUTlU4QzVDZEZFMkstUjRIT2IxaHdyQ2lQOEJnWVlDeVVhR1ptUlNOTEJqTVU3ZkF5aVZHenhfTWxYSUdBTl9Ha0dyemNlLTE2Sm1JcS1Bb3BqdF9DYnJmbVlLd1JfbVhfYS16SXRsQVJMaVpXbWFGTTBPb3c?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "US okays possible sale to Saudi Arabia of missile warning, satellite control systems",
-   "source": "The Times of Israel",
-   "time": "2026-12-22T07:55:22Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFZaRzdCV3RWVTdTdzJLM1g3Q3AwY1lnb05OWGs0WE5tYVhVc2JwQmFFNjJ3UmZRT1dwMjJDZ1hIT0hEeUZMQmZmUzd5Rnp4ZDdDcGhCM3ZyZnpOU0t6ZTNUMEkzYzNZenJBVEhNZVEyLTN4a0dnSlpqTHdPaGpYeFpCSUphbzB1aDNLTWthaFJKUFR3aGZia0hiX1lVbURjVS1XaFZ1X0ozdl9GWHUyTHlqci3SAboBQVVfeXFMT2FwRWtDNWlHVDdBVmdrZG9TaHJ4blRHeWhPSXV0dUt2bmlyWVNnTzFBOEo2YXl3QllDSWN4UU1Hb0pqU08ybEJLR0stTnRPbENWX2FXQ0NhQW9id1h2QWNubzE2eWdxdU5DMmFTUUMyTUYxY0R0TkdlZDNPanVZc2NfV1JwZVhON3ZWcEFMWnhnVDVKZ1A0Tlc0cDljY0llYW1hYWhKSlJTSndWRjZ1azdud21Ob2U5WU5B?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Price Canada Today | Live Gold Price in CAD",
-   "source": "Kitco",
-   "time": "2026-12-22T07:52:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold Hits Near 3-Week Low On Further US Interest Rate Hike Expectations",
-   "source": "Forbes Middle East",
-   "time": "2026-12-22T07:43:07Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeS1TREhQUllSdzV3NmFDc0tvVVVRVGNXRHZtQXpBZHVGUzd4T1hrSlZzLXVYcGNtQU5SamNyU3cwbTM3VVQ5WXMzdE14Z3E0bUtNY0piUmMtZWYzZkRtU3Y1dElPSG5FaHFUdGt2UjFwWUNtaTVHcEtSOFpvd3htSVNnb2lmU3RyOTJiTVgxWDNfY2Q3Ti1VMHhZTDJoREk2eWMzdg?oc=5",
-   "tags": [
-    "RATES",
-    "GOLD"
    ]
   }
  ],
