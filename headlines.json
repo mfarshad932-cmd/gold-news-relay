@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T16:18:17Z",
+ "generatedAt": "2026-12-22T16:46:45Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -86,38 +86,38 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 20,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 18,
+   "items": 17,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 29,
+   "items": 32,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,76 @@
  },
  "items": [
   {
+   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "source": "CNBC",
+   "time": "2026-12-22T16:46:26Z",
+   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12",
+   "source": "CBS News",
+   "time": "2026-12-22T16:32:37Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnhuWTBsdWNIZDc3OGIyaHNLVDZpcjZzSkx2aEdfbGRSS19ibjYwMGNLYlRSNmxsUUUwMnAzR0hCQlh4T1k2NjJWNHdxVFlCNXNuWmpEOEx1VnlSRGlmanpRdThlZjBTS3hnbUo3clJDbmw1ZUNJR19qaHNvZWlWZA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "time": "2026-12-22T16:30:11Z",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Federal Reserve to deliver more tightening in first half of 2027",
+   "source": "Financial Times",
+   "time": "2026-12-22T16:30:01Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "source": "Reuters",
+   "time": "2026-12-22T16:25:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+   "source": "CNBC",
+   "time": "2026-12-22T16:25:16Z",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Opinion | A Christmas tradition since 1997 ended this year. Thanks, tariffs.",
    "source": "The Washington Post",
    "time": "2026-12-22T16:14:13Z",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHRUYWRhRmo0ektwOUZBRGIyalBwTHpzMnpBc096ektxQ3hGZm5hUWk2UkI2Vl91UWZqNTJ3Y1JrTks1a2JvZUY0SlZHZnNJcnVrUXZKcXFqcTBmTUhPbk5iTXRkaEZPQmZtWTA3Q1A2UFBoVVZDUUN0WWVGbDRTdDlpQkJldUJSU2pWTk80Uk0wZjNnbjB5LWR6U09EYTlBcXFwN1VB?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "source": "The New York Times",
+   "time": "2026-12-22T16:13:47Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -144,13 +208,21 @@
    ]
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "time": "2026-12-22T15:59:30Z",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "title": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-22T15:59:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CeG9Sa1VrWmlOaHlnT2ZUdEhNVTVzQ1RwRmZONUJtUE1WQllGLWF0T2hOSzlIUzRDdGZWalRPUmtpeDdRMWJDaW1ZVWRobmlzOWtyd2Q4RVoyQ3k3eGIw?oc=5",
    "tags": [
-    "YIELDS",
-    "INFLATION"
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
+   "source": "The Jerusalem Post",
+   "time": "2026-12-22T15:59:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pOTZ1b05kRDNQOVQyRlRpaWM1ZnBkRjVWN1FidWMzRDVxOF9DTzkyOW90SkpMZTByemVNY3pjajd6SDM0OV9kQnNCRjNCR2JNQ24xb1hpLVJ3NlFiSmpN?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -176,6 +248,15 @@
    "source": "AP News",
    "time": "2026-12-22T15:58:00Z",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Reed summons Hegseth, Centcom commander for Iran war hearings",
+   "source": "The Hill",
+   "time": "2026-12-22T15:57:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXB1YUpKb2VoZFI1TjNTVU1BNXQzQ1o5c1ExY1k1cDNhRDFCRFRlRHM0V2Z0bkNWQ1hCSDU1WktlVUdyS3J5b2NtN2xXMklOY3Q3UGo0Y21DM2lybGdhUGhnb0tzd3F5ZWtQVnRMcy1fTUd5Y180V2gwWnVmT1YtR0VvVdIBiAFBVV95cUxQbjFDOUtwSUtQRnFGaGVuN0xxNkJkUTJWLWNtS2hFYURnTjUwU0hUV0NkdzBueXRVZndQQkhDeEhXS1VxMkxacTk0MGF4ZG05dG1qZDdrTHN1UFVvU0dOMzFLRW44VnFWWkNMNjFKWmppQ3hZQ1ZhRTJvSkZza2pJb3hPQzU3T1dk?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -231,15 +312,6 @@
    "source": "BBC",
    "time": "2026-12-22T15:42:35Z",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNC05WWg1a2tBemlpS0dCMnVWOWdLdk5pQS1sQ1lNbzlaMjRxcndqcGdwWTZnRV9LN040Um93cGN2NnVCSWpPRUQwWlgydFBBbUFuUVIwWmV0SWJ6RXhlcVV6MkVQV2JyN1JIRXNGMnFUU2ctODNXUzJZWEN6b1lhMURmUUUwTjktRHBBc1d0clVPNzQwV0lzX0wwdTVmODFDZ3otcElNdUJMWWh3ellXSDNsWnBZUXpoQU4yMllBR2xvdFdSSXB4eHJuc1k1Y2g5ZFh5MHR6QWhJcWM0emg1eGxDSTdoaFpVRVpUbElwYU5hUQ?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
-   "source": "marketscreener.com",
-   "time": "2026-12-22T15:38:31Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRTd2UVFXWHh5UWwwU0tIWjFOYWVoRzBsT0tRZGRITm10ZXJmM3RTRUtNVGUxMXk4alhxaEpjekRHa3g5U3JXQ0lGMmJqY3VrRXJvUG5uWlZQLWlxSVB2LVNnRC1PSEJHNmdiRHdUM2RNdkJGNlNoN0FIbGFZeW5YUzRQVXYydWxOTzc0b3VyYnJDbmRRVEw2M0xMOWFqSzBXZmU4WV9vQVgwY0dZT3p3YzN1dVkzOFNWVE9LcHA0SnRTMjFIUGEzQzJnXzhjOFhu?oc=5",
    "tags": [
     "SANCTIONS"
    ]
@@ -335,15 +407,6 @@
    ]
   },
   {
-   "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-   "source": "Reuters",
-   "time": "2026-12-22T14:53:03Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
    "source": "The Guardian",
    "time": "2026-12-22T14:51:00Z",
@@ -356,7 +419,7 @@
    "title": "Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business",
    "source": "Bloomberg Law News",
    "time": "2026-12-22T14:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalNiRHl6YW1nQzBmZEQtU1pjQnVSb1lidUJxZU9mTVVOYWxmcnFkU2tfY1dxajFBSzlpbktOSFNyaW51WEgycUhiYzZjNTVvV1lyWWY3WUR2WUd5dTBqckpSNnRwQVEtbXp2TUFLOEpWNFZzS2dUQkphOVplZEtneTJMQjMxQ0xwZHF4VDh4VkdodDlIb3B0NlM5WkpNaXRo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHRRLUdaUDJWVWN5eDFhdmxNN3lzYjgyTmtUVUN1aTJDLUh2OEM0dVZqRk9kdHRKZThSNFNDM195dUdfU0hiQl9HNUFuNzFmZG5IVXE4QzRSSzA2YmlaNE9STGh3clRPVnNBajE1OXcxZ1VRYVlBSzNPYVNvVHI2Z2MwcDNxR1p2cWlFYTRTd0VBUjRKQ05Zd1lUVWQ3T1E?oc=5",
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
@@ -381,15 +444,6 @@
    ]
   },
   {
-   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-   "source": "The New York Times",
-   "time": "2026-12-22T14:43:47Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXNmbExlOW1ORkFydy1hYW85YW56Wk5aUlRMX1A1MnhWMFU3OUZQMTlicFc3dTNUS3haakVDalU1OXBHWDBwWjJFT184Y3hlcWltQV83ZjduWXBOdHhvQ2tHMmQzLXgzbEUzSWtYMEJBTDBETTJPejBpamFoSXFCOHBtcUhwZFR4OU43cUJZSW51WUlJWjRZV19hUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "China and EU criticise US move to restrict AI chip exports",
    "source": "BBC",
    "time": "2026-12-22T14:38:28Z",
@@ -405,6 +459,17 @@
    "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold hits more than three-week low as oil-driven inflation fears lift yields",
+   "source": "Reuters",
+   "time": "2026-12-22T14:36:47Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "tags": [
+    "INFLATION",
+    "OIL",
+    "GOLD"
    ]
   },
   {
@@ -519,17 +584,6 @@
    ]
   },
   {
-   "title": "Gold extends losses as dollar firms ahead of US inflation data",
-   "source": "Reuters",
-   "time": "2026-12-22T13:16:56Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "tags": [
-    "USD",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
    "source": "Reuters",
    "time": "2026-12-22T13:16:23Z",
@@ -617,60 +671,6 @@
    "source": "Yahoo Finance",
    "time": "2026-12-22T13:04:32Z",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVuUFlFejJneGFHNE9obkxrVEpra1BHUG5PQlh2eHg4RU4yZ2N4cElZRnc5T21OUFFyQ3d0ZFVTaEVETjZFZWZjTkwtTjRQV0JYNXEzLXlhWHJhbmJVMlpZZEppQ3RDYkZsZVRadTg1THBtRHQ1WkxPTDdkcTNoODlmOU1Pd241c2ZnZGpweF91ZDFJQ0x4QklEOG51ZG1mS3hYOS1OenhTQ2hQb1ZIekpwai1lcTVObGJVNHhmMzBXeUVsT2R3ay0xY1VVb0NWOFRDcHctMEo?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T13:00:55Z",
-   "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-   "source": "Al Jazeera",
-   "time": "2026-12-22T12:58:29Z",
-   "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "source": "BBC",
-   "time": "2026-12-22T12:57:35Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-   "source": "POLITICO.eu",
-   "time": "2026-12-22T12:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVcxUmhjb0JkMUFQNXIzdm5KLThjNkdSZmEtYjIwZXJveEdtRlZoRXpVSTgwTnZFbkk3cGFYX3VsWG83WVh3NnBRa0ZDTUxrM0NPeWhoZjFBc09DU0xMNldodlJYOWliQU1mZklJSm5BS1NYbFp0Qm1tREd4QVNvNHVDVk1IOGI3bmZYV1NtaW1sWWlmTTM1TnF0dFJod2NGXzRDNGZyR3FSMzFtRFBqOXhEOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "source": "BBC",
-   "time": "2026-12-22T12:47:13Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Idaho Strategic Resources: Much Cheaper, But Production Needs To Catch Up (IDR)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-22T12:46:32Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2pxZGNWc1FsNGRnX1pyc0lPOVZwelB2RDFyNjk2c3pEcWR3UEFYZG1HR0FYblc2M3ZXMXNhRHVXLU1Oc2pEYkVpUWRObGZUcmRMREJDb2lCYmgzb25oc2xkVFQtQzBUUlNHRHplNHktdTJpaURTYzgtVUVTdnNLWGlFc1M0UGxPMDE4OHhUN2FQWEszckQtZ1FuaHRTMFVWYktHUmd2SUluUzY4T0lLXzhn?oc=5",
    "tags": [
     "GOLD"
    ]
