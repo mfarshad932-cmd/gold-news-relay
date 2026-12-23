@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T20:44:15Z",
+ "generatedAt": "2026-12-23T21:12:37Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
    "http": 200,
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "investing_commodities": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 30,
+   "items": 28,
    "kept": 12
   },
   "gn_fed": {
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_oil": {
    "http": 200,
@@ -126,12 +126,57 @@
  },
  "items": [
   {
-   "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+   "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
    "source": "CNBC",
-   "time": "2026-12-23T20:42:53Z",
+   "time": "2026-12-23T21:09:26Z",
    "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "tags": [
-    "INFLATION"
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "source": "CNBC",
+   "time": "2026-12-23T21:02:02Z",
+   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "tags": [
+    "RATES"
+   ]
+  },
+  {
+   "title": "LNG Glut Pushed Back as Qatar's Export Disruptions Drag Into 2027",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-23T21:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXNMVlMxdHZMQ2gxTUNOWnJxVVRqSU45OWtKUFBlR2h4NnlXcVFTWUZBZ1ptNERMeTJiMkFaaUVocHp4UUJ4YkhNaEVTc3dwaTQ3dm9jd2Z1Y09KTU4zWDdyZURHVEdpR3J5VEI3cFFGZnVJOG0yZC1WMVdwUmd3cEZ0ZnRRZ0kzVnRyTk13cWVwTFZhc0Mxb1ROR1RqVHpJWDI5LWV1c0xJQ1NodmfSAbMBQVVfeXFMUHdZZzBTbHo4c1Z5OWlWaFNNUnZtR2t6cEVvS05ZYzF6WkpsRDdzUEp6RmszNFZjVE5Ya1M4LVVydGhReHF4YWRmUWpDeE4zYTFXS0pmZTdBb0ZZVWJrUEM1VnpOWWJYRmVnc0IySHJZTF9UdmFBLV9Qd3RiT01mczNiSDBTVllpWUcwQ3pXeU45R3plNldQbU5yUVJicGFTN044eDNxejhRTy1IeC0ya1hFZ2M?oc=5",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T20:48:45Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T20:45:07Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Is Iran’s influence in the Middle East waning?",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T20:29:35Z",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -152,6 +197,16 @@
    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+   "source": "Bloomberg.com",
+   "time": "2026-12-23T20:19:34Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
    ]
   },
   {
@@ -249,10 +304,10 @@
    ]
   },
   {
-   "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+   "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-23T19:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4Xzhhdmc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4XzhhdmfSAb8BQVVfeXFMTldfV0NiUmxPU1BlYTBNZFV6aWxWYkhkS0czY1NvMlJFUDd2MDdYSmR5NUhaZUQ4VDNBSVB2eDFZbjhLbUxXaUo4SnlXNWJheUQzMVZCMGpzY3hmRzdVbGgwQUFJMGVSaEE4TXI0czdEMm1nNEdWREdHRVRfZC1MUlNoQnViNFZCcjVzX05saFJZMDg0S1Jqa0lGTFJLNS1CLTEtdzFTN3NNWWlVT3NIaVZnTWVjY1N3cFVjdjNuUjQ?oc=5",
    "tags": [
     "GEOPOLITICS",
     "OIL"
@@ -325,7 +380,7 @@
   {
    "title": "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire",
    "source": "The Times of Israel",
-   "time": "2026-12-23T18:00:00Z",
+   "time": "2026-12-23T18:01:48Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObERJdHFoRFZhY0UxcDN2QW13VHJzaVVXT1pMZkU2NTFQRWl0ZWpqcDJFdVp2REdPNUZ4NzBSX282NGttcjVLbUNhZzhraFFsTmI0VWxsdmVPYXRPcEZ5ajhoekQwUjhLRXZXZlBENzlNWUI2SklsOUNkbHhCMG05aVVuSzJ1MDBBdmxZWk92dEpIeFFTQXBkb0RQSXpLMElBQjJIRlRjbm9nejUxdkHSAbMBQVVfeXFMTkZERWo0SVQ0MmhEaWV3VlNHVzdXcnRHYmpSR3lhM0lWRDRJSnA4NXJSenVoT3FId1RkQnptaVlwOEY1Z1o2X0ZLWGE0eGRzT1lKSnRRQzV5b2g4UVpSTXo5YVN2bmpTZEk5a3RLSHQ1SjQ5elM5bS01bHpyZjd0ZkFmQUJnb1lfZl84UC1qQlFXLV9PNU1OeXZpTFR5b29kbU5DOEt3UzVUNTV0ZHZfT244TmM?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -359,12 +414,14 @@
    ]
   },
   {
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "title": "We don't need to be starting a trade war with China right now, says Altimeter's Brad Gerstner",
    "source": "CNBC",
-   "time": "2026-12-23T17:48:13Z",
-   "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "time": "2026-12-23T17:47:09Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXAtbm1oTHRqODVKWnRWYnl1ZHM0cHlSeXJMZmluR0lIYnZpVjZWZzZnYXdSRHFlSkItT1lsU2JnOHRTVVAwQ1FuQy1GWFlJMzZyLVM3S3dvdjFzVlNfTU9OS2pmTmRDOW9BWHFEN1luMTVRMUlwMnFZdVVHMk01OVY3N29iRmJ5akMtYVhFY0hRVGdfZTJ5dkRsWnZiaW5sYkVFUFhNaHdFSExGeW01RHM3blpYQk5XQm1VM1pkbXF2UXNrcE1KWGdtVjNtQQ?oc=5",
    "tags": [
-    "RATES"
+    "GEOPOLITICS",
+    "TARIFF",
+    "CHINA"
    ]
   },
   {
@@ -377,7 +434,7 @@
    ]
   },
   {
-   "title": "The Fed Is Poised for Its First January Rate Hike in 21 Years",
+   "title": "Why a Rare January Fed Rate Hike Seems Likely",
    "source": "Barron's",
    "time": "2026-12-23T17:41:00Z",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXNsZTF5ZEZ2QVZrb05ZaGhLY2dFdVZTdVg3OUtzNXpsMUVyeXJacGxZdVJmZ1NRX3B2ZXVoYnVRdUduazlkN1paU3doNzdBVkZ5NmJCRk1mZ3RYQkMyd1NObjB2eS1mSmJPOHp5NGdmS2E3WXdPdWlnUmhNUHpoUGhMcjVkalVwSlRTZg?oc=5",
@@ -393,17 +450,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "We don't need to be starting a trade war with China right now, says Altimeter's Brad Gerstner",
-   "source": "CNBC",
-   "time": "2026-12-23T17:20:07Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXAtbm1oTHRqODVKWnRWYnl1ZHM0cHlSeXJMZmluR0lIYnZpVjZWZzZnYXdSRHFlSkItT1lsU2JnOHRTVVAwQ1FuQy1GWFlJMzZyLVM3S3dvdjFzVlNfTU9OS2pmTmRDOW9BWHFEN1luMTVRMUlwMnFZdVVHMk01OVY3N29iRmJ5akMtYVhFY0hRVGdfZTJ5dkRsWnZiaW5sYkVFUFhNaHdFSExGeW01RHM3blpYQk5XQm1VM1pkbXF2UXNrcE1KWGdtVjNtQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF",
-    "CHINA"
    ]
   },
   {
@@ -611,6 +657,15 @@
    ]
   },
   {
+   "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
+   "source": "Mining.com",
+   "time": "2026-12-23T16:01:02Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzJqUnhsdVY1NWNsRjZQbnFPcEZMSGdOTi1CQUI5U1ZnVm9QQkdMTVlDLVQ1UUFQQWhkbi11TnJaN0p1anRYNGNmM29KeU43U3l5ZDJzXzB4TFFlLXprcHl3RTAtRW9BOF83YjBYVG1LMGJFV0kxNjN6Z01Sdko4TWFGV1d0UFlXVFl6cm5qejlGcTg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Shell Joins BP in the Push to Develop Venezuela's Offshore Gas Wealth",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-23T16:00:00Z",
@@ -627,61 +682,6 @@
    "tags": [
     "FED",
     "INFLATION"
-   ]
-  },
-  {
-   "title": "Russian missile destroys family house in Kyiv ahead of US-brokered Christmas ceasefire",
-   "source": "AP News",
-   "time": "2026-12-23T15:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZG1HSFp2MU41N3Z3ajlya2FDaWU1d3JpSVB0WFdBSXVJaXRJVkZxZ1dGTXB4aVRfUHA5dUtYb1hnbTFEM1ZzcFAybExWTzB3WGxVWTY1emlHNmtGSEsyZ1RyT3k1b2RQakhHNl93N0ttNGdNdDRIN1VHMFNfM25XZXdpMVpyNi0xaWFwR29tazZaUmVjZ1Uyd3Fha0tTTTN5TEpBUGtLQjZsbXVXSjFpVmJrZld4NXFiNnhOanJ4X0tRYktudlhnbVZUZFhJMzBIT1Y0QWJOaWhoZTdr?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Iran’s strategy for a wider war and building economic resilience",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T15:48:28Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Brightstar clears way for January gold mining start",
-   "source": "Mining.com",
-   "time": "2026-12-23T15:44:24Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUVmb0Q5ZG00Wi1wY3B3QTRZeTh0LVQ0WjV4RW5COGlYdFNYNmZlZUZhM1pIZXRIMmprR0pEc2FDR3FQeHFtMy0tWmZkc1B1ME5tZkZZbHFnZjBWckRCZTRVWUxJTng0RE8yYk1VZU1HU3dWOW9ES0M1STA2aURkTQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Nevada King extends gold mineralization at Atlanta",
-   "source": "Mining.com",
-   "time": "2026-12-23T15:39:31Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yUmtYMC16T0VuTDBRMzRmTW9BdDZHWWdlUWpNUlFFTVVOU1Z2NTA3RnU1TkdiSDdkMmV0dllSdkFVajlhM3g2MjdzRktzenh6d25QQmI0WGhJbGZfNVRtR1Y1WlZVWkkxRmY2TWVHc25OUmhGNEpnT3FFb1RmWjg?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Seabridge Gold advances 11% with KSM Project substantially started designation (SA)",
-   "source": "Seeking Alpha",
-   "time": "2026-12-23T15:36:46Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEhpUFVLZFk3ZVpvcUpneEZRUDA5ai13aDEyWWR1ak9nM0dlZkZGTzBUcTFiWm5VaFlNQU14VDBsNjBSMDdOeTY0eUZtQVpnUTN6THRrTXpXR1F4aVB3OUNSY3p2ZE1GRkx2Nlc3SFlab2N3b2cwQy01RTRCTnhKaWM1eHNCb3MwRnlpZ2pfQkVTaWt1RTRrelBHcS1MNDZ0bmVJRDFHUTZZVlVUYXF0TFJPZGxzQQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russian drones, missiles hit Ukraine in hours before holiday ceasefire",
-   "source": "The Washington Post",
-   "time": "2026-12-23T15:33:29Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXF1Z1pmbEY0SDVxRk0tS2NaUWNGb29hREZ6cHlNVTBNVjNEREpDSXEwcWMtU2NHV3o5aHFjVGVZcHp4MDBRb1o3dEo3R3R1MUhtbVJmS3JoMmg5ZmRSTERST3hpcElqeW9aRmZ5UmZTcFVGLXBfQkdEdWw1ZjlUdjJDc0V0RlpDbGhLZkI2dUdodXNsbTdEUHNsN2tkTEZPbFlib1FtdTlSSl83a19sVkpodVpSQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
