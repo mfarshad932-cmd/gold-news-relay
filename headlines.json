@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-23T12:40:55Z",
+ "generatedAt": "2026-12-23T13:09:22Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -38,27 +37,27 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 10
   },
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 10
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 8
   },
   "bbc_business": {
    "http": 200,
@@ -92,18 +91,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 43,
+   "items": 44,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -127,6 +126,81 @@
  },
  "items": [
   {
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "source": "BBC",
+   "time": "2026-12-23T13:01:38Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+   "source": "WSJ",
+   "time": "2026-12-23T12:58:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold holds steady ahead of key US inflation data",
+   "source": "Kitco",
+   "time": "2026-12-23T12:56:51Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkRiR0VMbk0yYktHV1BrTi1FZm9UaVpDcnBtNDNDUkFMTVlYdkFwcF9YaE9fdm5kSlY5Yk4xdXJuOUk5VFR4cVpfNndPa1lsTkx5akNFZHBIQmlEQldoOV9GRlVTM1hNTmFPZzB2aVBZenRsTnR4S1F2bmM2RU5ESlFqUXJsLWdlUmVMTFAxSzNDdGRHQmhjbHJwRWM?oc=5",
+   "tags": [
+    "INFLATION",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
+   "source": "CNBC",
+   "time": "2026-12-23T12:55:04Z",
+   "link": "https://www.cnbc.com/2026/12/23/wednesdays-biggest-street-analyst-calls.html",
+   "tags": [
+    "USD"
+   ]
+  },
+  {
+   "title": "Mexican inflation hits highest point in two years in early December",
+   "source": "Investing.com",
+   "time": "2026-12-23T12:54:39Z",
+   "link": "https://www.investing.com/news/economic-indicators/mexican-inflation-hits-highest-point-in-two-years-in-early-october-5102260",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Kremlin says Russia will stick to holiday ceasefire",
+   "source": "Reuters",
+   "time": "2026-12-23T12:44:05Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+   "source": "Investing.com",
+   "time": "2026-12-23T12:40:00Z",
+   "link": "https://www.investing.com/analysis/european-gas-prices-jump-as-two-lng-tankers-are-hit-near-hormuz-200694162",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+   "source": "ForexLive",
+   "time": "2026-12-23T12:37:12Z",
+   "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Trump warns China chip curbs could force trade war, hinting at veto",
    "source": "Axios",
    "time": "2026-12-23T12:34:33Z",
@@ -135,6 +209,36 @@
     "GEOPOLITICS",
     "TARIFF",
     "CHINA"
+   ]
+  },
+  {
+   "title": "Ronald Reagan Institute's Roger Zakheim on Iran war latest, new U.S. chip export controls",
+   "source": "CNBC",
+   "time": "2026-12-23T12:33:22Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTBGaEhOT2FVVXl6Y3Uxb3h0b2htODFXOFJWMDFqazVNRG9Bc0FWdkZxMFQwMDc1UWlha3M0akRRTmNXQ3laOWRNaEFZOGtveTlYQUJPdzNpemVSWEpJODdzanVVYUNMSlRTSjBZWGFuTzR0OEEyQ0dXNGVaMFBzMFV2R08zQWlHTUlNMlJyM3UzN2g2Q2FGRnVhaE5rZG9yUDFBVHp2TzRiaUhZTlRvS0pwRlk4dUtCcXM1WGY3NmI5UTJ4bTB2Qw?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "The U.S.-China Chip War Is Back (NASDAQ:SMH)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-23T12:30:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1eUpjYkQ3M05ZVERKbzIzbVNlanE5c0JWUW5QajQ0UEJjU040VVNybmUtWDliWGpBZWNpUUo3c2M2MU1QVm9IUVk3YmpRU24yV3RpSkhVb1FLNlI2eVp3SWJ1bG5HaU53M1oyZkR6YXpoLWt1dHNZNUFn?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold Rate Today in Guwahati: Will Gold Prices Rise in 2027? Check 22K, 24K and 18K Rates in Assam",
+   "source": "theopenpress.in",
+   "time": "2026-12-23T12:28:37Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajllRTZTMk11RFZ0OXp4RHo5MWEtTlJ5a1VLR2Uxb25yZV9JeklxSHlDQjJERFRoc3BNSVJBRDFDT1dDSU9JUXA2eU5Kb3YzM21NbGZ1NWV4dFptRHF0Y2FOVDdQQl90TDFORTQ5U3h2YkEwT1VkZ2JnSm5ZbnZvQ3VrYUg?oc=5",
+   "tags": [
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
    ]
   },
   {
@@ -165,15 +269,6 @@
    ]
   },
   {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "source": "BBC",
-   "time": "2026-12-23T12:13:13Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Russian strikes across Ukraine kill at least 10 hours before Christmas ceasefire",
    "source": "CBS News",
    "time": "2026-12-23T12:13:10Z",
@@ -192,6 +287,25 @@
    ]
   },
   {
+   "title": "Fencing relocates World Cup events away from EU nations after Russia sanctions",
+   "source": "The New York Times",
+   "time": "2026-12-23T12:06:53Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2hPM3dveXQyOGVydmx5QXFWamREeC0yX3IzVEhUWkRnNGpZSDRyekNrOE9HLVRna082ZXpnTURQRXl6UkZJdGsxWWhPMDlsZUhfRWoxS0dPV0dYaHRwU0pNbzN3LTZZaHRTTmR6LUI1V2xHbEI0NVZtTVRwSDAydTBnWWUwS21sai1MOF84ckZpS00?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC",
+   "time": "2026-12-23T12:06:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Ukraine hit by ‘massive’ Russian attack before Christmas ceasefire",
    "source": "Politico",
    "time": "2026-12-23T12:06:00Z",
@@ -207,6 +321,15 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2Y5bEc2NUJtZm9PQm8xbEp2NjRmeVpaenZEVnBsMWtyQnZHcllrY1F1RXhDVjZYRmlfempIUnY4Q2Y3NnBvV2xUaDNzdkRVdlVEX3hQOXM2MTZBZFI2WnFxSml4MG5uU2Vudi0xbk5YUHN0RWNnZUNQeW1FOVlpZy1XWmNuT0pZTHh0S0MwdzNzNnNmeV9HSFo3SmxTVWt4VG5zcXNNMjI2R1hRYnJV?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+   "source": "Reuters",
+   "time": "2026-12-23T12:04:42Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -258,21 +381,21 @@
    ]
   },
   {
+   "title": "Ukraine",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-23T11:42:07Z",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hbGpUQk9QR0hLUktWVHpaTE9CUkxBbUhkM1UzTHh2MGlWUC04VlcxTmhkQko0U01RZWVWNTFMWG5LVkJpTkc1OWVR?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Indian Rupee declines further as oil prices extend recovery",
    "source": "FXStreet",
    "time": "2026-12-23T11:41:26Z",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUUyX2xCd2tRdkh5a2NQWnFuSXEtZ2lDelEzOUNKU18tX1Z2N3hEQ2tSUXdLQ2x3LWpFYTl4V0txSGx3Z1NDQTdCejZwRDRBbEpuTXF5aEM1d2thRU8xbFBnTVNZV0pieTJJd1dvamtESGg0LVdtR3poWno1RmFZeV83T1RfMDdFSEVDYWVjQm5GaHVDUHNmRXFMTThtN2ctUzNNTGpfUEVtZw?oc=5",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "Kremlin says Russia will stick to holiday ceasefire",
-   "source": "Reuters",
-   "time": "2026-12-23T11:40:09Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -317,15 +440,6 @@
    "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
    "source": "MarketWatch",
    "time": "2026-12-23T11:16:00Z",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-   "source": "MarketWatch",
-   "time": "2026-12-23T11:16:00Z",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0V6U3JjaVFsNWdmLTc5dldUWWU5ZVdDSkNMODBYSmV0R1RYSmVTaG5qc1VhVjZxdzRKZFhWY1FGVzFidEl1LVFnOFhzNFd0MjdFRnU2UUY3RHVNcWhiYUdnTmp4TDg4cmlvLUFYTlVHX0swOXZqUEdlOGpTZ19OYjlMX3lpWndib1pHc2drNzQ5aklWSlJPWVBpNkoxXzVEVjhJSkFmYUxLbWlqY19zaTdnMVA3UFphVFE?oc=5",
    "tags": [
     "FED"
@@ -347,16 +461,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSm10LS1hVjVUV2N3QmZTRklfU2FDZ2tRb3JBWGpSREtTN3d2TWJORlk3T3V2MnBVQzNhVUZBY2luaE1wMUhkenlzWDhxbFpRUHBONzAtWm1PUVhncnduSGZnTHZlVElpdWJrdmlIaWo2ZFpCNHNCM2FQeTlNbWk1ekZDMDlrNGdCdXhDYjlOTnQxMjBHbERnRUp4WXdTQ193LUt6QnFzRHJiTWJ0eE95V01NY2hmQQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Rate Today in Guwahati: Will Gold Prices Rise in 2027? Check 22K, 24K and 18K Rates in Assam",
-   "source": "theopenpress.in",
-   "time": "2026-12-23T11:13:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajllRTZTMk11RFZ0OXp4RHo5MWEtTlJ5a1VLR2Uxb25yZV9JeklxSHlDQjJERFRoc3BNSVJBRDFDT1dDSU9JUXA2eU5Kb3YzM21NbGZ1NWV4dFptRHF0Y2FOVDdQQl90TDFORTQ5U3h2YkEwT1VkZ2JnSm5ZbnZvQ3VrYUg?oc=5",
-   "tags": [
-    "CENTRAL_BANK_GOLD",
-    "GOLD"
    ]
   },
   {
@@ -447,15 +551,6 @@
    "source": "The Times of Israel",
    "time": "2026-12-23T10:42:51Z",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGctS0pyQ0NPaU1RYzAzQy1XdGhpSk42Z3VpSE8tTnlyMFc2R1BKWXVrSXdXb3NIcmRtNzhNYko4MDZIQ3BmUklrOENEUG40Nm4zanZkSUl1SVRIQ3RrVjNxOXFQWU4tNXF5UnBBbFkwT3JBVGFCbzFBeTlaMkFUQ3NUZDIyZ0xLNTlMVWUwNkxZYWpEZkE3YVVVZ3g3ZF9QTU1ZRVktbXRkcjlMVENJQUx6ZEFBRDR0NkEtT3JrcXdRdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-23T10:41:56Z",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hbGpUQk9QR0hLUktWVHpaTE9CUkxBbUhkM1UzTHh2MGlWUC04VlcxTmhkQko0U01RZWVWNTFMWG5LVkJpTkc1OWVR?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -593,99 +688,6 @@
    "source": "Bloomberg.com",
    "time": "2026-12-23T09:49:57Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpMWi15S3Y2TWk3TE81TnJzQ2JEeXVnSzdrYkN4SHZYWnB3MTVubEN5SWFVSHZHWHJFVHJlWUlPeU5veHc4elVZbEV1TWxid0pnSVl4WTlyNk5WMjlDOHJjSTdtQkhrcmJEeHdZM0tBcEFtQ2YxX28xbF8zM3RqdHhQelJlM081UEVLMlAxWXJzZnp3QUxSRnRZVXJXWG1kWFlQOGVFcnlPUTUxYlBQdWFB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia strikes Ukraine ahead of holiday ceasefire",
-   "source": "NBC News",
-   "time": "2026-12-23T09:44:57Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT01TRDBTRkk2ZlhUX0o1djdyOEhUcksxdnhaZ1ZvaXlvdW5NQVZGVlczd3Jzd3ZRUTdFZldxMk5WSGprTmp2VjNUcnhlNUdqWkNrS016ZlZOMmRRaEwyZmx3bWh1OVVRTkhVYmRlZWZfeDVkLUo3cENfekhLNXdMNWdSUWEyR01yX1hGS0xCT05lYXNEdWtxVHI4cUJ2QVJs?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "source": "CNBC",
-   "time": "2026-12-23T09:44:20Z",
-   "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Canada’s Dealmakers Had a Banner Year Even as Tariff Fears Swirled",
-   "source": "Bloomberg",
-   "time": "2026-12-23T09:40:17Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMGZsOU81ZFVFRkNST282TXRteHJmSUtWWjItdWdyZkJTX2RJMDdlelVjY3pqTnZ4OVlqbWJjQjFIQTBONmQ0TmZxS2hvdTBSNi1EX1NheXRtakU3b3hPOE03ZlozM1NWdXp1d3dWU1RwVG5MdWJJMmdQbV9sWEFoTGlBWVVFRlAyY2RDdnY2QmJ4bXowZEN4NjVRT1B6eGYyb0N2T25XdDhVUGxteFhHd2RNbF9CN1E?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
-   "source": "Investing.com",
-   "time": "2026-12-23T09:36:19Z",
-   "link": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T09:26:54Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc052T00tUllPUGp5LUdIXzFNNllESDVkZDJ2OHFGMmtDbkp0WWxtX3JFZm51QXJ2NmRjeHRIT2dueDhuTEZGQmxSb2g4TnNmWno1Ni1jT2VGelZqLXNkWWNtVjRlQi15WlNDWHZjZDRJSFVTZVRxRFhFMG9uY2ZRQmNJVFA4Y2tmc0xLQ2NiR0NZakwxeTY5OW1qTHNBdHZtMmwtaFBXQ0x6VUZ5cm9hSnE3aXRQd9IBuwFBVV95cUxQcE1ydDM5c0lSZkh0ZERDUlc1ZEdNcW9IcEpBMVZ0Vm1IcnF4cHl3TVNMYzJJZktoWFdVeG5NSEVnWnhlOVc3Y1F1WHk3X3doaTNtTUxTTXlJcGJXNmNmallJcVdZT2hLYzEwNTdaT1VvWFB6U1g4WTJ3SF9TNnNDWEJaQmdzM0ppWE9PVW9MeVZyRE9BVlppallzaDI4aEtCbGhCb0VUTEJRSGtqQW9CLXJjdXVodjhEYV9v?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "source": "Bloomberg.com",
-   "time": "2026-12-23T09:22:47Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-   "tags": [
-    "INFLATION",
-    "OIL",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-   "source": "Reuters",
-   "time": "2026-12-23T09:20:49Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "3 US Industrial Stocks Linked To India Tariff Cuts Led By Deere Stock",
-   "source": "Yahoo Finance",
-   "time": "2026-12-23T09:10:27Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjFLbmV0WjlhaGhsU2pxOHg2T0NWWlh5X3R3eXY2ZkVFT05zblI1MFEtSVBhZW1WOF9LNzVrTmQtNlR3UWpQd0VEemU5eS1XSXB3cTQteHdMWHl4bXJyWXJ3S1BrZzZQMTdfTTlSVFNTYlo2TjBKRVdnUVdVNUZMbmF5bnFpX0RZTDhGNW9ObjlGRTRJQVNEZmxn?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Oil Futures Head Lower as Trump Turns Softer on Iran",
-   "source": "Investing.com",
-   "time": "2026-12-23T09:04:00Z",
-   "link": "https://www.investing.com/analysis/oil-futures-head-lower-as-trump-turns-softer-on-iran-200694148",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
-   "source": "CNN",
-   "time": "2026-12-23T09:00:21Z",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
