@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:00:04Z",
+ "generatedAt": "2026-12-23T16:28:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,12 +42,12 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 10
+   "kept": 9
   },
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,18 +96,18 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 19,
-   "kept": 12
+   "items": 11,
+   "kept": 11
   },
   "gn_oil": {
    "http": 200,
@@ -126,10 +126,74 @@
  },
  "items": [
   {
+   "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
+   "source": "The Washington Post",
+   "time": "2026-12-23T16:26:07Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRE9rNGFyNks0SUNYNEYyZUZjcjR5Z0pzSnV0TUlvTzNZMTBVekxoMUphcGI1SlpLUGV5T1ZkMVRfNEphekZ5QVlfTWJRNEFJVzVPVkNEdU1lTDg1bW90cHplajZVaWlCcGgwUXZKM3A1dGhjQ0QzeE9GYk5tMmFGWUxNV0lSMWJXV1g2dS1ieFJXU2J4NGhZWXJSSDJIRUhobkE0bkFmTEUxRkgwUkNWaVFOWk5Xb2dQdjNoRVdtS2ZZdjUycWxCRjlRQjRBQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T16:12:58Z",
+   "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+   "source": "Investing.com",
+   "time": "2026-12-23T16:07:32Z",
+   "link": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "What’s next in Trump’s tariff refund fight? Join the live discussion",
+   "source": "The Hill",
+   "time": "2026-12-23T16:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdHpMUUhvNmliYmxIYjBwYlNNUjlFclI0aUJxYjFoME9vdlE1aFZ1dHlBX3ZvOEFERUJtLTA2R3NETk5JRTBmaTM3b2dkaTJGQzUzMW5JSEtsclFLTi1naXhPdkFQZGx4VEtLMWhfNHowSEdTVVlXcEpYdnRlNUNjVzRDRTU0WGpiODQ2ejJYSlhIdE5UMjNyN3NtVkg0ellyeUM2Ymh4VHYtdHcydzJ4elp1SGJhY2xpZVNwMWxjVmhLaWRzSGFtY3kxODktck0?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "source": "CNBC",
+   "time": "2026-12-23T16:05:09Z",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "source": "CNBC",
+   "time": "2026-12-23T16:04:16Z",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Russian missile destroys family house in Kyiv ahead of US-brokered Christmas ceasefire",
    "source": "AP News",
    "time": "2026-12-23T15:52:00Z",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZG1HSFp2MU41N3Z3ajlya2FDaWU1d3JpSVB0WFdBSXVJaXRJVkZxZ1dGTXB4aVRfUHA5dUtYb1hnbTFEM1ZzcFAybExWTzB3WGxVWTY1emlHNmtGSEsyZ1RyT3k1b2RQakhHNl93N0ttNGdNdDRIN1VHMFNfM25XZXdpMVpyNi0xaWFwR29tazZaUmVjZ1Uyd3Fha0tTTTN5TEpBUGtLQjZsbXVXSjFpVmJrZld4NXFiNnhOanJ4X0tRYktudlhnbVZUZFhJMzBIT1Y0QWJOaWhoZTdr?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran’s strategy for a wider war and building economic resilience",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T15:48:28Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -141,15 +205,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUVmb0Q5ZG00Wi1wY3B3QTRZeTh0LVQ0WjV4RW5COGlYdFNYNmZlZUZhM1pIZXRIMmprR0pEc2FDR3FQeHFtMy0tWmZkc1B1ME5tZkZZbHFnZjBWckRCZTRVWUxJTng0RE8yYk1VZU1HU3dWOW9ES0M1STA2aURkTQ?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Iran’s strategy for a wider war and building economic resilience",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T15:43:05Z",
-   "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -255,6 +310,25 @@
    ]
   },
   {
+   "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+   "source": "WSJ",
+   "time": "2026-12-23T15:03:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
+   "tags": [
+    "YIELDS",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefires prepare to take effect",
+   "source": "NBC News",
+   "time": "2026-12-23T15:00:42Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
    "source": "Kitco",
    "time": "2026-12-23T15:00:23Z",
@@ -274,15 +348,6 @@
    ]
   },
   {
-   "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefires prepare to take effect",
-   "source": "NBC News",
-   "time": "2026-12-23T15:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Gold price drops as US data bolsters case for Fed rate hikes",
    "source": "Mining.com",
    "time": "2026-12-23T14:59:54Z",
@@ -291,6 +356,15 @@
     "FED",
     "RATES",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC",
+   "time": "2026-12-23T14:58:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -362,6 +436,17 @@
    ]
   },
   {
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "source": "Reuters",
+   "time": "2026-12-23T14:26:25Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
    "source": "Bloomberg.com",
    "time": "2026-12-23T14:25:31Z",
@@ -370,17 +455,6 @@
     "INFLATION",
     "OIL",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-   "source": "Reuters",
-   "time": "2026-12-23T14:25:28Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
    ]
   },
   {
@@ -414,16 +488,6 @@
    "time": "2026-12-23T14:24:01Z",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
    "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "source": "CNBC",
-   "time": "2026-12-23T14:23:44Z",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "tags": [
-    "YIELDS",
     "INFLATION"
    ]
   },
@@ -504,6 +568,16 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
+   ]
+  },
+  {
+   "title": "Gold Faces Pressure as Inflation Persists",
+   "source": "Investing.com",
+   "time": "2026-12-23T13:58:00Z",
+   "link": "https://www.investing.com/analysis/gold-faces-pressure-as-inflation-persists-200694166",
+   "tags": [
+    "INFLATION",
+    "GOLD"
    ]
   },
   {
@@ -612,80 +686,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "US Initial jobless claims 181K vs 190K estimate",
-   "source": "ForexLive",
-   "time": "2026-12-23T13:30:14Z",
-   "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
-   "tags": [
-    "JOBS"
-   ]
-  },
-  {
-   "title": "Personal Income and Outlays, November 2026",
-   "source": "BEA",
-   "time": "2026-12-23T13:30:00Z",
-   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-   "source": "BEA",
-   "time": "2026-12-23T13:30:00Z",
-   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "International Fencing Body Pushes Back on Russia Sanctions",
-   "source": "WSJ",
-   "time": "2026-12-23T13:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHA0UTF3RmJ4eU5URVJDNG1nNThPTXlJdXZrTWpYSnRMd0NCcnZjMG82czhIWWxtQmZhaVBqVldmVUlNdjEzbFl0T240UlVBVmkxeHdaWGRDVXhIVzBMOEIzQVB0ZFhqVGpzOUpwMjVEb0EtV3RVOHBYbUgwTDhGS0FZMDVvZ1hVdWc5TkNXRWZNT0ZUUENMVkJoNA?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
-   "source": "Reuters",
-   "time": "2026-12-23T13:29:52Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "U.S. core PCE seen holding steady year on year in November, Truflation predicts",
-   "source": "Investing.com",
-   "time": "2026-12-23T13:17:51Z",
-   "link": "https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
-   "source": "Reuters",
-   "time": "2026-12-23T13:17:47Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Fencing relocates World Cup events away from EU nations after Russia sanctions",
-   "source": "The New York Times",
-   "time": "2026-12-23T13:10:45Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2hPM3dveXQyOGVydmx5QXFWamREeC0yX3IzVEhUWkRnNGpZSDRyekNrOE9HLVRna082ZXpnTURQRXl6UkZJdGsxWWhPMDlsZUhfRWoxS0dPV0dYaHRwU0pNbzN3LTZZaHRTTmR6LUI1V2xHbEI0NVZtTVRwSDAydTBnWWUwS21sai1MOF84ckZpS00?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "SANCTIONS"
    ]
   }
  ],
