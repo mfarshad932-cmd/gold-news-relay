@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:09:22Z",
+ "generatedAt": "2026-12-23T13:37:47Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -25,8 +25,8 @@
   },
   "bea": {
    "http": 200,
-   "items": 51,
-   "kept": 0
+   "items": 52,
+   "kept": 2
   },
   "fxstreet": {
    "http": 403,
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "investing_commodities": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 19,
+   "items": 18,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,18 +96,18 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 44,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_oil": {
    "http": 200,
@@ -126,10 +126,55 @@
  },
  "items": [
   {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "source": "MarketWatch",
+   "time": "2026-12-23T13:36:00Z",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Personal Income and Outlays, November 2026",
+   "source": "BEA",
+   "time": "2026-12-23T13:30:00Z",
+   "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "source": "BEA",
+   "time": "2026-12-23T13:30:00Z",
+   "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "U.S. core PCE seen holding steady year on year in November, Truflation predicts",
+   "source": "Investing.com",
+   "time": "2026-12-23T13:17:51Z",
+   "link": "https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
    "source": "BBC",
    "time": "2026-12-23T13:01:38Z",
    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "source": "Al Jazeera",
+   "time": "2026-12-23T12:58:12Z",
+   "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -174,10 +219,19 @@
    ]
   },
   {
-   "title": "Kremlin says Russia will stick to holiday ceasefire",
+   "title": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too",
    "source": "Reuters",
-   "time": "2026-12-23T12:44:05Z",
+   "time": "2026-12-23T12:45:16Z",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+   "source": "AP News",
+   "time": "2026-12-23T12:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -408,6 +462,15 @@
    ]
   },
   {
+   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
+   "source": "Bloomberg.com",
+   "time": "2026-12-23T11:33:12Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+   "tags": [
+    "INFLATION"
+   ]
+  },
+  {
    "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
    "source": "Reuters",
    "time": "2026-12-23T11:32:59Z",
@@ -614,18 +677,6 @@
    ]
   },
   {
-   "title": "Gold Faces a Critical Inflation Test as Fed Rate Expectations Drive Its Next Move",
-   "source": "Investing.com",
-   "time": "2026-12-23T10:12:00Z",
-   "link": "https://www.investing.com/analysis/gold-faces-a-critical-inflation-test-as-fed-rate-expectations-drive-its-next-move-200694153",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Trump warns China chip export bill could spark trade war - report (SPY)",
    "source": "Seeking Alpha",
    "time": "2026-12-23T10:09:50Z",
@@ -634,62 +685,6 @@
     "GEOPOLITICS",
     "TARIFF",
     "CHINA"
-   ]
-  },
-  {
-   "title": "Are the US and Israel shifting strategy in the war on Iran?",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:09:29Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-   "source": "Al Jazeera",
-   "time": "2026-12-23T10:06:54Z",
-   "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
-   "source": "CNBC",
-   "time": "2026-12-23T10:06:04Z",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "tags": [
-    "YIELDS",
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "On Tariffs and Corporate Oversight, the Pushback Could Be Bipartisan",
-   "source": "Bloomberg.com",
-   "time": "2026-12-23T10:00:30Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHFfcFBPdW5tVHI5QUN5T0szM0UycUFxMGxiY3lYWUwwYzZ3RVpyOGdtb3ZkUUducmtZQ1l1R0hTUGMxNWVhYXVnRjRDbUVaejA5SUZxSVBaMHlyRTI5WU9jbXBGQUZBSEY0MDlFZl9HYnltYWc1WTJfT3k0T3J4LUZDY3RlMHNEeE95THFCT2djT3E5TzZRT04tdFVuZXg4M0pCbjgxUmpNNkVaWGtMWDdyaGJ1ZmJYcWZZc0RYMmxpUWh6cnc?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
-   "source": "CNBC",
-   "time": "2026-12-23T09:57:33Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Thailand Presses Russia Over Thais Believed Enlisted for War",
-   "source": "Bloomberg.com",
-   "time": "2026-12-23T09:49:57Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVpMWi15S3Y2TWk3TE81TnJzQ2JEeXVnSzdrYkN4SHZYWnB3MTVubEN5SWFVSHZHWHJFVHJlWUlPeU5veHc4elVZbEV1TWxid0pnSVl4WTlyNk5WMjlDOHJjSTdtQkhrcmJEeHdZM0tBcEFtQ2YxX28xbF8zM3RqdHhQelJlM081UEVLMlAxWXJzZnp3QUxSRnRZVXJXWG1kWFlQOGVFcnlPUTUxYlBQdWFB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
