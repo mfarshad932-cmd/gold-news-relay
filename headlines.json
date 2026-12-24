@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:15:59Z",
+ "generatedAt": "2026-12-24T14:44:21Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,22 +57,22 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
    "items": 50,
-   "kept": 3
+   "kept": 2
   },
   "bbc_world": {
    "http": 200,
-   "items": 29,
+   "items": 30,
    "kept": 8
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,32 +81,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 22,
+   "items": 20,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 26,
+   "items": 25,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 12,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 17,
+   "items": 16,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,48 @@
  },
  "items": [
   {
+   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "source": "CNBC",
+   "time": "2026-12-24T14:42:00Z",
+   "link": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
+   "source": "Mining.com",
+   "time": "2026-12-24T14:29:38Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXFxNGt2VnJRU0s2dWs2Sk1lRW12WTFWSV9BYnRsX0JhLWhKdnZadFc0VjVEZ3dBdnU3QjdmOGo3Vlc0alcwU3YzaXpiYWVHVHBILS15cGNTNC1SM1EtX0tyTFQ0S1hOVndpOXFmb2s5bVFUMkdIX2N3ek1YcGhhUkkzeUdtR3F2S0lBZ2I4RzVSeDZPcVFkWElsUVdrOEV0WHVfM2NOSQ?oc=5",
+   "tags": [
+    "CHINA",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "US and China agree to extend trade truce by six months",
+   "source": "BBC",
+   "time": "2026-12-24T14:25:11Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
    "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-24T14:01:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T13:54:46Z",
+   "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -141,6 +179,15 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUJxd3dyeUhOb1VvWjBPdVBaQTEyUXdrSkNKS3ZQX2tRMGZKcmhhcTRpemZaQVE2WHFOa0ZJNFF0eklpMVRaZWlyV0lsQ1lMdC1KZVNyUmR3ek93YWQ3cjlPSHIzdW5rQlVvcU94R3BzR1ZUdWRnWDJMaG5kdUdQdWFZdkFPSld4ckpQc2tON1A3ODN2LU55YmtMT2xBZ3RHRjloeWNEM0k?oc=5",
    "tags": [
     "YIELDS"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "source": "AP News",
+   "time": "2026-12-24T13:32:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -171,7 +218,7 @@
    ]
   },
   {
-   "title": "Bethlehem Celebrates Christmas With Hopes For Post-war Future",
+   "title": "Bethlehem Celebrates Christmas With Hopes For Brighter Post-war Future",
    "source": "Barron's",
    "time": "2026-12-24T13:06:00Z",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzlYTld4X1luNnF5ZXRkZ0pOb3ZMSFRuWjg0OTN4bVRRV0VTckxyeUI3ZDFybmc2M1AzVk1fbnFEclNtdlcta3ZnMmFqaWxaWk93bkZZR1ZNbGRNVWFnWVUwQVFHZEtyMERBSXhFV2dPajhHQU9pOHZjUEZBcVp2SHRqZDlFQ1NCZEcyZzdITnhtMDA4d01URnhxc1JuSktW?oc=5",
@@ -226,6 +273,15 @@
    ]
   },
   {
+   "title": "Analysis • Europe's populist right has big plans for 2027",
+   "source": "Haaretz",
+   "time": "2026-12-24T12:50:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTVNtUDIwM28zZ0lGRWkzcEtYaW00RHhwU1p3UG1qY1l4VVhha1FiVzJWeEMtWXJ3UHQ3dnRGOWVUYllKeXlsa3lEaTNyM3RUNksyMjlkZDkwbHBUTUdaNlVHSm5sZHgybWM5MmpKMy05MG5QR1QxZmt4bWUwdmZRQTF2a1EwTmNLY3hZR3UxRU9xMEt2UWRPWkFGZXF2RjRsR1g2T19BZkFIZEJZbWlhUk9FSHFFWlpudU50VG5ORGM2bktobHBYYm03TzM2NzhnRlBObDdMVTI4LXJhM1VGSVNmWlkxeFRwOUdXR2cwTUZlVTJFa0lz?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
    "title": "Trump Admin Loses Bid to Overturn Alaska Election Ruling, Avoids Sanctions",
    "source": "Newsweek",
    "time": "2026-12-24T12:47:00Z",
@@ -256,7 +312,7 @@
    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
    "source": "BBC",
    "time": "2026-12-24T12:35:23Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PalVJNC1iRlBWWmFpU2lMMXZJRTJKTFpEbjNkazJHODNWcW9ubG1RSkRvTTVCcFp0UnZtc0JJVFNWemlFcUdkSXdpc3d3LXRfM3B5Q3IxYW9IcG8?oc=5",
+   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "SANCTIONS"
    ]
@@ -574,15 +630,6 @@
    ]
   },
   {
-   "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
-   "source": "AP News",
-   "time": "2026-12-24T10:23:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
    "source": "WSJ",
    "time": "2026-12-24T10:18:52Z",
@@ -625,51 +672,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXNjcHVqQ3VKTURCVUFsSlI3NVl0ZkNsS29Eci14T2dYbnpacm1ZLVR3UF84VklPbzM3MVFkblM4SGhDeUFmZHA5cndYUVpadTBGUlA0cjBieVdHUjBGZmxta3BLbVYtN2hFTlg5Z3dPejV1V3lR?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine marks Christmas with temporary ceasefire with Russia",
-   "source": "NPR",
-   "time": "2026-12-24T09:46:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUc3cFVFck1jR1pnWTdkZmRFWEZ6Zm8xMnJEajhHQ1FQTDgwWHJUMWtHdjhuQVY5cDRmdVVqUGhwTHlNTl9BYk1ta2s1ZmJIVlFZODVRUE5oR1RsX3lNTXhOUmd2dTdPS3RaWkwxMnNBYTlWU1pfUUd0Q05iSVE0dWdfQ2dBRFdic3lrV0ZENXpDelpscG52QWdTYWlfcjI1d01kRTFRSm4?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-   "source": "NPR",
-   "time": "2026-12-24T09:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmdyOG9Wel81WEpsWEJyQkFid0c2RzhFX0FaVm83a0lPcFgtRkFNS01QRkVlU2hjM1l5SWZVTGRJdlRERm1ydzdDSWNQNlFzOHJURWFmcng4aGwxZmVwZWtRT3laZmxHRXVlMlRUbW0ybFRJelFqUzFuZ2g1c1BUM1pxWmstOHRwaDJVR3d6Vlp1LUw5X016LW10NkhzWWVvSnNEb0c5aGs5eUhDWUhZZS1MZ1pjQTZwRWlv?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-24T09:45:45Z",
-   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Target Stock Is Up 64% This Year — Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
-   "source": "TradingView",
-   "time": "2026-12-24T09:37:13Z",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmFQb3FWUHh4aWpxcUNlOXB4M1VRa3pKLTJxN3ZUT2QzS3NsRW1yU0d6VnFENTk4ZnVJamZDOGwyWnU1QXlqck45TnRxenpZNnpULVhMTnFMOFdweU1rMV9nSTc0aWh4Slh1TF9aQjJMSTZEaWp1aUtQTlZPLU1pbTFGc3FHOFRzeGtET3dyX0R3YkpEci1sTkxQdjZpVC1mX0pQSXlDQjZhMFFQYXVBaEZRZ3RLQ21fMS1mT1BoVG4tcm41MWdpM1BUM0FRQktSZ0RVbzlDUmpvcC1NNjFOVWIxMG5RYUU1?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
-   "source": "TradingView",
-   "time": "2026-12-24T09:34:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLVN2aDN3bHNVVGRvWlRrTkpmbldzR2MwX29Mb3R0cjNSa3l4YXV1YlVLMHhyRy1rZk1Gd212eUR2WHltaG5OM2psVFNEaWF5TnVlRDktOUR1TWVkbXNhTjRBZVZiNk1GbEdwOUJnS1pnaWZmU2thY2lfbmdjb19MUEZKeWwwWjR4U0Vld01kQ1JrLWNaWlhjMFhnZWhxS25UN3NfWGc0cVNadjJuNmxILWNnS1g4LXR4U1h1QkZsTnp5NFBMcUZDUVM2R3Z4MWR2MmJSLTYzaF9fUUJKR21ienpnTVpoRWhZRVAwQkw4VzE?oc=5",
-   "tags": [
-    "YIELDS"
    ]
   }
  ],
