@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:02:59Z",
+ "generatedAt": "2026-12-24T18:31:24Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -80,29 +80,31 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 19,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_fed": {
    "http": 200,
-   "items": 20,
+   "items": 21,
    "kept": 12
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 12,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_yields": {
    "http": 200,
@@ -126,12 +128,57 @@
  },
  "items": [
   {
+   "title": "Rutendo Matinyarare: Popular Zimbabwean political activist, nine odas shot dead for South Africa",
+   "source": "BBC",
+   "time": "2026-12-24T18:09:35Z",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IYTNmd1laY0Z2ZnIydFNUQUp5amlSd01UQUNRUVNEOGdTZ1k0eGZERTc3Q3JQNUJmQjVhaGk3ZTN1VFV0UVhGNXMyS2Y5eUtNdzBQdnQ4U0Q3djRIY3fSAWNBVV95cUxPejVHYUVYRFJzcy1ULXFWRVFwQnBGc1JTcE9OLVNnLWN2emN6OFBBdHVCbnVzYl9YXzNmNzdWUk1ZOUt4ZzRvdXNSWTJuZU1PVVc4QjdaVVFmVlpJT0RQMHVJNWs?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+   "source": "Al Jazeera",
+   "time": "2026-12-24T18:04:22Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+   "source": "The New York Times",
+   "time": "2026-12-24T18:00:53Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGRaMUtoMHdZUDQ4QWxjTUdDcXE4WVMyLUNibldTc2VNeGw4Ym92U1FteXRMSTlzZzd2WEZjbXlzY1ZZUDQ5N0VOd0NIZDQzbUw3QlVBSndYRktaNXdqTFFVQ0pOSU5ueTlCWkpPWGdLOVJnU0dzTHZYVklzd2p0M3hrd21HQzhLNElYRWpSMnlVcWtmcHc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
    "source": "MarketWatch",
    "time": "2026-12-24T17:59:00Z",
    "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
    "tags": [
     "INFLATION"
+   ]
+  },
+  {
+   "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+   "source": "ForexLive",
+   "time": "2026-12-24T17:58:00Z",
+   "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+   "source": "CBS News",
+   "time": "2026-12-24T17:54:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -214,6 +261,15 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MU5GZkdrSWllbm5BS3BoQ1JHV09lVDJQRjNNU2JFZGJ3Sng4T2p4NGlkWUVvMTVVQk1Fd0dXaUQ0NlpqSDhmUExSOUFZcHM3VzFyTklKZ2VPeVFoRWs4Umk2dXRub3NwSEZ5aGtR?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Dollar on Track for Best Year Since 2015",
+   "source": "WSJ",
+   "time": "2026-12-24T16:55:36Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
+   "tags": [
+    "USD"
    ]
   },
   {
@@ -361,15 +417,6 @@
    "tags": [
     "CHINA",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-   "source": "CBS News",
-   "time": "2026-12-24T15:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -542,15 +589,6 @@
    ]
   },
   {
-   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T13:00:19Z",
-   "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Russia War Risks Expanding, Clouding Trump’s Second Term",
    "source": "Bloomberg.com",
    "time": "2026-12-24T12:57:26Z",
@@ -633,50 +671,12 @@
    ]
   },
   {
-   "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
-   "source": "BBC",
-   "time": "2026-12-24T12:22:55Z",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZUUJEd2dnVWhXNDd1dHh5VlBYUzFXMV96SFYza0hsTXJzZHJlNk1mSjlUUW1EOE1FQ0V4NDZiZG5LYlJEOXFpdTQ0Q3lJdTNqR2RHZWxtRTA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
    "source": "NBC News",
    "time": "2026-12-24T12:06:37Z",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVhZc1RuTnpiY0JNMlE0eFFfalM4XzRTcXE4M2xOb2p3Qm9HbGtOQWJmQ0wzUDZhbTFtX1VYWnIteUtDQmM0UVhrTVV5dkxGLXNCVkdZVjMyRzlVR0lqb1luYUVXc19nVFNwNWpxOXI4X2ZNMkZzbmt4TmF5YzVVSGdfeklvbExaazhwVWdrbXB2aWt3V1ctVnBiV2d1Z1pIRm1rTnhTQXFvVm1XQTVXWXd0RUM?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears",
-   "source": "TradingView",
-   "time": "2026-12-24T12:01:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGprNFE4bnBWRXN6S0JiUkNuTUlIVWlmN3Flb1lIN1ljU2xmWm5ESVNQdWhjNTlHcDA5U2xLRG1fWFBPRF9kVW9YRHhyUjRaYnJhaVpOeHo0ZEVrcm1SYmV1QURkUlV0RU15TGg2c2NhU3RPcG1QSkVxM1k1YXp3Zkx2VmRHQmVQSHh0S2I2M1otSUVxeWtOc3JNalRsX3llWXhuNzNwdmtKRWtaMkhuT1RtWVZZODVNaGc?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Repeat & Correct : Treasury Yields Fall After U.S.-China Trade Truce",
-   "source": "marketscreener.com",
-   "time": "2026-12-24T12:01:12Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzkxLVdNeXVYR0tSN2Q1bERjNUgyaDUwQ1h5NUhHWHJMNk5TVUZHQUhYclZoMmc0M3hRUGFVZ3ZIenRHTjQ0dVhLV3o0WEhzUFZKZTMwUUttZk00aWkxTXE4M3ZyYXlZdGdCM0wxM0k4NElsTHU2aE5tTUVPWjlYbWNQZ2JfZVB4NjJxTENfZ0lxbXVSQ2JXMG9lZlNOVUJ2QUV5Y3JldGFLbk9nZjBCVzc2LW84Y28?oc=5",
-   "tags": [
-    "YIELDS",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-   "source": "South China Morning Post",
-   "time": "2026-12-24T12:00:08Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHJzZnpFanM0anNWVTdTQjhSVnNGUm1aRkZIVThsb1Rpa29KRzR6SUpGVktHeGQzaVVWcWNBcVVITU9WUDktd1U1TUl6VHNPVzlHWHFkTTdQYmJ5ZDFiYlQ5RUY4V1hDU1d1VmQtN2o4REZnOTZMd3cwQnpoUFNNTHRHU01CbHA5ZENEVFBVX2RjTkNtREtETkJJMXp0ZFViU2NCaWhJc0lmeVc3UzVaVm96VTFDS0Nqd1k5dTVKWUtrR3hWVlZj0gHHAUFVX3lxTE9KZmtYbDdlWjcyTnhHdXQxSlNVeFI3ejhoZTZpeTVFTzdwMENra2FIUi1FanpFeEpPcTcza3p2S3dJMmxzWklqMXpEV0xyVE1PcTBHRTBUUHhZRzQ0TGJrOXQwcGhmR3NSSkdWZkt2cjB5cjJ4MkZnWXJ6clY4dlhibUg3VWExbGNUS1hNVmhOaDc2dGs4ekdLRmdJb0lmVzRubWFkVHk4WmhUMExHTlpwejJZakM4VFJuS3dHR0g1ZTZuX05zaEk?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "CHINA"
    ]
   }
  ],
