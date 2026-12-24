@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:02:58Z",
+ "generatedAt": "2026-12-24T09:31:21Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -81,33 +81,33 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 28,
+   "items": 27,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 17,
+   "items": 19,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 13,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -115,9 +115,10 @@
    "kept": 10
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,46 @@
   }
  },
  "items": [
+  {
+   "title": "US and China extend trade truce by six months as Beijing’s trade with Africa heads towards historic $400 billion milestone",
+   "source": "Business Insider Africa",
+   "time": "2026-12-24T09:26:18Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDl6eFljR3U0dzh3TTFLMWVGUGVxa1pqLTlOaEhzUVZrQzRBenJFbnBvTUhFdVdLWEZXQVV0WkJLZ0tELTdfX05FbzJTbUh5NkNBN2p6SE1JNHpCem9VSVVyLXJjU2wxOGN5dENKcWNiUFdWenpwbFlIc1NJZEYxNlM1UjFhdGY1aEhqZjg4V3lNbU5xdElwbkNtdHNrZ0VLMHRCa0ZnUm15aTdvTE5ESEJaQi1hOXhIQy16Szc3ZjYydnM4UGhSRHJVVVdsemx1UTZQbQ?oc=5",
+   "tags": [
+    "TARIFF",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
+   "source": "The Times of Israel",
+   "time": "2026-12-24T09:19:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNclI2RUpaMEN4cEMyVHg3LW12Nms2d1lKOTUtYkxwRFQyTUxZak8zMEJ2c0E3QVFleEVIcS12VHFHX3doMzlIZ0NLY1FZTFdtWVRscGlvbFpsMlBsLXM2YzA2djdPYzU1dFdnOHFZRXJTcVRNajJfVm9Td3RpYzIwNUo1WDZRenNaM3FHWTZxUHk0aS1acnR4bXQwN3FNX1V4VzhPZlhIeVB4ZE0?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Elizabeth Warren Says Retailers Keeping Tariff Refunds Is 'Plain Wrong' - Amazon.com (NASDAQ:AMZN), Walma",
+   "source": "Benzinga",
+   "time": "2026-12-24T09:01:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+   "source": "Reuters",
+   "time": "2026-12-24T08:59:02Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "USD",
+    "GOLD"
+   ]
+  },
   {
    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
    "source": "CNBC",
@@ -163,9 +204,9 @@
   },
   {
    "title": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure",
-   "source": "Yahoo Finance",
+   "source": "Yahoo Finance UK",
    "time": "2026-12-24T08:11:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHNzNGNrYVVPREVEUHF5UjNhN1dVbWxYOS0wVGtJSlI0VWhtWEZDVTBadll0WmJTRU52OWs0UGNMaGlCLTJWelQ0c25SVmxHQng1UHVuNnVEeDg4WmZjMDl5dF9FZWlVcW45aXFZNnI5OWJBelptWk5Ic1lmdTl4eWE4OHhWWVBZWjY4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nVlhFMFU4R2M0S2d4UERYNExlRzBud0FDUEd4RUlRQ2djV0Rnck5YblFMYi0xMGxMLW8wWEY2S3Y5clFWa2pqTV9yYU1FbElaclpDMXk1RGo3aktra1FxQlktQWlJcUJnMjBEczNrb2Y5X195X1hV?oc=5",
    "tags": [
     "TARIFF"
    ]
@@ -260,16 +301,6 @@
    "link": "https://www.investing.com/analysis/td-cowen-sees-2-more-fed-hikes-on-the-road-to-5000-gold-200694194",
    "tags": [
     "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold drifts higher as dollar rally pauses",
-   "source": "Reuters",
-   "time": "2026-12-24T07:03:17Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "tags": [
-    "USD",
     "GOLD"
    ]
   },
@@ -633,6 +664,15 @@
    ]
   },
   {
+   "title": "Gold and silver prices steady: Key levels investors should watch",
+   "source": "CNBC TV18",
+   "time": "2026-12-24T02:03:37Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2x3djF1dno4Zjd6YmtKd181MWtIbjR2aHgtWGh4dDFCcUZoRXkwNXUtZ3FHOWFIMXBBdmlSTTc4MkxPNGZUWFdGSUFVM1NPVVJHSmZZM29QSE1OMkhNMXVKMUZRMzBOZDAzYWlxbFdKc0JmT1JZdEpmcV8wZDZsM20yam9VS1p1bndwa05vQ1ZwU3BiSms5ekRWLU5KSUxNa0RvOVkwdlF2aVBFWXEyLVA2T2Y5S2RpYV9B0gHAAUFVX3lxTE1idmkxNEFuZ2FjLVBrUXg2NTBMQVdIMUZpQUpLMjlVcXN2S0E3cUZiMWxKcTZjcU5XcWdOZXRlQjRXRk1nOVZuNUpNaTFBbm1va0ItUWdFS0dJazBEZTNqVTZha19xc2VDX2xrVlJFX3dVMDNpaGc3Um84ZDhYdjZPeVJnalFScFh5aVg5UDlZVUpQMXhkazk1MFJHd0pnNjBfcUc4NWN4YmZ3X1NiUFNEMS1kbk4xeS05LXpMSmFJMg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "News by CNBC TV18 on TradingView, 2026-12-24 — cnbctv:35f148eaf094b:0",
    "source": "TradingView",
    "time": "2026-12-24T02:03:00Z",
@@ -646,45 +686,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHk1YTZvMjlhVzNfT0hDa1QwcEc3ZVdmbS1hZ04zNmI3VGZWeFpiWjlzMVNTcVpUN21BLWppQ25TRjRocWNMVDFwNUtQQ1VsNjJmWkt0azF6eUVmUGhzTk5EcDdIMkMtTENIQ3dXei1IR0xtUS14S0l3UXVJbmxXVGNzQUZsRXY4elUzTVp3d1o0WTd5cHV2ZWNoRVd1c05XSncwQmYxaTN0dHhGZ2h3ZHptVlZWZTg5MFdhVHBlUlhBNG9w?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US and China extend trade truce to July 10 amid threat of mineral ban",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-24T01:37:27Z",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fWlNXcVk0N2dlZjFPb1VwZ0h4UU5McFl5Z01QcEVEc3p3Sm5IcDRfaHRxWnZGYU1Dc04ydTF1VHV6Y2dtM2lUYW90dGRyb1BfSFlSOVpYWlozN3I2RmFz?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins",
-   "source": "CBS News",
-   "time": "2026-12-24T01:21:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpwRGQzYldmLVVFOW10a0x4WThGMV9YeXVmVFhKLTVZTnEzalBERU9DMGNURmJZSlFoZmtxZjVlbXhucHhmemVpQ2hvcXNRN1NNV0ZKVVo3QzEtSXZnODVGUElJcE4yM0tfeUZiYkVSbkZCTEhEemZNdEpqNGg0S1BR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts",
-   "source": "Bloomberg.com",
-   "time": "2026-12-24T01:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm",
-   "source": "FXEmpire",
-   "time": "2026-12-24T00:49:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
-   "tags": [
-    "RATES",
-    "INFLATION",
-    "GOLD"
    ]
   }
  ],
