@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-25T00:40:36Z",
+ "generatedAt": "2026-12-25T01:09:14Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 0
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -81,7 +82,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 21,
+   "items": 22,
    "kept": 12
   },
   "gn_fed": {
@@ -91,18 +92,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 13,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 49,
+   "items": 48,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_yields": {
    "http": 200,
@@ -111,13 +112,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,25 @@
   }
  },
  "items": [
+  {
+   "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
+   "source": "Nikkei Asia",
+   "time": "2026-12-25T01:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmdlNTZFaTRtZXVJUkdleTc5VmN2Q0hfQTROS08tMXRQd0hZUkVidXhiNHVjdkY2QXU0MmxKallXS3Nnejh5cFZmcXhROEl3SEVzVl9ZZW53MkFYT3kySkt4MUQ5S2xfRE1VZXhDcXZXYlVtZGo0MVhYOVV3MWNRWExBaVJXb1BKT210RWhnR291VVY2QXRyLXZ2ajhmakhObU5XNkhLOVU1WFB1UjRSMVdsc28yM2lhQmdhRE5VakdZTEU?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+   "source": "The Hill",
+   "time": "2026-12-25T00:38:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Ukrainian front-line soldiers welcome holiday ceasefire as brief respite",
    "source": "The Jerusalem Post",
@@ -655,26 +675,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVdaQUZ0NTdtSDZuak9tUUpCUl9meFpBU0NhajZmR2pRR2dCVHZrd1lPU05RdDNzeE5EUHFqbnRBTVIxSkNIdWJDaHZTdnpkdUhiSzlvT3pQX2t6OEVhT1VITXcwbGhHeXN2RW9HWW9PajdrVVFJM3VWRkJDdUFadWZYMUxkS0gtdEh1YWE0aEFnN0RLYWlPVU1TQkJjemktS3N6a1FBSUZvZWZ5cmxj?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are ‘calm’",
-   "source": "The Hill",
-   "time": "2026-12-24T16:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkdUYk9VS1VZUHRKVkt4aUJkczhUbHUzYzlHRXUwazJuSkUtUW9aMHQwOUQzQlRVS0lBWXVnbTJFTEx5TlRXWlZFcm45cmdFTHNQWC1lQUw4RG9IMlBwQmFNRDNUaFdPU0Uxal9xdDdwbGVfUW1WRE1YcTh1Y2x6OHR6ajZKV2hNMTJ5eThmZHkwN0pBUkh6Y1BIVDdPZ9IBowFBVV95cUxObU53VkFqTW1LbWRfSk14UElJYjN6bkt6OTRCZHpCbDQ5RzFTNkFTNEhCWXgxd29qcDlCWllHNXNnVm1KSnJPWVpLUjRXWWtYMkV0ajBMTFB4cW1IQURJWlFPRnU0dzJ0S1FMNk5qeVUxeXAycXUxQTQ5Y3cwTkpKUXVTdklndnhHQ3pnaHAtb3hwdUhRWVZXV3B6MmVUc2lIZ3pR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US Equity Indexes Rise as Trump Admin Seeks to Avoid Further Tariff Escalation With China",
-   "source": "marketscreener.com",
-   "time": "2026-12-24T16:08:11Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSTE0WmhUSHRZdEJvaGlRbTNaQV9HOUNuRE8xNFhRMW15M0tIV0QzZWJBMXJGNnJZQXByY1ZkUE82RVBlQnZKa3JYcEx5VHl5STBIdDVXWjJiNEFBNGdsX3pvLWM2eFpScGp2cDYwSk1mUlE5SHZVUF9Ta1ZjU2dzWFdEN0pwazBlZVZqRExRUG1CcU41d3BMb0s2MUV5eC13ZmFFZEhHRzlRamVZMWszWVNkYkhZb2ZsWWotVDRFNWFUc2hhQzRBQklSRkRPZDNXS3MtWEt5Y1dtdw?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF",
-    "CHINA"
    ]
   }
  ],
