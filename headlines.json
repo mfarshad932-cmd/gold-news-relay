@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:02:11Z",
+ "generatedAt": "2026-12-25T21:30:35Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -62,17 +62,17 @@
   "bbc_business": {
    "http": 200,
    "items": 50,
-   "kept": 1
+   "kept": 2
   },
   "bbc_world": {
    "http": 200,
-   "items": 24,
-   "kept": 5
+   "items": 23,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 12
+   "kept": 11
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 14,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 3,
-   "kept": 3
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 12,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 34,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 3,
-   "kept": 3
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 1,
-   "kept": 1
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +133,15 @@
   }
  },
  "items": [
+  {
+   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "source": "BBC",
+   "time": "2026-12-25T21:14:34Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Finland says downed object ‘highly likely’ Russian cruise missile",
    "source": "The Times of Israel",
@@ -661,17 +678,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
-   "source": "Barron's",
-   "time": "2026-12-25T11:06:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
-   "tags": [
-    "FED",
-    "RATES",
-    "INFLATION"
    ]
   }
  ],
