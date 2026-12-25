@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-25T01:09:14Z",
+ "generatedAt": "2026-12-25T01:37:51Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -48,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -82,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 22,
+   "items": 21,
    "kept": 12
   },
   "gn_fed": {
@@ -92,23 +91,23 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 20,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 48,
+   "items": 46,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 12,
+   "kept": 12
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +125,43 @@
   }
  },
  "items": [
+  {
+   "title": "Trump says he imposed 100% tariff on anthracite coal imports By Investing.com",
+   "source": "Investing.com Nigeria",
+   "time": "2026-12-25T01:34:25Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTFzS1V0dDk4NGVYZklYdURmSGttOXpqRDBHWkZJeXFpMmJQbEpUYWpubFVMMHVpNm4wVDQwZGNRV2lmOXdEYXhseGpfbkpFR0dpYmFoSFRZNHpOUGxGb2x1YmI5SzVrSkNCZU54NG1nTDhPYnotbW9zQ0MzbENPRmRKWWhfMktQRy1ZTW5XcFVkb3BJSFNlQWQxYjY5TWVrUDhfcWkxWjk1dUZkRXZr?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Trump says he imposed 100% tariff on anthracite coal imports",
+   "source": "Investing.com",
+   "time": "2026-12-25T01:32:16Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzViamNaRnp4bllsemNwZ3JpVFIyWk1DdjdSSmhIRXZTYjNMZWVHNXgzQ3Z0VkotX01LOEVKMmpMWThSdF9qRmcxd0RScFluQjJ1ZndGTnhiMDliR29GVDBhU0RBdVFnbWNqMFhKOTNxMU10SnFzMXppSE9IZGNfalVXeWdZNlkzeU1zZnMtbFNoT1NNM2xEMmV1czJLT0FTTmVnMzY5RjJpWjZXVFBVbQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+   "source": "Al Jazeera",
+   "time": "2026-12-25T01:19:07Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
+   "source": "Investing.com",
+   "time": "2026-12-25T01:16:45Z",
+   "link": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
+   "tags": [
+    "INFLATION",
+    "CENTRAL_BANK"
+   ]
+  },
   {
    "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
    "source": "Nikkei Asia",
@@ -152,6 +188,16 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXJxR0pOWW5RbmVWVVZXblp4ZFZ6Ukg3dURkZVBhVVBUMjNkMjJKUjFQQWpxZ2pZV0hyYkFELXYzYjR6VUFxdTBwNzNsMm5jd3V2Zzlja18xTk5TaXphYzlka0p6NnFGUEZSOXVkb2ppWW54R2tkaUFNZDhzS0ZWdjJPd3l2NTdod1E?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+   "source": "TradingView",
+   "time": "2026-12-25T00:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFktV2traHZFNmdwdkdUa0ZIXzdqX3hRUmlqVDVILUw4Y0RlOFZ4RUV5NmNzdE5pcE5rUDBUc2hPZUpCenE2UkpuQ2VUSFJ0TmRTSGVNR0luRUdFcDNhSE9wQlV2WG5nUGFtbVl4dkZsMGtpd202QkhROHZUXy1WOE0tS1lMR3Z1ZTgwakRfclBTMlM4ZEpMTzhpM1FTdVYxZTg5bC1uUVBJT2NEaHRyeW01eC1zeEJFUDBycXZmejY1QnF0NTY5RTFvODlPYkN2QmtTUEJLd3dySHhpb0NTWWNCRVhYeERRU05xS0NnNTN4OHFaRkdSUFlob08?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
    ]
   },
   {
@@ -630,51 +676,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
    "tags": [
     "USD"
-   ]
-  },
-  {
-   "title": "Gold’s Christmas Eve Breakdown Puts the Downside Risk in Focus",
-   "source": "Investing.com",
-   "time": "2026-12-24T16:54:00Z",
-   "link": "https://www.investing.com/analysis/golds-christmas-eve-breakdown-puts-the-downside-risk-in-focus-200694226",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Silver Price Today In The UK: 24 December, 2026",
-   "source": "Forbes",
-   "time": "2026-12-24T16:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GY2NSNTc5Y0RCLW9QeXlCNDFpZ21IRFpsbDFWTXZSUTYwNWZPckFSak1ZZzhRaUk2azJ0WFZJWjFuXzc3bGxyVnRLMFNtemdYMktkZFlIUWE0N05HWHZQd05IRHpjR0tY?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-   "source": "Al Jazeera",
-   "time": "2026-12-24T16:36:17Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "LME further cuts aluminum backwardation cap in response to squeeze",
-   "source": "Mining.com",
-   "time": "2026-12-24T16:29:52Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFVQOHNqUzlJdWFtOWE1X3g5S0tjWE9lMEZqNEdZOGNDdkxWbGxtYlFpVFR5aWM2U3RVbVdTNTgxa2poek1YczBBX3Y0UjV0UGd1SllvMWduSHBxYld3RUlHaHlkWTZseTFubDF3R1htZFhVd1lLUnVjRVJSRU50LTJPaTJTTFhDTm9FZWVILThldEViNTdfMmRn?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
-   "source": "The Washington Post",
-   "time": "2026-12-24T16:25:34Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVdaQUZ0NTdtSDZuak9tUUpCUl9meFpBU0NhajZmR2pRR2dCVHZrd1lPU05RdDNzeE5EUHFqbnRBTVIxSkNIdWJDaHZTdnpkdUhiSzlvT3pQX2t6OEVhT1VITXcwbGhHeXN2RW9HWW9PajdrVVFJM3VWRkJDdUFadWZYMUxkS0gtdEh1YWE0aEFnN0RLYWlPVU1TQkJjemktS3N6a1FBSUZvZWZ5cmxj?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
