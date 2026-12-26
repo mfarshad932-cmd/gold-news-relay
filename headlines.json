@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-26T12:40:11Z",
+ "generatedAt": "2026-12-26T13:08:36Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
@@ -43,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   "investing_news": {
    "http": 200,
@@ -58,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 3
   },
   "whitehouse": {
    "http": 200,
@@ -92,8 +91,8 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_war": {
    "http": 200,
@@ -112,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 3,
+   "kept": 3
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +125,36 @@
   }
  },
  "items": [
+  {
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "source": "BBC",
+   "time": "2026-12-26T13:05:14Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold and Silver Rate Today: Gold and Silver Prices Fall for Third Straight Week as Fed Rate Hike Fears Grow",
+   "source": "theopenpress.in",
+   "time": "2026-12-26T12:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0hiOWhISDlOY1VvLVczamNCZ19NOFJGQ3gwMkxHRnpRZTZDMEVwZGFfeFdoaml4cVNYZTVkcFFBNnhjelcyenpRaGRIWm80OWNfRDdJRUdsTzlJQldKUnJqa3U4RjlWNjRlWnBIU1lPQnFLdmx2ZWJreklyUTQ2YkxRaFRLQWs0ZkJGeXRxa1pscDNkbHc?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
+   "source": "NPR",
+   "time": "2026-12-26T12:38:14Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVVPaTRMMDNSWUZDclVBblRzdXp4WTJ2MmxRLXJHLUxvT19SUVlBVmpraFRVb3pqN0VFWlZQZEtNY0pncVkxaWRIeUtjSnRYbGpNWURsX2tkbDhnNG5ta21Tcmt1MHhCamJJbDBwODl3UlJxUzFxRkJjMXl3RkVNZUFhN201Z0k3SEg2OUtMdWRxYVVEQmkyTXl3cTktNWRfNWs1NjRHYWdydHhjX2ZxaFBRd1MxU2ZhZ2pTag?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
    "source": "Reuters",
@@ -245,6 +274,15 @@
    ]
   },
   {
+   "title": "Russia targets Kyiv after Christmas truce ends",
+   "source": "Politico",
+   "time": "2026-12-26T10:17:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVYwYmZ2QW5oWGJCa2JEUEozVndCTUVKQTV2NTZSWUNCX0kwekxkT3FwaWotbmx2Q0tEU0FIRXFfcFp2VlpZOTluTlFrTjZfODIwbW80M0xxajF2a25PZUNfanE4WnRuZmw2YWV5dE5nWkRCUW1mb1ppWkRpaHRHbDlZY21fZjItSjUwVkVVeTI?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
    "source": "The New York Times",
    "time": "2026-12-26T10:01:33Z",
@@ -267,15 +305,6 @@
    "source": "Al Jazeera",
    "time": "2026-12-26T09:57:13Z",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "source": "BBC",
-   "time": "2026-12-26T09:35:19Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -638,33 +667,6 @@
    "source": "Newsweek",
    "time": "2026-12-25T23:17:00Z",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlJKQnZPRjBHeEtwUWx6aDJFYUx3emlrc0UwdXZpUTNzRGZ5WUE1dFg3bTVaLUpjNXlwMWV4czVQd2Jqc1B4LVNobkwzWEtCdjVsREJCS1VlM0tfeEphMy1lWEFEeEJhOEZ2NFZhZEtkR21RX2dmSGZSU21aeVdqb3pQUmFwYmQyeXdmWXNWb1ZHSndOUEtabi1GNG9Nb3FJV0FRS21BTThZWTlQYlE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
-   "source": "Yahoo Finance",
-   "time": "2026-12-25T23:09:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzlOTm04MzlSMFduR2liSGtBUXRYUkw4bTJGLXZEZWZRQzNmbFNKQ3FTM2t0eHJOSkNqeW9EalB2Vy1DSXRQdnVheW84WjhSZndQVl8wdTgxWEt4Y0FrLWhMem5tOHZhVGNvNDR1NlNvWkJTZUkxYnFmSVNiY2RnbFd2M0laMGlSMXEwd1V1TW5UQ1BQV19ObWlmM0tTRk91R2c?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Euro German Schatz Sep 2027 Overview (FGBSU27)",
-   "source": "Barron's",
-   "time": "2026-12-25T23:00:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUs5cEoxeUV2N0FYVU8xZWVIeWo4d1BacFo4ZkJWTnF1SEx1WXRLckZ0RXlNcjU4NkZoeUZTT1BKSjBsNmlxVGE0Mzk3T2FuaHdDRFZGbzFyZDRSZkFOVEJjZzdVVWRrU2k5NFY5MzlrX0tST0tUOFY3ekUxalo4YXFudHUyUlRv?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-   "source": "WSJ",
-   "time": "2026-12-25T22:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjdHdFlGU2pYQ0JDLWEwTHlFYWJ0WEdIbG1sckdwRFNwMmtJQzJfYjhHYVFqZVY1Wk5aX0VwblFrSHVQSkt1dF9qcWxDSUpKTlR1NTB5a2VIWUVjcTEwbmJQWE1mT01XMnRyRUcwblBoc2RkQVpQME1yVEpyLUxBZTRlY19hb2toM2hLSGhPSEpjU3hfZ3BVS1pPTGxWTmx5cVc4eHZtQkg2WDJaT0M2QzNyQzRidw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
