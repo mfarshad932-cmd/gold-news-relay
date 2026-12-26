@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:53:05Z",
+ "generatedAt": "2026-12-26T18:21:30Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 1
+   "kept": 0
   },
   "investing_commodities": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -91,18 +91,18 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 38,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 1,
-   "kept": 1
+   "items": 2,
+   "kept": 2
   },
   "gn_yields": {
    "http": 200,
@@ -111,13 +111,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +126,46 @@
  },
  "items": [
   {
+   "title": "Abdul El-Sayed Blasts Trump Over Cuba Sanctions, Military Threat",
+   "source": "Newsweek",
+   "time": "2026-12-26T18:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSy1EZ3JjVWZpVWRXQWxkN3hPTWcwSTdhSXdfRW00RE5UWXBEck5ZY3JrMWpDZEFXMjl1SFVpYWtJeGFYTVYwc3VoSkM4LUp1YTZmUDMtcWRSdm1TbzlBTDBNeEJhMDRwRzBHXzF6c01BTnZSR0dWQm4zV2dLRXJqQmNvdVpRTUxUSmdSSW9BNE1iVFBTc2pEcUt6RGVkdw?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "source": "Al Jazeera",
+   "time": "2026-12-26T18:00:26Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+   "source": "The Washington Post",
+   "time": "2026-12-26T17:56:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcG9BVnFuTjNzb09ScmxPSW40UmNGdkVzeWxnVXFCcUhhcFpCMm1oYmFzM3BlNUdUSDl0dTdyXzdqQl82aVBGLWQ0bUo2VFBZMlhJQXllQnc0VmNXSkR5MWljNzNUdlhCTUZ5MTJoSWZybjhzSzBxQnZhdi1BTFotbHd4Y1E1YjJlVXpreWVnaHc2aU1tOHNfd1hURlpnWG1CNFNwdkd4Zk5RRVQwTzVwN3NONUxmSTZXay1YNDJGczBDdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
    "source": "CNBC",
    "time": "2026-12-26T17:42:30Z",
    "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "source": "Reuters",
+   "time": "2026-12-26T17:11:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -218,15 +254,6 @@
    ]
   },
   {
-   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-   "source": "The Times of Israel",
-   "time": "2026-12-26T16:10:03Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcllCUE5KbDRSUVAxek5GMWpoMVg5LWlFRlAwOWVGUVdOX0lLR0Q1Z2hfcm5HT205SXp5WWRMX0NNZnZzZ09kbGhBR3JqeFVBbnAwN3N0bVRvTEZSS1BkQzRra00xaW0tVWFUSExZUnBRMEQzU0daVGRaTWFkODZKa2tHWnMyREphTmEyNlF1ZEU1Mk9GSUxjdVIxazI1Zm5FTFhFZnB2d3NFdWdKWUw3T3U3dTZ1ZW8?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "3 U.S. Auto Parts Stocks With Low Canada Exposure As Tariff Risks Rise",
    "source": "Yahoo Finance",
    "time": "2026-12-26T16:06:31Z",
@@ -250,6 +277,15 @@
    "time": "2026-12-26T16:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUk1GSDB6OUZEZGd4SVpEQlQtRjY0UzR6dWpOLXlhZWNBYjRJN3NTTDZ6cF96OEhmcnVUQTM0WFg2b2RzR0xLaVYtVXF2VzhzNWUtaVN0N0hXcVBKVHA5Q0ozNHRVc2tYSHhYV25nVmh4NEt4TnVfbll1WVl5UHR0Y3Q4NmRRbmpMcUpKcUFJZTJGdGt6VndxWXY1S3M4Vjdkc0VqTEFsNWpKUFJBMVM0Yg?oc=5",
    "tags": []
+  },
+  {
+   "title": "7 Commodities That Could Choke the Clean Energy Boom",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-26T16:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkdETXdlaEhOdzBXWnc4dkxZNnRraWRmVFZNaWZ2M1d4T3VhSUZiQ0RnZ0JWclZnakFaMzlfeV9vb2UzWEpud3NYNVI1N0R2eTlxbTFFRjRVOXNUV3BwQ1hicTMxNGpNQ0lSSzZUR3diRW9oTDlUWUlxcGpOS1cwWjkxWVVFQ0RsV3hkaHdudHhjTXhMbzg5NDJDNnNvZ9IBowFBVV95cUxOQjZ1YTBzdDdCd3dmaTFFMm1yOVlBRklRc0JPaV90ZVpPZ1hmS25jRDZtd2JDenN5Vm9TQTFDVXd3Y2U2RHNEbUg0UDlGTmxQRmZOYnpPTldfVS1PbVJYZk1oczJyUVE3d3VjTEtNXzhCX1hBX1RMYjFydWFfZFhORXZUQi1BRVh6WU1rcU5vNW9yS3pkUG1ZZlozSmVLOS1QSkZR?oc=5",
+   "tags": [
+    "OIL"
+   ]
   },
   {
    "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
@@ -544,15 +580,6 @@
    ]
   },
   {
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "source": "Al Jazeera",
-   "time": "2026-12-26T09:57:13Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
    "source": "Financial Times",
    "time": "2026-12-26T09:33:47Z",
@@ -640,34 +667,6 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
-   "source": "Yahoo Finance",
-   "time": "2026-12-26T07:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "Joly top-lobbied minister in November as aluminum extruders seek relief: ‘it’s an extinction-level event,’ says Apex Aluminum CFO",
-   "source": "The Hill Times",
-   "time": "2026-12-26T06:08:11Z",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeHJXTlpHNG02NDdtZzh6NlgwcTRnNGJ0ekpXUjBuMk8tOUpPUHlHeEwyb1VLWmJna2swcUVNSUdnWVVKUXhHMlVkdUxyMkt1RGR6VFEtWjl0SERiQTBuZEt0X2FBejBRaW5DU3JXU3l0b1FjVF9UU2I0bU1BVVY2Rk51bE9EeXFjU1dvbzFYUUhqakZhSl9JN1FSZGpONl82NTZMcFI2NUNLLTZqTkY1d0JLRHhIckZodXpDVzZvc1B5MlN4NjVXZWRhWmp6VVpwMURIVU95Q1N4VmpqbUYwRXF0ZUc5NWotRjlDZkJUbEZjak1RQ0paaFpFNU5RZw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-   "source": "WSJ",
-   "time": "2026-12-26T06:07:17Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
    ]
   }
  ],
