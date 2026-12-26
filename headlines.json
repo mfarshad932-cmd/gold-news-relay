@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-26T12:11:42Z",
+ "generatedAt": "2026-12-26T12:40:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 0
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -42,7 +43,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
@@ -81,18 +82,18 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_fed": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_tariff": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 7,
+   "kept": 7
   },
   "gn_war": {
    "http": 200,
@@ -106,13 +107,13 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_oil": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 2,
+   "kept": 2
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +127,15 @@
  },
  "items": [
   {
+   "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+   "source": "Reuters",
+   "time": "2026-12-26T12:02:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "China’s zero-tariff policy opens doors for LDCs beyond raw exports",
    "source": "| Associated Press Of Pakistan",
    "time": "2026-12-26T11:44:13Z",
@@ -136,12 +146,12 @@
    ]
   },
   {
-   "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-   "source": "Reuters",
-   "time": "2026-12-26T11:27:35Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+   "title": "Precious Metals Could Extend Recovery as Dollar and Real Yields Lose Momentum, BTIG Says",
+   "source": "Yahoo Finance UK",
+   "time": "2026-12-26T11:20:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZlhITlp4R2x6T2YxWGNXTFNGZHA0cUUxOGtUTjJFUlNKUXc0d090OGZ6Q1JRd1dVVkpYMTFOZ2FRcS01eEdLT29lM0lqSUszY2pLN3B3ZUs0d1dnR1Rrcm5icTFsMU9ybHM0eEIxMU5pMzBVaGhQR0JjRXdSMm5TV3hkemZjbmsyV0tjWkR5aw?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "USD"
    ]
   },
   {
@@ -169,6 +179,24 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "time": "2026-12-26T10:56:53Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWJMVmlQdUlnNlYzRXdBdTVndi14VXNyXzZVVW53clVMV3RBTW1sWUFfUkF5NV9XUjBKSmlXa0JIckFKdTd0b3NxZW5qLXZCN0cweVlPY3ZaSVloTmx2cUZEYkVzTm85Xzg4cE9NU0ZKSkVHZ0VMeTlVSEFteFloMzJaazlSSjdaT09QY0trc3RyMWhKRGdHeUhWbXNPdndSTTZxODZkSXJtODlFVWpz?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Christmas stars light up Kyiv as hundreds march during ceasefire",
+   "source": "Reuters",
+   "time": "2026-12-26T10:56:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DX3QyYjFYQ0tFdzNFYjBLeVM0UzgwSzZjWjdSMWtzVWRSZFJ1WlZOWU1iZ3NkbFBaRzFaeE5yR3V4UVpHc1d5S2g0TFQ3NlQzdlROaTZ0TF9kSG40aVMtYkZ5MTNOVkk?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -637,33 +665,6 @@
    "source": "WSJ",
    "time": "2026-12-25T22:58:00Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVjdHdFlGU2pYQ0JDLWEwTHlFYWJ0WEdIbG1sckdwRFNwMmtJQzJfYjhHYVFqZVY1Wk5aX0VwblFrSHVQSkt1dF9qcWxDSUpKTlR1NTB5a2VIWUVjcTEwbmJQWE1mT01XMnRyRUcwblBoc2RkQVpQME1yVEpyLUxBZTRlY19hb2toM2hLSGhPSEpjU3hfZ3BVS1pPTGxWTmx5cVc4eHZtQkg2WDJaT0M2QzNyQzRidw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "source": "The Guardian",
-   "time": "2026-12-25T22:57:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-   "source": "The New York Times",
-   "time": "2026-12-25T22:56:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCR0pnaFZDRXdLRHdMTHV4eXd4M1JJUnE2SnVaVnBWcmU3dVJjSUtZNzl1VHVhRS1jTlNuTDlVbTFPOHdybm0zT1BiRjZNZU5KWDg4UHVEemx4ajFzdWNhNm1qczlJUXA0Snh2X2dOWGpJb3FzOThPd2Vn?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "How Ukrainians celebrated Christmas during brief ceasefire",
-   "source": "CNN",
-   "time": "2026-12-25T22:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NqZmRDbkI1d29FbHBjUzc4d0xDMDNoRHRGUkNTX0RIMkdwdDdidGRkUUVla0hKNlFNaFVWZFNlVlJHeDNpSml1VlZvRm5NdGZPSTdQSVpzVGtLUzkzdmtmcWZ5eHJsdFhBRjBaR2hiU3luMmptYVpzVk93ZGd1dEF3SmJscUE?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
