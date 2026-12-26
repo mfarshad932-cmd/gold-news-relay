@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:27:53Z",
+ "generatedAt": "2026-12-26T16:56:17Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "investing_news": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_tariff": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 9,
+   "kept": 9
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 36,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,12 +126,67 @@
  },
  "items": [
   {
+   "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+   "source": "The Washington Post",
+   "time": "2026-12-26T16:53:13Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWljdDExOTBYeElVMWZzeWJPMlluNWM3bEJFRnBTSTNGbmRnbGVkQ1VDaFp4VkJvQmZ1TnZfTGR1am5XWF9fcGc2anNPMHRVRWRZNkJhWG9jcFkzY0JhR2tHWmNjOFJZSWxIb1ZXdGM3NFVsS2ZrNWJ2SG8zMTJhQ09XbGs4bzRpNmtYZUlaYWxHRFNkRFJicWdONlk2Y2lMTnBCZUxRVl9nSkpzOGdrV3FWODN0S3NRR1JsaEM4QlZjc1JiaG13NjZYS0hmVXZrdzFxR2U1VQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "source": "The Washington Post",
+   "time": "2026-12-26T16:53:12Z",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
+   "tags": [
+    "FED",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "source": "BBC",
+   "time": "2026-12-26T16:48:08Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
+   "source": "CNN",
+   "time": "2026-12-26T16:45:53Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+   "source": "WSJ",
+   "time": "2026-12-26T16:45:17Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenJ0a3EwWTg2eDYzWVBHdzFyYmhOVWJjOE1aN3NRMXZKLUhNbWpLZmdCZ3VCdU9TV09aLXVTUFlORXY5Nl9RWE0ydkVvTzhYbzFIQXNPRGRiWGtlbXpQZ3lDdnRlREkwcm9ENmI5VFJOSUpDd1FLdGhENzVIUVpWcUVpdUJnclpObm9BeTQ3QThFX2M?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
    "source": "The Times of Israel",
    "time": "2026-12-26T16:10:03Z",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcllCUE5KbDRSUVAxek5GMWpoMVg5LWlFRlAwOWVGUVdOX0lLR0Q1Z2hfcm5HT205SXp5WWRMX0NNZnZzZ09kbGhBR3JqeFVBbnAwN3N0bVRvTEZSS1BkQzRra00xaW0tVWFUSExZUnBRMEQzU0daVGRaTWFkODZKa2tHWnMyREphTmEyNlF1ZEU1Mk9GSUxjdVIxazI1Zm5FTFhFZnB2d3NFdWdKWUw3T3U3dTZ1ZW8?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "3 U.S. Auto Parts Stocks With Low Canada Exposure As Tariff Risks Rise",
+   "source": "Yahoo Finance",
+   "time": "2026-12-26T16:06:31Z",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVAzUEd0QnFxc2JQbzBORGEyWXZNUHpPcUY3dlVUYW9TUm5VYm9kWnl6ZGxLR3JGdUZVTUJ2NF9ycERtSTY5bk5nczhaTWpBTE1DZDJNMG1NczJMdkprcDBoc0xmUFk5cjFtOS1iN0UyZzl1Y0lCQmpwM19haEwxTDh6Q1I0NjlkZ2JDVDdDWQ?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -232,6 +287,15 @@
    ]
   },
   {
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "source": "The New York Times",
+   "time": "2026-12-26T14:20:05Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3h4UWk4aW51Q3dZQnhEVGNWeWRiZDBBSE10ZmRzVTlqUTVyOG41NkRZMENqU2N2ejJPd1YwNzFMbDByRWNkN3Z6WWkxaHFFd2hFTFQybkxsQmZmTEIwMi1sb3NtaTNQQldfWVRWX211UDBSaHhaSWtQOHRVQmhWVHF3dEFkcU9la1puWGswOW5jVE0zYmtj?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "A Rare Happy Ending: the Gaza War Tore Them Apart. Four Years Later, Mother and Daughters Reunite",
    "source": "Haaretz",
    "time": "2026-12-26T14:13:00Z",
@@ -257,15 +321,6 @@
    "source": "The Hill",
    "time": "2026-12-26T13:58:00Z",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmlCY1FxM0h4Z3NXNXJ0UjN4eUR6YmQwQUJIRm1PVHhubkFERk0xYUdpZGN0V1RrN1RGYURpdzR6MjltdUZSQTdQM2FudWdaYmdmSDhoVmRfampva3ZjVktZV3hjYk9wSXNCdjhKeU45NVR2dzFkYm5NQWFTV0pHay1nUWFxZDTSAYwBQVVfeXFMUHVVdGlOaUlUOWp1ZTlHQUZOWHNfQXpCV2hPRzNWVk93X3N2bEM5SlEzb3NNZk85NXJ4Q1hfbVpjaEJfS1RmZWptc0xzdzgyZmlna2FlUVRkTDBxV1J2WmppOW5seW5QVWtpcHR5eHdicjJ4SnU0REV0S2VwenFGVHkzcUJfazdJanJaTUU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "source": "BBC",
-   "time": "2026-12-26T13:50:26Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -461,15 +516,6 @@
    ]
   },
   {
-   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-   "source": "The New York Times",
-   "time": "2026-12-26T10:01:33Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3h4UWk4aW51Q3dZQnhEVGNWeWRiZDBBSE10ZmRzVTlqUTVyOG41NkRZMENqU2N2ejJPd1YwNzFMbDByRWNkN3Z6WWkxaHFFd2hFTFQybkxsQmZmTEIwMi1sb3NtaTNQQldfWVRWX211UDBSaHhaSWtQOHRVQmhWVHF3dEFkcU9la1puWGswOW5jVE0zYmtj?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Canada Takes New Step to Diversify Trade Away From Trump’s America",
    "source": "Newsweek",
    "time": "2026-12-26T10:00:00Z",
@@ -529,16 +575,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-   "source": "AP News",
-   "time": "2026-12-26T09:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
-   "tags": [
-    "FED",
-    "INFLATION"
    ]
   },
   {
@@ -631,42 +667,6 @@
    "tags": [
     "FED",
     "YIELDS"
-   ]
-  },
-  {
-   "title": "100% Coal Tariff Puts Peabody Energy Stock And U.S. Coal Producers In Focus",
-   "source": "Yahoo Finance",
-   "time": "2026-12-26T06:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlEbVI0Ul83WFhqTW15aF9PYWo0M1FTcEFjN2wzaGhQV2dZMGgxeWdBcTFRTHNMTFdYb3hldmc3NlFyRDNRVDRTTXBMN1hoZVI2MElkOEsyMTNaZlFhVFROUGNjX0tvcVVWMElsbHhUWVc2RWllbmdXQmVId0xublo4T2RtdVhXQ1JtdHlR?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "source": "CNBC",
-   "time": "2026-12-26T06:00:01Z",
-   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "tags": [
-    "CENTRAL_BANK"
-   ]
-  },
-  {
-   "title": "Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: \"They can't break us\"",
-   "source": "CBS News",
-   "time": "2026-12-26T05:15:20Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
-   "source": "The Guardian",
-   "time": "2026-12-26T03:57:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSWhEVUZiY3EtUk1yMDM1T0tVRnEyb21RajFXR1liVEY3ZC0wR0kwZHprYlc1WXNVRjFCNW12TTBObDVlRW1yUTNUZDl3SHhIbVZWNFNaLVNTZ1NETmFmYzFmMG9Qd2dSc3F6eUdjbXc2WXdNY2tRLW92ZnAyUlEycmxDc1FaVWpkd096Q19PR3h1VGYxZTI3OFBZRHFsRU1nd3VSQTlPUTcxVUU3Y29CeC1ENEkwMm1ELURnQ3p0V1M?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
