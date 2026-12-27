@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:18:04Z",
+ "generatedAt": "2026-12-27T13:46:28Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -66,8 +66,8 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 33,
-   "kept": 6
+   "items": 26,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 8,
+   "kept": 8
   },
   "gn_fed": {
    "http": 200,
@@ -96,13 +96,13 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 4,
+   "kept": 4
   },
   "gn_yields": {
    "http": 200,
@@ -126,7 +126,34 @@
  },
  "items": [
   {
-   "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+   "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+   "source": "CNBC",
+   "time": "2026-12-27T13:42:06Z",
+   "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "In Yemen, an Ancient Port City Girds for War",
+   "source": "The New York Times",
+   "time": "2026-12-27T13:35:15Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "source": "Al Jazeera",
+   "time": "2026-12-27T13:07:15Z",
+   "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
    "source": "BBC",
    "time": "2026-12-27T12:53:59Z",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
@@ -150,6 +177,24 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3QzdjhNWW9DVUJGTUQ5QUxIRDgwZnFaWWNlNkRxTVNPemI2WTE4ZVpzT19TN0cxa3IzT0o2WkZMOS1IbmhnS010aUpJNE5wQUxEYTF3UW1hRklMR2pUMldtX1U5bjlIaXJZMGM5cnRTaTJqdzQ4STV3OXJ5Z2F5UklwSmc5WjBwcmhhaEtLaElOdnFVbzZB?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
+   "source": "CNN",
+   "time": "2026-12-27T12:43:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0hkSXVlNFYtRUtaVW1zQnFZb2FvZ0R1WGhJa0IxWkxQZGE3TVNnOGtZVjNvX3VNY200bUNfVG1EUExwb3EwSjZHR1VOeHNEaFFxVjlzbVJVQ2R6eHVJQmEyZDJxQXRYSmtmendreENrV3pTb2RDSVFmeXVJNWhZeU5hVHdEbGFmQ2xtY3Jja2xCZFFIM18yWVM4WDFVMXhOUFZjWGlFdTlTc0QwY0tPMVNTd0ZLSUkxMThqZ0pzWmZ1ekxvZ3c?oc=5",
+   "tags": [
+    "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Why Wall Street’s Gold Prediction Went Wrong in 2026",
+   "source": "Yahoo Finance",
+   "time": "2026-12-27T12:11:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjVZRElFZFVESGRvcGVQZ242eHAyVGtSMjJtZWFEZGtOTExPdUhiLWkwWGtmMzFQU19tNFI2RnBPeGpobFhRZUJfTElOYjlhNm10X0x6c2RCalZVeDNYNlljX0RfS1pBU095RU9obThaTDIwcURpaFlFeWNVZkVicnZVZ3E2dndJc0cxNkdqck5yUnFvZDJqNkxmTTZXT0NVcWVF?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -243,18 +288,9 @@
    ]
   },
   {
-   "title": "In Yemen, an Ancient Port City Girds for War",
-   "source": "The New York Times",
-   "time": "2026-12-27T10:01:02Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "How Ukraine Is Fighting Russia Around the World",
    "source": "The New York Times",
-   "time": "2026-12-27T10:00:59Z",
+   "time": "2026-12-27T10:01:00Z",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
    "tags": [
     "GEOPOLITICS"
@@ -398,15 +434,6 @@
    "tags": [
     "CENTRAL_BANK_GOLD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-   "source": "Al Jazeera",
-   "time": "2026-12-27T04:27:56Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -641,33 +668,6 @@
    "source": "The Hill",
    "time": "2026-12-26T19:39:00Z",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmxSLU1OMHQ3dUl4cGItVnZIRVJOR1poVTlrdHF6SElXUHk1b1lFS21rb19ldWpBbHczVGN4dkdidXdKMEd3c0lhcUpWS0JIaVV1cHl0bW52b0tmZWpUNjZLRVB1Q2ZWQ1o5bURteWhNUFR1WDhSeEw3SkYyQ0l5dHBya1AtbHhUN1J0QVBn0gGTAUFVX3lxTE9vaEN1WUNBaHcweDN2RW9nczViYzVFRDJhbF9fNDZISmstUEdOYkhwNlJVdl9nVnhfYklMSUhsaU55dnRxM256WkxSRW9pNmxlRHdKZ3VoU2ZHUTBFRUEzRmJpTTcwRm9Rd181cDA5WmpfdVU4T0tEYU5KaVVLNE9IcVBqRnFmc2FBTzdCcy1lOFdQYw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Newshour | Russia resumes strikes across Ukraine after ceasefire ends",
-   "source": "BBC",
-   "time": "2026-12-26T19:29:22Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iYXl2VlFoT25Pc0ZCSlNKdE5oX2pyMFRNVXRnOHhOV19HM0piOWItWEJ6RzBBYnYyNnZzNk82WEhTNFZjSVJXSnQ3eHVhNnNfTTEzRmgxdk5Hdw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold to bounce back in 2027 after record selloff: FT survey",
-   "source": "Seeking Alpha",
-   "time": "2026-12-26T19:25:10Z",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "source": "BBC",
-   "time": "2026-12-26T19:03:59Z",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "tags": [
     "GEOPOLITICS"
    ]
