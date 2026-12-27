@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:36:56Z",
+ "generatedAt": "2026-12-27T17:05:30Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 4
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 3,
+   "kept": 3
   },
   "gn_war": {
    "http": 200,
-   "items": 26,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +106,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 2,
-   "kept": 2
+   "items": 3,
+   "kept": 3
   },
   "gn_oil": {
    "http": 200,
@@ -126,6 +126,51 @@
  },
  "items": [
   {
+   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+   "source": "WSJ",
+   "time": "2026-12-27T16:45:17Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenJ0a3EwWTg2eDYzWVBHdzFyYmhOVWJjOE1aN3NRMXZKLUhNbWpLZmdCZ3VCdU9TV09aLXVTUFlORXY5Nl9RWE0ydkVvTzhYbzFIQXNPRGRiWGtlbXpQZ3lDdnRlREkwcm9ENmI5VFJOSUpDd1FLdGhENzVIUVpWcUVpdUJnclpObm9BeTQ3QThFX2M?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Russian attacks kill at least 12 across Ukraine",
+   "source": "Al Jazeera",
+   "time": "2026-12-27T16:38:08Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "source": "Al Jazeera",
+   "time": "2026-12-27T16:36:26Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWs5V1pKN3BtX0p0VkR6b0I1dU9yQkh5QTdzel85UjhlSEwwM3oyc0hnRFpnbXJmNWw4eFI2Skxsa3dJYWtmQmN4dnAtYmM4a284eXkyckctM1dWRVdzalUtQUZ6a3BxbGszRnEwMG1JRkNTLUEyWndaZEhmaFh3ajJJbU5ZaXUzZ2hfUkk4eGs0SHloLUNDS01oYmgydVRuZ2xfZWdmZ1p1Y0RwbkHSAbMBQVVfeXFMTV8xXzR5QVFrejFrTFVid2xqdE1yUk1qbFFpMlFhSnRwemV3ZkNrOWg1ZmR6cXF4ejBOZmFsVzZXQ3RsVVdRMF9xcFRMdGFVNjc4cFBCcmV1TjVFNkdYbmtIdjZCTERvY3hoaTdscnltU2xJbmszdzhOYUZzbVJtM3N2SEczVHh6ZW5ldjlqMndQNFk0WmNnNkdOaVpVeDBzOXlPRjNBeWJjcHdvdFdhLXVvam8?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. warships seen near Cuba, holiday ceasefire ends in Ukraine",
+   "source": "CBS News",
+   "time": "2026-12-27T16:35:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDN0TFAwYUlFMXVrUlJYNU43Y1p6ZGp1VWxPNWpNRXZMTGZreEF0SWJzZjF2aDJJQXpoN0hOcFNMZk1nN25xZlNKanNtUHRGbUdONDJfeWhoMWJfZWcxYjlwVVlxZmhpWkZINzlCU25ZYV83emJfN0NWTlJmMnFFVFNkSUd5WW9lN256T05UeHpWZEY5NDktWnhERTdDYlQwM0E?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gaza’s displaced children share their wishes for 2027",
+   "source": "Al Jazeera",
+   "time": "2026-12-27T16:31:03Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
    "source": "The Times of Israel",
    "time": "2026-12-27T16:30:00Z",
@@ -135,10 +180,28 @@
    ]
   },
   {
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "source": "BBC",
+   "time": "2026-12-27T16:28:24Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
    "source": "The Jerusalem Post",
    "time": "2026-12-27T16:20:17Z",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+   "source": "AP News",
+   "time": "2026-12-27T16:13:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -214,6 +277,15 @@
    "source": "Financial Times",
    "time": "2026-12-27T15:08:39Z",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlo4OHZqQzRBZEpiUmg3WHA5MU5fenRQaHZ6WGJUamVOTzBsbEdlNW1ITG5nU1FUeG5nRTBFbG5MZC14RDlYdEFCZW50RXk4eEM0WDRucl9nU1h5djhxR09ZSGlXWTkzamVzQlJ4dHNzOW9Cd2diLTRYWTVNUk4tTlIyWWM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+   "source": "Reuters",
+   "time": "2026-12-27T15:05:16Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -300,28 +372,10 @@
    ]
   },
   {
-   "title": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
-   "source": "AP News",
-   "time": "2026-12-27T13:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
    "source": "Al Jazeera",
    "time": "2026-12-27T13:07:15Z",
    "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "source": "BBC",
-   "time": "2026-12-27T12:53:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -385,33 +439,6 @@
    "source": "Reuters",
    "time": "2026-12-27T11:50:09Z",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-   "source": "Al Jazeera",
-   "time": "2026-12-27T11:24:35Z",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-   "source": "Al Jazeera",
-   "time": "2026-12-27T11:16:44Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "source": "Al Jazeera",
-   "time": "2026-12-27T11:13:07Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1lWcklRdGE2MkhwS1BsTldTSGx4am1feFZmMUVnTENJZllxd05PMmItdWEzUG1FQk1hMUUwUWdzOXZvUlRyUkUwR3BRTW5uRV90bEc3aUVscUFtaWJBeDFBeE8yN0tKQmEzN0k0MncxLTZIMWpxVXQyZGphbHJzbjRlVWloX0Jvc3NjWDlTQWdMbUZPa0JhaGxpOU9JTzhOZkQxUGNqY0t0Z0pvbktPZWFR0gG3AUFVX3lxTE9HSElMTk8tV3hQdFdQblNmNTZITWZFRkpjLTN6aHl0WkxIYnhSUzM0NHpjNjk2QTBIa2lZeGZ3bDFTdEZJSTFwcEVmSFMxMDJZYncxdTZxVVN2WWt0SlMwbUpmd3dhdm80dVRGSElVam81RnhQTnZ4OVdnREtzN3l1UFUySkYwZ1JOOUR1YmM1Yl9fMjFJZHk5NUhTV21BLWZ4UlFveHFLRGl1VmkzQjQ5MGlkQ09Tbw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -639,33 +666,6 @@
    "source": "WSJ",
    "time": "2026-12-27T01:01:36Z",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "source": "The Guardian",
-   "time": "2026-12-27T00:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
-   "source": "The Hill",
-   "time": "2026-12-27T00:23:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDFvR0RFbXp5TWY4Z2YyVmpETUNmcS1zLXY4bjQ5Y3JvT2o2NWZPN3g2bDdwNmNoOUJVM3RYYkRYbnRlT3ZEdFhMakljNFNnYnkzVkRseG5rd2FieFNGQXFKTTEwSWc4NlV3dDdKakgxd1Y0RElHLTZwcUh4dnhmSTVxRG92bWE1a2fSAY8BQVVfeXFMUGRiNDdGd2Z0ekgwSEMzaHFfRDVMWTk2bFJRVUFlWFNLN08yakUyQlJtMXhNdjIxc001QW9aNUtTQkxVSEZ6b0lZbDR5cVJJRGJUWllGREZweWg5cE9iNk9iT2VzeTJtUDZVYXhrYmZJbE5tS29GSGZ3RVhTaG1fdlc4NUx0NUVicXRocHpOR3c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-   "source": "Nikkei Asia",
-   "time": "2026-12-27T00:01:54Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3RCR1VDUHFOeFBUZzh6cFRkak9lcnhNZXBzMnNrYk9la2dOelVvd2RGTVZMdG5IYUZONjN5VFo3NlBvVlRXWlJ1b3p6R3MyZ21xVE1GZWR3RGU2QkVRekNkWDhKREttM3FWN1VoZVY3LTZjTUwyX0VsME9OQlpzNHhhaENxODZVOHBJMW50Y3JNQ1RjVWc?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
