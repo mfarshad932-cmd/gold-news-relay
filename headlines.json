@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:59:07Z",
+ "generatedAt": "2026-12-28T13:27:32Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 5
+   "kept": 6
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 17,
+   "items": 18,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,18 +96,18 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 32,
+   "items": 28,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 4,
-   "kept": 4
+   "items": 5,
+   "kept": 5
   },
   "gn_yields": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 7,
+   "kept": 7
   },
   "gn_oil": {
    "http": 200,
@@ -126,10 +126,58 @@
  },
  "items": [
   {
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "source": "CNBC",
+   "time": "2026-12-28T13:15:25Z",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "China warns of countermeasures over proposed US AI chip restrictions",
+   "source": "Al Jazeera",
+   "time": "2026-12-28T13:11:35Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+   "tags": [
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Gold and Silver Price Forecast 2027: A strong US Dollar and…",
+   "source": "theopenpress.in",
+   "time": "2026-12-28T13:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1RrdW9Lc3RQVDNlU2szMmYzQ0lTNTREdUE4bjEwV2dXOXRvQjZFbm9ONzRIMTVjSmp5b2ZiaHVKY3ZDVWI2VnpwMnJXY2NJWnhab3hJX24wRUEzOFZyeHlVSE41RWc0TklQRy1LZVhLNDNackh2REZMR2xFQTliQWhBRDNPbEtwc3dOWTFHWmFtd2dXUTF2OA?oc=5",
+   "tags": [
+    "USD",
+    "CENTRAL_BANK_GOLD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "source": "CNBC",
+   "time": "2026-12-28T13:00:41Z",
+   "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
    "source": "CBS News",
-   "time": "2026-12-28T12:44:40Z",
+   "time": "2026-12-28T12:56:41Z",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5od2I5NHFpRDVnc2hzRV9tejBDWENFVm5sQkJ1VlcwMEhxbGgyY3ItUGNhellDakxTcldRMDNZMTg0WEx5SGU5VnVOa1NXcE5OZmxldjRHSTVlcGlNTHlqSnZrZjQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
+   "source": "AP News",
+   "time": "2026-12-28T12:54:00Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -173,7 +221,7 @@
   {
    "title": "Firm dollar and Fed rate hike bets pressure gold",
    "source": "Reuters",
-   "time": "2026-12-28T12:22:09Z",
+   "time": "2026-12-28T12:22:25Z",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
    "tags": [
     "FED",
@@ -253,15 +301,6 @@
    "tags": [
     "FOMC",
     "USD"
-   ]
-  },
-  {
-   "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-   "source": "AP News",
-   "time": "2026-12-28T11:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -645,41 +684,6 @@
    "link": "https://www.investing.com/analysis/oil-prices-hold-steady-as-us-pushes-for-direct-talks-with-iran-200694317",
    "tags": [
     "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO",
-   "source": "TradingView",
-   "time": "2026-12-28T08:02:19Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0paWVpBUVZsc3h2ZTYya0JRM2dnaEEyalI3eTc0ajJuM2lDeXBwYkluRFBRc0EwY3c3cDVDTVB3QnplOUlFeHYtemhOM3lrcnBVS3VYSm9KSzZlbWdvMDNFal95QjdXYjAyT2hWZGdvcEtEUU5JbjZFbjQ0c1JickdvNFRHX19XamR3U2wtSHltM3VDZlkyem1QZkpYRzkwcGotUVkxWEN6RmFxcXc0TzBrMkk1N0pFRUJSNzZzdkNnZ3FHMHdQMmswdUwzVlVSblE0Z2UwZUZrY0QtM25EZEl0UmdpUE0?oc=5",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Oil Futures Hold Amid Mixed Geopolitical Drivers",
-   "source": "Investing.com",
-   "time": "2026-12-28T08:02:00Z",
-   "link": "https://www.investing.com/analysis/oil-futures-hold-amid-mixed-geopolitical-drivers-200694315",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-   "source": "Bloomberg.com",
-   "time": "2026-12-28T07:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-   "tags": []
-  },
-  {
-   "title": "WTI rallies beyond $81.00 as Trump confirms precision strike against Cuba",
-   "source": "FXStreet",
-   "time": "2026-12-28T07:47:27Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjVVV0h6NVItM3NlVERlbktwVDAtM0FWU3NiTEZZeVN5TWpJU21QNld3Tk9RVEExTW5VS20xY0FMd1Rsdk9EWUpsUmFyYUtRRTZHV1JvVEhPeDhJN21kWFFIWS11OHdlSm53M1F2SHBaMGJtdU5qWW1XWUFMTjNlM01HMG9CMHFnTkJuUTdDUDJzUkRnT09fbkI4ZHpIYjZGR19mbG5NYnhjaGpEbk5fSXVlcHk?oc=5",
-   "tags": [
     "OIL"
    ]
   }
