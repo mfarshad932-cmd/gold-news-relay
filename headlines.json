@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:11:58Z",
+ "generatedAt": "2026-12-28T09:40:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "investing_news": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 3
+   "kept": 4
   },
   "whitehouse": {
    "http": 200,
@@ -86,17 +86,17 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 14,
+   "items": 16,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 5,
+   "kept": 5
   },
   "gn_war": {
    "http": 200,
-   "items": 30,
+   "items": 29,
    "kept": 12
   },
   "gn_sanctions": {
@@ -116,8 +116,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +126,70 @@
  },
  "items": [
   {
+   "title": "IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force",
+   "source": "Haaretz",
+   "time": "2026-12-28T09:33:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWHcwSFMwbnVORkVkMF80TU5CMV9FdWhKUFR3MHA1bGxHVVQtNHJpRUdweS01a0ozWk1nbXhRNk5xNXNLRTd3b0J6S1JVblFtOExKbUl0VEZSOHlnam9QRl94T2dOY2xYNGg1VENBcU1fNU9GQmx4WWJORzRheTNrV3l0T2xMWVdWV2p5cU94RW92ZGVnNUczVjRRbEZvX3JtRDE0UlhwOU51ZTkxMy10T21XV2FiYjV0MGJnY19lci1jNjA1YkU0WnVMYVgtQ1J3UXJfUktBTFRwcjRtZTVHSkwyQnMzNEcyaWZNQnJ2enZIUE81WllvSzJSaTNRbU9OM0pFTnF6VldRVWxwZ0VOUEFzYzJNV1dnb05ZZ2lnTE5zWXFV?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "American Companies Got $130 Billion Back From Trump's Tariffs, But Just 11 of 69 Plan to Pass Any of Thei",
+   "source": "Benzinga",
+   "time": "2026-12-28T09:31:12Z",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOS1RsQVZTU1ZKSzZjemVWSmtoSHVWUWZwMVJHSnRoS2Jsd01YdHhfMFVka3N0bTRTNGVadXFQcl9ybHVUYnZyZWdyOGhkSFVEaVdXYVlPTktBVndKTjdPOHY2UC1GaFlqTU1uQS04NXlBdFB0NWw1TUxXclpSV2FSRGZmc3JmMGJDZFZ3N2hWTG00Q21VZERsY2M5OGtzbkkzRGdYdkluS1YzRXQ5TzdOYWJsX25wWGZVRVV4V0N5TFlnNW1Cdm1renBaNHhLSHFJX1VLbW1wMy1YMEdmZW50clJIWWlZRDhFLUNBMU9xMHE4SVFGcFZnWnphQmpjaVpvVXJNSEpNNnNRQjlORmhxajc1enk2cU8tZDBGcVU0Yk1VcHVoaTc0Z1o4TGc4RElEUW5iQ2d0bHA2NzFjWDFicVB1QTkxZ1ZLeDZN?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+   "source": "Yahoo Finance Singapore",
+   "time": "2026-12-28T09:23:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVk5YcXQwOVRFSV9mQ1doR1JQTEI3UENMUkNJZUpuZV9VV3pYVXBtLV95ZEc4UHR4RXlQTjNrQklUUThVR2ZnWjVNUUdyYmRQbnJkT19maUJnLWhVbkNKMmhPOXNHbThNempndXJDVFJGZkRLNW5RQ01pSDc3U2FtYVJtNjRZWmVmYlE?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "Electricity tariffs to remain unchanged in Armenia in 2027",
+   "source": "Armenpress",
+   "time": "2026-12-28T09:19:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mRVAzZkpUU0hIR3N1bk15RGVVZzFVUDAxYkhwVUlmVG5nNDYtQ2RwRlF6TkU2N0RKa0I4TG1EYmRzYmRhQmlSWWNUNHFwTnd3TXfSAVdBVV95cUxPd09wczBJbTR5clM2b0h4WDNCNERfaTd5Vl9rcXRWalpzRWMzUGE0WlE2UVNwYUUzREpSaUgxVWNZdHE0QlEwejN1RWVWcWZYcndWa2ZCSXc?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "source": "Al Jazeera",
+   "time": "2026-12-28T09:06:26Z",
+   "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
    "title": "OPEC Monthly Oil Market Report, December 2026",
    "source": "Seeking Alpha",
    "time": "2026-12-28T09:05:00Z",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+   "source": "Al Jazeera",
+   "time": "2026-12-28T08:55:21Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -151,6 +209,15 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
+   ]
+  },
+  {
+   "title": "Gold Near $3,600: Why Lower Prices Do Not Yet Confirm a Buying Opportunity",
+   "source": "Investing.com",
+   "time": "2026-12-28T08:50:00Z",
+   "link": "https://www.investing.com/analysis/gold-near-3600-why-lower-prices-do-not-yet-confirm-a-buying-opportunity-200694325",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -311,6 +378,15 @@
    ]
   },
   {
+   "title": "US carries out precision strike against Cuba targeting drones, missiles: Trump",
+   "source": "South China Morning Post",
+   "time": "2026-12-28T07:24:35Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkVfalhoSERGNG1BUy1JcDROWTRfejhOUVdzeFgwdjFVUEcxLWZTUVl0c1JONWhiX28yVFAwaGdhSFJyRGM5dGd1U1g2LUhDQ1JZbWVTa2xCYTZEMDBMVVhsdXA2Q3hxVGFucUVKQUxwcUNscTUtT2ZzTkdVY1kwYUNidGpGQlNMTXVhTXZfWkxBSlkzOGc0c0EtWkNzemxkYUE2bDlVaEJVV3g2bjVZQk9BUmFZZVFxTy0wMmlfYmh1X3dxY21kZXFkMVY0RGw4Zk9JanJsaTN4QQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Breaking | US carries out precision strike against Cuba targeting drones, missiles: Trump",
    "source": "South China Morning Post",
    "time": "2026-12-28T07:24:35Z",
@@ -373,6 +449,15 @@
    ]
   },
   {
+   "title": "Sudan recalls ambassador to Ethiopia over alleged RSF support",
+   "source": "BBC",
+   "time": "2026-12-28T06:34:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMGVtR1FFSmZYczh4aF85LXpzZThHN1V1eXBfTXYtRjRaMXQ4Mm5qRzFHTmVpa0V5Q3FLWkROMFctSWFraWhtZGdwRW4tTkdXU210aFNtUVhTeGM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Gold (XAUUSD) & Silver Price Forecast: Fed Minutes Loom, Can Gold Hold $3,595?",
    "source": "FXEmpire",
    "time": "2026-12-28T06:25:53Z",
@@ -380,6 +465,16 @@
    "tags": [
     "FED",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Crypto Events This Week: Fed Minutes, Jobless Claims and Options Expiry",
+   "source": "TradingView",
+   "time": "2026-12-28T06:21:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFlTRjBDbF8tSFdQM05POHRVY29PWDQ5LV9nQkI4N2E2RktPLXBwU2NkSE9oVUk0eENNY3dKWkFlOFpGU01NQm5aT0xSUFo1TGdmdk8yamVoODdOZDlWZ2ZaOW1LNDlrTHVkWjUtcEQtYmxmNHFhZUd3VDZ1TkcxZEstUGQ1bzhTVDFPTU5rcVQzT0FhQjhBb1VZX2FNYVlKS1F6aTVoSDAwVTRqNnUyeTl4elVVTGRtOWNuVGtsTGx0MzRSSGdScg?oc=5",
+   "tags": [
+    "FED",
+    "JOBS"
    ]
   },
   {
@@ -598,98 +693,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade",
-   "source": "FXStreet",
-   "time": "2026-12-28T02:45:41Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVVIQ052RzBFdXpoVVZYcHpwZEp1WlFha0Z6MkNCZWV5Zm55ZTdWRzBEcVJ4NGFfUFRFbHgxd0JSOVpJT0c3YXduWUc3ajNZLWxYamt4dVpvMkkwV19BbXhyaE05Nm9mWlk0ZUdRdjE3ZE9BazFKNnpidG1fX0p2RUFpVG9FZHBBdnFLYjZ2Wkc3NThla2lITDRjd1dkd256ZTRhMlRJU3BxbUJhd1ow?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
-   "source": "Financial Times",
-   "time": "2026-12-28T02:39:35Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "source": "CNBC",
-   "time": "2026-12-28T02:29:02Z",
-   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "tags": [
-    "FED",
-    "RATES"
-   ]
-  },
-  {
-   "title": "Nomura Securities: Dip Buying and Safe-Haven Demand Support U.S. Treasuries",
-   "source": "TradingView",
-   "time": "2026-12-28T02:18:40Z",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUTFIZG1xT1lsektMVXBJeEtsMEphbzNyZ2tESUQwcmVPTngwbktLLTBneVZvd1BEVVctd25MYUtaUU8zd2NYQjR3Sk80MjNlZGRhbWZ4bmVuWVEtSmxGN1ZpVDRVUHU4aUNGMllsM3RZSjhJdFQzNG55X0FrNmpDamR4ZjcwQlM3QjdPbVF2NF9IZlhDUGlKenVVV0U0NXhuVUpGVklyZGZuYVlRd3BwSVh1ZVhxX1ZTbk1teDVPU0x2eFVhSkFMLXVjVUF4M05JZnc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
-   "source": "The Guardian",
-   "time": "2026-12-28T02:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-   "source": "Al Jazeera",
-   "time": "2026-12-28T02:04:35Z",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-   "tags": [
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Fed's December Minutes Land Wednesday With January Hike Pricing Near 85%",
-   "source": "TradingView",
-   "time": "2026-12-28T02:01:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeXI0T2FsYll3dmZmSlFnLWJaQU9pLUp4UUFhRUc0S2tQZm1GSm9vbjBRc3h1OGF1SFlvSUpnUi1PWWNhUWJzMkFIQ3ozUmhpMlRyZ0gwTGFRelZxOWdzUFByYXBERHBCYTJiWlMwclpoenM5NENHczRROUc4dXZPTHdmMDJpQ2w1Q2pPTnRSUTBTVnNwU05VT1JxRGlIalQ3SVZ6UDBjRE1JN2VTT1ptOWZEWXJlVUZOQWd6WWNuNzQ0Wi03ekxBMmdkV293clE?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
-   "source": "WSJ",
-   "time": "2026-12-28T02:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJxLUhUOUUwc0RJVWVUajB6VkYwM2hQdS1heDBGYnEzYm5VUl9YTGIzR05mTllWcTVYaHBaaWVUcG53Y3RnRG9pY0J6Szd1eFF2M3dmbFNFbUhlZTRvT0hDcGtJVTJseVVQVG5iV1o3MWxZWDRpcWhJUGZ4TTZIZ1lHdGJPeGtBV2RVQjNFeVVsVi03MFhVNWpIZzJySVBDMHBEblpCalJEZE1RR2lFYnhEUmoxb2RT?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold, silver prices: Key global cues investors should track this week",
-   "source": "CNBC TV18",
-   "time": "2026-12-28T01:57:01Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUmNFNXJjWGprNGlIQVFFU0tQeUJZNWRiRWlmWW1saE1DT2NJRVJmeGpkS1ZtQzJ3SzhUOXJreC02Q0JxenJBR3hCNksySm1KZVlqSk1SeDRFWEg4eHBZVTlJZkRDTGVIM2JEejVDU3hERGRzaU05U1RVc3dMdjdXUGQxYndVbnE1S2tDM24yWnBEb0JNWmpXV05OTjhfdG1BUkJod29Pb0hBQlRSYm1udnFibkJvdDRTYWtVTUFjRnJNd9IBxwFBVV95cUxQNm1uYVFQX2NkVVhhTDRGUm5vcHhpOHExMk54bFVGV0VlWW1WV2pmT3lFdGVpX1cyUWVqRWhHb0lOVm40OWwzUnZaZmdBVXZvc2xHcnd6eDdlSnQ0Skw1dWlrdnREdnhKU0RqOXV6LXppUDBwMTYzTmMzbHFyVTFmUE95dFVNWlVSVXQ5TFd0OGpPalBpNzF4dVlPM0FnQTFPQXJXaVZnNVRlTVY0NU1UY3pCZ01kY3ZVUWxpZVU1X2l2cWVMNFU0?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Unknown Buyers Bet $9.1M on Treasury Yields Falling Below 4% by Jan. 22, 2027, With $1.16B Potential Payout",
-   "source": "TradingView",
-   "time": "2026-12-28T01:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0UxS2lBazFoQjFsRzZTc3B4ODFCcHFWQnhaT1BZUXF3T2lMbmxDSTU1dGlEcTJrcm1wLV8ybkRoVy00a0huam5GbGs2RU9NV1YwSlNIdGtCMkVxdTZkek8zMU0yUGhNMGdWOC03REN2cW5pUmwwQVFaTG94RUdXMU10b1E5TzIwVmc5RHdhVHJMQnAyUURfR1ZQbzhUOVBYR19vdDBwYk9LVVl4UHZwcEl6SVVOcU5PY1BVZENqbE0xRFVOVGJSU1phNUlVSEZkOEFTdXZOZFQ1XzF1bkdzT2RBSU9udVRuTVQzUkZVVm01UEpSUmpR?oc=5",
-   "tags": [
-    "YIELDS"
    ]
   }
  ],
