@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T20:33:36Z",
+ "generatedAt": "2026-12-28T21:02:02Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 2
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 7
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 39,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
@@ -105,9 +105,10 @@
    "kept": 7
   },
   "gn_yields": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_oil": {
    "http": 200,
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "fed_calendar": {
    "http": 200,
@@ -126,21 +127,40 @@
  },
  "items": [
   {
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "source": "MarketWatch",
+   "time": "2026-12-28T20:59:00Z",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "source": "AP News",
+   "time": "2026-12-28T20:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+   "source": "AP News",
+   "time": "2026-12-28T20:22:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
    "source": "CNBC",
    "time": "2026-12-28T20:13:00Z",
    "link": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
    "tags": [
     "OIL"
-   ]
-  },
-  {
-   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "source": "AP News",
-   "time": "2026-12-28T20:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -166,6 +186,15 @@
    "source": "South China Morning Post",
    "time": "2026-12-28T19:53:49Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFI1UWFuMk1QRDFEeHd0UUpYM3M3OFh0RVp0Um1VT3l1dnFGS2d1S09WYU9QU1hhT3Rmd3NCMlB6RlUyM0JZUmtMUWpGMkhMSmN3WnJ0UjFOUlplVXlUbUhrVllrNHpPZi15SXctNmlWaF80NUF1T2pCMnNNb3lCZGxkQmJLOUgyZTFsREZtdWxqNVBxdFNYNjY2UmNEYnJvVEZZa19WME13eTROYnMtetIBsAFBVV95cUxQWDcxNnhDWE1oNXh1THRDVlpVLW10eG9pRmo0bE03eVhwQXIyRmFOQy1ZVE44ZjdsNVhNVlNzUkNwc1Iydzc3NVJuVDZYQ0lCazdnRF9rR2xFakc0SnVFZ0s1Z3JfQ19sRFhub0JQTHQyLXFsbndDTnNBTjhCb3RyR1hMU0ZPMHVDVUZEVF9oc3gxcDdwQlNmbDhzWVZscmhtZF9HTkt2UW01SjdTSDZzbw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Here’s what to know about the US military strikes on Cuba",
+   "source": "AP News",
+   "time": "2026-12-28T19:44:00Z",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -643,33 +672,6 @@
    "tags": [
     "GEOPOLITICS",
     "CHINA"
-   ]
-  },
-  {
-   "title": "FX weekly: Greenback holds firm amid global policy divergence",
-   "source": "TradingView",
-   "time": "2026-12-28T16:19:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdEQtYmF1NVpETGRKU1Y2ZEFvUkZMLWV4bG1uRUs2eHNobFRab281cXNEbjF3RVI0NkhscVJoQlJ6N0hoUW81VTNXQWVmZFRKMld6ZzU3N3VVLWJ6QUk0T21jSlFJeGZuZnlVbDA1N19NZVB2R2U0ZFJ5TENnYUJJOXg3TDZUWVIxbHRWRHNsMGR1YVdMajJ5MjBfdlNBeDVlN3M2MXBmbWY5VDZya0ZDVmxuR3RhT1Jibk1peFF3Ums?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-   "source": "Al Jazeera",
-   "time": "2026-12-28T16:06:56Z",
-   "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Dems vow to rein in Trump after ‘foolish and illegal’ Cuba strikes",
-   "source": "Politico",
-   "time": "2026-12-28T16:06:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeUk5eVp0WFItSWY0RlRqQjhpV1JPTjdIYTRBMnhZWWZLWHF0ZjljX0xyckhTZkdRbWxIV0JEWHFYQThXWFQwcDQ0UVVFRUJScWk3YnYwbkhvZUpselpScjhOWS1PVDgtSHZkd3BBT1RuRG9rdzUydkxTb1RoTkJvMWI4dERwSEZBdUE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
