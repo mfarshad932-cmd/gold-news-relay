@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T03:02:50Z",
+ "generatedAt": "2026-12-28T03:31:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -80,9 +80,10 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_fed": {
    "http": 200,
@@ -96,7 +97,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 43,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,8 +107,8 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 1,
+   "kept": 1
   },
   "gn_oil": {
    "http": 200,
@@ -125,6 +126,16 @@
   }
  },
  "items": [
+  {
+   "title": "How the Iran war tested China, Trump and Asia: top 10 SCMP analysis pieces from 2026",
+   "source": "South China Morning Post",
+   "time": "2026-12-28T03:20:08Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMTdDbGZUdExOcC1tTGEyeXBzTHhDN3hpSUlBWHdvX3FBam1wRnpfNHA0aHMzM0ptanhZUDMzUWVRdFExYnVlTHgxV3JyX0NRblZYTW5YcHV4enhJZDhVT0lLb2VRTWhQcG11RHFxNld3SmJ1Vnpib0dfaEpITFVhN1BQUGNUUkpsOS1TZUNoMDdKcHZDT2M2eWp6S1lVbldzTEFtM1hJWEMtZjZUNTNEOGRYc1V6eTRXQVpwSkVPMWtLQ0FUbTk5Q09XSQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
   {
    "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
    "source": "Reuters",
@@ -313,21 +324,21 @@
    ]
   },
   {
-   "title": "How Canada’s gold districts are attracting fresh exploration capital",
-   "source": "Mining.com.au",
-   "time": "2026-12-28T00:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMl8tcVpNcW01RFk3cTBMUy12RlQ0WTJzVVVwdVFJWjBtMndMTmwzaUtGTUdWN0hiOVhYZGxEOFpHd2hyUDZYdG9zeWZ0WXlnS0xSNXhtWnQ5ZmZzTHZDZ2haS3pOUVRFRmN1czFqZE9KUUFQajZLdXhMTFk2dzFNMkRhOU9IckEtUVExTENKOWNnUXVq?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
    "title": "The 5 Most-Read Oilprice Stories of 2026, and the Politics Behind Them",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "time": "2026-12-28T00:00:00Z",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTm5NcWd4R2IwWlc2RDBMcm9SS3dYc2EtbGNvRkFsczVvRUczRnlDSUktdTI1QUFLT3FWS3NsREtEeFp4NWYwUk50M3RoeXhvbnBFVG12UWNiZ2VrZ0VEcFlqQW9pdkw0UUdRT3RhUFlEVUR5bTFwMXotQlVGSkkxMTdoSWIySTdUc2NVNDczdXgwTl85MnMyTlNYOFBLTEV4Nlgzem5vdXpWck1CaXRRSHJ2NU1kbjg40gG-AUFVX3lxTE9wMXpVNFRfRDJIWWp5Vm5YLUNrR280ZTBJZHB5dmQ3MHE1MDMyY0ZneWQ0dFFiUGtFNzYzNm9ld3pRWGlKZXVTQTdLVnYydW5UTE04YWpkMk41TXpZbWtSX3lLYzgtSmpXbW94OTdkN19zbTI5NHl0d2NkNEd0OXRocnRXRk13cUxwcDVVWFAxSUZ4ekJqdHU5VmJKblRUMFZiaG5Yb1V3TWZoMnBvWUQ2bEVEVlktNU9BeUpHZ1E?oc=5",
    "tags": [
     "OIL"
+   ]
+  },
+  {
+   "title": "How Canada’s gold districts are attracting fresh exploration capital",
+   "source": "Mining.com.au",
+   "time": "2026-12-28T00:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMl8tcVpNcW01RFk3cTBMUy12RlQ0WTJzVVVwdVFJWjBtMndMTmwzaUtGTUdWN0hiOVhYZGxEOFpHd2hyUDZYdG9zeWZ0WXlnS0xSNXhtWnQ5ZmZzTHZDZ2haS3pOUVRFRmN1czFqZE9KUUFQajZLdXhMTFk2dzFNMkRhOU9IckEtUVExTENKOWNnUXVq?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -666,15 +677,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
-   "source": "WSJ",
-   "time": "2026-12-27T16:45:17Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenJ0a3EwWTg2eDYzWVBHdzFyYmhOVWJjOE1aN3NRMXZKLUhNbWpLZmdCZ3VCdU9TV09aLXVTUFlORXY5Nl9RWE0ydkVvTzhYbzFIQXNPRGRiWGtlbXpQZ3lDdnRlREkwcm9ENmI5VFJOSUpDd1FLdGhENzVIUVpWcUVpdUJnclpObm9BeTQ3QThFX2M?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
