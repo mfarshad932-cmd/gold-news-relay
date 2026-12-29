@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:37:51Z",
+ "generatedAt": "2026-12-29T14:06:16Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 8
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -95,9 +95,10 @@
    "kept": 8
   },
   "gn_war": {
-   "http": 200,
-   "items": 40,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_sanctions": {
    "http": 200,
@@ -111,13 +112,13 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 22,
+   "items": 25,
    "kept": 12
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "fed_calendar": {
    "http": 200,
@@ -126,10 +127,47 @@
  },
  "items": [
   {
+   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+   "source": "Al Jazeera",
+   "time": "2026-12-29T13:49:17Z",
+   "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
+   ]
+  },
+  {
+   "title": "ACG Metals to sell zinc from new Turkey mine to Mercuria",
+   "source": "Mining.com",
+   "time": "2026-12-29T13:41:58Z",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFhfbUZxMm5DMmRJeWZrM1NEQ1dIRHFrOENvbzQ5SHJXSVhGREpkZ1VrZTlQcnlKcGNENkR1Q0tiRm94UHowREhaNVI1QTloRWlfdmFvZE9BWHNocEZ5MWwtVGMxbFlySlhLZ28xbm5DOGZnQ3Jtcnk0YmtPSXNIaFlyRHEtdEFOdk1Tbg?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold Gives Back Early Gains as Rising Rates Put $3,500 in Focus",
+   "source": "FXEmpire",
+   "time": "2026-12-29T13:40:17Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3JCcEtMdHZzR2R0Z2M1VnZVVXZaVmVmUXo3RVFhbGQ5dFNQNVphZENrbjczVW0wQlNLbU9MNDhhb1ViaEQ5MUNuYk5TTGdRNGRnbHgtRHdIcXprZkpvSmt3X1BfOWZ3Y09JaW9VR0pZREJxX1ZMS1pJVThmekI5bFNYSlV1NDV2NnZBSXBFOEswY29DUXQxVGN4X0Y5SU5ibTF5OVBTdmRtblUtVW1FN1hn?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "Press Release",
    "source": "Mining.com",
    "time": "2026-12-29T13:35:37Z",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jSkphSEZvX29pd1cwdGVfZEZabUhZZ2NQUkNSbzRPUTQ4bEU3ZXRZY25hUnZ5MHdacGZZbmtWakRiT24xeVJCa0JxMXJfRF8xdW4yaEljeU15RUNOMEtIRmhOMTMwcEVQRXFTXzdtRDYyQQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Gold and Silver Break Out, Joining Copper and Bitcoin",
+   "source": "Investing.com",
+   "time": "2026-12-29T13:24:00Z",
+   "link": "https://www.investing.com/analysis/gold-and-silver-break-out-joining-copper-and-bitcoin-200694391",
    "tags": [
     "GOLD"
    ]
@@ -198,6 +236,13 @@
    ]
   },
   {
+   "title": "Bitrue AI Adds a Real-Time News Terminal to the Chart",
+   "source": "TradingView",
+   "time": "2026-12-29T13:00:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGVHUzZCam1CVEZ3VFJvWWJJczd2Z3RiQ21JWDFzMlZWZkZTeUp2R2c0ZkRDWkhSSFJEVGYxUXkxZFViWFFuOTFVRDk1UVFia1dpMlNJUzgxUVEzU1VKd1JOSmdJZHgyR3NOWkNULVl0ejVDYUtwRHQyUERfd29hOTdtY19SV1EzWGVtbDUzRDE0Z0RURFZKNmZsaWFTRHYwdTZWUmZYQ1BEUTdjZ0xjdVgxWQ?oc=5",
+   "tags": []
+  },
+  {
    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "source": "CNBC",
    "time": "2026-12-29T13:00:11Z",
@@ -207,21 +252,21 @@
    ]
   },
   {
+   "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
+   "source": "Mining.com",
+   "time": "2026-12-29T12:59:49Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
    "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
    "source": "CNBC",
    "time": "2026-12-29T12:53:48Z",
    "link": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
-   "source": "Mining.com",
-   "time": "2026-12-29T12:53:13Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejVPazJZRGVNTndDcXdxaTdWTEVkY3paYURJQ3hEdkdkTTlkT0IzMUV4bW9oajdoRmlETGtWLTA5a1N5SHlZOHZXa0VvQWd3c19XQ0RPWDVkYmtYdkdiV3VOejZncVdmdXdTUlJxeEZuVC1OaFZfdUpYTnU4UWsxUG5QLWV5dWhqRTBmazd3WldfdlVzZXc?oc=5",
-   "tags": [
-    "GOLD"
    ]
   },
   {
@@ -417,6 +462,16 @@
     "USD",
     "YIELDS",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "time": "2026-12-29T11:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWnI0cEV5enNLQ3lTT09nVzB1dXh0QnN0ZVdwdGdITzZlV0x3OGsxcU9vZFBCZE9uZ29hVUxxRTJWaXpTUUU2QkRya2RUZlJyTDhvcHNLTzh6WnBrLVR6dmhNUWJCamdYdjQwNXBTdnp3WUt0SkRRMFNvZjV5b3JSOHdjazZhYnptQ19wZ2JrNUk0MGdXMVliZ0NZLXZLSC1wZ1Bwb1dQVUlWM0Z4aWl4V0YtOVFLWHZWazlxNlFfY1lFd2_SAcgBQVVfeXFMTy03YW5ocFZwX29jSl9tOTFORlpuSEgtMTNpMkxfMnBCdTRqalhGUXh5Q19RRTBtbUNOd0J3aVdOUmtSd1UtOXVSc01PYm4tLUxlWkhVdmJWb2lQckhfMHozSlo2TWo4NE41WlpIWW1EbGU1N2RlTloyYnp3eFZHLWpnUFlBU1hwYzAyUF9va3lfZ2Q5bDVzS0FTRXZZWWRXRmtlUVhrTVA0MEhIM3YyVThVaU8yV1ZPX3hVMWdxN011OHNaOWo1R3A?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
    ]
   },
   {
@@ -619,62 +674,6 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
-   ]
-  },
-  {
-   "title": "Gold Tests Potential False Breakout Below 100% Arc, Eyes Advance Toward $3,680",
-   "source": "Investing.com",
-   "time": "2026-12-29T08:41:00Z",
-   "link": "https://www.investing.com/analysis/gold-tests-potential-false-breakout-below-100-arc-eyes-advance-toward-3680-200694380",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Prysmian obtains immunity from sanctions in proceeding I873 of AGCM, the Italian competition authority, under its leniency program",
-   "source": "marketscreener.com",
-   "time": "2026-12-29T08:40:04Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRU01c3VNRzdDd1BTRnN0dkU3YjFIdTAwajdfUjYxVGxXdzNLNVFObS1VUnAwMmZEbmNIM3VmSkFLTGtkcTZqb2FiOWk4U0ItQldfamNLMk1JRlBrbV9zcHd2eUlIblo1LVJFZWxrT3h0eHBJdkFmTkM4WjVIS0xxUVdvY2ZzTXhzZ0JqSEZOdk9ieEZqclIwUHFITzh2MHhNR05WOHUtYjFINzF0alF0ZlktaTVrVVlWNEQyMmhkT1hUM0dVcDN2Qndkc2VzdEpUM09IcEk5THdLOEtmbl9LVlYwcnBSVzA?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "time": "2026-12-29T08:31:45Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2ptZGwzX1N1T0pVbUxYaFZxN3g2YW92THBrMExmZHZPUGprYlFMUFhNXzhNd0JlSGdZLVU1cGNrM3g2Vlp4dGw5ZHlwTTVvMnh4Q3hlSGF2dnAtMExTYWR0OE9oaFA0YVM2dHozZTJTMmdORVVmejdza2pUVUw0VHI3aXRFVnV2b0hDTnRVOUtfbDRuTUVwSQ?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Gold sticks to intraday gains above $3,600 as Fed hike bets and bullish USD cap upside",
-   "source": "FXStreet",
-   "time": "2026-12-29T08:21:22Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNS1fR3R3NTk3d0NLcHZMZTduNlBDS055YzllQmt6V3hfeGEybHpSMkgzRnJvV1VXUWZoa3NwZFlQb1dZeWpxZDZxWXZWWHh3X2dSNGlNdTVPaGVZcXpWTV9QQTIwNlFqWkJaOXVzTkZVWFE2ZHA1cGpJNnQwS3dlcVMyRTYxbnhtbGpkc1lsaUFJUmI5eU5XSHJvczJRUVd5WHJaQXpSbmtlNjNVMzFDVg?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\"",
-   "source": "CBS News",
-   "time": "2026-12-29T08:19:35Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbnNab2VKeERvcmlfWDdXZzgySjYtVmRzbXZVU2kzenpPd2FYZjdoQ1hfNlVPREtoczBxM2NYYnB5b3BIMVVkSWNkU2c4bVNXb1hYZ0NZM2dUR1ZGR1VFc1daNHpZRC1RWENLS1l4V2NtQWpWLVpaSm91SFY2SGxoQ3hVUS13Z3ZZb3c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "symbol__ Stock Quote Price and Forecast",
-   "source": "CNN",
-   "time": "2026-12-29T08:18:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yNThEVHlHQXBXc181WmppZUd1TjdYZngzRV9SYWw0VWhCMEJCazVzMlV1eTJHOGV4UF9ic0h3X1hOU0tZV1BvaTU0UVRWQjA?oc=5",
-   "tags": [
-    "GOLD"
    ]
   }
  ],
