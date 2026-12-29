@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T11:15:22Z",
+ "generatedAt": "2026-12-29T11:44:03Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 9
+   "kept": 8
   },
   "investing_news": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 24,
+   "items": 25,
    "kept": 2
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 6
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,37 +81,38 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 18,
+   "items": 20,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 23,
+   "items": 21,
    "kept": 12
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 8,
-   "kept": 8
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_war": {
    "http": 200,
-   "items": 38,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 14,
+   "items": 13,
    "kept": 12
   },
   "gn_yields": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 11,
+   "kept": 11
   },
   "gn_oil": {
    "http": 200,
-   "items": 21,
+   "items": 19,
    "kept": 12
   },
   "gn_cbgold": {
@@ -125,6 +126,52 @@
   }
  },
  "items": [
+  {
+   "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+   "source": "Reuters",
+   "time": "2026-12-29T11:31:31Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+   "source": "The Guardian",
+   "time": "2026-12-29T11:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming",
+   "source": "Reuters",
+   "time": "2026-12-29T11:26:21Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
+   "tags": [
+    "FED",
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Press Release",
+   "source": "Mining.com",
+   "time": "2026-12-29T11:24:10Z",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZFkxajItWDFZZUJxc0o3dHhRY1JpdTQ0eEdhVzBuYktWWkU5LWdVZ0psYjhRbGdZdUlxMlBTR2l6ejU1OEN1SENhZnJYdEtTZV9ZTlNQYXUwZUQzNWJwc2VfWlZjYk5DVmNGbnY2Y2VZQQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Opinion | Pressuring Putin is the only path to peace in Ukraine",
+   "source": "The Washington Post",
+   "time": "2026-12-29T11:18:20Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUpZUHNkQTVRNEs0VE84bzRxeXM1MzZlT2h2TUsweWFicDVWNUVVNE9zWWVIS1ZRLW94T0VQRnR1dkVmWHE5eWFhRmg4Wl9FY2RfUlZKTm5NaUplYnduYllDRnYzSGlGTUdKNVc1VGpyZjdMTE8zUkNQS2d5YnVfRDNDVElBczUtd1FmVVlQVEdVVUdt?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Gold struggles near $3,600 amid strong US Dollar, rising yields",
    "source": "FXStreet",
@@ -146,6 +193,15 @@
    ]
   },
   {
+   "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+   "source": "Al Jazeera",
+   "time": "2026-12-29T10:59:24Z",
+   "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Iran Rejects Trump's Direct Talks Offer, Demands End to US Sanctions and Naval Blockade: 'This Is Not Diplomacy'",
    "source": "Benzinga",
    "time": "2026-12-29T10:52:18Z",
@@ -153,6 +209,34 @@
    "tags": [
     "GEOPOLITICS",
     "SANCTIONS"
+   ]
+  },
+  {
+   "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
+   "source": "The New York Times",
+   "time": "2026-12-29T10:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold ticks higher with market focus on Fed minutes",
+   "source": "Reuters",
+   "time": "2026-12-29T10:43:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
+   "source": "Bloomberg",
+   "time": "2026-12-29T10:36:56Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -187,15 +271,6 @@
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-29T10:07:30Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
-   "source": "The Guardian",
-   "time": "2026-12-29T10:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -296,7 +371,7 @@
    "time": "2026-12-29T09:00:21Z",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "SANCTIONS"
    ]
   },
   {
@@ -307,16 +382,6 @@
    "tags": [
     "FOMC",
     "USD"
-   ]
-  },
-  {
-   "title": "Gold ticks higher with market focus on Fed minutes",
-   "source": "Reuters",
-   "time": "2026-12-29T08:47:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -459,16 +524,6 @@
    "tags": [
     "GEOPOLITICS",
     "OIL"
-   ]
-  },
-  {
-   "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming",
-   "source": "Reuters",
-   "time": "2026-12-29T07:21:10Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
-   "tags": [
-    "FED",
-    "GEOPOLITICS"
    ]
   },
   {
@@ -622,60 +677,6 @@
    "source": "investingLive",
    "time": "2026-12-29T05:24:55Z",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNlZjM1dLRm1xOWxsQmVHZ200bmtrRU9IZFBRa0h0X1JHWlZRMF9BbTlwVkF2QXNqajlhQWswUTVKQTVoLWMyOFB3VkJ5Yk1yNTdDWXV0d3QxRlJLQXRGWkV4d0FzX3VjM3d1bEZYZmRCTGJhQUVEMDdYY3VfQ1BBcXBCcmQxaFQ1ZnZDemlBR19pZzRnWUNnNDB6WHR4eDViUTJTWTAxalhrZjVwWDhudThDN095VkJJTVRRXzF3?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Thousands march in Havana to condemn US military strikes",
-   "source": "Al Jazeera",
-   "time": "2026-12-29T05:22:18Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
-   "source": "Reuters",
-   "time": "2026-12-29T05:19:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "source": "CNBC",
-   "time": "2026-12-29T05:17:31Z",
-   "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US attack on Cuba divides Washington's allies",
-   "source": "Reuters",
-   "time": "2026-12-29T05:10:10Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "3 U.S. Dividend Stocks That Look Stronger as Treasury Yields Stay Higher",
-   "source": "Yahoo Finance",
-   "time": "2026-12-29T05:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUE4yQ09LNWdIYTJjQXJ3RmYyZllVQ1hmQkhSUWFYT1h1VERSSXgyTE05X2tpSEhLaU9RdFZFM1pSSGwxdGlEREFfOVNUWUlYb1pkY1gzLVduSjBtSFhWNmgtcTlnUkhwVEEzblVNYktNdjFIQV9JSkdweVFVbWdoVmVRb3lYVnVuOFJ5WURLNm5ieGc?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
-   "title": "2026 Was a Year of Gold-Fueled Chaos",
-   "source": "The New York Times",
-   "time": "2026-12-29T05:01:22Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVJxYkozd0dKaUQ1WjBKTU1iVUstT3oyREtBcnhwRG9SR2t3TjBVZG1COUJpREhiWGE5bjJMRjdBNU5IQ2IzVHBfVVVTY1Z2OXZtZElEcDRFb2hNaU1NZmlGbmd2N2lXdHhOajNMODhobDNyenZhR3dJU1VOendsS3BHZHRkb19hTGNlbV9jZzRydGs0dUE?oc=5",
    "tags": [
     "GOLD"
    ]
