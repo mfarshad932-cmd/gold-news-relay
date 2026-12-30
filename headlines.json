@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T05:15:56Z",
+ "generatedAt": "2026-12-30T05:44:28Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 28,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 23,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 13,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 39,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 29,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 15,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +133,15 @@
   }
  },
  "items": [
+  {
+   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T05:31:38Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
   {
    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
    "source": "BBC",
@@ -151,6 +168,15 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3VySFZCWGxYWlFjVjZwcnc0aXdKQjc5U3B5V2kyV3l0d1JJOGxyNEpZQmNGczZOVlVORmRuTHNHNmFOQUl1Qmllbld3c3FLZlczNzhrZ1Y5bzBwUDZreldkcXJ2WWc1cy1PU294NDM5NlBreUpVSmxqNGlvY2ZJaEF6anQ?oc=5",
    "tags": [
     "TARIFF"
+   ]
+  },
+  {
+   "title": "China’s factory sector expected to extend declines in December: Reuters poll",
+   "source": "Investing.com",
+   "time": "2026-12-30T05:00:21Z",
+   "link": "https://www.investing.com/news/economic-indicators/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll-5107085",
+   "tags": [
+    "CHINA"
    ]
   },
   {
@@ -305,15 +331,6 @@
    "time": "2026-12-30T03:32:34Z",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSm1VVXNFY25fVk5fZXBJamFoSDllRUVONkFNZUpVX0RvTzBhRnoyNGtiSTk1eHUwc0R5eUxrMlBjOURQdWREbWR3elBkQ3pDLUpJVzRGYlg2Q19Hdi0zOU1QWnRLU0JRQlpDUmk4SS1aZmozLU8yU1V4d2wzRkVqMHVqYjZpOU05LVBaNVNBYllWUXpMSXBDcUI3dkR3NEJZUEItX2t3?oc=5",
    "tags": []
-  },
-  {
-   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-30T03:27:58Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "tags": [
-    "FED"
-   ]
   },
   {
    "title": "Canadian Dollar falls further as US Dollar extends rally ahead of FOMC minutes",
@@ -522,7 +539,7 @@
    ]
   },
   {
-   "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+   "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
    "source": "Al Jazeera",
    "time": "2026-12-30T00:00:00Z",
    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
@@ -669,15 +686,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTBoS0VJcWRwdWVXX0VUajRld0tFcUh6SFRPLVRTU0pET3lxclF6Z1QxcDBBUDdIZFJHQ25HLUZ4ekdJN0l6V2tnblh4Ykd4cDRVRXdrNGJkOUNObk5GMHktbjRYQlJ5bW9zZ1hkb0R4OVR3WnhuNkVzOFdSa0tsYUNaNHJfSDRGQjhEUWVwVk1SeXlYQmtnS01ucUFIMndLclpoc0dlbkhvMmM?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Equities end lower as AI worries, rising yields stir caution By Reuters",
-   "source": "Investing.com",
-   "time": "2026-12-29T22:09:56Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObVU4Wkhqamt1UUdIZVptUHlHZEh2Sm1DVy1ndHRSQWlHU3RKb010YmVoaTFsWWRTMGhuZjNZejkzcUkxSkhRVng4bHFVQjducnR3VkFIS0NSYWpNeWRHYTZSYTVzVVg1dnNQWkVMYTJDWkxuR1lEbnA4dEZVT0V3dDlBbENNNFl6Tkl5UHktVnl0MzVUcTk0VDFfV1NGUmFiVm5ELU12Vm4teklBZkQ3S25iNHhXUXh0UHhmSFVtSQ?oc=5",
-   "tags": [
-    "YIELDS"
    ]
   }
  ],
