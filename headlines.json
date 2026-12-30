@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:35:01Z",
+ "generatedAt": "2026-12-30T09:03:38Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   "marketwatch": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 30,
+   "items": 31,
    "kept": 2
   },
   "aljazeera": {
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 31,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 32,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 14,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 40,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 9,
-   "kept": 9
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 33,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 12,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 11,
-   "kept": 11
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -139,6 +147,15 @@
    "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead",
+   "source": "Investing.com",
+   "time": "2026-12-30T08:21:00Z",
+   "link": "https://www.investing.com/analysis/gold-price-outlook-2027--looking-back-at-2026-and-the-road-ahead-200694430",
+   "tags": [
+    "GOLD"
    ]
   },
   {
@@ -395,16 +412,6 @@
    "source": "Reuters",
    "time": "2026-12-30T06:11:32Z",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Gold: Fed’s Uncertainty and Heightened Geopolitical Risks May Spark Selling",
-   "source": "Investing.com",
-   "time": "2026-12-30T06:08:00Z",
-   "link": "https://www.investing.com/analysis/gold-feds-uncertainty-and-heightened-geopolitical-risks-may-spark-selling-200694419",
    "tags": [
     "FED",
     "GOLD"
