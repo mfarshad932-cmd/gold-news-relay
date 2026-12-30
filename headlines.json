@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:13:11Z",
+ "generatedAt": "2026-12-30T15:41:36Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 4
   },
   "investing_commodities": {
    "http": 200,
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 5
+   "kept": 6
   },
   "marketwatch": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 4
+   "kept": 5
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 30,
+   "items": 31,
    "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 33,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 37,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 17,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 35,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 8,
-   "kept": 8
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 30,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 7,
-   "kept": 7
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 10,
-   "kept": 10
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -126,6 +134,33 @@
  },
  "items": [
   {
+   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+   "source": "CNBC",
+   "time": "2026-12-30T15:35:46Z",
+   "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Crude Oil Inventories Surge, Exceeding Expectations",
+   "source": "Investing.com",
+   "time": "2026-12-30T15:32:06Z",
+   "link": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
+   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T15:17:29Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
    "title": "FOMC minutes to provide cues for monetary policy path in 2027",
    "source": "FXStreet",
    "time": "2026-12-30T15:00:00Z",
@@ -133,15 +168,6 @@
    "tags": [
     "FOMC",
     "RATES"
-   ]
-  },
-  {
-   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-30T14:58:51Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -662,25 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjNSQmQ0OGlmeUJmQVJIVE4tTVdPQk01d2ZFbE5CMzUza3R4ZndRQ0phOUJDS29OSm9fS3czSTBnTVBObU9YMEJkVE9uUHNFZV91X3k3VlZubDNVNEJta2VkaUwwSTFCNnFkUUxYRkRGNGt4bDZZMDd0NnU1YllkbERtNHZ1ckhQLWUyRWRGX2RMV19meTQtellsbzAwZFR0UHRtWDViSjlPclIxY1JEZENhbDlVZkpHMU9iTg?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-   "source": "Financial Times",
-   "time": "2026-12-30T09:39:41Z",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SaklhQ0tVVFZ5c0hvaTY2dkxjODNvRGo2LUFfX3V4MklobnFQNlpXSGFsMnNCM2J0T2VFQTBBZl9BSVJNT1gyQU04VHNFMEFyZEtHbHg1cF9WRjZWRUR6ampVWEpKenhQdHhWR2VWXzE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Chinese exporters face choice as India tariffs phone cases: relocate or lose out?",
-   "source": "South China Morning Post",
-   "time": "2026-12-30T09:30:08Z",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFBmRjA3VjZDTjEzcFNuT1FXSTJvSU1idG9PT3JSRVJ5TzZTZ3JDV01pTFRUdjN4R2VpV0ExM2hKN01oNGdyQWRRVDV6dDJUbFFVYjJYSU9PSHptUk5iM0ZYM093eHNRbGx1ZU5MS0lmZ0RfRy1scWpyQjg3NmIzNlIzRWh1Q1FHMUVxcWJBQnIyNk1jSGJPTG9qTGQyR21JV3dvY1F0UmlLYXZIeDFjWU9GUExyMFc1aXlEcmlxaDJGVGR1S0o4dnZDWVBQTTNpeWVYNTVCRUVNOEHSAdsBQVVfeXFMTjhHOTNnZEtvNFZXem5wQmZzZWg1X1A5b2JmdV9lM1EwUUd5TVpPOWhROEtBR290dVFXZVZnZzRUNjRuX0lnY0R3UU9fMlFUMm03N1dXeTVHTGRzcDFXS3hjTmR1SzNtTHdjSjJqbkI5RjhLSGFkOVA1dHh4cVMxaTdZejVmREFWb1JlTm9GSUZKVW5FcURMOGwwMUhWWU5lN0l6cUx3TVpRSFpDTmVxc05KR0pia0dVZXJXUWNOSTNHWmQtelBlVkVQOWhMNWItbjRZdV9iaHhPdDdr?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
    ]
   }
  ],
