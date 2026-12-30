@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-30T13:47:39Z",
+ "generatedAt": "2026-12-30T14:16:19Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 200,
-   "items": 20,
-   "kept": 1
+   "http": 404,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 404"
   },
   "fed_monetary": {
    "http": 200,
@@ -37,7 +38,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "investing_commodities": {
    "http": 200,
@@ -81,32 +82,32 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 30,
+   "items": 33,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 34,
+   "items": 35,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 16,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 36,
+   "items": 37,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 9,
-   "kept": 9
+   "items": 8,
+   "kept": 8
   },
   "gn_yields": {
    "http": 200,
-   "items": 40,
+   "items": 31,
    "kept": 12
   },
   "gn_oil": {
@@ -116,8 +117,8 @@
   },
   "gn_cbgold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,71 @@
   }
  },
  "items": [
+  {
+   "title": "Press Release",
+   "source": "Mining.com",
+   "time": "2026-12-30T14:02:14Z",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rQ1JxSHNqNXE3c3dnUTJOVk1uSE51Mk1meHBsQ2dBRy1iaFREems1dW9XR0tib1ZRX3lSYWxLN1hFc1RRZGxPZjZHUWFKVmxlWTloNGFwSDBWQ1VRWDFDNzExQ1BVZFZrTGJmME84RkkxQQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Trump Signs Bill Prohibiting Trades on Death, War, Terrorism",
+   "source": "Bloomberg Law News",
+   "time": "2026-12-30T14:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy1GRktHVnkyYXRGRXloM0ZpVnRkaTZNVjhzODRYMllKa0lNREVxVTYxUHJRb05mS09sZFZ4YVoyaWpQSThOeUdBZFlDSThXeU5qRy1vSnc4bGhyZndGc1ducktsdmgxTk95VGt2aXBqM0kyaF81S016UUdRNEhTV21BUlo4enI1S1Zsd1pxVUV2aEtTdVJzTVYxNDVwZVJRTGc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russians’ New Year wish: ‘The war is over’",
+   "source": "CNN",
+   "time": "2026-12-30T13:58:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVlZWUx1dFFQVzE0Y1YtQ2daWnBsQlUzdENCdU9QVV9SOVBUY3JRMHNrdm1DMHY4SWdGRWZQU2MtMV9EZTk1ckQxY3FseDhLSnJEc0JCQkFmTlJEVmk5blJWMnI1X0drV2g0YjNEVXl3VDZaZWdjZ0E4REdELXFieXNsMFIyam5MU1RBdjcyY3lMenpnSWdWelJjN05GSGJkal9QeUVEOA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T13:56:46Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T13:55:04Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "source": "CNBC",
+   "time": "2026-12-30T13:48:35Z",
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "tags": [
+    "FED",
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Gold Price Resumes Selloff as Strong Dollar Caps Demand",
+   "source": "FXEmpire",
+   "time": "2026-12-30T13:43:40Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalcxaHVXLVZsdjJhd0dPNFNWcjlQZTRVbnBsa0lJLW9HdElhMVBOTThvRGhYZW1pOW1FM0V5TnUxdTdEWW1iZlRtNmVLclJZWXY2NVVSRFhpYVFCVHN0c09aT0FMWFlkRVcxS0M3SXpWc1E1NlFIblMwNjYyMmRsQUZGR0RFNzIxU0YxdlA2ZERfT3ZkQlg3SGtNWjRqMTBpUEk3cnoyQmN2dw?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
   {
    "title": "New NCERT book lists social media misinformation, economic sanctions as threats to sovereignty",
    "source": "CNBC TV18",
@@ -139,6 +205,15 @@
    "source": "The Washington Post",
    "time": "2026-12-30T13:37:58Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+   "source": "NBC News",
+   "time": "2026-12-30T13:37:17Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklHcnhjWFp5aXZBZkMzOC1ac3k1SS00RzZfT09vcTRQVm05cmdNdkk2ci1TUDBiMjcwTW9uR01DX2VHUGV3Qk9uRzZSYnRzSkZXN3lvN0Q4c0tMNnBjVWhocGVsOENIQTVRQVp0ZGF1TGtNcUpYVnN6VllyWjdveFMtSXZIQWcyb2JkdDZRenhlR09kMUZkWV91RTRBMGQ3YVJzMDJxWE96WlBuTVZmWGxrZzdfMFJSNi13?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -165,7 +240,7 @@
    "title": "Is China’s return to US coal a demand rebound, or just a chip in trade bargaining?",
    "source": "South China Morning Post",
    "time": "2026-12-30T13:30:12Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQblMzNmE0UTF3Tll3MFFCcnpIalRIc0hYdy1qTnF5TVpjdHpJSWVrNzdnRHVldldsQlZMNkZ3LTlzanYzQnRZNXZOMFNmNUhhWGNfcmR0ZlRybWVuZ1ItYzJ4LTJWTld1REMxRVNjVllyYlM3V2F5S0NCd2VDWTEyTVdrMXU2UDNHR1dPdWlfSGM0MWVZUGRxTXVSMzBOamJMMVpLZ0R3Y3hoNUpsZXNNaXhQZUpsT0ZjNTFnSEh6X0F1OTdXR1JYZ1pYT0oyQWxX0gHQAUFVX3lxTFAxQTFMNlhtSnNiZ2lUV2R1Nmp5cW02dGZRdkd5ZHdsUnI0anh3VDh2REF2VlMyaktEbTJwTE9EeVVuVm9VblpiS0N6TkxxWUVpb29zam53T0hvR3hqOUU4clZaX3JqNlZWWmRBcWU1bjJjRzFBcFM5N2xiWHAwN0daemV6WWdjalQxN0JQU01JbUZfRXg0cERsNEJuSlBxSl9fVFdfeXdHekx4ZmRpMUpNTVJ5eEdKX2N1eFg5UlNhQTJhX3NiZU51WXJxNUdZVnE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQblMzNmE0UTF3Tll3MFFCcnpIalRIc0hYdy1qTnF5TVpjdHpJSWVrNzdnRHVldldsQlZMNkZ3LTlzanYzQnRZNXZOMFNmNUhhWGNfcmR0ZlRybWVuZ1ItYzJ4LTJWTld1REMxRVNjVllyYlM3V2F5S0NCd2VDWTEyTVdrMXU2UDNHR1dPdWlfSGM0MWVZUGRxTXVSMzBOamJMMVpLZ0R3Y3hoNUpsZXNNaXhQZUpsT0ZjNTFnSEh6X0F1OTdXR1JYZ1pYT0oyQWxX?oc=5",
    "tags": [
     "TARIFF",
     "CHINA"
@@ -190,12 +265,13 @@
    ]
   },
   {
-   "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-30T13:28:21Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+   "source": "ForexLive",
+   "time": "2026-12-30T13:22:31Z",
+   "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
    "tags": [
-    "FED"
+    "FED",
+    "USD"
    ]
   },
   {
@@ -221,6 +297,16 @@
    "source": "Reuters",
    "time": "2026-12-30T13:07:36Z",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "tags": [
+    "FED",
+    "USD"
+   ]
+  },
+  {
+   "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+   "source": "Reuters",
+   "time": "2026-12-30T13:04:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
    "tags": [
     "FED",
     "USD"
@@ -317,6 +403,15 @@
    ]
   },
   {
+   "title": "Russia knocks out power and water supply in parts of Ukraine ahead of POW swap and brief truce",
+   "source": "AP News",
+   "time": "2026-12-30T11:51:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
    "source": "MarketWatch",
    "time": "2026-12-30T11:47:00Z",
@@ -361,15 +456,6 @@
     "YIELDS",
     "INFLATION",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-   "source": "NBC News",
-   "time": "2026-12-30T11:35:37Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklHcnhjWFp5aXZBZkMzOC1ac3k1SS00RzZfT09vcTRQVm05cmdNdkk2ci1TUDBiMjcwTW9uR01DX2VHUGV3Qk9uRzZSYnRzSkZXN3lvN0Q4c0tMNnBjVWhocGVsOENIQTVRQVp0ZGF1TGtNcUpYVnN6VllyWjdveFMtSXZIQWcyb2JkdDZRenhlR09kMUZkWV91RTRBMGQ3YVJzMDJxWE96WlBuTVZmWGxrZzdfMFJSNi13?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -482,32 +568,12 @@
    ]
   },
   {
-   "title": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
-   "source": "Reuters",
-   "time": "2026-12-30T10:26:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "tags": [
-    "FED",
-    "USD"
-   ]
-  },
-  {
    "title": "Amsterdam protesters condemn US military strikes on Cuba",
    "source": "Al Jazeera",
    "time": "2026-12-30T10:15:46Z",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "time": "2026-12-30T10:15:02Z",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "tags": [
-    "FED",
-    "YIELDS"
    ]
   },
   {
@@ -611,72 +677,6 @@
    "tags": [
     "FED",
     "YIELDS"
-   ]
-  },
-  {
-   "title": "Gold Price Outlook 2027: Looking Back at 2026 and the Road Ahead",
-   "source": "Investing.com",
-   "time": "2026-12-30T09:05:35Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWi1BdzJBZXEzd2pEa2syWmFxZlFWS3dnMXJHR01rQW1lOVlMRktaT1hmczd3empZN0s1VlVaWjZodjVXY2tpc2l6LWh2eUE2WHVSSklZNjRhUUtaamhxaFdPVndITWNxUW9mYXZyYmdEU3Y5YVZQRXh1VC1ycUMxeURnTlNOenpMNE5OdXRUWUlxQmxZblkzMEpaQ1JXTHdJa1I5cnljTENXMTA0LXc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Spain’s December CPI falls to 3.5% as fuel prices drop",
-   "source": "Investing.com",
-   "time": "2026-12-30T09:05:16Z",
-   "link": "https://www.investing.com/news/economic-indicators/spains-december-cpi-falls-to-35-as-fuel-prices-drop-93CH-5107151",
-   "tags": [
-    "INFLATION"
-   ]
-  },
-  {
-   "title": "Gold Rebounds From December Lows: Could the Fed Minutes Trigger Another Sell-Off?",
-   "source": "Investing.com",
-   "time": "2026-12-30T09:05:00Z",
-   "link": "https://www.investing.com/analysis/gold-rebounds-from-december-lows-could-the-fed-minutes-trigger-another-selloff-200694432",
-   "tags": [
-    "FED",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "USD/CAD Price Forecast: Bullish bias holds above 1.4400 as traders await FOMC Minutes",
-   "source": "FXStreet",
-   "time": "2026-12-30T09:00:44Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQai1fVndTdUNBR3NXZ1k1eVFBSEZEUFF3NUtENTBGV0ZIZk50VHR6RFZIQ0s1THAwN2E3YW5nWEl5eTJ0QnhYX0xkVEZlZGpsMEJIcWhEQTloV2FvRjdKNHhiUU5MaDE0dXh5VXE3VnVwY0E3TVdYOENNaUw4M2lRVTRUZ1BYcThMWWk5ZVFfWS1EN1ZPZVR2bGozVTVrMDJ0S3Q4aE5YWm5UYl9LUWNvR2xtQmdHOWtFdkJ1XzFBeEt4NG40?oc=5",
-   "tags": [
-    "FOMC",
-    "USD"
-   ]
-  },
-  {
-   "title": "Why Your Grocery Bill Is About to Jump in 2027 (El Niño + Diesel + Tariffs)",
-   "source": "Yahoo Finance",
-   "time": "2026-12-30T09:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Q1haaEVjUmIwWkhsYk1kcjlPcDQ2ek15eWE3WGFZY01od1NFajRPTTQ0Z3o4bGlRUGJBbTJfRHFSNENWd0xlbEtoRzBBYVZvT3FHOXNxYlpqU0dZbHFyMm5NaS13T1JzT2U0c2wxWnpwZGhzMU9FSm1Hb2hTdw?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Oil Prices Face Competing Pressures From Rising Inventories and War Risks",
-   "source": "Investing.com",
-   "time": "2026-12-30T08:58:00Z",
-   "link": "https://www.investing.com/analysis/oil-prices-face-competing-pressures-from-rising-inventories-and-war-risks-200694431",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T08:56:02Z",
-   "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
