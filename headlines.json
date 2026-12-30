@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:41:36Z",
+ "generatedAt": "2026-12-30T16:10:00Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "investing_commodities": {
    "http": 200,
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
@@ -80,52 +80,44 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 31,
+   "kept": 12
   },
   "gn_fed": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 35,
+   "kept": 12
   },
   "gn_tariff": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 16,
+   "kept": 12
   },
   "gn_war": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 38,
+   "kept": 12
   },
   "gn_sanctions": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 8,
+   "kept": 8
   },
   "gn_yields": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 30,
+   "kept": 12
   },
   "gn_oil": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 7,
+   "kept": 7
   },
   "gn_cbgold": {
-   "http": 503,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 503"
+   "http": 200,
+   "items": 10,
+   "kept": 10
   },
   "fed_calendar": {
    "http": 200,
@@ -134,12 +126,75 @@
  },
  "items": [
   {
+   "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T16:09:35Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Divided by War, United by Herring in a Fur Coat: How Israel Celebrates Novy God",
+   "source": "Haaretz",
+   "time": "2026-12-30T16:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPT2RoQ01CWmNwVGFiaHEybmxtd2c2Q2ktZ2dfblhSTXVRZHl6NWRYSjJrSG1jSDBnZl9VdnhuUmRWdFZpSU9vN256cmF0Ni1ZZjJvZndfb2x4YXJwdFVTMmI2YUhuakZnQUNrcDJ5NDlWRlhJOHJqYV9aN2FMbjFFdHpqZ2xKdmU0SWNYMUZDd1pTOXBPU3RQamhnT2l6UVh2OXdQNUUtZEJfdWFEWDJpenRVWFVBSjBlVlEtNU1DenpPMG5paUU1dHJlaGc3eHRrVThFMHZ5NjJ1NlJldUV0VXg2YWZydDl3clpXejFkZjRjeHVqVXlGQkxoSTc4MzBpWXJSVXNreUdrcUxETUpoMA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
+   "source": "The Washington Post",
+   "time": "2026-12-30T16:02:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+   "source": "Reuters",
+   "time": "2026-12-30T15:48:17Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T15:43:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
+   "source": "ForexLive",
+   "time": "2026-12-30T15:37:40Z",
+   "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
    "source": "CNBC",
    "time": "2026-12-30T15:35:46Z",
    "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
    "tags": [
     "FED"
+   ]
+  },
+  {
+   "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T15:33:45Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -152,13 +207,40 @@
    ]
   },
   {
-   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-30T15:17:29Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
+   "source": "Reuters",
+   "time": "2026-12-30T15:28:04Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
    "tags": [
-    "FED"
+    "FED",
+    "USD",
+    "GOLD"
    ]
+  },
+  {
+   "title": "Trump and Putin discuss final steps of fragile holiday truce",
+   "source": "Axios",
+   "time": "2026-12-30T15:16:30Z",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abTZxN0ZvWXVFcV80dzRwTmZmb1NxVTE2YTVXallmSW5USU11R1I5bGdPc29WcjdFQk1sdWJlbmo1NHZGT180WkJaOTREaXE1am5HUURhNFYwQWVYUnZBRHZ5UHIyd01XclZFWXZQVDlXMEhVb0hCdVB0WWg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump speaks with Putin before latest holiday ceasefire in Russia’s war on Ukraine",
+   "source": "Politico",
+   "time": "2026-12-30T15:16:00Z",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zcHVTN2hHbFZzRXpjUGlsZXFnLTBrSm9SdnJNS1V4NXNLRFVtajB1SHlvM3NuUzI1NU1KdktNNmVoR2JjdHFSZE1xZkRnTEVmZ3dPdjcxclNEa0NmRnZjOW50bmxhMklWN05YS1VaR053bWdtcTUzQ3NMS3k?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. equities and yields tread water into year-end",
+   "source": "TradingView",
+   "time": "2026-12-30T15:08:49Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX01vLV9MRm5lT1NoSDNMT3hVT0xza2l2NjJiSkJLRTUxRk91OHBxSENsMExzRzZKbXJNVldFXzRYX1dCZzFRRWZoWnJaWFRrUWMxYWtlTElOYlVQZXg0NjRvNFl2WnlrN3dqWUNRUjNDRUFWQ0xjZ01CM3p1ZTRlTzFqWUF6bVg1U2lPbU9IVE1uZlBCenYtT3l6aGFackVRNVZ5WTJsa1V5Sl9OZnBzQ1Z3?oc=5",
+   "tags": []
   },
   {
    "title": "FOMC minutes to provide cues for monetary policy path in 2027",
@@ -198,15 +280,6 @@
    "tags": [
     "USD",
     "GOLD"
-   ]
-  },
-  {
-   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-   "source": "The Washington Post",
-   "time": "2026-12-30T14:32:05Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -256,6 +329,15 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdHB4SGxoRWJQQWJ4aElsbGp6blVZQkRERzN2UWJTUHZ5SUNTWFdVQmJBT2xRaHZFbk5qdmp2LUVkYk1Db1pjYzJBeVlMUGZzRGRDbC1EcldxWjF1a01mVzFlb0VyazJCN2YtT29ENDBCQQ?oc=5",
    "tags": [
     "GOLD"
+   ]
+  },
+  {
+   "title": "Mark Kelly: Cuba strikes ‘like Iran all over again’",
+   "source": "The Hill",
+   "time": "2026-12-30T14:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVWJhVUd2dTFqdEJMelZhUG9CT0FYck9XZmhoX0JBRUlNSVdRbkI3VVZuNG9DZUpDa3gzM1VMNlU1YnRqWlh2OFZQUGR0ajRUb0VkMDFSbU9abXFJb1JzTXBKbUlIWTh5dzB1X21qeENheEpGZUxiVFpIWXpRc3lvc2NvLXBaZG5QcVFqcFBfTzluRUdBckZnbHZVUjJsYkltQTVZQmFTcWQzZmMzMnJnR2ZfZHbSAboBQVVfeXFMT3F6UHp0Z0RKbHpUU0p1Ti1NQUhiSWdxNGlMS1VXblU4LV80OUNxMFV0TG1tREk2UGdrb2dpbHVWSHZDdkp6NlgwVUx0cU5ncmctSEllTVU1V3ZfVEFMUUhlZDU3Q09lRTY2Mmh5dDItbFR1QTMyblAtSzNrUTNPYnd2TGlGMWw5MFpwOVNxS0hXX3EweFhPV3NPMWVkLWlTR3ZYb0syOVVUdXVFZXBVNE83UnlfTGM2Rkhn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -473,15 +555,6 @@
    ]
   },
   {
-   "title": "Russia pounds Ukraine on eve of US-backed New Year truce",
-   "source": "Reuters",
-   "time": "2026-12-30T12:28:56Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
    "source": "Al Jazeera",
    "time": "2026-12-30T12:23:20Z",
@@ -495,15 +568,6 @@
    "source": "The Guardian",
    "time": "2026-12-30T12:23:00Z",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T12:17:17Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -528,15 +592,6 @@
   },
   {
    "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
-   "source": "MarketWatch",
-   "time": "2026-12-30T11:47:00Z",
-   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
    "source": "MarketWatch",
    "time": "2026-12-30T11:47:00Z",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRjhDb0gxWmZfYjVPWGlRUmNoU21pS0tENlgwS2pYTWd1N3ZNbm16VWdwcm0yaUxkNEliTU9XM29ZdkEzc0cwcGpPQzNSdHoyQ3A1SGowanp2ckcxU3pDV0dvZXZORWc5X0FWRG9yWHc0WGZKVTZTQUV4c0hyVDJ2NlBrVmdXM0Vhd1F0VVJtZF9UbklUNmo3R1JQbHdhc3MySmlIWlp3UEtXaVFrbG5ra3RCMUVXc016Y09DRWxLWlQ3X3ZfODNWYVNFbDZzOW5MSm01a2lwc0VZRkFiTU9N?oc=5",
@@ -581,16 +636,6 @@
    "tags": []
   },
   {
-   "title": "Gold steadies as firm dollar limits upside",
-   "source": "Reuters",
-   "time": "2026-12-30T11:29:05Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "tags": [
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
    "source": "Al Jazeera",
    "time": "2026-12-30T11:28:25Z",
@@ -628,66 +673,12 @@
    ]
   },
   {
-   "title": "Iran War Forecasts: What Experts Got Wrong And Why It Matters",
-   "source": "Forbes",
-   "time": "2026-12-30T11:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHpIOXJialBDblpnSWFtS0hqUDZQYjBoUFpqcnlRV05ONkptbE5mZ3p0SFdBam5HeTVlVElOZk5uU1EzRnVhTEZOS3RPY3NadW5remotT01vdW1ZcURVcEs4cEZaV3BEZXNmTElPa1dIR0hyTXFabEpfcDJmZDlFeXMzNmgwdVpid2xTZkwwdXhRbXlxTGpkME82UmVSWW1fVG9heDNRaUFOSm1OcXVQLTN3?oc=5",
+   "title": "U.S. stocks and Treasurys mixed ahead of the release of Fed minutes",
+   "source": "BNN Bloomberg",
+   "time": "2026-12-30T11:01:23Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMDVmcUVSVVdwR0ZXNGk5cEU4VDk1d0ZSdDE3bmVZQ19MdHdobUNQVjlMa3JFS2J1NUJUczVpMDNySUUyZXd2VTB2RklVQkFHZG5jQXJMcTNXd3BLaTdIcHZpQ05zOVcxUlJFMzl3OUxwV1FFQVcyWkFTUTlkNFJaYTF1ZElTUHVscTVITVducVpjS0kzMFh0OHJIcXc4RHlNN1dHT0NOYXBwajVpb3pmdlk2XzlVaGdBQmkxTWJWSFdzRm9BYW1OREVhMUs?oc=5",
    "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
-   "source": "WSJ",
-   "time": "2026-12-30T10:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T10:49:17Z",
-   "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-   "source": "Bloomberg.com",
-   "time": "2026-12-30T10:29:03Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
-   "tags": [
-    "USD"
-   ]
-  },
-  {
-   "title": "Amsterdam protesters condemn US military strikes on Cuba",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T10:15:46Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "He Helped Beat Back Heroin but Worries About the Next Drug War",
-   "source": "The New York Times",
-   "time": "2026-12-30T10:01:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1QwbEZ3Vk5yMmU5YVNXQ1duM1RwbTBPTGdfSml5TUxTOHVacW1ONUctaTdhb1RvN0Foa0dOU01DM2tHVTZJdFRESkFaSW1ta2NrczVVZktOUmJoY090RFNZb3JKb0UzQ3d4U2Nla2FGbUp5ejB4Uy1Bb2lzZG9wQVNRU3lSUE9FRHdZ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
-   "source": "NPR",
-   "time": "2026-12-30T09:43:15Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjNSQmQ0OGlmeUJmQVJIVE4tTVdPQk01d2ZFbE5CMzUza3R4ZndRQ0phOUJDS29OSm9fS3czSTBnTVBObU9YMEJkVE9uUHNFZV91X3k3VlZubDNVNEJta2VkaUwwSTFCNnFkUUxYRkRGNGt4bDZZMDd0NnU1YllkbERtNHZ1ckhQLWUyRWRGX2RMV19meTQtellsbzAwZFR0UHRtWDViSjlPclIxY1JEZENhbDlVZkpHMU9iTg?oc=5",
-   "tags": [
-    "TARIFF"
+    "FED"
    ]
   }
  ],
