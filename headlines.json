@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T19:28:49Z",
+ "generatedAt": "2026-12-30T19:57:13Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 2
+   "kept": 3
   },
   "cnbc": {
    "http": 200,
@@ -66,7 +66,7 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 28,
+   "items": 29,
    "kept": 4
   },
   "aljazeera": {
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 32,
+   "items": 30,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 38,
+   "items": 37,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 15,
+   "items": 14,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 40,
+   "items": 41,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 24,
+   "items": 22,
    "kept": 12
   },
   "gn_oil": {
@@ -126,13 +126,87 @@
  },
  "items": [
   {
+   "title": "Fed worries businesses are getting comfortable raising prices",
+   "source": "Axios",
+   "time": "2026-12-30T19:50:47Z",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuUVFoM1hVSFRFeFJ6cjVndVpvNXl5Q19UOXdRRGtFQVQtTUxwUGFPMHJrekdXOS14RmxiajZTQWRoUDA2OUgycjNZdlhkSFZzbFpuTGtjWTRxWVZZZ1h0MjdrMjV4Vnd3SE8xMzZtQWVGZzA?oc=5",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "source": "CNBC",
+   "time": "2026-12-30T19:47:49Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3NvVFQxeTFNTGYtMzBnMUJIN3c1S2Y0Z1hvQkg3aGpRcHpITVVZTktaVjQ5OG5IREZCSnU1QlE3MHlKMEFXb3JtMGdiOWprMHNOUmZZSzNhRTNRVWlFM0M2NDhUYmdqN2RROGdmclU2NDhIdnM5TXhBRk0wUFZQN3AzRFRuWlJyVXNrRGdidkdqRnZUQlY5ZkJWeUtid9IBowFBVV95cUxNLXAtSzJUQy1DbEdVSVNuNnQzZ3FlVllvSDhzcUMwZjJYNUtPa094MldSZkdkeDZHQ0xUdjVBd3FNZUFvQ1NwbHFVbEM2M0t6VC1KLVhFaXFyaHNvN0N4NDd2RkRJdGdVU0FhX255NllNODVvcXdFS1FhbndsNi1QZUFGUm9pZjVMX3hVMzY1UWwtbE5GNkNMREoxZWk1UlhNcnhz?oc=5",
+   "tags": []
+  },
+  {
    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "source": "CNBC",
-   "time": "2026-12-30T19:28:13Z",
+   "time": "2026-12-30T19:43:41Z",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "tags": [
     "FED",
     "RATES"
+   ]
+  },
+  {
+   "title": "Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show",
+   "source": "MarketWatch",
+   "time": "2026-12-30T19:42:00Z",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "tags": [
+    "FED",
+    "RATES",
+    "INFLATION"
+   ]
+  },
+  {
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "source": "MarketWatch",
+   "time": "2026-12-30T19:41:00Z",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "tags": [
+    "YIELDS"
+   ]
+  },
+  {
+   "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+   "source": "The Guardian",
+   "time": "2026-12-30T19:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes",
+   "source": "FXEmpire",
+   "time": "2026-12-30T19:32:57Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T19:32:35Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "source": "MarketWatch",
+   "time": "2026-12-30T19:28:00Z",
+   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "tags": [
+    "USD"
    ]
   },
   {
@@ -146,6 +220,16 @@
    ]
   },
   {
+   "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
+   "source": "Barron's",
+   "time": "2026-12-30T19:24:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
+   "tags": [
+    "FED",
+    "RATES"
+   ]
+  },
+  {
    "title": "Treasury yields inch lower as investors assess Fed minutes",
    "source": "CNBC",
    "time": "2026-12-30T19:23:38Z",
@@ -156,12 +240,12 @@
    ]
   },
   {
-   "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrike",
-   "source": "The Guardian",
-   "time": "2026-12-30T19:22:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5",
+   "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+   "source": "Kitco",
+   "time": "2026-12-30T19:22:19Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "GOLD"
    ]
   },
   {
@@ -174,13 +258,21 @@
    ]
   },
   {
-   "title": "Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show",
-   "source": "MarketWatch",
-   "time": "2026-12-30T19:10:00Z",
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "title": "White House sends war powers notification on Cuba to Congress",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-30T19:17:05Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllxY2k5ekMtY1hCMUdneS1lUDVHX25qTVpySFZPeC1laTVrV3R2MVJET09aRFJZZThpWE5yc1Y4QVN2ZlFGbnNwV21pYVJrYmVXbmhfSzNlek96eWYxN2V3dm9kdTQ0RG12aG8xUG9yNVd4YWl5S0VSWnVRc09uNW9vTWdyU19VUC1uSVBpNTByUVFTYU54MUpsbU5lSzl6NEExamhn0gGrAUFVX3lxTE5KOHA4bTlEVUZ5VVpmUWtybWszcGJNZzUzTkNQZ2Q0MXRldWVqbl9mV0oyRGhaQTBIV3dkMll1UU1mZ1YxOFJhNWVwRDBzOEF0TnEtWHdIVVRLN1dQUVFINGVDa1JQOUFsalBVSDRTYjdWQjg3MkFYRDAzWEIwSGVqNzdsSGdFaTkyUTd0bmRlXzFaWWlCWFA0b2pWNGxPdV90OXR5T3ZJT1hxdw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+   "source": "WSJ",
+   "time": "2026-12-30T19:11:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
    "tags": [
     "FED",
-    "RATES",
     "INFLATION"
    ]
   },
@@ -230,15 +322,6 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "source": "MarketWatch",
-   "time": "2026-12-30T18:34:00Z",
-   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-   "tags": [
-    "YIELDS"
    ]
   },
   {
@@ -433,17 +516,6 @@
    ]
   },
   {
-   "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes",
-   "source": "FXEmpire",
-   "time": "2026-12-30T16:50:34Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
-   "tags": [
-    "FED",
-    "USD",
-    "GOLD"
-   ]
-  },
-  {
    "title": "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation’s Morrison",
    "source": "Kitco",
    "time": "2026-12-30T16:49:37Z",
@@ -612,78 +684,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2d4YVFDUUw2d2NFWUpOY05GWGpQWFM3QVZVblJzTk5yWi1rYXBoSVVoSm5xTllVV09XYldiSjFiQjctaVdsX3loOE5haUdpV1g1VlpIT2tJSzllTTM1aW8tdVVMeUE4QWdXSy15Q29rQlRtdkRWT3l1TVBTQjczSlhnbEFVVjJTaWlEVTZPVkk5bFB6dUEwUGV3NlM1TG4zeFAyZXdkeDNRc1BmSXNXZXg0cEo5UzY2dE9RdQ?oc=5",
    "tags": [
     "FED"
-   ]
-  },
-  {
-   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T15:56:32Z",
-   "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Campos-Duffy on Cuba strike criticism: Americans ‘rightfully war weary & skeptical’",
-   "source": "The Hill",
-   "time": "2026-12-30T15:56:00Z",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NkJRbG50S0NwaERUc3FybXl0cVRVcUZfVXFaMFFsZ0RQZGxoM2lsYW9qTkdBbmpxLWRET2FpdjNwSlk2T1hfeVZlRHhJVVVzT0dZWXpwem5MQTVDdEtPcmdXdlNRV1U1RzdiNFktVnZnQjFaeFHSAXtBVV95cUxPT25tU2JFaVBkc2xDc0tzZjJPX0F5VHE5Q21ieWYtWDhITzlEbWUxYklKRmdJeW1NaUFLUy1aSWM5STBRcEVydjlMbGFrSHhEdzdyd2xnT0JpSzRnWFdQU2NJUGRHSEdMdUpWZVd1VlkyMFhTZ1B4Ny1HTEE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "House committee weighs war powers resolution over Cuba strikes",
-   "source": "CNN",
-   "time": "2026-12-30T15:47:53Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3RyWW9zWS0wWmRneFhFSUF1dnVPVWs0Ym1jOWhKeDRsbW4wZGY1X09DWENqeVNMNl9JbmpLZVhPYkF6UHNQMFRmRzBLUk5Fb1B5Q2R0bGZycGlkSkZPSDRCVi1iRlhscFBtU0pEZFNCdmFnVERFdUF3dDljNVdiZjBGM2x0QlV4eWhqOFZnWnF4VGV3REMtaFUwYl9zQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T15:43:57Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Millions risk too-high energy bills if they miss meter reading deadline this week",
-   "source": "The Guardian",
-   "time": "2026-12-30T15:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUXViUnl1WVRSaUVDSVE3OExYYl8xZmlwa1h3TE9mN1lLaHRWaUllVndicmJTY3RqVm44SV8xdktMdXNpdWwzaW1YNXM0enpTYmNNQjRvdTQ3UVVGMkxldnhoSGg3dlIzZmVsTWFIX0FHR216andRZldNQ1FYSFJVM2NkamFKRm9tS3J6eEVyb2FJT0RlUDJCNTJONDk?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
-   "source": "ForexLive",
-   "time": "2026-12-30T15:37:40Z",
-   "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-   "source": "CNBC",
-   "time": "2026-12-30T15:35:46Z",
-   "link": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T15:33:45Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
