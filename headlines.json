@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:02:57Z",
+ "generatedAt": "2026-12-30T00:31:20Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -81,13 +81,14 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 29,
+   "items": 27,
    "kept": 12
   },
   "gn_fed": {
-   "http": 200,
-   "items": 17,
-   "kept": 12
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "gn_tariff": {
    "http": 200,
@@ -96,7 +97,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 33,
+   "items": 35,
    "kept": 12
   },
   "gn_sanctions": {
@@ -111,7 +112,7 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 16,
+   "items": 15,
    "kept": 12
   },
   "gn_cbgold": {
@@ -126,21 +127,49 @@
  },
  "items": [
   {
+   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T00:24:26Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Gold holds steady as markets await Fed minutes for rate clues",
+   "source": "Reuters",
+   "time": "2026-12-30T00:23:13Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "tags": [
+    "FED",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+   "source": "The Washington Post",
+   "time": "2026-12-30T00:02:48Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T00:00:00Z",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
    "source": "CNBC",
    "time": "2026-12-29T23:59:49Z",
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-29T23:48:19Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -156,8 +185,8 @@
   {
    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
    "source": "Al Jazeera",
-   "time": "2026-12-29T23:42:03Z",
-   "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "time": "2026-12-29T23:47:36Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXRNODJUbThaUXVRSEs1RXl6b1NBbHp2UWxUbFd5eU9OakRRNGVMcnV1MjdlSnZXNTBnYlFNMExuaGxyS3QxMEhTcnhheEMzdm9yaUJ2VjZDTDVxTG9aWE9sY2JISU4zUkpaY1JDLWVpNzQ5MXBmZzhkeThsdEFLNjd5T1pRV1JnaXotbmp1dDZoU0JtWEJHNlh2QXRLYVBzc2VDTkpUV1ZBR2dVRG5rdkdR0gG3AUFVX3lxTE1mQS0tUmlSZlY3SXVJc0NqWktJMVFpX1NtS0Nfd2ItTXB5UDBDdWVQZXgtU2xKUWJETnVPRWZXeHNQSGRKUGlLeUN3cXFlcTl0Yk80TE54UDVzMUZUbi1uOHFjaG1OdndLck1CMDduMnhmODZEWDdMZWtRRXRhYzhScGcxb0c3aUx3a2ZVbWNHWkpvY0p5aVpsZDV1S2ZtTk5xamdxTlZsTkJ6clJzWUJPVHhGUEFQOA?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -229,15 +258,6 @@
    "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
    "tags": [
     "YIELDS"
-   ]
-  },
-  {
-   "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-   "source": "The Washington Post",
-   "time": "2026-12-29T22:32:48Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -657,24 +677,6 @@
    "source": "The Times of Israel",
    "time": "2026-12-29T18:55:34Z",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmw2dWpkWU1RY2xrVy12d2gxT3VQUUpXQXNvejVuNDFTY0J4a25DdGFlVkgxVjhjMUZiN3gyYUthOGNNbUtDQ2kxNWdMcFFpc196UlF3MFFzblo2VEVxZVRKTlAxbDhzXzQ5QU9yZUVZR2VRUnFKck9ldEotbUN1SEFyYVFnMXkyaEVrb3ZQZGp3Zmd5U3RNV0dOQlBuTGM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
-   "source": "Politico",
-   "time": "2026-12-29T18:34:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3ctSTFRYWN2cVhnR2JHTVNRODNHdTN0QWVNbmdYSWNFX1NYOEFPM1ltdTdqNXM0UFRoS0cxOGJhRUJ1Y3NzcVF3dlVWU0lVQWw5UE5LVHNtN3lHZmE2aThuOXB4WWJRNXYzT0dsLWlWNnI5TnNvTXBRN1hUTjZoMXlR?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "The chip war has entered a dangerous new phase",
-   "source": "The Economist",
-   "time": "2026-12-29T18:33:47Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM0hHZkF1SGZLRUR0STZaMUhRQmNEYmV5MkM4WDYtcFZ6NGlxMjkzc0RsZTdSbGhTOWx0THZuZ21YWXljd25OcVlUbUFZR3JJQ0RkR2RaUklfd1NnOUQxcUdPWWx4M0pTWEtiMWpXT3AyVlhFNkxEcjlTTzV1bThobGdGb3lSNGJDbExVOGsyN2R3VUl4d0xJ?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
