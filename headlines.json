@@ -1,13 +1,12 @@
 {
- "generatedAt": "2026-12-30T14:16:19Z",
+ "generatedAt": "2026-12-30T14:44:45Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 9
   },
   "whitehouse": {
    "http": 200,
@@ -82,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 33,
+   "items": 34,
    "kept": 12
   },
   "gn_fed": {
@@ -92,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 16,
+   "items": 17,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 37,
+   "items": 36,
    "kept": 12
   },
   "gn_sanctions": {
@@ -107,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 31,
+   "items": 30,
    "kept": 12
   },
   "gn_oil": {
@@ -127,10 +126,78 @@
  },
  "items": [
   {
+   "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+   "source": "CNBC",
+   "time": "2026-12-30T14:40:52Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "tags": [
+    "FED"
+   ]
+  },
+  {
+   "title": "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T14:40:26Z",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSlhDcnVXS2tsZE52ekxqZ2xXMWRobGxqNzZBVXFxZHJyZG1JTlUzX0JoTEpoUV91dGFacUtHSmxEcGNBcW11SXZwVVAySmIwLUhvb2VQZGx6eThuVmVldzBGNjM3ckVjS2tLaXNKamlUdXN4dlJsaDBKZ25YNXhJYkRIMGJYSVotSmgweE5IN3lIclBhUHV1VWhMWS14Y250eDBuSGJ1ZHJ0aHhXWUpiOUF3VVFMODVyUVZ6cGxSZEpYT0gxcC0tOVhNRl9hTmdEZ3AtV3A1TzlqLUpfcU5meEpBV0Jiekk5b2VyS1U0cmpvVWVUb3lCVUoxY2M2LTVRZ3pPQkFNY0ItcmR3?oc=5",
+   "tags": [
+    "FED",
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-30T14:37:30Z",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVRGWFBTaW4ySWZGVzd0bzNxVktwclp2U0lmT3pBUXJKUkV1NDMwN1dGZGl3ZmNVSGVLazRSYi12WVdIN2hvQmNtc1ctbkNla3U5SzItX0JwSXZCTWd5XzVqZmVYRXNEZUpMMUlMNEFuRU04dVhwMElfY1lrendmLWpPU283dWlqUHZXenA1eWVQN2VKNGNBamU5MXFwZHFDNExLUWUwMmZfZzRIZVpB0gG0AUFVX3lxTE11N0xRMDFiYW9qdHZGVERKenhBcE5IVVNhZUNxNi1FRkRkNjZ1VnVIcmxqZTE1MXZKQy1ybVFlLWxxcFhGTTl5S1pBenBydDBUeUNCQmQzS3EwZ2JjSGNiS2RweTlMM0RTQi1xODhKWWR0dG5nWFcxeE04MFZJYXRKUDRINF8wcjdyOFJ1Rlowa0o4WnVlSFVTbnhUWmZNTk1UeHlYNG9jNUxNSzhmLU42NDZ5dA?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Gold's weakest year since 2013 is the US Dollar's best in over a decade",
+   "source": "FXStreet",
+   "time": "2026-12-30T14:37:06Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHIwd002ZENvRFFhdE5TTlN4Mmh2N0ZjQ3llYmRjX3V1R2ZiSjJwN0FHYnozUUxMaXFXamdjSWZuMTQ4NXJmcTd6dVJOX3NOM1pwMFdncWVhRWhaanczT0pzN3kyelo0QzNEdTlmVGxpUTFSeGxvdDFHVkhZX28tZEJSb2treUJWdVA3Ym5SSVQzdzdoZlN0NDBEM0ZEaDdsR1JKU0hESEFhMDlodWE0SWN2UktJUTg?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
+   "source": "The Washington Post",
+   "time": "2026-12-30T14:32:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "source": "Al Jazeera",
+   "time": "2026-12-30T14:26:40Z",
+   "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Euro extends losses as markets expect more rate hikes from Fed than ECB",
+   "source": "FXStreet",
+   "time": "2026-12-30T14:10:02Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGlrNXgtemZCZkk2bGRuTExUU2lHUUliaUFRVURoRU9QaEZmODc5cXdmWWRJd1kyU0VJN0Q4djFSOG9pZjBqa0s0UGJnY0lnZ3g3RkJ3c2c5NVV5UV81ZHl0djBBZ3hWQkJLMDRsbWNRSlFrS3U0QnhCVG1fbWEzVDYtSzlOdjktcHhzVkQ5WjBnNndhNXR6cllfSzNwUnMybGpkakNqZHNzdlRLLUM2WV9rZDk?oc=5",
+   "tags": [
+    "FED",
+    "RATES",
+    "ECB"
+   ]
+  },
+  {
    "title": "Press Release",
    "source": "Mining.com",
    "time": "2026-12-30T14:02:14Z",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rQ1JxSHNqNXE3c3dnUTJOVk1uSE51Mk1meHBsQ2dBRy1iaFREems1dW9XR0tib1ZRX3lSYWxLN1hFc1RRZGxPZjZHUWFKVmxlWTloNGFwSDBWQ1VRWDFDNzExQ1BVZFZrTGJmME84RkkxQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdHB4SGxoRWJQQWJ4aElsbGp6blVZQkRERzN2UWJTUHZ5SUNTWFdVQmJBT2xRaHZFbk5qdmp2LUVkYk1Db1pjYzJBeVlMUGZzRGRDbC1EcldxWjF1a01mVzFlb0VyazJCN2YtT29ENDBCQQ?oc=5",
    "tags": [
     "GOLD"
    ]
@@ -140,6 +207,15 @@
    "source": "Bloomberg Law News",
    "time": "2026-12-30T14:01:00Z",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXy1GRktHVnkyYXRGRXloM0ZpVnRkaTZNVjhzODRYMllKa0lNREVxVTYxUHJRb05mS09sZFZ4YVoyaWpQSThOeUdBZFlDSThXeU5qRy1vSnc4bGhyZndGc1ducktsdmgxTk95VGt2aXBqM0kyaF81S016UUdRNEhTV21BUlo4enI1S1Zsd1pxVUV2aEtTdVJzTVYxNDVwZVJRTGc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
+   "source": "CBS News",
+   "time": "2026-12-30T14:00:51Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2kyOWVMOU5DVk9uTmo5QUlrVWdKRzRBWGdtb0dHQy13bnQ3OHMtOWhPbHIyM2hzMXBaR01DMDNvbGFmdlRJdHJWNkVmcC1UTDNrbVlaeVIzOERybVcxQm1RQXVkMGU4em1BUnBJSE5sSk1TRlpJWVpZbzhmR0ZnXzRUZlBIaExlVmR4SWVSRGNBbnNacTU3TURzdFZWcmps?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -160,15 +236,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "source": "CNBC",
-   "time": "2026-12-30T13:55:04Z",
-   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "tags": [
-    "FED"
    ]
   },
   {
@@ -198,15 +265,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVdHTENyWXhMWmNrZ18xTWFBSHJ0TDFPaDE4Ql82S1BLVmRJaHVwSGNSaGRNbmRiY3p6aVhwbU1HSTFPTDJfTEdSZGlCWC1CeHZ5T0Q3a0Q2dlJNZXgtaE1zUjFtaGZJV2hzN2FUXy1laml0bGhLbGdvN3ptdlJOZktVX2ttYVBKV3JKd3M5ZzZnR2h1enEtQTBLeW5DeEJLSDM0bnNpU3VYVUZqeU5BcENadkNqOHRUdy1xc214dUdZREZMQWNXbDZPcXZ3VnE4OFln0gHYAUFVX3lxTE9DWGxsWFZER2JmQVVBWjhuSjN2ZUQ2RU1ITmxmWkpJOTYyNDRkQlZFZ29mMW1UZ09FWEFQZ0l1U3ZLT0M5bkJUNWk3MGEzcFkwQk1xVEIyZ19SUldkWGh3cmxzNHU1TkRDZVdRNVd2TXU1UDNqU3lkYjRYSnBnLWRpajVNWVRlWjlEQTJBaENqSV9mSFNXZDN6VUFsWVhZRnhCNUQ1OE5oS2tvNC05MFZCSkdUc3JCaGNoT2ZHc3lIekZHdWpxeDl4Z1dySVc5aTJ3N29PWktveQ?oc=5",
    "tags": [
     "SANCTIONS"
-   ]
-  },
-  {
-   "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-   "source": "The Washington Post",
-   "time": "2026-12-30T13:37:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -240,7 +298,7 @@
    "title": "Is China’s return to US coal a demand rebound, or just a chip in trade bargaining?",
    "source": "South China Morning Post",
    "time": "2026-12-30T13:30:12Z",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQblMzNmE0UTF3Tll3MFFCcnpIalRIc0hYdy1qTnF5TVpjdHpJSWVrNzdnRHVldldsQlZMNkZ3LTlzanYzQnRZNXZOMFNmNUhhWGNfcmR0ZlRybWVuZ1ItYzJ4LTJWTld1REMxRVNjVllyYlM3V2F5S0NCd2VDWTEyTVdrMXU2UDNHR1dPdWlfSGM0MWVZUGRxTXVSMzBOamJMMVpLZ0R3Y3hoNUpsZXNNaXhQZUpsT0ZjNTFnSEh6X0F1OTdXR1JYZ1pYT0oyQWxX?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQblMzNmE0UTF3Tll3MFFCcnpIalRIc0hYdy1qTnF5TVpjdHpJSWVrNzdnRHVldldsQlZMNkZ3LTlzanYzQnRZNXZOMFNmNUhhWGNfcmR0ZlRybWVuZ1ItYzJ4LTJWTld1REMxRVNjVllyYlM3V2F5S0NCd2VDWTEyTVdrMXU2UDNHR1dPdWlfSGM0MWVZUGRxTXVSMzBOamJMMVpLZ0R3Y3hoNUpsZXNNaXhQZUpsT0ZjNTFnSEh6X0F1OTdXR1JYZ1pYT0oyQWxX0gHQAUFVX3lxTFAxQTFMNlhtSnNiZ2lUV2R1Nmp5cW02dGZRdkd5ZHdsUnI0anh3VDh2REF2VlMyaktEbTJwTE9EeVVuVm9VblpiS0N6TkxxWUVpb29zam53T0hvR3hqOUU4clZaX3JqNlZWWmRBcWU1bjJjRzFBcFM5N2xiWHAwN0daemV6WWdjalQxN0JQU01JbUZfRXg0cERsNEJuSlBxSl9fVFdfeXdHekx4ZmRpMUpNTVJ5eEdKX2N1eFg5UlNhQTJhX3NiZU51WXJxNUdZVnE?oc=5",
    "tags": [
     "TARIFF",
     "CHINA"
@@ -262,6 +320,15 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbEJ5T2c5LVYzLTZQcFNBU09HNTQwQ1JuYUFybi1EdkZTWTlWMDRBd19abjhrbFRTejF2LXRGNTNqWHUyZnZRRWxEZWMxZ2Q4QlpsdjY0TmVFZHJQMlB2Qk8xaEx4WmEyMkRyb0dJWjJHdnVLTGkwcFdnV2ZxMTlFdlQ5MDR0YVd3ZnZjNFBZWjZya2xaX0hEaTMtNFYwNXhKOUZfRmZPVDJCRkMwdDdPTFdOY2gxNjhtZkQw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Demmert Names Federal Reserve Policy as His Portfolio’s Biggest Risk",
+   "source": "Yahoo Finance",
+   "time": "2026-12-30T13:25:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUlCU3hRWFJLNzItT2dUbTg0ZU1BMGgydmZTRnJjM3pmRVd5ellsQmNlRHFQWTVINU5rdWFSSlFybmFGNTF5aEJGdnBTbWQ1ZTU0Vmw4WlpIQW5sNjFKWlZ4RnF2QXRMTDhlNDNLT3Q1cUlyVk5DeldFdDBTa01xTzdPblpjZThuZl9wRjBR?oc=5",
+   "tags": [
+    "FED"
    ]
   },
   {
@@ -322,12 +389,13 @@
    ]
   },
   {
-   "title": "Ukraine and Russia swap hundreds more prisoners after night of deadly airstrikes",
-   "source": "CBS News",
-   "time": "2026-12-30T12:49:29Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2kyOWVMOU5DVk9uTmo5QUlrVWdKRzRBWGdtb0dHQy13bnQ3OHMtOWhPbHIyM2hzMXBaR01DMDNvbGFmdlRJdHJWNkVmcC1UTDNrbVlaeVIzOERybVcxQm1RQXVkMGU4em1BUnBJSE5sSk1TRlpJWVpZbzhmR0ZnXzRUZlBIaExlVmR4SWVSRGNBbnNacTU3TURzdFZWcmps?oc=5",
+   "title": "Gold slips to fresh monthly low ahead of Fed meeting minutes",
+   "source": "FXStreet",
+   "time": "2026-12-30T12:36:42Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3V3MUFxOEVtYkh4VW5JVnRoWE1nbmhGMDQ3c1BBdllYV2hIUDBlSmt3Sk83SC1vaGIxRi11bXN4ek5Jd240ZEh3dWRRd0RTSzM0RHlBX1hTYkRhTmo3LVVHWTU5anR3UWNtTkI2bjBER2hTZUpqLUtFcm9ONnpzaFA3M01jLWdlc3VzSU11dUNfTDZVN25Hb0l0RjlOZmJYYW9jMHFjVQ?oc=5",
    "tags": [
-    "GEOPOLITICS"
+    "FED",
+    "GOLD"
    ]
   },
   {
@@ -503,15 +571,6 @@
    ]
   },
   {
-   "title": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-30T11:08:09Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVRGWFBTaW4ySWZGVzd0bzNxVktwclp2U0lmT3pBUXJKUkV1NDMwN1dGZGl3ZmNVSGVLazRSYi12WVdIN2hvQmNtc1ctbkNla3U5SzItX0JwSXZCTWd5XzVqZmVYRXNEZUpMMUlMNEFuRU04dVhwMElfY1lrendmLWpPU283dWlqUHZXenA1eWVQN2VKNGNBamU5MXFwZHFDNExLUWUwMmZfZzRIZVpB0gG0AUFVX3lxTE11N0xRMDFiYW9qdHZGVERKenhBcE5IVVNhZUNxNi1FRkRkNjZ1VnVIcmxqZTE1MXZKQy1ybVFlLWxxcFhGTTl5S1pBenBydDBUeUNCQmQzS3EwZ2JjSGNiS2RweTlMM0RTQi1xODhKWWR0dG5nWFcxeE04MFZJYXRKUDRINF8wcjdyOFJ1Rlowa0o4WnVlSFVTbnhUWmZNTk1UeHlYNG9jNUxNSzhmLU42NDZ5dA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Fed minutes to detail debate over inflation, longer-term economic changes",
    "source": "Reuters",
    "time": "2026-12-30T11:03:44Z",
@@ -537,16 +596,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUFl1MDY3Z2k1R2d6NERrS3dVRXk4ODRxZ1o1WGFNZV90TjJQdHpHaV9BWFc1T3BqZmNJNnlrZmVaS1R1Qnh3SmJ4N2xSS0w0d3BEb2otNGRueW9ZZmFQcERSdEkzZld4UWVpMlRMcTk5LVh5Mzc3WTc4RVF4NDBaYkpobkxjcTNmODVIOFZ5bjlpLUlJbzFfcnJUalJBVTBoWFZUOURVUHdPSEJQ?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold struggles near monthly lows ahead of Fed meeting minutes",
-   "source": "FXStreet",
-   "time": "2026-12-30T10:49:30Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3V3MUFxOEVtYkh4VW5JVnRoWE1nbmhGMDQ3c1BBdllYV2hIUDBlSmt3Sk83SC1vaGIxRi11bXN4ek5Jd240ZEh3dWRRd0RTSzM0RHlBX1hTYkRhTmo3LVVHWTU5anR3UWNtTkI2bjBER2hTZUpqLUtFcm9ONnpzaFA3M01jLWdlc3VzSU11dUNfTDZVN25Hb0l0RjlOZmJYYW9jMHFjVQ?oc=5",
-   "tags": [
-    "FED",
-    "GOLD"
    ]
   },
   {
@@ -631,52 +680,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZic0ROYWVraHZGZUNTTHZjcG9hSGoxdk16ei05TUlTdzZGOWlGVmx3bnd5cVQ0dVB3T0NLSnkzNXZ5NUhINmhwdUdtNUQ0NTFTTlZYeVh2dnc4Z3pnUkxzdWZvcjBURFNwRDBZbGpkNnVQcTRoVDVNSEN3NW9VblNxQkJjRncxbmtuZmxCNnRGOS1aS2UxODZESFlBaWhiVnVkbHFKY0NxUQ?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "source": "Al Jazeera",
-   "time": "2026-12-30T09:16:55Z",
-   "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-   "source": "The Guardian",
-   "time": "2026-12-30T09:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFVYTDZheG54ak01MTJWbEZicGxYbkJPcjkxQy1ZRnBwamlkYS1uU2p3OXpZNmlQaEtjOGlPNnRPVXNhWDlXQnNDeWJTUjg2SUZmb2VOYTFiSEo1RXo2SWN3UEpIRXhmaDVWRzI5eG01WkFzaG9EcTVTVmFhWGZVemc3Q1R2ZmJCLXU3R2htNFFrdnBBaHVDdEgzdTAxaTJmdlRlS2p3eVY?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Gold Could Rally In 2027, But Record High May Be Out Of Reach",
-   "source": "Forbes Middle East",
-   "time": "2026-12-30T09:08:58Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkd5cDZjSFVSRUpnX2doZUtEWDJHNkgwbDRyVjF1Q1IzWnFRaWlzYzJRVFFPTlN3TnFJVmhfYk9oYnVXbmlMX3FiVmRyUGF1dG1INTJjcGxWMVBTVVpVdkxuZnNRYmdCM21OVldyTm9UNzNLX2dBOE5EUGtFX3ZYSjFEV0ZyTHFFWUpwUktWUy0xX0VTVEt5NHRGY1ZXZldCNUp6WVJxZ2c2NDBxbHlpeg?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Stock futures mixed as investors await Fed minutes",
-   "source": "TradingView",
-   "time": "2026-12-30T09:08:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamdhVTNQODFGMEMtN241cGRHTGQ1RXRjMTlLRTBTdThfalhwN1dVVG8yZExBQzBaQldmcjFhVm5neUNNcW5pb1pGOEdCakFucGo2dHVlWHFXdVJiczhONlFOUFc5YzFqcUZoTkVPTTVyOXRRQnNqMDRHTmlsSldLWG1yWl93UHRGVzVuWWJFMWhtMXNwclZLaFNhaHkzd05WOG4wVjV6UDNzV2Q4NFl0UlQwcw?oc=5",
-   "tags": [
-    "FED"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates",
-   "source": "MarketWatch",
-   "time": "2026-12-30T09:07:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-   "tags": [
-    "FED",
-    "YIELDS"
    ]
   }
  ],
