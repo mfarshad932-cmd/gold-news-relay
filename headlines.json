@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:50:36Z",
+ "generatedAt": "2026-12-31T16:18:55Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 27,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 34,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 48,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 47,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 18,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 7,
-   "kept": 7
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 4,
-   "kept": 4
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -126,12 +134,48 @@
  },
  "items": [
   {
+   "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+   "source": "CNBC",
+   "time": "2026-12-31T16:06:09Z",
+   "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
+   "tags": [
+    "OIL"
+   ]
+  },
+  {
    "title": "Trump sends war powers notification on Cuba to Congress",
    "source": "NBC News",
    "time": "2026-12-31T15:47:32Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2RwRER0NzJkRGFfZHdhaFVDYzF2T041bnFTRUxPZ0l1bXZfcHZIQXZpekdTZmlrQWFIUGRfQm5SLWJLYzZPbWhJT1d5WUx4YlVQUjNKcW5EUk1PdUh5dV9UamhtZmlUM2x5OTc2c2FWcTBtdHR4UVZULWsyRjJ4dDBkZ3Q0T2R4LTJFdDhPX2N4NS01bzc2SHQwXy12Vm55cFAwelBiNnI?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Copper’s Tariff Rally: The Charts Knew Before the News",
+   "source": "Investing.com",
+   "time": "2026-12-31T15:45:00Z",
+   "link": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Palestinian-American detained by Israel on hunger strike, says family",
+   "source": "Al Jazeera",
+   "time": "2026-12-31T15:44:30Z",
+   "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US unemployment claims rise slightly as states recover from system breaches",
+   "source": "Al Jazeera",
+   "time": "2026-12-31T15:36:57Z",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+   "tags": [
+    "JOBS"
    ]
   },
   {
@@ -402,15 +446,6 @@
    ]
   },
   {
-   "title": "Copper's tariff rally: The charts knew before the news",
-   "source": "FXStreet",
-   "time": "2026-12-31T14:22:19Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlpwbVVqRDdPaThtcUtSNzFCSXZmOGMyTmNJUlhmcXNyRFdaVHVLV29KeTBQWHRmdTNzVExsTXhsSkNha3NnREtfdFBWRnZpUThZM0ZlaWN3QTQwcWdiTXVQUjVHTnBORlZpVm12RTNwRUI4aUQ2bksxVUZQNVZIeVY2dkE5WkZtR0Zsc3RhVjQ5cjE3WTRBU09nb3Y3NjVr?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year",
    "source": "Yahoo Finance",
    "time": "2026-12-31T14:21:48Z",
@@ -496,15 +531,6 @@
     "FED",
     "RATES",
     "GOLD"
-   ]
-  },
-  {
-   "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-   "source": "CNBC",
-   "time": "2026-12-31T14:00:49Z",
-   "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-   "tags": [
-    "OIL"
    ]
   },
   {
@@ -659,24 +685,6 @@
    "source": "BBC",
    "time": "2026-12-31T12:33:17Z",
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-   "source": "ForexLive",
-   "time": "2026-12-31T12:33:08Z",
-   "link": "https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
-   "source": "WSJ",
-   "time": "2026-12-31T12:32:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJxLUhUOUUwc0RJVWVUajB6VkYwM2hQdS1heDBGYnEzYm5VUl9YTGIzR05mTllWcTVYaHBaaWVUcG53Y3RnRG9pY0J6Szd1eFF2M3dmbFNFbUhlZTRvT0hDcGtJVTJseVVQVG5iV1o3MWxZWDRpcWhJUGZ4TTZIZ1lHdGJPeGtBV2RVQjNFeVVsVi03MFhVNWpIZzJySVBDMHBEblpCalJEZE1RR2lFYnhEUmoxb2RT?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
