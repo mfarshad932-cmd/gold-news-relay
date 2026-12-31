@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:37:33Z",
+ "generatedAt": "2026-12-31T20:06:11Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 10
+   "kept": 11
   },
   "investing_commodities": {
    "http": 200,
@@ -80,44 +80,52 @@
    "kept": 0
   },
   "gn_gold": {
-   "http": 200,
-   "items": 28,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_fed": {
-   "http": 200,
-   "items": 29,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_tariff": {
-   "http": 200,
-   "items": 35,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_war": {
-   "http": 200,
-   "items": 42,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_sanctions": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_yields": {
-   "http": 200,
-   "items": 18,
-   "kept": 12
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_oil": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 503,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 503"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +133,15 @@
   }
  },
  "items": [
+  {
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "source": "BBC",
+   "time": "2026-12-31T20:05:30Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
    "source": "Bloomberg.com",
@@ -168,6 +185,16 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHhDMlF1VjNaT1RiRWQ5V3VqeUhQMUVfWVlsMkZjOW85ai1QSy1MNkRQNEo2TExFMzB4UmV5WkNsSWhpSlFwSHlHbXFCZ2xqdFJvYW9uUnF3N2N1eU9kZ3dOUUU4RDMzVVN6V1V4TktsT0J1Q2NXYjZwOFg0emhLcTFKbXhEakZDVzNxdlNTdkxkYmItRlZJNGMwX3JzU1IyZ2dIaFhmRUoxa0puQS1adlhkT1HSAboBQVVfeXFMTjZKaGVXM0VYZ1U4NjBGOVFJU0Z0NkoyblhfTDNSQlVDa0lfT0tCN2ZHVVFSdWVsbWRpZnV4cjdpU01ISk1ONmkyWm1GU0J3dVFNVHludzFhOUNVN1kwcm1JSzBPUlRxbVdzVy1LczR3T3BTRXhKY25lamFMeER2eERVZmZkaTVHQmJOeW95bGduV1ItQmR4TkQ5c01seTA3c1ZfTlA3MmVYSXdrVWJNVHVnU2xUOHJCN1p3?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+   "source": "ForexLive",
+   "time": "2026-12-31T19:10:53Z",
+   "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+   "tags": [
+    "FED",
+    "YIELDS"
    ]
   },
   {
@@ -661,24 +688,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump sends war powers notification on Cuba to Congress",
-   "source": "NBC News",
-   "time": "2026-12-31T15:47:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2RwRER0NzJkRGFfZHdhaFVDYzF2T041bnFTRUxPZ0l1bXZfcHZIQXZpekdTZmlrQWFIUGRfQm5SLWJLYzZPbWhJT1d5WUx4YlVQUjNKcW5EUk1PdUh5dV9UamhtZmlUM2x5OTc2c2FWcTBtdHR4UVZULWsyRjJ4dDBkZ3Q0T2R4LTJFdDhPX2N4NS01bzc2SHQwXy12Vm55cFAwelBiNnI?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Copper’s Tariff Rally: The Charts Knew Before the News",
-   "source": "Investing.com",
-   "time": "2026-12-31T15:45:00Z",
-   "link": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
