@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:31:39Z",
+ "generatedAt": "2026-12-31T12:59:58Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,12 +52,12 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 7
+   "kept": 9
   },
   "bbc_business": {
    "http": 200,
@@ -66,13 +66,13 @@
   },
   "bbc_world": {
    "http": 200,
-   "items": 32,
-   "kept": 3
+   "items": 33,
+   "kept": 4
   },
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 5
+   "kept": 6
   },
   "whitehouse": {
    "http": 200,
@@ -86,7 +86,7 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 35,
+   "items": 36,
    "kept": 12
   },
   "gn_tariff": {
@@ -96,23 +96,23 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 50,
+   "items": 51,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_yields": {
    "http": 200,
-   "items": 18,
+   "items": 19,
    "kept": 12
   },
   "gn_oil": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 6,
+   "kept": 6
   },
   "gn_cbgold": {
    "http": 200,
@@ -126,6 +126,34 @@
  },
  "items": [
   {
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "source": "CNBC",
+   "time": "2026-12-31T12:52:18Z",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
+   "source": "Barron's",
+   "time": "2026-12-31T12:35:00Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5",
+   "tags": [
+    "YIELDS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "source": "BBC",
+   "time": "2026-12-31T12:33:17Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
    "source": "CNBC",
    "time": "2026-12-31T12:29:06Z",
@@ -135,12 +163,39 @@
    ]
   },
   {
-   "title": "Iran says scientists assassinated: Israel’s history of killings",
+   "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+   "source": "Al Jazeera",
+   "time": "2026-12-31T12:29:02Z",
+   "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "source": "Bloomberg.com",
+   "time": "2026-12-31T12:25:16Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXdCLWFQOHF4ams3WnNud194anpxMjNfbU84N1Q1eE9aVkNNVV9zYjVySUNoT2ZfNUhrdE5OVmtCUFhabE9VaFNOaTdrNXdycENMNTNTbVRZSTJDVlZxRzhLMVF6endkdHc5Q0RpaGZZdnYtOXI0WTJ2Z3lDckc2OUI5cklYY2F5VjdjUjhhZVpBRk51cE9NeldURVptLXJoNGdoYmR0YTI2WGZFMzBJaXVB?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
    "source": "Al Jazeera",
    "time": "2026-12-31T12:22:07Z",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLThPVjFMT1ZPdFl4bkc2N0RMZjZOR1NWZFRrcGNiUm1FVlpIajAzRkV6anBGWnp0UTVmRmV0XzVicXJhX05sdHg3bGx2VWpUcmdNRUdaZmljZ1pRWDNFWjRWamFlRnVybDJvc3NfYmlfaTh4TmYwZk1HRkhwQ1pUbW5XRUo0LWJSYUU1QXhINm5IVTkzRmJjUGxRWWp4UVphcUF3RlZodnNCNW8zdWZzOXpjRXVMQdIBuwFBVV95cUxNQmFtVl8wazJfcm9OZ1d1ZmZuMlZxOWMyWDhRaXlXX3RjUE56RXdwRjU0ZWY1VUZhU0VKYjU1SmM5bWZ6ZHdJMmtJbmtIcF9FM3hTWUlYNTdQdzBHTW9FOWtPN2kwSVl0Um9jNTFYX2ExOG5FZ1lNdDV5Q3VVUklxSFcyb0ljQXZ2TVBoaUdUTzNlMzg3c2ZYTWR4NWs2b29waS1UYjFyeUxnUTZzTXQzLXFXTkNXWXVJQzlj?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER)",
+   "source": "Seeking Alpha",
+   "time": "2026-12-31T12:20:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHRyUlh5Qk5ta1B6dUt6Yy1hOFJwVnp6U3ZlYU5kaVFFVEJZaTRGdEVDZlNadDBsVFM3WEV3YXhXaXBWbWdjRlFrSDFtUC1YWmtFOW5NOEF3R0N2amhUbGZVQ3F6dG5yV2gxM1E0aFhuQ2ZSbzRtLVVyWURkSlpZbHFBTHJEWkpHZkU3Z1I5aDY0LXJzMDJXYkRnTzJ0aGp4OTQwcmVxVW9NUXFOM3p2YXg0QnYzeUVETUlrOVJNVnBsYkk?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -205,6 +260,17 @@
    ]
   },
   {
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+   "source": "Bloomberg.com",
+   "time": "2026-12-31T11:45:37Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
+   "tags": [
+    "RATES",
+    "GEOPOLITICS",
+    "GOLD"
+   ]
+  },
+  {
    "title": "Silver (XAG) Forecast: Silver Rally Defies Stronger Dollar and Higher Yields",
    "source": "FXEmpire",
    "time": "2026-12-31T11:42:14Z",
@@ -242,6 +308,15 @@
    ]
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff By Reuters",
+   "source": "Investing.com",
+   "time": "2026-12-31T11:29:04Z",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDBPV0xuOFBUbmxVX05yeVBKR3E3X1c5R21jaUhnclQ2c0R0QWNxSHZoVVYwLTJ1VDdoMklOU256S1BqOFNsT0FpVVVKMzA3SUdUVkdKOVJoVnk0SXJVSHI3WGFUcm40Y1hYUnV4SnpRdENRY01qSGZSc0xmQjFTZXFtM0hobk1heWtnaXFxSS04bVBab2RoMUJNRklhSTdlZjdfQk1PSDhMMk1fMnhiYzQ2dXRydVc3ejVYRjlKUE9fbWpJak5KOU1USQ?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
    "source": "BBC",
    "time": "2026-12-31T11:25:36Z",
@@ -257,6 +332,16 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "At China summit, Trump calls Putin 'my friend' amid Ukraine war",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-31T11:25:06Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNoSzcxZmxzUHozZl9pd0I2ZF84bklmMjJHQVo4Vk1CWENZdWlhaXVYcE5ndXdoUmxwc3FWWGJFM1dLN2QwakE5cHN3NXhIeHVoU0RFT0l3Vk94WHhRTDBFV0ZYVlhRc29TLVpkX1BoV1Q4M0JBQ2VaQzhGTWV5WVB6SXZVNkZET1BDeDlUN0NGYWIzNF9QcVk1R2lRUFJ6bDdtQnpn0gGrAUFVX3lxTE9tUzNoaTJpa0tpSmFlQ09wZk13Qng2SlJXX2d2NldEYVdxdm5kQ09FTWRWWG5ycjdSNmxmU1VfUlA0eUZPb1ptanBxaGc1MEV6S3M5amxqRUlhMG95VE9FQmxLdVhja25lcWtsbFQxQXd1Nzlfdm5DOEhQNkpzdHV2R2JiVmtvbkRFSlJNOE9FSXROdHVuSVo1SUZSeXNfSVhsdFJKYkhjcnhtVQ?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "CHINA"
    ]
   },
   {
@@ -563,6 +648,13 @@
    ]
   },
   {
+   "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List",
+   "source": "TradingView",
+   "time": "2026-12-31T10:27:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSlJzNFdLQVhWeUstNUNqbGZBRzBMcnRCT3NFNFVyYnJCU2tNaU5Hd0NidWNiNHVSWGhCTTB2RGdaMU0wNkZRODlBZzJoRjlQWGZyZy1xOHo0MmNaLUFuZV9zZUN1S2I5OV82bDdNOUN2UDU0cDJFdldxV2pUVGJaMlppancxcEc2TDdzYXpyOUctc0hHeXlGdDBpTDR4cmhwZWJ1STV4MGZNbmx3RmpEbFBkMFpmMFpsWHFGUGFWazhaQQ?oc=5",
+   "tags": []
+  },
+  {
    "title": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2026-12-31T10:25:51Z",
@@ -579,96 +671,6 @@
    "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-   "source": "Al Jazeera",
-   "time": "2026-12-31T10:12:59Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUwxbG1UWXVSamJaR1RIMVZ6ckZydkMweGtEVFFrV3FjNkI3M2dzTnltV01VWWx4RS1oQlBSWV9OdHU2QldoVjlsNnZxcllkcGw0QVl0QXRvTnRHdXpOR0VFX0t0QVU5a202Tm1Ca2ZZcjM1U1YxS1NzQkpRUzhJeDZUNi1Ta1lXQUdtZkpUMUJlOGpUNFc4RGhQQzNUVlprd3FFM0xFLW41RFJTXzhwQ2ZKVldlRUtNbWp3SFJJSdIBxAFBVV95cUxNbXh2cEtxdHQ3ZHRyNW9MSHgzelp0UWNwbHZLTkhzUFFCaWdMbFRZMVFjcHpwVjRwMHhsT21hQUpIWXUxdk1ibFFMWG9CeXNGd1BSRGNDMG9CbUxZa3haZVlSZjF5VzhtUThCSjJxN05HVWxCXzZib0x0a2VaZlM4V0gzVl85S040SGd6QXVpVzloVkN5NUs0aFU5dXhBbjZLdHk0RUYwTmRRWjFhdEJEVEhkdDFBT1BGVXRleXZ4OTF5cVIy?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Copper Price Surge Masks the Real Economics of Trump’s 15% Tariff",
-   "source": "Investing.com Nigeria",
-   "time": "2026-12-31T10:11:25Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnVQVm15bG56a3ZsaXRGcHkwNVJVV2hGOTc3YlpRVUVTdDc3dkF1azEybkV3aVFOV0pWbWYwTzd1dHZtZDBxR0tjQjJxcDZrU3Z5VXNXSDVOY0Q0Wm1RWkdRZWthZmhxU2JYd0Z4YldqQkN5YXU3bmc0TXBjV0N2VnlCN3dSRWh5SFhWbmJnZ0hwZ2NNNmpldER5T0dnNkxIdFRiOTJ5RQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
-   "source": "Al Jazeera",
-   "time": "2026-12-31T10:07:30Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Pentagon lowers count of Iran war dead and wounded, sparking questions and outrage",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2026-12-31T10:01:58Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1BwUjctMk8yVXY0LVVRRjB3eW1ENUVYYjFzWkNyMWVIOWpNVzBEeTNaQzU5M2pDWEE1ZXRJb2g2WGk2a1ZMT0hEbnhtV3lZRmsxTzhaSFFTckxTWmM2ZUVZWmVkaWVkbDZVak9vSGl6b3dMNk5UdnBjOHZZM1phbEZwbS1MTHhxVEItb2gyZ2FDYVpfaTJBSzZ30gGfAUFVX3lxTE1fLUdKUGQ3NTBmZzZnSkduVmJkc3V0d3FtX2ZnWkhzaVZQUHp5LXlTT0tackNubUt4ZFFDUlA3NGlNVGFoQ3ZJeWltR3lCX3VHVXlibl9zVThCQ3BaSUllamM2NmdUeGN6UzdKWE8zZ2NuLXlJMUdWUUNfcHhmWC1ZV2pmdko2cHFDRjd4ZUFYdWxUaU1BN0IzOVBXZjhiOA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "How a looming hard-right wave could threaten Europe’s post-war order",
-   "source": "NBC News",
-   "time": "2026-12-31T10:00:41Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUklwOUF6eF9wQnkzNENEWC1RYUliUy1OZDZPLWpLdElxUF92X3pCcnYySHBpTG5fdDdYRm1ndWZYdnc0Rm82NVQ4ZXg1TlVsU2EtQlFlRlYyaHRld2xpWm54eHdPOGVpWU52V25oSjRTR0hDZHo5MkNldDVMRkJKN1hxdUsyaXJzSl9WM0hUNmdPZVcwcWlrcC1oRjJqeG9lN3hTb3A4SXI1Y2I1ZlNXWXpJU1AzQQ?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "In a Washington Suburb, an End to a War Over Décor",
-   "source": "The New York Times",
-   "time": "2026-12-31T10:00:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVU1HeV9PYk5hOVV1cGk1TkFuaGRmQ2RtcFgwMEM1bGl5aE82OEJCbGkxNjgzalQzMkg2MDd6NldMenJoRDlTUHlRZzFGOXI2czRwQjFVYnNJUkZ3cXRwSTBzY2x5Nkp1ZGRiSnc5TWhXc1hIbFBJVUZJeFhjRlVtYWRiWXhwWW1x?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-   "source": "The Guardian",
-   "time": "2026-12-31T10:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTURFOVdYOTdxUy03VVVFbDNyQVNuWDhpR3ZjLWxONHpud1BHNHIyVlF4YWd0MXo0REt3T1FtY1BCcWFfWF9uMEdfMkpvZkZXOFhnZTc4ZWo0T0thVmtvd2FySjJuaGtYSlJpLVlXTmxST2dRSThqRHIyZTNrRkFjY3JFMzhrUkRqN2lMZDdzSklVWm4wdnc1WDRfamM3eVUtM25NZ1Y4aFRRYVpQS1IwMFJ0bDJTOXM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-   "source": "MarketWatch",
-   "time": "2026-12-31T09:59:00Z",
-   "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Copper surges after Trump imposes new tariff",
-   "source": "Financial Times",
-   "time": "2026-12-31T09:57:46Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "source": "NPR",
-   "time": "2026-12-31T09:56:52Z",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WjV0VHJUNy1FclozRWNrU3RvdDdHWElLRVZnSzhENWE0Sy1RbFNORU5xbldSVzhVa2RGQzF2eFNxeFh0VEw5T2pHbV9VMzRlZTRtWEw5bzZJYTVwajVRZ242eDd2U0JYOEViZW90cmdtVEpkM3c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
