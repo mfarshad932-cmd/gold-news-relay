@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:03:21Z",
+ "generatedAt": "2026-12-31T12:31:39Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -42,7 +42,7 @@
   "investing_commodities": {
    "http": 200,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   "investing_news": {
    "http": 200,
@@ -57,7 +57,7 @@
   "cnbc": {
    "http": 200,
    "items": 30,
-   "kept": 6
+   "kept": 7
   },
   "bbc_business": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 5
   },
   "whitehouse": {
    "http": 200,
@@ -81,22 +81,22 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 26,
+   "items": 27,
    "kept": 12
   },
   "gn_fed": {
    "http": 200,
-   "items": 34,
+   "items": 35,
    "kept": 12
   },
   "gn_tariff": {
    "http": 200,
-   "items": 39,
+   "items": 41,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 45,
+   "items": 50,
    "kept": 12
   },
   "gn_sanctions": {
@@ -106,7 +106,7 @@
   },
   "gn_yields": {
    "http": 200,
-   "items": 20,
+   "items": 18,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +126,60 @@
  },
  "items": [
   {
+   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+   "source": "CNBC",
+   "time": "2026-12-31T12:29:06Z",
+   "link": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran says scientists assassinated: Israel’s history of killings",
+   "source": "Al Jazeera",
+   "time": "2026-12-31T12:22:07Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLThPVjFMT1ZPdFl4bkc2N0RMZjZOR1NWZFRrcGNiUm1FVlpIajAzRkV6anBGWnp0UTVmRmV0XzVicXJhX05sdHg3bGx2VWpUcmdNRUdaZmljZ1pRWDNFWjRWamFlRnVybDJvc3NfYmlfaTh4TmYwZk1HRkhwQ1pUbW5XRUo0LWJSYUU1QXhINm5IVTkzRmJjUGxRWWp4UVphcUF3RlZodnNCNW8zdWZzOXpjRXVMQdIBuwFBVV95cUxNQmFtVl8wazJfcm9OZ1d1ZmZuMlZxOWMyWDhRaXlXX3RjUE56RXdwRjU0ZWY1VUZhU0VKYjU1SmM5bWZ6ZHdJMmtJbmtIcF9FM3hTWUlYNTdQdzBHTW9FOWtPN2kwSVl0Um9jNTFYX2ExOG5FZ1lNdDV5Q3VVUklxSFcyb0ljQXZ2TVBoaUdUTzNlMzg3c2ZYTWR4NWs2b29waS1UYjFyeUxnUTZzTXQzLXFXTkNXWXVJQzlj?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Iran says scientists assassinated: How Israel carried out killings in Iran",
+   "source": "Al Jazeera",
+   "time": "2026-12-31T12:12:55Z",
+   "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "FDD's Richard Goldberg breaks down Iran war latest as reports say Trump mulling new strikes",
+   "source": "CNBC",
+   "time": "2026-12-31T12:03:12Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3Q4aEc1MUl6bi0wUGtyZXExdFB3QWNUYWpyNXVJVm04Y015NWlJeUh6RzJxcnNDenhZalZQNjFSWmZxTlB6bDlOcmdTUzB4ajV3bXJyVE8tZkpES2dLenJJZmYteFhoQ0Q5Y29iNmkxT0xaSW1kV180QWVRc2hKQVlkTUhwRUZpcXd0bGE0dVBtdlpNRS03Vi01VUhGSUJkaXhmbERzSEZMVmdzSkhJT1NJYlNXQTlnTC1faEh1Y2tuQW42ank0dGFlUkphZw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "source": "Yahoo Finance",
+   "time": "2026-12-31T12:02:03Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWkN1MGJSTnZvZ1hWdnFlOG1qeFN0T3gwZS1OUk8zcENQeFBubU4tTFFJOThfTF9pWWdRUWM2bFdQTVk2bFBRZWZpcFA4cGVyLXRHTXFTMU9fYkU3QWlEUXZWN0hFaXZ6cUdwaG1KNWpud2U5Y3VEcHdZSWtlLTdzV3psdUpPZVZKWE04UlVLYTZFckR5R2UzN3pjZENpLS1m?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
+   "title": "Supremex Inc. (SXP) Suspends $0.05 Quarterly Dividend Amid Tariff Pressure",
+   "source": "TradingView",
+   "time": "2026-12-31T12:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcXhFa0U3ZF9BQXQ5VjZKel9RU3ZMT1hGT2NaYmZnQnRTVzQ3al8xem80MjFFdnZ2UG1zT0RfS3F5NXBfSmFYMkJrWFhCSTIwcDJwU2d5eER2Yk1RQ0hNeEl1UUdUNEM5eTVVTzZjZ3hWN3phOHVRSkU4Ukt1WnZYR0dLeWhjOU5YRFFHQlFaeFNxOFV3RWVpUERNYlpELUhPSVROekVxUzJxcjFRcTdNbXFyOHlWRmZHMWxxaHUwSnR3MUY2cHI0YXBJSEw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Gold On Track For Worst Year Since 2013 As Silver Plunges Two-Thirds From Record High",
    "source": "Forbes Middle East",
    "time": "2026-12-31T11:56:20Z",
@@ -142,6 +196,15 @@
    "tags": []
   },
   {
+   "title": "US Copper Tariffs Deepen Global Supply Divide",
+   "source": "Investing.com",
+   "time": "2026-12-31T11:51:00Z",
+   "link": "https://www.investing.com/analysis/us-copper-tariffs-deepen-global-supply-divide-200694506",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Silver (XAG) Forecast: Silver Rally Defies Stronger Dollar and Higher Yields",
    "source": "FXEmpire",
    "time": "2026-12-31T11:42:14Z",
@@ -149,6 +212,15 @@
    "tags": [
     "USD",
     "YIELDS"
+   ]
+  },
+  {
+   "title": "FCX Stock Tracks Best Session In Over 20 Months After Trump’s Copper Tariff, But This Analyst Warns Of Severe Supply Imbalance",
+   "source": "TradingView",
+   "time": "2026-12-31T11:39:31Z",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMTJfXzRNUmREa2pYdG9xZk1yVVBwRUZLVDlja1E1cS1XaFpJUVl2ejRGU1JaMXhFX3FTZ3cyakxKTEZ2S0MwaENIdVJVUEZfWV9ucWF2ZjU2SXJ4cVVVYzNtaHBFbjQ5dy03ZXNBeEVsbmZmVzY4djkxVGlfM3dTT3FVU0o0amdocHIzUUUtSFd4UnRKSzYwMEVoWjl2R2dQVG9zV29vdVRjV1BkY1NTWkFXQk9rUy1CU1lvbmNaMmh4TlNDTzRnSWI2REI4SnF1T3g2czkyb1F5NFlJR0ZiY1k2NHZVX21ELXFXcHVXaWd5ZlBmX3RzQnY1NEdQS3lrN0hfYWRXdm9PNXhBemw5b2RHUE4?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -161,10 +233,28 @@
    ]
   },
   {
+   "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
+   "source": "WSJ",
+   "time": "2026-12-31T11:34:11Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXJxLUhUOUUwc0RJVWVUajB6VkYwM2hQdS1heDBGYnEzYm5VUl9YTGIzR05mTllWcTVYaHBaaWVUcG53Y3RnRG9pY0J6Szd1eFF2M3dmbFNFbUhlZTRvT0hDcGtJVTJseVVQVG5iV1o3MWxZWDRpcWhJUGZ4TTZIZ1lHdGJPeGtBV2RVQjNFeVVsVi03MFhVNWpIZzJySVBDMHBEblpCalJEZE1RR2lFYnhEUmoxb2RT?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
    "source": "BBC",
    "time": "2026-12-31T11:25:36Z",
    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Russia-Ukraine war: New year ceasefire appears to hold",
+   "source": "BBC",
+   "time": "2026-12-31T11:25:36Z",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -184,6 +274,15 @@
    "tags": [
     "YIELDS",
     "OIL"
+   ]
+  },
+  {
+   "title": "Copper Jumps After U.S. Imposes New Tariff",
+   "source": "WSJ",
+   "time": "2026-12-31T11:15:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -224,6 +323,15 @@
    ]
   },
   {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "source": "Reuters",
+   "time": "2026-12-31T11:10:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Fed tightening sets gold for worst year since 2013",
    "source": "Reuters",
    "time": "2026-12-31T11:08:16Z",
@@ -231,6 +339,16 @@
    "tags": [
     "FED",
     "GOLD"
+   ]
+  },
+  {
+   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-31T11:06:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
    ]
   },
   {
@@ -298,12 +416,21 @@
    ]
   },
   {
-   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+   "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
    "source": "Reuters",
-   "time": "2026-12-31T10:56:02Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "time": "2026-12-31T10:56:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2026-12-31T10:56:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -313,6 +440,15 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamEzZllsN2d6cGx4TVFPV2dvV05SWnRZeXVpcE1XNzJZUS1saXBDb1d3M2MyQk1TS3djX2dob29oU1NvY2c4bF94RVNYS1Z3NnBUSHBNSWJIZGtweHJfREZiVnZZak1UOXN1Unp0QTVHb2N6b3lreWFZWHlBdVJnZzJzMzR4X2tnbVdFbUNR?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+   "source": "Reuters",
+   "time": "2026-12-31T10:46:36Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
+   "tags": [
+    "SANCTIONS"
    ]
   },
   {
@@ -446,15 +582,6 @@
    ]
   },
   {
-   "title": "Trump hits refined copper imports with 15% import tariff",
-   "source": "Reuters",
-   "time": "2026-12-31T10:13:46Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
    "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
    "source": "Al Jazeera",
    "time": "2026-12-31T10:12:59Z",
@@ -542,137 +669,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90WjV0VHJUNy1FclozRWNrU3RvdDdHWElLRVZnSzhENWE0Sy1RbFNORU5xbldSVzhVa2RGQzF2eFNxeFh0VEw5T2pHbV9VMzRlZTRtWEw5bzZJYTVwajVRZ242eDd2U0JYOEViZW90cmdtVEpkM3c?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
-   "source": "Seeking Alpha",
-   "time": "2026-12-31T09:50:51Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVYNnhTQW5oU3pNcC1VYXF2aklGMUc5U1VPRzkxOVJrQ0h6WUJCNkpKQjJDdzgyeUk0aEE1WmJhYUdoR2dBU1h0NTY5WTc5azFSV2JwSk1sT0pldmVLT3lsWVk1Ymhsb1prWXhjaFhCZ19PQ3dockZEMkFJWVhpb2tJVl82cTBnVDE3TERCeTk3YzBHRExZbjJNakpscHE5UWRmd3pQcE9IWFFG?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Russia and Ukraine set to begin temporary ceasefire",
-   "source": "NPR",
-   "time": "2026-12-31T09:47:52Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjhsamlQcFZmdmZYVFJoUENpWTAwNXl2SHQ1aVFVOXlmNG9uUENkODRlVjZUNS1EUWFmUk4yWjFBbFZRblRPdkx6OE84ZkQ0dV8xdnc0Y3hwYlEyYVZiVzZKZVFNQ1d3QVJYX1RMdnRlaUlKSGhEVUR0QVVoZW0wQnNGbDN4Q1RXRm11cmVqZmZTd0trX3VKVnd5czE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Amid fears of war with Iran: Two Israeli cities open bomb shelters for weekend",
-   "source": "The Jerusalem Post",
-   "time": "2026-12-31T09:43:25Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83S0Z4d3Z0ZGhsaVJqS09aQWIyLVJDVS1qdXQwOTVweFVnRG54N29odnFBbWxvUS13aVlKclBQb3hMQVBsT19BczYxWXNYa0JzTXgtNFhtTjBCOWNORzFCcmJvekt3ZHM1QlctOElB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:b850d6093094b:0",
-   "source": "TradingView",
-   "time": "2026-12-31T09:40:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQVgxTnJqM0NuNUpBVDF6VVBTQ0luRFJxNnBmQnBOb2hxN3BOLVQxcFBkcExuaHBDV3NRc3dsM3FEeTFHaDEyamJtNE82WjE4MVBUbTNQQjltLWFiRzBWc2FsVHBXMGc?oc=5",
-   "tags": [
-    "GOLD"
-   ]
-  },
-  {
-   "title": "$80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents",
-   "source": "FXStreet",
-   "time": "2026-12-31T09:35:06Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMi1Zd202M2pnYkMzb04xT0R3UGlpSjJtWEY0b1h4NG9VdG5rb3NKTDNUQmE2Qm0tWjc1ZHozdWZDSGYwQmJqdlFnalQ2ZzFpX2VFcmxpdHMycy1qZkhEQ1hyaG43Q05INVprbFYyejhBTThfdlU4ZEtVNmRDZmdiZWNCVUM0Q182c0hzZ2c3OE9DS3Z5OG1hU2duQkRmVmdjaGVUVUtSbGNvMU5La0c4M1lQN2VicVFOdUdVbg?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Treasury Rates Today: December 30, 2026",
-   "source": "Forbes",
-   "time": "2026-12-31T09:33:36Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-   "tags": []
-  },
-  {
-   "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
-   "source": "WSJ",
-   "time": "2026-12-31T09:31:39Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30",
-   "source": "FXEmpire",
-   "time": "2026-12-31T09:24:13Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
-   "tags": [
-    "TARIFF",
-    "GOLD"
-   ]
-  },
-  {
-   "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-   "source": "Reuters",
-   "time": "2026-12-31T09:20:04Z",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
-   "tags": [
-    "SANCTIONS"
-   ]
-  },
-  {
-   "title": "Trump imposes 15% import duty on refined copper from January 1 By Reuters",
-   "source": "Investing.com",
-   "time": "2026-12-31T09:11:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDBPV0xuOFBUbmxVX05yeVBKR3E3X1c5R21jaUhnclQ2c0R0QWNxSHZoVVYwLTJ1VDdoMklOU256S1BqOFNsT0FpVVVKMzA3SUdUVkdKOVJoVnk0SXJVSHI3WGFUcm40Y1hYUnV4SnpRdENRY01qSGZSc0xmQjFTZXFtM0hobk1heWtnaXFxSS04bVBab2RoMUJNRklhSTdlZjdfQk1PSDhMMk1fMnhiYzQ2dXRydVc3ejVYRjlKUE9fbWpJak5KOU1USQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Iron Dome completes test incorporating ‘lessons from war, new capabilities’",
-   "source": "The Times of Israel",
-   "time": "2026-12-31T09:06:17Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2dMZE9UbHdyNEU5NEFCTWViaUItTzNabW8zYUJHRmF0SnU3aURkNVQyZE16NUFwV3VQcEw1bTBNTlcxbzFEemxnTTNVVmxrYkNMRk9QaGtrZHhscmdPS0pjNE5sbm1jby16aThCZ2duQU9sSWstVFhfZE42LUZMQUVmTWVpN1k0SWlTdjg0WWlwbnNLU2xhUV83b3lfVzdaeEZ6LVdPT1RZRmJVdlY2TXJoNjBpRDlsT2c?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "source": "CNBC",
-   "time": "2026-12-31T08:59:05Z",
-   "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "tags": [
-    "YIELDS",
-    "GEOPOLITICS",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-   "source": "Bloomberg.com",
-   "time": "2026-12-31T08:57:11Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF",
-    "OIL"
-   ]
-  },
-  {
-   "title": "Miners lead FTSE 100 as copper prices soar on Trump tariffs",
-   "source": "Yahoo Finance UK",
-   "time": "2026-12-31T08:57:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWhCMjAwaGZON0tIWW95d3JCUHROcWE2UjRjQ2lGTF8xQVhYcjVyaFNKeF9kcTB6TXVodFdoVzRGVFlPSmFiM0ZKLUtucXJscGJ5emNMaEF0dnQ5SC1wcDNxV00zanZnT3JzZTltNldPRG51Vm9YOVcwMFNReE9XeExR?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
