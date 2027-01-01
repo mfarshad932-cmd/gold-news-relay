@@ -1,13 +1,12 @@
 {
- "generatedAt": "2027-01-01T06:01:19Z",
+ "generatedAt": "2027-01-01T06:29:53Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 1
   },
   "fed_monetary": {
    "http": 200,
@@ -62,7 +61,7 @@
   },
   "bbc_business": {
    "http": 200,
-   "items": 49,
+   "items": 50,
    "kept": 3
   },
   "bbc_world": {
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -92,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 50,
+   "items": 51,
    "kept": 12
   },
   "gn_war": {
@@ -112,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 4,
+   "kept": 4
   },
   "gn_cbgold": {
    "http": 200,
@@ -127,11 +126,48 @@
  },
  "items": [
   {
+   "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bearish Trend Persists",
+   "source": "FXEmpire",
+   "time": "2027-01-01T06:08:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1luQTRSdGJwRWdwc3hLLUc1djE0RlVrOGFOS0tLQ29MM2FLY1J1b0lVa1RsblhXU1BpX0F2NENQUmZjQ2xBZms4ZzFKOU1jVXhzTlBYX29VNDRyelpkMWNXaG9paUZSTkIwNVZRMlVsZHFsbmVlRXA5YU9RZUFJdUdORDV6SFBlZEN2Q2dFa21VWDkydS02ZTdjVzYzVlpvanh0V05VTTVrRXdfVkduZVNKTHlQcE1JS3c?oc=5",
+   "tags": [
+    "USD",
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "source": "Al Jazeera",
+   "time": "2027-01-01T06:04:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHotekR6cC1ydUxwUndHdjdOMlJsaXRKdWI4MXB3bHV5NUJBQnY3cVczMVpMZGxqbWUxOFc3c2w5cUxsdVZ6TmtVVWtkTjI4Z1dKUnp4WEZlQ1RHdG04Z0JkMnQ2ZDF4dl9CZ3kxcDh0OGdtd25HSUpaSTBKSDZXSENjbksxcV9jLXc4akZNR3IxbzVIRThyT3E1bEZvOGpEaWhYQ3JxalBQX21GUk9HOUdwQdIBuAFBVV95cUxPMi1wYV9ZdEFiZVUyLV94VTBoSlJ2UHJZUXY5QlVta2ViNGxPSnlHazVaWmJsVUUwME5nTGliVGlfVXR5T0FqYTA1TTVLZ0pDODZtZ19CckFGUHU2UFpJeXFoU2Y4d2hLNWEwZGUwd1VTS08wWUx3MWRkSG5sSjE2SXAyaC1FZVh4ZWpsZjc3bGF3cFpZZldxb005RkF5eHk0RlN2Z25DZ21JTEF3R3lld0xUUFgxdk1P?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Putin hails war effort as Russians wish for peace",
+   "source": "Al Jazeera",
+   "time": "2027-01-01T06:01:41Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlZfZ0hEa0V5QVY0Y0JrZXVEUzVFUmFUcDNTR3Q5MnVqbFplNGludFlQdm1SZ1FoX2U3b19QNDJhUHJweTFEU0hMejFzMTZLWmQtVkd6X0ZLSXlneTBVUnc4SnE5UXA4LXVUV0pTOThzOEdJMTF3eXhRNVV1R183M0FNVl9DdENLaWJqbE5mOC1GRnFqRnF6Y2VmRTJVaG9p0gGmAUFVX3lxTE5hanNGNHBjSFktdFNwdEFOUmhablp2Rm10dFR5cEdHaTlHaF9pbENJZ2FrcXVhTTZaSDBHam9XNF9Wb3BCemI3UlRJeXBKSWZiYWhnWGtkSGxQNWFpOG5HaEpYTldGNWlTMG5fSVpaUGFiRHhFSElOUk5MYU50UUpfVy15dzV1MlpTVzJvTkp1cWVmX21tVEFEWXZZdUc5bHA0UVpNcmc?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Will 2027 be the year that investors move back to bonds?",
    "source": "Yahoo Finance Australia",
    "time": "2027-01-01T05:20:00Z",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFRBaHNkaFREdEl6ZGZQdVE5NFZRYUtjZC1MTHY2Q2Q1ZEhUdEVsZFROMmYtZ19IbzllUEx5bU1CdWtvZ0o5ODZac1ZmY1kycDBrREFZOGdwUk1LRmV1aG1COVVmck9vWVo2ajFwQmRRYS0tLS1xMnd6LWlWa09vMm5ZcTlfQQ?oc=5",
    "tags": []
+  },
+  {
+   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+   "source": "Bloomberg.com",
+   "time": "2027-01-01T05:04:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
   },
   {
    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
@@ -143,18 +179,9 @@
    ]
   },
   {
-   "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
-   "source": "TradingView",
-   "time": "2027-01-01T04:19:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkF1a2IzVmtCbl82QXp6d2o3SzBUSDB4UU5hSTdySTNZajNqa0g0N3BXQ0Z5QzBidmtLLTJ2ZTdONFNLd0RzaUllNzI2TnBrNUdLSkdIbWxwbGxWVXdIQ2ZVOXZUVHhyTWdHbl93SzlGSzhpVlM4UzRLdWdocXd0OG84endLekxKdlZrMWNQLW96ajFsTXRCd0h6N2s4M0hFSDA5amFKUjFHZVB6aWlCWG0zR05MU2s2Y3ZUVzA1MHBJcFk3enJTYl8tby13ODFEVHNNQlBQR3hQNlU?oc=5",
-   "tags": [
-    "YIELDS"
-   ]
-  },
-  {
    "title": "Gold Rises On Low Level Buying But Records Biggest Annual Decline Since 2013 By Kedia Advisory",
    "source": "Investing.com India",
-   "time": "2027-01-01T04:18:45Z",
+   "time": "2027-01-01T04:23:36Z",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX3c1TDZwbHZnX2pVOVYtVlpPWHRoR2FGQjlwOGxCRkhDeTFydExCbWd4alhta0RScWVZWTFQV1Y0Q2RSR3NEa3BzV0hZOFA0a0NuN0pVTXdEZjE1cFpkN3lmMGFCUDlKSFpuNWI0YWlrVFF6Z3ZPcGNyaE5lazVjUXVDN0ZVOE4xWXJzX3hydzdCemgxV3Z6SVNhbnVPeFYyY0tVajB1NnhKY2Q2Z253bzI5RVVrWVhKYUctNFJOTEpFOXhiMXpMOUcyWQ?oc=5",
    "tags": [
     "CENTRAL_BANK_GOLD",
@@ -162,13 +189,12 @@
    ]
   },
   {
-   "title": "Gold (XAU/USD) Price Forecast: Support Holds as Bearish Trend Persists",
-   "source": "FXEmpire",
-   "time": "2027-01-01T04:16:53Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1luQTRSdGJwRWdwc3hLLUc1djE0RlVrOGFOS0tLQ29MM2FLY1J1b0lVa1RsblhXU1BpX0F2NENQUmZjQ2xBZms4ZzFKOU1jVXhzTlBYX29VNDRyelpkMWNXaG9paUZSTkIwNVZRMlVsZHFsbmVlRXA5YU9RZUFJdUdORDV6SFBlZEN2Q2dFa21VWDkydS02ZTdjVzYzVlpvanh0V05VTTVrRXdfVkduZVNKTHlQcE1JS3c?oc=5",
+   "title": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+   "source": "TradingView",
+   "time": "2027-01-01T04:19:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkF1a2IzVmtCbl82QXp6d2o3SzBUSDB4UU5hSTdySTNZajNqa0g0N3BXQ0Z5QzBidmtLLTJ2ZTdONFNLd0RzaUllNzI2TnBrNUdLSkdIbWxwbGxWVXdIQ2ZVOXZUVHhyTWdHbl93SzlGSzhpVlM4UzRLdWdocXd0OG84endLekxKdlZrMWNQLW96ajFsTXRCd0h6N2s4M0hFSDA5amFKUjFHZVB6aWlCWG0zR05MU2s2Y3ZUVzA1MHBJcFk3enJTYl8tby13ODFEVHNNQlBQR3hQNlU?oc=5",
    "tags": [
-    "USD",
-    "GOLD"
+    "YIELDS"
    ]
   },
   {
@@ -507,15 +533,6 @@
    ]
   },
   {
-   "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-   "source": "Al Jazeera",
-   "time": "2027-01-01T00:16:17Z",
-   "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "White House looks at using Cold War-era law to punish allies of Cuban government",
    "source": "Politico",
    "time": "2027-01-01T00:14:00Z",
@@ -549,15 +566,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUkp6eldOTG1jRnNPaENWSnVtMW5tc0E0OHgtTjRkckNLbzJEOXphSDRaT2ZhZGtFdXN6d2NXNEhnWHNGQ2xXcE5MYzZheW9OLTF6bWNsT3RQaGxQN3VzNXoxa0Vqa1dPQnFUNllNekpoZw?oc=5",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
-   "source": "Al Jazeera",
-   "time": "2027-01-01T00:00:00Z",
-   "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -669,16 +677,6 @@
    "time": "2026-12-31T22:50:49Z",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
    "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-   "source": "South China Morning Post",
-   "time": "2026-12-31T22:50:16Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd2hPNWZHRV9TNWpmMVZBREFrc19Ndm8wQUN0ZVlOeTJzSkJjUU5MQVJPYllOX3pkSlBhZy1jTkdoVlN6UklMR1FPVy1hOVJIQXNmcGRMdjlGUm9taG5uSUlIUHNuVWtSbXBOUUhPdXpIOFJnR2MyZE12LW9rQTNOZ1FXbFJodjlUaW9wcTZEU3JSTmZpM0VBXy1KWW15cXNxaGlaMVgzNk5SNHBIUWJHWk1sTzBVVXVKVGJqVXhrbm5pNXNrcmROaDV30gHKAUFVX3lxTE5pYkt0bVRDVHpXbUdOZzRxMlM1QWVDU1NmS3J2MjVleXZTOERIaUd4NWFvc0VfWWxpVXdZZDRRdzRYaTVWbEVBR0RZMUoyUzhPNXgyMFJxZGJDZmhwVUJYc0FMeTlfZGZweHE2WGVBNjI2ZVgyN0ZZWUxBVzExendJZ0RobE1HcUZXeURWanhKc2lyRlBCUnRpU2E1MXptVmZsY1V3YlY2QVN2eEJWQ3hBUERERmNwc2JuSmRyZG85bElRZ3otd2NhSmc?oc=5",
-   "tags": [
-    "GEOPOLITICS",
     "TARIFF"
    ]
   }
