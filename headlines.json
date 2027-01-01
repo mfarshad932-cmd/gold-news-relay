@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:33:21Z",
+ "generatedAt": "2027-01-01T23:01:40Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 10,
-   "kept": 10
+   "items": 9,
+   "kept": 9
   },
   "gn_fed": {
    "http": 200,
@@ -91,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 32,
+   "items": 30,
    "kept": 12
   },
   "gn_war": {
@@ -101,13 +101,13 @@
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 5,
-   "kept": 5
+   "items": 6,
+   "kept": 6
   },
   "gn_yields": {
    "http": 200,
-   "items": 6,
-   "kept": 6
+   "items": 5,
+   "kept": 5
   },
   "gn_oil": {
    "http": 200,
@@ -115,9 +115,10 @@
    "kept": 2
   },
   "gn_cbgold": {
-   "http": 200,
-   "items": 5,
-   "kept": 5
+   "http": 429,
+   "items": 0,
+   "kept": 0,
+   "err": "HTTP 429"
   },
   "fed_calendar": {
    "http": 200,
@@ -125,6 +126,24 @@
   }
  },
  "items": [
+  {
+   "title": "U.S. and Israel launch major strikes against Iran",
+   "source": "Axios",
+   "time": "2027-01-01T22:43:30Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "source": "Al Jazeera",
+   "time": "2027-01-01T22:32:50Z",
+   "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "source": "BBC",
@@ -137,10 +156,19 @@
   {
    "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
    "source": "NBC News",
-   "time": "2027-01-01T21:27:00Z",
+   "time": "2027-01-01T22:03:58Z",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
    "tags": [
     "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+   "source": "WSJ",
+   "time": "2027-01-01T21:31:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+   "tags": [
+    "TARIFF"
    ]
   },
   {
@@ -596,15 +624,6 @@
    ]
   },
   {
-   "title": "Iran to host meeting with five regional countries: Why it matters",
-   "source": "Al Jazeera",
-   "time": "2027-01-01T13:22:57Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW42U1U3S2p3UnJHWFlEUll5REpwcE1BRXhjRDM3NlZqMzA4MWhNVE4wclVyV01KazdSQjBGNW5BTlZtbE0wcUpuQW15RjZxcGVpTzRZOXJYaU5OUk1vMU1jV2lGdDNMTzB6WVNOa1pLSEptSVU1NEp1WlAtb0hHcXV4cFRxTEJvZnF3VlNraEhpU3ZVeWtjZVl3a2lWcW5hRVppTkw2b9IBrAFBVV95cUxPZTQ5VVFybFpndUM5YzVaYzFIdW82SXh4STBuLUlrZThmVzRVWV9qcUpmaS1qbDRYRFJvV1dELThObHNraS1hS3QyaVlFOWtVSlBPSjVwSkxxdjRQTl9nUW9YS01TUTVmOWtndzVTbnZVNXBzRnl4OFd5YkxqZ25yMHY1ZTlvY2hZUFZjTVl1RFRxeDlvbmVFWEgwMTdPanREOV9XYTYzdW83QnhH?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Gold Rate 2027 in India: New Year Begins After a Volatile 2026; Will Gold Prices Recover or Fall Further?",
    "source": "theopenpress.in",
    "time": "2027-01-01T13:09:00Z",
@@ -648,24 +667,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREF5RHBBc3hPUXpBbmZoWXpuWnp6YVQtb21zLUU5WUtzdWg2cndkQnJuOW1GUEZCdVNQNERTejFUYWdHVld5Yk1XUjlUT29XYjhnc1dpZDFEa1phVFEwaE5zQmpnSHNFRkRZd2U1dEdtUlFKRFhqU2tKUk5OVE90TlRnYw?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Beyond the Iran war: Can Israel help reshape the Middle East in 2027?",
-   "source": "The Jerusalem Post",
-   "time": "2027-01-01T11:48:26Z",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcjZzcFNUcTF5ZEx3aTUxcVhaREhLSDE2NUFNZ0NUSWVRTGtLc19qUU9yZDByWV9ORWtlYWZMOTBmcFJJai1ia2MzblZuV0RHd1JaWkEwTWRGYVlm?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-   "source": "Financial Times",
-   "time": "2027-01-01T11:00:09Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXhJZlYwRU5BWVNuZ1pNd2hUSGRpTV9NeGRFYmpGTXBKRXVFNi1SVVE4QzFWNWdwNDRVNElXZW5NR3BRY1VyanBHYk5XQXBHeXlVcTgzS2QwTWlXTHZ2Vk50S3lCNlFNdElwMDJ4aElvNVFFRkJhYzFpLU9sS19Va2hxbWw?oc=5",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
