@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:56:30Z",
+ "generatedAt": "2027-01-01T16:24:49Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 11
+   "kept": 10
   },
   "whitehouse": {
    "http": 200,
@@ -86,8 +86,8 @@
   },
   "gn_fed": {
    "http": 200,
-   "items": 8,
-   "kept": 8
+   "items": 7,
+   "kept": 7
   },
   "gn_tariff": {
    "http": 200,
@@ -96,7 +96,7 @@
   },
   "gn_war": {
    "http": 200,
-   "items": 45,
+   "items": 42,
    "kept": 12
   },
   "gn_sanctions": {
@@ -126,6 +126,24 @@
  },
  "items": [
   {
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "source": "BBC",
+   "time": "2027-01-01T16:22:45Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "source": "AP News",
+   "time": "2027-01-01T15:59:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
    "source": "CNBC",
    "time": "2027-01-01T15:49:29Z",
@@ -135,10 +153,10 @@
    ]
   },
   {
-   "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-   "source": "BBC",
-   "time": "2027-01-01T15:39:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "source": "The Guardian",
+   "time": "2027-01-01T15:47:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -250,15 +268,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-   "source": "The Guardian",
-   "time": "2027-01-01T13:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   },
   {
@@ -661,15 +670,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkxGQzNvWnZGYlBSbWpJZ2tQVlB1eFZpQUtVMnJhdWhybE95NlhSTWVJY19lZEdxalhiaUlCTnFoTTVOTGh6NXpGRGtxcGdVRW05N2VQYW9PdF9scjlkYndEbUZTY2dzdm9KOUwtc0VEc1kyNXBhZmR2Z0Y4U0xoam0tQzRydGpETUswbVVEYlBFWjM3SVNWQ2hn?oc=5",
    "tags": [
     "TARIFF"
-   ]
-  },
-  {
-   "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
-   "source": "The Guardian",
-   "time": "2027-01-01T07:47:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
