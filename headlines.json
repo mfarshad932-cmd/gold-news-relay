@@ -1,18 +1,17 @@
 {
- "generatedAt": "2027-01-01T18:46:11Z",
+ "generatedAt": "2027-01-01T19:14:32Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
   "fed_press": {
-   "http": 404,
-   "items": 0,
-   "kept": 0,
-   "err": "HTTP 404"
+   "http": 200,
+   "items": 20,
+   "kept": 0
   },
   "fed_monetary": {
    "http": 200,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   "fed_speeches": {
    "http": 200,
@@ -73,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 9
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -82,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 13,
+   "items": 12,
    "kept": 12
   },
   "gn_fed": {
@@ -92,22 +91,22 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 36,
+   "items": 35,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 41,
+   "items": 40,
    "kept": 12
   },
   "gn_sanctions": {
    "http": 200,
-   "items": 7,
-   "kept": 7
+   "items": 6,
+   "kept": 6
   },
   "gn_yields": {
    "http": 200,
-   "items": 14,
+   "items": 12,
    "kept": 12
   },
   "gn_oil": {
@@ -126,6 +125,15 @@
   }
  },
  "items": [
+  {
+   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+   "source": "Investing.com",
+   "time": "2027-01-01T19:13:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzN2bVF1dERhUUlTYVFIU3pmSjB3am5XS1lhSWNNZ2lSY2tpcTQ4N25NM2RTa0dYUTA2SzdSRGFLaUNjQlhmWFd3dWN3amJQWUxKYi1BYmp3cmJ6WEU4MFZiekdMZHNzc3Ezal9xVExQS0NqQlJ1NlJWTkxPa3FPenp6ckg0Y0NGbjJlNGFCc3lOLWtlWnBLVVFhWjVuazB6ZWlyS3dXSHNxcHJNY0dvVS1tUmhCY1BmUnRHVzI0azJOdw?oc=5",
+   "tags": [
+    "TARIFF"
+   ]
+  },
   {
    "title": "AutoNation Stock and 2 Auto Retailers in Focus After Canada Tariffs",
    "source": "Yahoo Finance",
@@ -326,6 +334,15 @@
    ]
   },
   {
+   "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+   "source": "The New York Times",
+   "time": "2027-01-01T14:22:17Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbC1VbXhONVFlejhLRWpPNzBicGlEUWdPSVdyQ2lKNE5XQWpfY1M5RGhYaDlZM0NBSjlPeWw3b2g2SUZ2RGp1NWJPVm1BazJoNkYzaVU4bllFWGhiQWlBMFFqUFI0cXpDeW15ckNXak5oeVY0U0xxRF9oVXY2R0NnWkNfWDU?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
    "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
    "source": "Al Jazeera",
    "time": "2027-01-01T14:18:30Z",
@@ -465,7 +482,7 @@
   {
    "title": "Where the tariff refund billions are going",
    "source": "Axios",
-   "time": "2027-01-01T12:50:37Z",
+   "time": "2027-01-01T12:53:19Z",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQzdPVTl4NC1NOElVN1JQUEM0UWZOajdvelRaN3FNWHluMENTWFY3WnhyckQ4bXE5WktRNS1nbDluQ1dpM0JCV1RSQVBfQ0VBN3ZublNsbGVDZElWcXNvVl9ySHNadzhET1FwN2l1NGw?oc=5",
    "tags": [
     "TARIFF"
@@ -637,15 +654,6 @@
    ]
   },
   {
-   "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
-   "source": "The New York Times",
-   "time": "2027-01-01T10:00:38Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbC1VbXhONVFlejhLRWpPNzBicGlEUWdPSVdyQ2lKNE5XQWpfY1M5RGhYaDlZM0NBSjlPeWw3b2g2SUZ2RGp1NWJPVm1BazJoNkYzaVU4bllFWGhiQWlBMFFqUFI0cXpDeW15ckNXak5oeVY0U0xxRF9oVXY2R0NnWkNfWDU?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Economy",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "time": "2027-01-01T09:50:53Z",
@@ -659,15 +667,6 @@
    "link": "https://www.investing.com/analysis/2027-metals-outlook-gold-buys-time-copper-buys-capacity-200694519",
    "tags": [
     "GOLD"
-   ]
-  },
-  {
-   "title": "Copper’s Tariff Rally: The Charts Knew Before the News",
-   "source": "Investing.com",
-   "time": "2027-01-01T09:29:00Z",
-   "link": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513",
-   "tags": [
-    "TARIFF"
    ]
   }
  ],
