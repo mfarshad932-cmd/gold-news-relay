@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:54:46Z",
+ "generatedAt": "2027-01-02T01:23:06Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -37,7 +37,7 @@
   "forexlive": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 9
   },
   "investing_commodities": {
    "http": 200,
@@ -52,7 +52,7 @@
   "marketwatch": {
    "http": 200,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   "cnbc": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 8
+   "kept": 7
   },
   "whitehouse": {
    "http": 200,
@@ -81,7 +81,7 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 14,
+   "items": 13,
    "kept": 12
   },
   "gn_fed": {
@@ -91,7 +91,7 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 26,
+   "items": 24,
    "kept": 12
   },
   "gn_war": {
@@ -111,8 +111,8 @@
   },
   "gn_oil": {
    "http": 200,
-   "items": 3,
-   "kept": 3
+   "items": 2,
+   "kept": 2
   },
   "gn_cbgold": {
    "http": 200,
@@ -125,6 +125,52 @@
   }
  },
  "items": [
+  {
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "time": "2027-01-02T01:16:00Z",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "tags": [
+    "GEOPOLITICS",
+    "OIL"
+   ]
+  },
+  {
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "source": "CNBC",
+   "time": "2027-01-02T01:10:11Z",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Home Front Command issues all-clear after Iranian missile volleys; dozens treated for minor injuries amid attacks",
+   "source": "The Times of Israel",
+   "time": "2027-01-02T01:01:39Z",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZFVJakxzclVwWXpzRGQ5QUhLdHV4R1E1Wm83ZER1dTdJOWNJNXlnV0RRRkRKSXdpMlM0TE10enRObkZ0ektfb1FCS0RyMFJYZ0FnUm9ESlVIVHJ1UHZtaG93ZHFyN192STdFaFBrUkNQSUVESkJKVUIxZkxkbFk1MWdjMV9ReVk1YUlTSGZTNkIwclpTNnJSSHFPcWpERnVVZUJJeUNXcjZQV2p1OUdCQ19fUmRnVXoxdmVjYlFQZGIyNXBXRHN4SENUWF9KTXJQTE9XTGdab2FZdWVIcXhWTzVOYXZjZGRIc0NkZ2s2dw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2027-01-02T01:00:03Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLThsaTNLd0R5d1dUTXVMeUktZVlSZzJPOUFhaWFjMVNnOXJXVDh4eHJsZmJ4RDhEcWhaMFVHbXJJY19BXzFFcm9uUTF5eW1WaWY2c1o5VUhsaGQwRTlWbG5semhsSEVVeFNiQjZKSmVJcW93NEJxMHRTX3ZmUUlFdldqV1dvY25sWE9zY0RMb3d5RW1ET0paN9IBngFBVV95cUxNeVJ2YWFLYUJfWGpSX3Zyc250VGlsQzdjU251bmJKcDBZQ1pLTjZONFJWOWNjTG96ZWtCdHUyTW92OFZPemo5dWJ1VWxqYm8wamQzc2VoOWVuVFpuNTlvRmh5NVdlVHlNdzdoc1UxbUZLbndrYWZoeS0tNC1WbkQ0cmpFSmZ5bXFiYndxZE1FdkpRTTJSWDhKNXMyNXd3Zw?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+   "source": "The Hill",
+   "time": "2027-01-02T00:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cFYzUzBqMVVpcWhUNmtGeDI2cm51d2t2dnRnbmpVa3pRV1NwY3oyYkhIRTFtbjliYzB5QVhyQnhKeURiX0NkbC1IYXNhMmVFbDZwc3lVanVyam1KVXlkNWNNYThOVC1QVndNOTBoYXRGenJsN0V3dUhZVdIBgAFBVV95cUxQLVlOa0Z6QjFlLTJMdkYwYVpIc0lOMlJtVDhyQkU4MUItSEk5a0E3Ui1DVE5xNmhPUjV1QWhGVDlhR3RiaWNILTZCNU9reExuUzJyQTFXQ0lvM3J0aTc1RGZCTlRGR0NxbGdlYTdGRTY4aGJieU5ObU1lWlRDcVBVRg?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
   {
    "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
    "source": "Barron's",
@@ -139,15 +185,6 @@
    "source": "Business Insider",
    "time": "2027-01-02T00:37:00Z",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGxMTmNLQW5laFR0MFRKc3A5SkNuNG41VXVlWkFYX0lZZDY3Ti0zVG9HOUNtaVd1YXJVVzFQNXVyT0tkbmxUZnBEZDBIcm9EQ2tDQlVDQjFsdFVUZWtVaGI0WFlfaUxPMHNLamV0VDJQM0pHdENlelh5ZXJobUVGT3k5dkpIdElWNE9mdWlKdUVESUh0YTRGd0FDXzJ6U2xBUjl4a2JVUHM?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "source": "CNBC",
-   "time": "2027-01-02T00:36:02Z",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -211,6 +248,15 @@
    "source": "Axios",
    "time": "2027-01-02T00:18:15Z",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+   "source": "ForexLive",
+   "time": "2027-01-02T00:17:06Z",
+   "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -618,51 +664,6 @@
    "source": "The Guardian",
    "time": "2027-01-01T18:26:00Z",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
-   "source": "The Guardian",
-   "time": "2027-01-01T18:26:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjZZUTkyMDVlWldZRlhiTnFiVFlfdk4wWl9SY2xvVWNKUDZIYUNTd05yOGdhVlRvLVhYUUE0RTQyTV9OYmdTSXc0OTFXSnZfZnVMV21aLUM2ZXV5U1hUVk9ONUtsN0YzQVc1ZWFXTHVGallFM2Q4WWxydlVaY2NLOGpzWTRHTkp0cS1XLV9nTGY0ZUxIM3dBamdtbw?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "source": "The Guardian",
-   "time": "2027-01-01T18:21:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVZWTHhELTQyOXE2Y0JteVpnU3hwckExYnR3OXNTOVJ5ZmlKRzBJYVk2WWFwSkVmOC1PRHZMVGo4WFlvSlA4dTRudjM4eVdMSHJaTElKM01nRVVKeFI2VDV0cGdrUnNoazdmS1B3Wm5HaHRZMXNTSXNkaVE1eGdFYkxSdkVxSlpNaHp4UFBwNDI3cGEtN1VOWTF2ZmhVTXVhRUtTdVR1R2l2WkE?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "AutoNation Stock and 2 Auto Retailers in Focus After Canada Tariffs",
-   "source": "Yahoo Finance",
-   "time": "2027-01-01T18:07:34Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEN1UmdaRkh4M1F1eTBuMUhkYnMxaDV5WUdxOFBGQ19wZEV6VVB3dGFsOEJqMl9JTkk1MXV5MTNQMnpScl9YUnB0ZlNSazVFQUpHSTVqSE1EdE1DY3FmcHo2akwtTldhcDhlbFFsM05RaXE0QnVWXzBKSTBUQV8xOGJ6bUlmdTVfNm90N1RtdGNnb2VGdzA4M1VxeDZDZUE?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "time": "2027-01-01T18:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbUpZaWMtbEx2S0swNXBxV1BodTY2MXVnQ1VTWjB6b25IZ05aS1FHTVlfUmhBQ1I4UnMyQ0xJNUdUQ0d5eUVLOXRoLXotMUR5Q3c5VkxBUFdnWUhsTGdqZ1c5RzFmSENMS1JWTG5zZ0lLXzZadmFKOVpORUxKWFR3WDJuOG5XTHhHRWk0SWU3OGNhSmF1UFNSSGFONFBBaVpuZXVJVnlVdWJ3X0F5SmNWVkJsOHhtMGQ3TFpDbVcyQkNGQTB5SFc0a0kyc2tMZ9IB0wFBVV95cUxNLWxRdllNc0ZTdHlmUXVubEREU0RJU29qSXp2Y0ZYUE5XcG1lOWJjTDVXYy1aOExWRENTSXNxQXlqMzVVdUtwd3ZqZ3c1WGoyME16OUJLLTZCazZiVW1WUGZPaUtqU2ZMZm1WTHZBMU1LcHFCQ0dXQl9Md3psenY2U2pyX0M5R24wd1BSbEFNV3o1OG1MWC1fVGtYLXFlWFlmQXN4NlNOcnlNdm9LbGgzQ1BKVUlXTlktMUptS0pHckdjTkF4dVp4NkxlZnZwMXluVU9Z?oc=5",
-   "tags": [
-    "OIL"
-   ]
-  },
-  {
-   "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-   "source": "The Guardian",
-   "time": "2027-01-01T17:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1A3dndvaUI1eHk1N2lfb2RQM1p3QVhsOEFpcmlaZWFwanhXUG1iMjFhU3pKVWFFQWI5SFZEbVBZalhTaC0wclN2UzlFbVpOZ0RuU0c1dHFoVDBsblRuZUpYSjRVVGZwUndxQjVGc1UtcUF5LWpXdFVvX2ZWNmFfcG40MFNMOHVN?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
