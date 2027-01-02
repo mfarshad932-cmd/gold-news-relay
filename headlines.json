@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:58:19Z",
+ "generatedAt": "2027-01-02T00:26:27Z",
  "count": 60,
  "windowHours": 48,
  "sources": {
@@ -47,7 +47,7 @@
   "investing_news": {
    "http": 200,
    "items": 10,
-   "kept": 4
+   "kept": 3
   },
   "marketwatch": {
    "http": 200,
@@ -72,7 +72,7 @@
   "aljazeera": {
    "http": 200,
    "items": 25,
-   "kept": 4
+   "kept": 8
   },
   "whitehouse": {
    "http": 200,
@@ -81,8 +81,8 @@
   },
   "gn_gold": {
    "http": 200,
-   "items": 11,
-   "kept": 11
+   "items": 12,
+   "kept": 12
   },
   "gn_fed": {
    "http": 200,
@@ -91,12 +91,12 @@
   },
   "gn_tariff": {
    "http": 200,
-   "items": 29,
+   "items": 27,
    "kept": 12
   },
   "gn_war": {
    "http": 200,
-   "items": 48,
+   "items": 44,
    "kept": 12
   },
   "gn_sanctions": {
@@ -128,8 +128,71 @@
   {
    "title": "Trump says the U.S. has launched airstrikes against Iran",
    "source": "CNBC",
-   "time": "2027-01-01T23:57:34Z",
+   "time": "2027-01-02T00:25:40Z",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Democrats, poised for new power, slam fresh Iran strikes",
+   "source": "Axios",
+   "time": "2027-01-02T00:18:15Z",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+   "source": "The Guardian",
+   "time": "2027-01-02T00:12:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Video U.S. hits Iran with missile, aerial and drone strikes, Trump says",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "time": "2027-01-02T00:07:55Z",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OaWpUc0R3M1RHQjdsdFhfRGF2alNjanhnbldXOXEta0xtQkNOWm05dVU0eWJ3RHp1NVRGRHMzcjAzOGROa01jQlowZXM?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "No reports of injuries amid ongoing Iranian missile attacks",
+   "source": "The Times of Israel",
+   "time": "2027-01-02T00:06:39Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWl6aVlsSFpiMWFwLWQ2ZjZwbXk0OEs5TUcxRDRjTFhTMUpzR1RpV1FoMExEVGtxdi1wa3N4aERMdXBzbGlBWFd1MkJ6YnpwUi0za29IUGE3dVFZNkFVaXQ1WFZTSFZuM3dFemV3UmNOWnZfeDdNdjRtMkR4MmEwcTdRVWJvVGxHZHhkNnA1M3A3WU9yUVh0dnB2VGVZV2pLTFpLaXExVWU?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Shanghai and Hong Kong expand efforts on cross-border gold trading ecosystem",
+   "source": "South China Morning Post",
+   "time": "2027-01-02T00:00:15Z",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQek1JS0J3dGFHbDFMRU9raGpzM2JiblFRemFPMS01UThabkFkUGhtNlB1X3dqSlhCSE9nSHNGeTBpOVpQT1JnTkFqVkRkZ25fd0JZUzBBcG1WVGlRU1pGNkxFTEtMek5EREFKTEdRN3Q0al94U1hwMlRUQzYzQURuWGF5ZXVVeWVXa3ZfdXppcWF2VE9nOHE0eWttdU44TFZ5c0k3MGZseXJmZWVMMHctM0w0OEswNTltc0ctSXJiZkxySHY4Vi1tTUh1S1E5eWpkZG1lS24xa9IB1wFBVV95cUxPV1gwMnc3dUYxckllZlEtSFNPbjYxOGtiSi1NazBhUk9wOTYtN0R4N2IzMWVBY1B6eTIzQWZiTVFHbmgzODZEdnFuSndQdmdxTkRQdkpmVlBUYWUyUlU4SXR1VHNrZ3hDQVk4aXU4Y3ZDVFlqVnc0NENjdy1TX3ZxUk8yRHE2QTJaVnFNRFNWakh1Y3drdzh0Um02U2pkd3NQMU9aOWU5UHA3UWxkODk1ZHdCT2NqeV9JbTJlNUt2UE9ib1J5Q25uTXl5aDZMMC15S0Q1S0pDSQ?oc=5",
+   "tags": [
+    "GOLD"
+   ]
+  },
+  {
+   "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+   "source": "Al Jazeera",
+   "time": "2027-01-02T00:00:00Z",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "U.S. and Israel launch major strikes against Iran",
+   "source": "Axios",
+   "time": "2027-01-01T23:57:15Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -142,6 +205,15 @@
    "tags": [
     "GEOPOLITICS",
     "TARIFF"
+   ]
+  },
+  {
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "source": "Reuters",
+   "time": "2027-01-01T23:51:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "tags": [
+    "GEOPOLITICS"
    ]
   },
   {
@@ -163,15 +235,6 @@
    ]
   },
   {
-   "title": "U.S. and Israel launch major strikes against Iran",
-   "source": "Axios",
-   "time": "2027-01-01T23:45:11Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
    "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
    "source": "Al Jazeera",
    "time": "2027-01-01T23:44:39Z",
@@ -185,6 +248,15 @@
    "source": "BBC",
    "time": "2027-01-01T23:42:46Z",
    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "source": "Al Jazeera",
+   "time": "2027-01-01T23:42:40Z",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -248,6 +320,15 @@
    "source": "The Times of Israel",
    "time": "2027-01-01T23:16:39Z",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONm56OWNRTS1Zb1VCeVlKTFl4WmpJN0VaSWdhQzB6WVhfWDY0RTdMSWxYenIyazdqb01TNFJpUUhnTUF4amYyclRWWnFTZGhzb0N5WTFnd1hkWU9Pd2J0SzU3RXY4ZGw0eElxSEdnS2dJREhPZnhoM1UxLXJuQjdOTGJHRWJod2h5QlJqWHd4c01kekw3WHlnMFg5YzlDSmdRUkZtRGJpOVdidUY2WUFsRHdjc1RMazF2RFJGS2ZEYTg4RHNCcVp1aXJmRHlmNXJjY3puTDByR0J1TF9xS1JTcUtGd0t1SnR2TVlvX3VnUUQ?oc=5",
+   "tags": [
+    "GEOPOLITICS"
+   ]
+  },
+  {
+   "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+   "source": "Al Jazeera",
+   "time": "2027-01-01T23:14:56Z",
+   "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
    "tags": [
     "GEOPOLITICS"
    ]
@@ -343,6 +424,16 @@
    ]
   },
   {
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "source": "The New York Times",
+   "time": "2027-01-01T21:28:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
+   "tags": [
+    "GEOPOLITICS",
+    "TARIFF"
+   ]
+  },
+  {
    "title": "Which ETFs Give You Hudbay After Copper Tariff News?",
    "source": "Yahoo Finance",
    "time": "2027-01-01T21:07:17Z",
@@ -421,16 +512,6 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
    "tags": [
     "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-   "source": "The New York Times",
-   "time": "2027-01-01T19:19:33Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-   "tags": [
-    "GEOPOLITICS",
-    "TARIFF"
    ]
   },
   {
@@ -585,88 +666,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
    "tags": [
     "CHINA"
-   ]
-  },
-  {
-   "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
-   "source": "Bloomberg",
-   "time": "2027-01-01T16:30:07Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China",
-   "source": "Yahoo Finance",
-   "time": "2027-01-01T16:28:21Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnFhWUtoc1JRaW1ieWNXT0kza3RrQUVhc3NvUkNBVlhteGFZUU9nMmsyNnlHSTB4SURjNVNRRjY1aDg0MVMzM0xLUWN6RU5wemVvN0JfUUk5ZG50N1FmVnh4emR1WGM2Y0tmQ1JRLUw3TWxqV05SM0NveGZkekY1anYxMWxVZFVSblVYdFh4dnU4VlZqbVNmTFRlS19yUlU1?oc=5",
-   "tags": [
-    "TARIFF",
-    "CHINA"
-   ]
-  },
-  {
-   "title": "2027 could see tariff rates rise to pre-Supreme Court levels — unless Democrats intervene first",
-   "source": "Yahoo Finance",
-   "time": "2027-01-01T15:52:15Z",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORXpfT3VmZTkzOGhtUXZaeW9CNGVNSUQ0WmgwV1dEYmhweko2TEJWR3pSREpNVW9jLVlUR3RvdmIzOVN3dVlQTkotWnNYX3NGV0FycFBIUzh2MWxIVG9QZzhQaTVXYkFDaDNnemhDcEswbTB0R3N0MUh1RktSd2xuczROYWotRTFGSTVNSFhqelpEdXl4YlVvR1B4dFNGQzMtakZubHRyTjlPX0NNWE9UZ1pPR0NsRXlTMnh6WUR5c2xOYkg3RVFYcnlQTi1rSnp6SHBDU2M5Q0paWEJNZnlyekZUb3J4UQ?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-   "source": "Reuters",
-   "time": "2027-01-01T15:39:31Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Iran 'ready for war' as President Trump considers potential new strikes",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "time": "2027-01-01T15:23:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LdjNkbnNNcWxXbXZyNEhDVFJ3cEhkajNmUEp6RkN0SVBZc1Z6bHFmQkRzemF5MWlxVWlpMjVydVRWdnk2eTYyNm1iWjc?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Eisenkot Vows 2027 Turning Point for Israel, Warns War Is Not Over",
-   "source": "Haaretz",
-   "time": "2027-01-01T15:12:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRlFKT19kTE1XMlFodkZJV0RpeWtVOEF3Z0U0M1k2alBMS2Q4OGx2aDVCVER0cC1RM3ZDM2NRMEtwSnZaQ083cVFmb3g1YndUUnhGS3dBbEpFa2t6QXlVZVQ3UGJkYkliNEEzcl8wbXU3b2NuRnpPbmY2N0ptenZGYVUxZE5DV18yN0VwVFN2WFRXNno4bTE4UjhGOWFNU1V1cnpGY3RBNUNnOUdNQmlmcGY2MnZMV2kydVI3Z18tYzdWMUwxc3lhUEFfa3I0VUhNNWNEM3RmLWFKU2RGbTFzd1Vsbkp0Ql9KZFBEU282Wml6ZGlrNDZnOFFJaWZ1eEVLRU1yS2tYcU1uelFsS0ttaVlBMA?oc=5",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-   "source": "The Washington Post",
-   "time": "2027-01-01T15:03:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3NpODQwbGtoVFdFYjB6Q2xNM2NNc3BtekpsNHh1YnAzZ29nNGhuMHhyZl95aFR0OVNnaEhtRG5yc3ZUN0k1cldLXzFkdkNPQU5VM3lySG5NeFlnRXI2MEFpaXZNakVkc241VS1fVTIxbWNLXzMzWDNKTk9wVE1Hc2JucmY0SjQ4Qjg3ZU51ZFZVb0xZTWUtejNQY2c2X3NiUWVVUll4cGMxTXBhMlh2bjFkSWVNd3Radm9zRTBOaXhqTTg?oc=5",
-   "tags": [
-    "TARIFF"
-   ]
-  },
-  {
-   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-   "source": "Al Jazeera",
-   "time": "2027-01-01T14:51:36Z",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-   "tags": [
-    "GEOPOLITICS"
-   ]
-  },
-  {
-   "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-   "source": "BBC",
-   "time": "2027-01-01T14:39:55Z",
-   "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-   "tags": [
-    "GEOPOLITICS"
    ]
   }
  ],
